@@ -465,6 +465,17 @@ Visual pass at 1920x1080 and 1280x800 (`../helpers/visual-pass.js`, shots `shots
 - **Tall pages were clipped instead of scrolling.** `.panel` used `flex:1` with `overflow:hidden`, so a shop with a cat and the red pen (or a long Strike out / Improve list) at 1280x800 cut off its last rows, including Leave the shop, and the page could not scroll to them. The panel now grows with its content (`#view>.panel{flex:1 0 auto}`), so `#view` scrolls and the d-pad can reach everything.
 - The rare and legendary card sheen was toned down (peak opacity .8/.95 to .5/.65) so card titles stay readable as it sweeps past.
 
+### Steam Deck controller paths (29 Nov 2026)
+
+`tests/verify.js` now has a `deck` suite (1280x800, mock Steam Deck pad always connected; run alone with `ONLY=deck`). Set-up (which stop comes next, a boss on 1 health, a seagull swoop) goes through `__SO`; every choice on screen is made with the d-pad, A, B and X only. Screens walked and what they found:
+- **Treasure** (A on Onward), **event** (A alone takes an option and leaves) and **rest** (Rest heals with A; d-pad to Edit, B backs out of the Improve list, A improves the focused card): no dead-ends.
+- **Shop**: Down from the cards jumped straight past the relic, brew, cat and red pen rows to Leave the shop, because the small buy buttons sit at the right end of their rows. A buy button inside a list row now counts as the whole row for d-pad geometry, so Down walks cards, then each row, then Leave. After buying, focus now stays in the same row of goods (the next relic, the next card) instead of jumping back to the first card.
+- **Red pen**: A opens Strike out, B refunds it (gold back, pen still on sale), A on a card strikes it; Leave is then reachable. Relied on the tall-page fix above at 1280x800.
+- **Boss rewards**: the Tap to carry on beat, then Choose one for the road, then On to the next place, all with A alone.
+- **Fights**: A alone plays the boss down and the win goes on to the rewards. (The shop's keep-focus-in-place change is deliberately not applied in fights: tried there, it left focus on a card that could no longer be played and the base pad fight tests lost; fights keep their default of the picked-up card, else the first playable card, else End turn. Focus is also never kept on a disabled button or unplayable card on any screen.)
+- **Game over**: X ends the turn, the report and souvenir stall go on with A, the d-pad reaches Go home, back on the title.
+Screenshots: `shots/deck-01-treasure.png` to `shots/deck-08-souvenirs.png`.
+
 ### Painted card art
 
 Every shipping card now has painted art, including the Ferret's full set (starters, fifteen reward cards and his legendary, finished 28 Nov 2026), the Plus One redo of the same day, and the seven v2 swaps of 28 Nov 2026 (Nobody Minuted It, Wrong House, Mysterious Parcel, Catchphrase, Form 27B, Imaginary Invoice, Two-Page Spread). All painted card art is pre-generated AI content (see the list above).

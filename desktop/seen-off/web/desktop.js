@@ -94,7 +94,10 @@ function items(){
   out.push({el:$('dkMenuBtn')});
   return out;
 }
-function rectOf(it){if(!it)return null;if(it.enemy!=null)return enemyRect(it.enemy);if(!it.el||!it.el.isConnected)return null;return it.el.getBoundingClientRect();}
+function rectOf(it){if(!it)return null;if(it.enemy!=null)return enemyRect(it.enemy);if(!it.el||!it.el.isConnected)return null;
+  /* a button at the end of a list row (shop goods) counts as the whole row, so Down from the cards lands on the list, not past it */
+  var row=it.el.parentElement;if(row&&row.classList.contains('item')){var a=it.el.getBoundingClientRect(),b=row.getBoundingClientRect();return {left:b.left,right:b.right,width:b.width,top:a.top,bottom:a.bottom,height:a.height};}
+  return it.el.getBoundingClientRect();}
 function same(a,b){if(!a||!b)return false;if(a.enemy!=null||b.enemy!=null)return a.enemy===b.enemy;return a.el===b.el;}
 function keyOf(it){if(!it)return '';if(it.enemy!=null)return 'enemy|'+it.enemy;var el=it.el;return (el.getAttribute('data-a')||el.getAttribute('data-m')||el.id)+'|'+(el.getAttribute('data-i')||'');}
 function sig(){return (menuOpen()?'menu:'+PAGE:'')+'|'+S.scr+'|'+(S.mode||'')+'|'+(overlay()?'ov':'')+'|'+(targeting()?'tgt':'');}
@@ -121,8 +124,10 @@ function defaultItem(list){
 /* after a re-render the old element is gone: find its twin (same action, nearest index) */
 function relink(old,list){
   if(!old||!old.key)return null;var p=old.key.split('|'),a=p[0],i=p[1],best=null,bd=1e9;
+  /* shop keys look like c2 / r0 / b1: stay in the same row of goods (same letter), nearest number */
+  var sp=function(s){var m=/^([a-z]*)(-?\d*)$/.exec(s||'');return m?[m[1],m[2]===''?NaN:+m[2]]:[s,NaN];},oi=sp(i);
   list.forEach(function(it){var k=keyOf(it).split('|');if(k[0]!==a)return;if(k[1]===i){best=it;bd=-1;return;}
-    var d=Math.abs((+k[1])-(+i));if(!isNaN(d)&&d<bd){bd=d;best=it;}});
+    var ki=sp(k[1]);if(ki[0]!==oi[0])return;var d=Math.abs(ki[1]-oi[1]);if(!isNaN(d)&&d<bd){bd=d;best=it;}});
   return best;
 }
 function setFocus(it){FOC=it?{el:it.el,enemy:it.enemy,key:keyOf(it)}:null;SIG=sig();
@@ -169,7 +174,10 @@ function confirm(){
     if(d&&d.o&&d.o.t&&SO.alive().length>1&&SO.playable(c)){var list=items(),en=list.filter(function(x){return x.enemy!=null;});if(en.length){setFocus(en[0]);return;}}}
   afterAct();
 }
-function afterAct(){SIG='';ensure();}
+function afterAct(){ /* same screen after the action (bought one thing in the shop, played a card): stay near it */
+  var old=FOC,s0=SIG;SIG='';if(old&&s0&&S.scr!=='combat'&&sig()===s0){   /* fights keep their own default: the picked-up card, else the first playable one */var tw=relink(old,items());
+    /* never park on something A can't use (a card you can't play, a sold-out button): fall through to the screen's default */
+    if(tw&&tw.el&&!tw.el.disabled&&!tw.el.classList.contains('no')){setFocus(tw);return;}}ensure();}
 function back(){
   if(menuOpen()){if(PAGE!=='main')showPage('main');else closeMenu();return;}
   var ov=overlay();if(ov){ov.click();afterAct();return;}

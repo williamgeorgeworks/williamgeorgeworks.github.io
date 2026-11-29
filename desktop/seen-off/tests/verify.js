@@ -701,7 +701,97 @@ async function m2d(browser, port) {
   ok(`${tag} no page errors`, errors.length === 0, errors.slice(0, 3).join(' | '));
   await ctx.close();
 }
-const M2 = { m2a, m2c, m2d };
+// Steam Deck controller paths not walked elsewhere: treasure, event, rest + improve, shop + red pen,
+// boss rewards and game over. Set-up (which stop comes next, a boss on 1 health) is done through
+// __SO; every choice on the screens themselves is made with the mock pad only (d-pad, A, B, X).
+async function deckPad(browser, port) {
+  const tag = 'deck', ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, deviceScaleFactor: 1 });
+  const page = await ctx.newPage(), errors = [];
+  page.on('pageerror', e => errors.push(e.message)); page.on('console', m => { if (m.type() === 'error') errors.push('console: ' + m.text()); });
+  await page.addInitScript(() => {
+    const pad = { id: 'Mock Steam Deck (STANDARD GAMEPAD)', index: 0, connected: true, mapping: 'standard', timestamp: 0, axes: [0, 0, 0, 0], buttons: Array.from({ length: 17 }, () => ({ pressed: false, touched: false, value: 0 })) };
+    window.__pad = { press(n, v) { pad.buttons[n] = { pressed: v, touched: v, value: v ? 1 : 0 }; pad.timestamp++; } };
+    navigator.getGamepads = () => [pad];
+    if (!sessionStorage.getItem('dk')) { localStorage.clear(); sessionStorage.setItem('dk', '1'); }
+  });
+  await page.goto(`http://127.0.0.1:${port}/index.html`, { waitUntil: 'networkidle' }); await sleep(700);
+  const ev = (f, a) => page.evaluate(f, a);
+  const tap = async (n, w = 300) => { await ev(n => __pad.press(n, true), n); await sleep(110); await ev(n => __pad.press(n, false), n); await sleep(w); };
+  const A = w => tap(0, w), Bk = w => tap(1, w), X = w => tap(2, w);
+  const fk = () => ev(() => (__SODesktop.focus() || {}).key || ''), scr = () => ev(() => __SO.S.scr), mode = () => ev(() => __SO.S.mode);
+  // d-pad toward a focus key prefix, trying down, then right, then up, then left
+  const padTo = async pre => { for (const b of [13, 15, 12, 14]) for (let i = 0; i < 10; i++) { if ((await fk()).startsWith(pre)) return true; const k0 = await fk(); await tap(b, 160); if (process.env.DBG) console.log('padTo', pre, b, k0, '->', await fk()); if ((await fk()) === k0) break; } return (await fk()).startsWith(pre); };
+  // the next stop on the map becomes type t (the last row stays the boss; B jumps there); then A on the map walks there
+  const via = async t => { await ev(t => { const R = __SO.run(); const L = R.map.length - 1; if (t === 'B') { R.row = L - 1; R.col = 0; } else if (R.row + 1 >= L) { R.row = -1; R.col = 0; } R.map[R.row + 1].forEach(n => { n.t = t; }); __SO.S.scr = 'map'; __SO.S.mode = null; __SO.render(); const o = document.querySelector('.arrive'); if (o) o.click(); }, t); await sleep(400); if (process.env.DBG) console.log('via', t, await fk(), JSON.stringify(await ev(() => { const R = __SO.run(); return [R.row, R.col, R.map.length, R.map.map(r => r.map(n => n.t).join('')).join('/'), __SO.S.scr, !!document.querySelector('.arrive')]; }))); await A(2800); if (process.env.DBG) console.log('via after', await scr(), await fk()); return scr(); };
+  // start: Reggie, Arthur, the Prom, all set up through the game's own actions
+  await ev(async () => { __SO.S.hero = 'r'; __SO.act('begin'); await new Promise(r => setTimeout(r, 200)); __SO.act('cat', 'arthur'); __SO.act('place', 'prom'); });
+  await sleep(2200);
+  // treasure
+  let s = await via('T'); ok(`${tag} pad: A on the map walks to a keepsake stop`, s === 'treasure', s);
+  await page.screenshot({ path: `${SHOTS}/deck-01-treasure.png` });
+  await A(600); s = await scr(); ok(`${tag} pad: treasure, A on Onward goes back to the map`, s === 'map', s + ' ' + await fk());
+  // event: A only, whatever the event is, must get back to the map (red pen events strike the focused card)
+  s = await via('E'); ok(`${tag} pad: event stop opens`, s === 'event', s);
+  await page.screenshot({ path: `${SHOTS}/deck-02-event.png` });
+  for (let i = 0; i < 8 && (await scr()) !== 'map'; i++) await A(600);
+  s = await scr(); ok(`${tag} pad: event, A alone takes an option and leaves`, s === 'map', s + ' ' + await mode() + ' ' + await fk());
+  // rest: d-pad to Edit, A, improve the focused card, back on the map
+  s = await via('R'); ok(`${tag} pad: rest stop opens`, s === 'rest', s);
+  ok(`${tag} pad: rest, d-pad reaches Edit`, await padTo('edit'), await fk());
+  await A(500); ok(`${tag} pad: Edit opens the improve list`, (await mode()) === 'edit', await mode());
+  await page.screenshot({ path: `${SHOTS}/deck-03-improve.png` });
+  await Bk(500); ok(`${tag} pad: B backs out of the improve list to the rest stop`, (await mode()) === null && (await scr()) === 'rest', (await scr()) + ' ' + await mode());
+  await padTo('edit'); await A(500);
+  const up0 = await ev(() => __SO.run().deck.filter(c => c.u).length);
+  await A(700); s = await scr();
+  ok(`${tag} pad: A improves the focused card and leaves`, s === 'map' && (await ev(() => __SO.run().deck.filter(c => c.u).length)) === up0 + 1, s);
+  // rest: A on Rest heals
+  await ev(() => { __SO.run().hp = 20; });
+  s = await via('R'); await A(700);
+  ok(`${tag} pad: rest, A heals and leaves`, (await scr()) === 'map' && (await ev(() => __SO.run().hp)) > 20, String(await ev(() => __SO.run().hp)));
+  // shop: buy the focused card, red pen (B refunds, then strike), d-pad to Leave
+  await ev(() => { __SO.run().gold = 500; });
+  s = await via('S'); ok(`${tag} pad: shop opens`, s === 'shop', s);
+  const d0 = await ev(() => __SO.run().deck.length);
+  ok(`${tag} pad: shop focuses a card to buy`, (await fk()).startsWith('buy|c'), await fk());
+  await A(600); ok(`${tag} pad: A buys the card`, (await ev(() => __SO.run().deck.length)) === d0 + 1, String(await ev(() => __SO.run().deck.length)));
+  ok(`${tag} pad: d-pad reaches the red pen (the page scrolls)`, await padTo('buy|x'), await fk());
+  await page.screenshot({ path: `${SHOTS}/deck-04-shop-red-pen.png` });
+  const g0 = await ev(() => __SO.run().gold);
+  await A(600); ok(`${tag} pad: A on the red pen opens Strike out`, (await mode()) === 'cut', await mode());
+  await Bk(600); ok(`${tag} pad: B on Strike out refunds the red pen`, (await mode()) === null && (await ev(() => __SO.run().gold)) === g0, String(await ev(() => __SO.run().gold)));
+  ok(`${tag} pad: red pen still focusable after the refund`, await padTo('buy|x'), await fk());
+  await A(600); await page.screenshot({ path: `${SHOTS}/deck-05-strike-out.png` });
+  const d1 = await ev(() => __SO.run().deck.length);
+  await A(600); ok(`${tag} pad: A strikes the focused card out`, (await mode()) === null && (await ev(() => __SO.run().deck.length)) === d1 - 1, String(await ev(() => __SO.run().deck.length)));
+  ok(`${tag} pad: d-pad reaches Leave the shop`, await padTo('leave'), await fk());
+  await A(600); s = await scr(); ok(`${tag} pad: A leaves the shop`, s === 'map', s);
+  // boss: fight on 1 health, A plays cards, then the boss rewards are all taken with A
+  s = await via('B'); ok(`${tag} pad: boss fight starts`, s === 'combat', s);
+  for (let i = 0; i < 70 && (await scr()) === 'combat'; i++) {
+    await ev(() => { const B = __SO.B(); if (B && !B.over) { B.energy = 9; B.en.forEach(e => { if (!e.dead) { e.hp = 1; e.block = 0; } }); } });
+    if (process.env.DBG && i % 10 === 9) console.log('boss', i, await fk(), JSON.stringify(await ev(() => { const B = __SO.B(); return B ? [B.over, B.en.map(e => e.id + ':' + e.hp + (e.dead ? 'x' : '')).join(' '), B.hand.length] : null; })));
+    await A(350);
+  }
+  await sleep(1500); s = await scr(); ok(`${tag} pad: boss seen off with A only`, s === 'reward', s);
+  ok(`${tag} pad: boss reward opens on the Tap to carry on beat`, (await fk()).startsWith('skip'), await fk());
+  await A(700); ok(`${tag} pad: A on the beat focuses Choose one for the road`, (await fk()).startsWith('boss'), await fk());
+  await page.screenshot({ path: `${SHOTS}/deck-06-boss-reward.png` });
+  for (let i = 0; i < 10 && (await scr()) === 'reward'; i++) await A(700);
+  s = await scr(); ok(`${tag} pad: boss rewards then On to... with A only`, s === 'stage', s + ' ' + await fk());
+  // game over: 1 health, no Block, X ends the turn, the seagull pecks; A goes home to the title
+  await ev(() => { __SO.fightWith(['gull'], 'F'); }); await sleep(800);
+  await ev(() => { const B = __SO.B(); __SO.run().hp = 1; __SO.H().block = 0; B.en.forEach(e => { e.mv = { n: 'Swoop', a: 30 }; }); __SO.render(); });
+  await X(2600); s = await scr(); ok(`${tag} pad: X ends the turn and the run is lost`, s === 'report' && !(await ev(() => __SO.S.end.won)), s);
+  await page.screenshot({ path: `${SHOTS}/deck-07-game-over.png` });
+  for (let i = 0; i < 6 && (await scr()) === 'report'; i++) await A(600);
+  s = await scr(); ok(`${tag} pad: game over report, A goes on to the souvenir stall`, s === 'souvenir' || s === 'title', s + ' ' + await fk());
+  if (s === 'souvenir') { await page.screenshot({ path: `${SHOTS}/deck-08-souvenirs.png` }); ok(`${tag} pad: souvenir stall, d-pad reaches Go home`, await padTo('gohome'), await fk()); await A(900); }
+  s = await scr(); ok(`${tag} pad: game over, back on the title with the pad`, s === 'title', s + ' ' + await fk());
+  ok(`${tag} no page errors`, errors.length === 0, errors.slice(0, 3).join(' | '));
+  await ctx.close();
+}
+const M2 = { m2a, m2c, m2d, deck: deckPad };
 (async () => {
   await new Promise(r => srv.listen(0, '127.0.0.1', r)); const port = srv.address().port;
   const browser = await chromium.launch({ executablePath: EXE, headless: true });
