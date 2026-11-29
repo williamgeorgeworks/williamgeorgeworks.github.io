@@ -82,10 +82,10 @@ canvas#scene{display:block;width:100%;background:#37c8ff;touch-action:manipulati
 .cd .gem{position:absolute;left:50%;bottom:-7px;width:11px;height:11px;margin-left:-6px;transform:rotate(45deg);background:#c9c9c9;border:2.5px solid var(--ink)}
 .cd.q-u .gem{background:#37a0ff}.cd.q-r .gem{background:var(--gold);box-shadow:0 0 8px 2px rgba(255,198,26,.9)}
 .cd.q-r{border-color:#8a5a00;box-shadow:0 0 0 3px var(--gold),3px 5px 0 3px var(--ink)}
-.cd.q-r::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;border-radius:7px;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,0) 32%,rgba(255,255,255,.8) 48%,rgba(255,255,255,0) 62%) 0 0/260% 100% no-repeat;animation:sheen 2.8s linear infinite}
+.cd.q-r::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;border-radius:7px;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,0) 32%,rgba(255,255,255,.5) 48%,rgba(255,255,255,0) 62%) 0 0/260% 100% no-repeat;animation:sheen 2.8s linear infinite}
 .cd.q-l .gem{background:linear-gradient(180deg,#fff6c4,#e8b923 55%,#c49212);box-shadow:0 0 10px 3px rgba(255,214,64,.95)}
 .cd.q-l{border-color:#7a4e00;box-shadow:0 0 0 3px #f0c43a,3px 5px 0 3px var(--ink)}
-.cd.q-l::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;border-radius:7px;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,0) 28%,rgba(255,240,170,.95) 48%,rgba(255,255,255,0) 66%) 0 0/280% 100% no-repeat;animation:sheen 3.6s linear infinite}
+.cd.q-l::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;border-radius:7px;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,0) 28%,rgba(255,240,170,.65) 48%,rgba(255,255,255,0) 66%) 0 0/280% 100% no-repeat;animation:sheen 3.6s linear infinite}
 .cd.up b{background:linear-gradient(180deg,#178a40,#0b6e2d)}
 .cd.no{filter:saturate(.3) brightness(.98);opacity:.72}.cd.no .co{background:#c9c9c9}
 .cd:focus-visible,.btn:focus-visible,.chip:focus-visible,.node:focus-visible,.pick:focus-visible{outline:4px solid var(--sky);outline-offset:3px}
@@ -2609,7 +2609,7 @@ function render(){
   if(hd&&!RM)Array.prototype.forEach.call(hd.children,function(el){oldR.push(rectIn(el));});S.late=0;
   if(RUN&&RUN.stats&&S.scr!=='souvenir'){if(RUN.lastGold!=null&&RUN.gold<RUN.lastGold)RUN.stats.spent+=RUN.lastGold-RUN.gold;RUN.lastGold=RUN.gold;}
   if(S.scr!=='combat'&&!bt){clearStamps();comboFx(0);}
-  LASTKEY=key;cv.hidden=!(S.scr==='combat'||bt);
+  LASTKEY=key;cv.hidden=!((S.scr==='combat'&&!S.mode)||bt);   /* the deck viewer opened mid-fight covers the scene */
   st.setAttribute('data-scr',bt?'combat':S.scr);st.setAttribute('data-act',RUN?RUN.act:1);
   /* the booth wears the colours of whichever pier you are on, and its own between runs */
   var bo=st.parentNode,pier=(!RUN||S.scr==='title'||S.scr==='stage'||S.scr==='souvenir'||((S.scr==='over'||S.scr==='report')&&!bt))?0:RUN.act;st.setAttribute('data-stage',RUN&&RUN.stage&&pier?RUN.stage:'');if(pier)bo.setAttribute('data-act',pier);else bo.removeAttribute('data-act');

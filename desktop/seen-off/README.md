@@ -458,6 +458,13 @@ Mechanic: **Cast** queues an effect that lands at the start of the next turn (an
 
 Starter deck: 4x Flick, 4x Bivvy, 1x Cast Out. His reward pool is the rest of the section-4 list in `content-plan.md` (18 unique cards plus the legendary).
 
+### Layout fixes (29 Nov 2026 visual pass)
+
+Visual pass at 1920x1080 and 1280x800 (`../helpers/visual-pass.js`, shots `shots/d14-1920-*.png`, `shots/d14-1280-*.png`):
+- **Deck viewer during a fight** (Y / the Deck chip) drew the deck squeezed into the fight grid under the battle canvas, with most cards and the Back button out of reach. The scene canvas now hides while a deck or keepsake view is open in a fight, and the view becomes a normal scrolling page.
+- **Tall pages were clipped instead of scrolling.** `.panel` used `flex:1` with `overflow:hidden`, so a shop with a cat and the red pen (or a long Strike out / Improve list) at 1280x800 cut off its last rows, including Leave the shop, and the page could not scroll to them. The panel now grows with its content (`#view>.panel{flex:1 0 auto}`), so `#view` scrolls and the d-pad can reach everything.
+- The rare and legendary card sheen was toned down (peak opacity .8/.95 to .5/.65) so card titles stay readable as it sweeps past.
+
 ### Painted card art
 
 Every shipping card now has painted art, including the Ferret's full set (starters, fifteen reward cards and his legendary, finished 28 Nov 2026), the Plus One redo of the same day, and the seven v2 swaps of 28 Nov 2026 (Nobody Minuted It, Wrong House, Mysterious Parcel, Catchphrase, Form 27B, Imaginary Invoice, Two-Page Spread). All painted card art is pre-generated AI content (see the list above).

@@ -11,6 +11,8 @@ kbd.dk-key{font:inherit;font-size:.72rem;background:var(--ink);color:var(--gold)
 .stage{flex:1;min-height:0}
 #view{min-height:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:var(--ink) transparent}
 .stage[data-scr="combat"] #view{overflow:hidden}
+/* a tall page (shop, deck, red pen) grows the panel so #view scrolls; flex:1 alone let overflow:hidden shrink it and clip the last buttons */
+#view>.panel{flex:1 0 auto}
 /* in a fight the stage is letterboxed: desktop.js sizes the canvas to the height left over */
 .stage[data-scr="combat"]{background:var(--ink)}
 canvas#scene{align-self:center;flex:none;max-width:100%}
@@ -74,3 +76,5 @@ body.so-mouse #soRing{opacity:0}
 .stage[data-scr="combat"] #view>.bar .btn.end{margin:0}
 .stage[data-scr="combat"] #view>.bar>*{flex:none!important;margin-left:0;margin-right:0}
 .stage[data-scr="combat"] #view>.beat{grid-column:1/-1;grid-row:1/-1}
+/* deck / keepsakes opened mid-fight: a normal full-height page, not the fight grid */
+.stage[data-scr="combat"][data-mode] #view{display:block;overflow-y:auto;overflow-x:hidden;flex:1}
