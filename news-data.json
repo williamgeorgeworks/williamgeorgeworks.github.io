@@ -1,6 +1,55 @@
 {
  "editions": [
   {
+   "date": "2026-11-29",
+   "title": "A Black Friday In Two Places At Once, A Forecast Heavy On Drizzle, A Timetable With Twenty-Three Extra Trains And A Phone Signal That Has Been To The Gym",
+   "standfirst": "A short edition today: four stories from Terry and Reggie, each drawn from real news of the last few days. Everything in big type is made up. Everything in the boxes is real.",
+   "stories": [
+    {
+     "kicker": "Shops",
+     "headline": "Black Friday Manages To Be Record-Breaking And Quiet At The Same Time; Nation Reportedly Present On Sofa And Absent From Pavement",
+     "satire": "The country has finally cracked being in two places at once, provided one of them is a sofa. Online, the tills had their busiest day on record, powered largely by thumbs that now request a union rep and a small cushion. On the high street, the day was so calm that the revolving doors had time to finish a paperback. Somewhere between the two, a parcel is trying to decide which Black Friday it belongs to. Terry has visited both and reports that only one of them had a queue for the toilets. Reggie is offering a sofa with a built-in shop front, my old son, one invoice, no refunds.",
+     "real": "Adobe Digital Insights put UK online spending on Black Friday 2026 at \u00a31.3bn, up 9.1% and a record for a single day, with mobile devices driving \u00a3786m of it, or 62%. MRI Software's analysis showed in-store footfall down 11.4% year on year.",
+     "source": {
+      "name": "Retail Technology Innovation Hub",
+      "url": "https://retailtechinnovationhub.com/home/2026/11/28/mri-software-and-adobe-present-a-tale-of-two-black-fridays-for-uk-online-retail-and-high-street-stores"
+     }
+    },
+    {
+     "kicker": "Weather",
+     "headline": "Early December Forecast To Arrive Milder And Wetter; Snow Reduced To A Rumour Held Only By Distant Mountains",
+     "satire": "December has announced it will begin with a warm-ish damp, the sort normally offered by a flannel left on a radiator. Snow, meanwhile, has been asked to wait in the highest Scottish hills until further notice and has agreed to send a postcard. Two yellow rain warnings are expected to wander in on Monday and Tuesday, wearing the kind of coat that fools nobody. By midweek the frost and fog take over, as if the weather is working through a to-do list in no particular order. Terry has already tried to read tomorrow's forecast aloud and got a puddle.",
+     "real": "Brit Brief reports that the Met Office expects early December to be milder and wetter, with snow very unlikely except on the highest Scottish mountains. Two yellow rain warnings cover parts of north-west England, Wales and Scotland on Monday and Tuesday, and frost and fog are expected mid-week.",
+     "source": {
+      "name": "Brit Brief",
+      "url": "https://britbrief.co.uk/weather/forecast/met-office-december-snow-update-as-milder-weather-forecast.html"
+     }
+    },
+    {
+     "kicker": "Transport",
+     "headline": "Southeastern Timetable To Add Twenty-Three Weekday Trains; Fast Hastings Service Said To Be Looking For Its Watch",
+     "satire": "Twenty-three more trains a weekday is what happens when a timetable is given a second helping and told not to worry about the waistline. Tonbridge and Sevenoaks are said to be practising their waves in the mirror, and a fast service to Hastings has been seen stretching on the platform before a very short sprint. Fourteen minutes saved on one journey is, at last count, enough to stand in the queue for a sandwich and still lose. Reggie has a nice little earner in pocket-sized minutes, my old son, sold by the slice, strictly no change given.",
+     "real": "A new Southeastern timetable starts on Sunday 13 December, adding 23 more trains each weekday on the South Eastern Main Line, mostly outside the peaks. A new weekday fast Hastings service cuts the journey to London Bridge by 14 minutes.",
+     "source": {
+      "name": "RailAdvent",
+      "url": "https://railadvent.co.uk/2026/11/new-timetable-means-23-more-trains-daily-for-kent.html"
+     }
+    },
+    {
+     "kicker": "Tech",
+     "headline": "EE Gives London's Mobile Signal An AI Personal Trainer; Phones Report Being Faster Than They Were In September",
+     "satire": "London's mobile signal has been quietly sent to the gym by an artificial intelligence with a clipboard, and it came back a quarter faster without so much as a protein shake. The upgrade was done by remote software, which means nobody had to climb anything and the pigeons remain unconsulted. Commuters are expected to notice their video buffering a whole second earlier, leaving them dangerously free to look out of the window. Terry has downloaded his own studio applause at record speed and then had no idea what to do with it.",
+     "real": "BT Group says an AI-powered network upgrade with Ericsson has raised average download speeds in London by 26% on its EE network. It was delivered as a remote software upgrade, and BT calls EE the first UK operator to deploy Ericsson's AI-native scheduler across an entire network area.",
+     "source": {
+      "name": "BT Group newsroom",
+      "url": "https://newsroom.bt.com/bt-group-boosts-ee-5g-mobile-performance-across-london-with-ericsson-ai-powered-network-upgrade/"
+     }
+    }
+   ],
+   "terry": "And that's the news, ladies and gentlemen, a short one today, four stories, every one rooted in something real! A Black Friday in two places at once, a damp start to December, twenty-three extra trains and a phone signal in peak condition. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
+   "reggie": "Four stories, my old son, and I have invoiced you for every one: a sofa with a shop front, a pocket-sized minute and a very small umbrella for Tuesday, all payable at your leisure and none of it refundable. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
+  },
+  {
    "date": "2026-11-28",
    "title": "A Shopping Agent With Opinions, A Billion-Pound Weekend, A Gift Budget Cut Into Slices And A Parcel That Arrives Before You Finish Ordering It",
    "standfirst": "A short edition today: four stories from Terry and Reggie, each drawn from real news of the last few days. Everything in big type is made up. Everything in the boxes is real.",
@@ -19,7 +68,7 @@
      "kicker": "Money",
      "headline": "Black Friday Forecast To Clear A Billion Pounds In A Single Day; The Nation's Bank Card Asks To Sit Down",
      "satire": "One day, one billion-odd pounds, and not a single person has admitted to being the one who bought the air fryer. Forecasters expect the online tills to ring so hard that the postcode lottery will begin delivering to itself. The bank card, which has not had a day off since lunchtime, has put a small sign on its back saying back in January. Cyber Monday, meanwhile, is reportedly stretching in the car park before its big entrance. Terry has counted the pounds on live television and run out of fingers by the first row of zeros.",
-     "real": "Adobe Digital Insights forecasts that UK shoppers will spend £4.05bn online across the Black Friday to Cyber Monday weekend. Black Friday alone is forecast at a record £1.24bn, up 7.1% on 2025, and Cyber Monday is expected to pass £1bn for the first time.",
+     "real": "Adobe Digital Insights forecasts that UK shoppers will spend \u00a34.05bn online across the Black Friday to Cyber Monday weekend. Black Friday alone is forecast at a record \u00a31.24bn, up 7.1% on 2025, and Cyber Monday is expected to pass \u00a31bn for the first time.",
      "source": {
       "name": "Retail Rewired",
       "url": "https://retailrewired.co.uk/2026/11/25/adobe-forecasts-that-1bn-will-be-spent-online-every-day-across-the-bfcm-weekend/"
@@ -167,7 +216,7 @@
      "kicker": "Food and Drink",
      "headline": "Apple Crumble Gets A Place Between Two Slices Of Bread; Pudding Declines To Wait For Its Turn",
      "satire": "A supermarket has decided that dessert should no longer queue politely behind the main course, and has put it in a sandwich instead. Somewhere a lunch break is about to become a three-course meal that fits in one hand. Custard has not been consulted and is said to be waiting by the phone. Terry has asked whether the crumble is the filling or the bread and has been told, firmly, to sit down. Reggie is selling a spoon for the sandwich, my old son, strictly for emergencies.",
-     "real": "Sainsbury's is selling an Apple Crumble Christmas Sandwich in stores and online from Monday 30 November, for £1.85 on its own or as part of its £3.95 Meal Deal or £5.50 premium Meal Deal. It has 13 new and returning Christmas sandwiches in its range.",
+     "real": "Sainsbury's is selling an Apple Crumble Christmas Sandwich in stores and online from Monday 30 November, for \u00a31.85 on its own or as part of its \u00a33.95 Meal Deal or \u00a35.50 premium Meal Deal. It has 13 new and returning Christmas sandwiches in its range.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/sainsburys-highly-anticipated-apple-crumble-christmas-sandwich-is-finally-here/"
@@ -207,7 +256,7 @@
      "kicker": "Transport",
      "headline": "Two Days Without Trains Between Peterborough And London Announced In Good Time; Timetable Enjoys Rare Lie-In",
      "satire": "The line to London will be gloriously, deliberately empty for a weekend, and the railway has helpfully told everyone in advance, which is a bit like a restaurant announcing it will be shut and also has a menu. The signals are being upgraded to a digital kind, which one assumes will be able to turn green all by itself. Terry has volunteered to stand on the platform and wave at nothing. Reggie is selling the quiet, my old son, by the metre.",
-     "real": "Network Rail says there will be no trains between Peterborough or Letchworth Garden City and London on Saturday 28 and Sunday 29 November, for engineering work that is part of its £1.4 billion East Coast Digital Programme.",
+     "real": "Network Rail says there will be no trains between Peterborough or Letchworth Garden City and London on Saturday 28 and Sunday 29 November, for engineering work that is part of its \u00a31.4 billion East Coast Digital Programme.",
      "source": {
       "name": "Network Rail",
       "url": "https://www.networkrailmediacentre.co.uk/news/passengers-reminded-to-plan-ahead-for-east-coast-main-line-engineering-work"
@@ -235,8 +284,8 @@
     {
      "kicker": "Money",
      "headline": "Nation Budgets Seven Hundred And Thirty-Nine Pounds For Christmas; Calculator Asks For A Sit Down",
-     "satire": "A survey puts the average Christmas at £739 a head, a figure that arrives in the mind like a sleigh in a car park. Somewhere a person is adding it up on the back of a receipt, then on the back of a second receipt, then on a napkin for luck. Terry has declared the sum a bargain and asked whether it includes the sprouts. Reggie is offering a Christmas for £738.50, my old son, with the missing fifty pence invoiced separately as a handling fee.",
-     "real": "A OnePoll survey of 2,000 UK adults for KAYAK found people expect to spend an average of £739 each on Christmas 2026, with £343 of that on presents. It also found 23% said a leisure holiday would be their first choice for Christmas Day.",
+     "satire": "A survey puts the average Christmas at \u00a3739 a head, a figure that arrives in the mind like a sleigh in a car park. Somewhere a person is adding it up on the back of a receipt, then on the back of a second receipt, then on a napkin for luck. Terry has declared the sum a bargain and asked whether it includes the sprouts. Reggie is offering a Christmas for \u00a3738.50, my old son, with the missing fifty pence invoiced separately as a handling fee.",
+     "real": "A OnePoll survey of 2,000 UK adults for KAYAK found people expect to spend an average of \u00a3739 each on Christmas 2026, with \u00a3343 of that on presents. It also found 23% said a leisure holiday would be their first choice for Christmas Day.",
      "source": {
       "name": "KAYAK via GlobeNewswire",
       "url": "https://www.globenewswire.com/news-release/2026/11/24/3409275/0/en/christmas-2026-spending-expected-to-average-739-per-person-kayak-survey-finds.html"
@@ -295,7 +344,7 @@
      "kicker": "Shopping",
      "headline": "Black Friday Forecast To Be Back On Form; Wallets Told To Stretch Before The Big Day",
      "satire": "A forecast says the nation is about to spend a great deal on a Friday that already has its own name, which is a lot of faith to place in a day that began as a piece of advice to stay at home. Somewhere a basket has been quietly filled in October and left to marinate. Terry has sworn he is only looking, in the voice of a man who has already pressed the button. Reggie is offering a doorstep Black Friday that runs all year, my old son, with prices that go down just before you do.",
-     "real": "PwC forecasts that UK consumers will spend £6.6bn on Black Friday, up 40% on last year's £4.6bn and below the 2019 record of £7.9bn. It says interest in the event has risen to 53% from 46% last year, with average planned spend of £235 per person.",
+     "real": "PwC forecasts that UK consumers will spend \u00a36.6bn on Black Friday, up 40% on last year's \u00a34.6bn and below the 2019 record of \u00a37.9bn. It says interest in the event has risen to 53% from 46% last year, with average planned spend of \u00a3235 per person.",
      "source": {
       "name": "PwC UK",
       "url": "https://www.pwc.co.uk/press-room/press-releases/research-commentary/2026/uk-consumers-forecast-to-spend-p6-6bn-this-black-friday-as-shopp.html"
@@ -315,7 +364,7 @@
      "kicker": "Food",
      "headline": "Festive Tart Costs Two Pounds Fifty; Biscuit Tin Industry Eyes The Calendar Nervously",
      "satire": "The Christmas food launches have arrived in force, and they come with novelty tarts, sharing cake bites and yule logs priced like small pieces of furniture. Somewhere a person has decided that a log is a log and has been told, gently, that this one has a luxury finish. Terry has bought a tart and a second tart to check the first one. Reggie is selling a yule log you may sit on, my old son, and a mince pie with its own invoice.",
-     "real": "Bakery and Snacks reports that Mr Kipling has launched festive novelty tarts at £2.50 each and sharing cake bites at £3.90. It says Paul is selling premium yule logs from £23.95 and that American Pecans has 150g caramelised pecan packs at Tesco for £3.",
+     "real": "Bakery and Snacks reports that Mr Kipling has launched festive novelty tarts at \u00a32.50 each and sharing cake bites at \u00a33.90. It says Paul is selling premium yule logs from \u00a323.95 and that American Pecans has 150g caramelised pecan packs at Tesco for \u00a33.",
      "source": {
       "name": "Bakery and Snacks",
       "url": "https://www.bakeryandsnacks.com/Article/2026/11/23/christmas-2026-npd-mr-kipling-american-pecans-paul-and-more/"
@@ -334,8 +383,8 @@
     {
      "kicker": "Daft",
      "headline": "Supermarket Promises Up To A Hundred Pounds Back Every Day In December; Postman Eyes The Envelopes",
-     "satire": "A supermarket is giving one lucky shopper up to £100 towards the Christmas shop on each day of the countdown, which turns a crumpled receipt from the bottom of a bag into a lottery ticket with a pudding on it. Somewhere a person is already smoothing out a receipt under a heavy book. Terry has kept every receipt since August in a shoebox that is now a small archive. Reggie is offering to store yours for a modest fee, my old son, and to find it again just after the closing date.",
-     "real": "Retail Times reports that Aldi's Advent Giveaway runs from 1 December until Christmas Eve, with one random winner each day winning up to £100 towards their Christmas shop. It says entrants email their name, county and an Aldi receipt.",
+     "satire": "A supermarket is giving one lucky shopper up to \u00a3100 towards the Christmas shop on each day of the countdown, which turns a crumpled receipt from the bottom of a bag into a lottery ticket with a pudding on it. Somewhere a person is already smoothing out a receipt under a heavy book. Terry has kept every receipt since August in a shoebox that is now a small archive. Reggie is offering to store yours for a modest fee, my old son, and to find it again just after the closing date.",
+     "real": "Retail Times reports that Aldi's Advent Giveaway runs from 1 December until Christmas Eve, with one random winner each day winning up to \u00a3100 towards their Christmas shop. It says entrants email their name, county and an Aldi receipt.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/aldi-to-give-shoppers-the-chance-to-win-back-their-christmas-food-shop/"
@@ -374,7 +423,7 @@
      "kicker": "Christmas",
      "headline": "Supermarket Sells Plush Bear For Nine Pounds; Porridge Industry Declines To Comment",
      "satire": "A supermarket advert about a famous family of three bears has been turned into a soft toy, which means the bears have gone from the cottage to the shelf and are now lining up beside the tinsel. Somewhere a child is already planning to put it in the middle chair and see who complains. Terry has bought a bear and a second smaller bear for the first bear. Reggie is offering an extra-medium bear, my old son, which is neither too hot nor too cold and always sold out.",
-     "real": "Retail Times reports that Morrisons is selling a £9 Plush Bear inspired by its Christmas advert, which retells Goldilocks and the Three Bears with a bear cast. It says the bear is available in stores nationwide now.",
+     "real": "Retail Times reports that Morrisons is selling a \u00a39 Plush Bear inspired by its Christmas advert, which retells Goldilocks and the Three Bears with a bear cast. It says the bear is available in stores nationwide now.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/morrisons-christmas-advert-bear-is-here-and-its-just-9-00/"
@@ -423,7 +472,7 @@
      "kicker": "Christmas",
      "headline": "Tesco Lists Three Limited Edition Festive Treats; Shoppers Prepare To Treat Them Like Rare Birds",
      "satire": "Three limited edition Christmas sweets will appear in 141 Tesco stores, which is a small enough number that someone, somewhere, will call it a heist-level opportunity. The aisle will fall quiet, the trolleys will slow down and a person in a bobble hat will pretend not to be looking at the box. Terry has drawn up a map and a backup map. Reggie has already printed a certificate of authenticity for an empty wrapper, my old son, a nice little earner.",
-     "real": "Retail Times reports that Tesco has secured an exclusive Christmas listing for Polish confectionery brand E.Wedel, with three limited edition products in 141 stores from 24 November. It says each product is priced at £6, or £5 with a Clubcard price during the launch period.",
+     "real": "Retail Times reports that Tesco has secured an exclusive Christmas listing for Polish confectionery brand E.Wedel, with three limited edition products in 141 stores from 24 November. It says each product is priced at \u00a36, or \u00a35 with a Clubcard price during the launch period.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/tesco-secures-an-exclusive-christmas-listing-for-polish-confectionery-brand-e-wedel/"
@@ -433,7 +482,7 @@
      "kicker": "Eating Out",
      "headline": "Ten Pound Christmas Dinner Returns To Cafe; Gravy Reportedly Delighted To Be Asked Back",
      "satire": "A supermarket cafe is bringing back a ten pound Christmas dinner, so the full roast-and-trimmings experience can now be had before lunchtime shopping resumes. Somewhere a person will eat a festive meal on a tray, in a coat, beside a pushchair and a bag of satsumas, and feel fully celebrated. Terry will be having two courses and a long think. Reggie offers a premium dinner in his van, my old son, same price, minus the cafe and the dinner.",
-     "real": "Grocery Gazette reports that Morrisons Cafe is launching Christmas dinners from 30 November, with one course costing £10 and two courses with dessert costing £12. It says children's meals cost £6 and £8, and that this is the offer's first return since 2024.",
+     "real": "Grocery Gazette reports that Morrisons Cafe is launching Christmas dinners from 30 November, with one course costing \u00a310 and two courses with dessert costing \u00a312. It says children's meals cost \u00a36 and \u00a38, and that this is the offer's first return since 2024.",
      "source": {
       "name": "Grocery Gazette",
       "url": "https://www.grocerygazette.co.uk/2026/11/20/morrisons-cafe-launches-10-christmas-dinners/"
@@ -450,7 +499,7 @@
      }
     }
    ],
-   "terry": "And that’s the news, ladies and gentlemen, five stories today, every one rooted in something real! A cold snap that may or may not turn up, breakfast on the run, three sweets in 141 shops and a latte that has been away for ten years. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
+   "terry": "And that\u2019s the news, ladies and gentlemen, five stories today, every one rooted in something real! A cold snap that may or may not turn up, breakfast on the run, three sweets in 141 shops and a latte that has been away for ten years. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
    "reggie": "Five stories, my old son, and I have invoiced you for each of them, payable in one very small gingerbread house. Big type is invention, the boxes are gospel, and my fee is a scarf for a lamp, a nice little earner. Mind how you go."
   },
   {
@@ -491,8 +540,8 @@
     {
      "kicker": "Christmas",
      "headline": "Younger Shoppers Name Their Perfect Christmas Budget; Pound Coin Asks For A Week Off",
-     "satire": "A survey puts the ideal Christmas for under-25s at £748, which sounds like a lot until you meet a satsuma, a gift receipt and a very long train fare home. Somewhere a person is making a spreadsheet called Friendsmas, with a tab for gravy. Terry has a budget of his own and a second budget for when the first one gets ideas. Reggie will happily wrap anything for a fee, my old son, including the budget.",
-     "real": "Retail Times reports VoucherCodes.co.uk research putting Gen Z's ideal Christmas budget, for ages 18 to 24, at £748, the lowest of any age group. It also says 39% of Gen Z think it is fine to start celebrating Christmas before December.",
+     "satire": "A survey puts the ideal Christmas for under-25s at \u00a3748, which sounds like a lot until you meet a satsuma, a gift receipt and a very long train fare home. Somewhere a person is making a spreadsheet called Friendsmas, with a tab for gravy. Terry has a budget of his own and a second budget for when the first one gets ideas. Reggie will happily wrap anything for a fee, my old son, including the budget.",
+     "real": "Retail Times reports VoucherCodes.co.uk research putting Gen Z's ideal Christmas budget, for ages 18 to 24, at \u00a3748, the lowest of any age group. It also says 39% of Gen Z think it is fine to start celebrating Christmas before December.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/gen-z-christmas-research-no-in-laws-more-friendsmas-and-a-748-budget/"
@@ -519,7 +568,7 @@
      }
     }
    ],
-   "terry": "And that’s the news, ladies and gentlemen, six stories today and every one rooted in something real! A weekend of two weathers, a train that leaves after the party has, and a robot with a credit limit. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
+   "terry": "And that\u2019s the news, ladies and gentlemen, six stories today and every one rooted in something real! A weekend of two weathers, a train that leaves after the party has, and a robot with a credit limit. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
    "reggie": "Six stories, my old son, and I have invoiced you for each of them, payable whenever the 00:07 to Edinburgh turns up. Big type is invention, the boxes are gospel, and my fee is one coat that is half waterproof, a nice little earner. Mind how you go."
   },
   {
@@ -531,7 +580,7 @@
      "kicker": "Drinks",
      "headline": "Whisky Goes Gingerbread, Mint Choc And Peanut Butter; Bottle Now Doubles As Pudding",
      "satire": "Master of Malt has released three flavoured whiskies, so the Christmas drinks cabinet now contains something that could pass for a dessert menu. Somewhere a person is pouring a Peanut Butter one over ice and asking whether it counts as a snack. Terry has tried all three in one sitting and says the room is now very warm and slightly sticky. Reggie has a bottle of Gingerbread-and-Mint-Choc, blended on the premises of his garage, going for a very reasonable price, my old son.",
-     "real": "Retail Times reports that Master of Malt has launched a 2026 Christmas range led by Gingerbread, Mint Choc and Peanut Butter flavoured whiskies at an RRP of £29.95. It also says its Drinks by the Dram tasting sets are up 40% year on year.",
+     "real": "Retail Times reports that Master of Malt has launched a 2026 Christmas range led by Gingerbread, Mint Choc and Peanut Butter flavoured whiskies at an RRP of \u00a329.95. It also says its Drinks by the Dram tasting sets are up 40% year on year.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/master-of-malt-launches-christmas-range-as-demand-for-smaller-formats-grows/"
@@ -539,9 +588,9 @@
     },
     {
      "kicker": "Restaurants",
-     "headline": "Café Serves Christmas Dinner From The Thirtieth; Gravy Told To Warm Up Early",
-     "satire": "Morrisons cafés will serve a full Christmas dinner from the end of the month, which means the turkey has been given a start date and nobody asked the sprouts. It is a dinner you can eat at a café table, with no washing up, and the only argument left is who sits nearest the cranberry. Terry has pre-booked a chair and is rehearsing a happy-to-be-here face. Reggie is offering a rival dinner served in his van, same menu, slightly more mud.",
-     "real": "Retail Times reports that the Morrisons Christmas menu launches in its cafés nationwide from Monday 30th November. It says adult Christmas dinners are £10 and kids’ one-course meals are £6.",
+     "headline": "Caf\u00e9 Serves Christmas Dinner From The Thirtieth; Gravy Told To Warm Up Early",
+     "satire": "Morrisons caf\u00e9s will serve a full Christmas dinner from the end of the month, which means the turkey has been given a start date and nobody asked the sprouts. It is a dinner you can eat at a caf\u00e9 table, with no washing up, and the only argument left is who sits nearest the cranberry. Terry has pre-booked a chair and is rehearsing a happy-to-be-here face. Reggie is offering a rival dinner served in his van, same menu, slightly more mud.",
+     "real": "Retail Times reports that the Morrisons Christmas menu launches in its caf\u00e9s nationwide from Monday 30th November. It says adult Christmas dinners are \u00a310 and kids\u2019 one-course meals are \u00a36.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/back-by-popular-demand-the-morrisons-christmas-menu-launches-nationwide-from-30th-november/"
@@ -611,7 +660,7 @@
      "kicker": "Transport",
      "headline": "Engineers Book Christmas Day Off The Trains, For Themselves; Tinsel Left In The Siding",
      "satire": "Network Rail will be working on the tracks over Christmas Day and Boxing Day, which means the most festive thing on the line will be a hi-vis jacket. There is something very British about the railway taking a long look at itself exactly when nobody is going anywhere. Terry is out in a woolly hat reporting live from a signal box with a mince pie. Reggie has a rail pass for Christmas Day, my old son, valid on a very specific stretch of carpet.",
-     "real": "Railway UK reports that Network Rail is investing over £4 million in the North West, with most of the work on Christmas Day and Boxing Day. It says the works include £1 million for platforms at Crewe station and £1.7 million of track upgrades at Longsight.",
+     "real": "Railway UK reports that Network Rail is investing over \u00a34 million in the North West, with most of the work on Christmas Day and Boxing Day. It says the works include \u00a31 million for platforms at Crewe station and \u00a31.7 million of track upgrades at Longsight.",
      "source": {
       "name": "Rail UK",
       "url": "https://railuk.com/rail-news/north-west-rail-routes-open-this-christmas-but-upgrades-further-afield"
@@ -629,9 +678,9 @@
     },
     {
      "kicker": "Money",
-     "headline": "Which? Finds Bills Could Fall By Up To £429; Nation Hovers Near The Switch Button, Not Quite Pressing",
+     "headline": "Which? Finds Bills Could Fall By Up To \u00a3429; Nation Hovers Near The Switch Button, Not Quite Pressing",
      "satire": "A survey says switching or haggling could cut broadband, TV and mobile bills by up to four hundred and twenty-nine pounds a year, and the nation has agreed to think about it after the next episode. Everyone has the best intentions and a contract renewal email they swear they will open soon. Terry has rung his provider and is currently on hold with a tune he now loves. Reggie offers a full haggling service, my old son, with a small fee for every pound I save you.",
-     "real": "ISPreview reports that Which? surveyed 5,014 adult consumers who had haggled or switched in the past year. It says customers who switched broadband, TV and mobile together could make combined savings of up to £429 a year.",
+     "real": "ISPreview reports that Which? surveyed 5,014 adult consumers who had haggled or switched in the past year. It says customers who switched broadband, TV and mobile together could make combined savings of up to \u00a3429 a year.",
      "source": {
       "name": "ISPreview",
       "url": "https://www.ispreview.co.uk/index.php/2026/11/broadband-tv-and-uk-mobile-bills-could-fall-by-up-to-429-via-switching-or-haggling.html"
@@ -641,14 +690,14 @@
      "kicker": "Weather",
      "headline": "Cornwall Gets Frost, Sun, Then A Wet Weekend; Nation Declares It Typical",
      "satire": "The south west is looking at frost and fog patches overnight, a cold dry start on Saturday, and then rain and gusty wind rolling in, so the weekend has booked a sunny spell as a warm-up act. Anyone planning a walk has been given about four hours of fair warning and the lonely hope of a good coat. Terry is out in wellies, forecasting from a very big puddle. Reggie has a brolly, one careful owner, slightly inside out, going cheap, my old son.",
-     "real": "CornishStuff reports that the Met Office forecast for the South West has frost and fog patches overnight, with a Saturday (21 November) high of 8°C and heavy rain and gusty winds pushing in later in the day. It says Sunday (22 November) is the wet day.",
+     "real": "CornishStuff reports that the Met Office forecast for the South West has frost and fog patches overnight, with a Saturday (21 November) high of 8\u00b0C and heavy rain and gusty winds pushing in later in the day. It says Sunday (22 November) is the wet day.",
      "source": {
       "name": "CornishStuff",
       "url": "https://cornishstuff.com/weather/cornwall-weather-friday-20-november-frost-before-a-wet-weekend/"
      }
     }
    ],
-   "terry": "And that’s the news, ladies and gentlemen, twelve stories today and every one rooted in something real! Whisky in flavours, trains in colours and one station with a lot of room to stretch out. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
+   "terry": "And that\u2019s the news, ladies and gentlemen, twelve stories today and every one rooted in something real! Whisky in flavours, trains in colours and one station with a lot of room to stretch out. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
    "reggie": "Twelve stories, my old son, and I have sent you an invoice for the lot of them, payable at your convenience, which is to say never. Big type is invention, the boxes are gospel, and my fee is a gingerbread whisky, a nice little earner. Mind how you go."
   },
   {
@@ -660,7 +709,7 @@
      "kicker": "Food",
      "headline": "Pastry Brand Fills The Shelves And Quietly Eyes A Bigger Slice",
      "satire": "Jus-Rol has been rolling out new pastry rounds, a sticky caramel bun and a big block of sweet shortcrust, which is a lot of dough for one brand to be on a roll about. Somewhere a person who swore they would never bake again is staring at a ready-rolled circle and feeling oddly capable. Terry has draped a puff pastry sheet over his shoulders and is calling it a cape of destiny. Reggie has a rolling pin, barely used, one careful owner, going for the price of a round and a half, my old son.",
-     "real": "Retail Times reports that Jus-Rol is launching new shortcrust and puff pastry rounds at £1.90 each on Ocado, and a Sticky Caramel Bun pack at £3.00 in Asda from the end of November. It also reports the brand holds a 30.4% market share.",
+     "real": "Retail Times reports that Jus-Rol is launching new shortcrust and puff pastry rounds at \u00a31.90 each on Ocado, and a Sticky Caramel Bun pack at \u00a33.00 in Asda from the end of November. It also reports the brand holds a 30.4% market share.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/jus-rol-the-uks-number-one-pastry-brand-is-launching-a-wave-of-new-products/"
@@ -670,7 +719,7 @@
      "kicker": "Shops",
      "headline": "Advent Calendar Introduced For People Who Are Already Counting Down",
      "satire": "A twelve-door advent calendar has arrived for people who are expecting, which means somewhere a household has gone from counting sleeps to counting doors, and nobody has had a lie-in since. There are only twelve doors, so there is no room for the usual week-three slump where you open three at once. Terry insists the real surprise is behind door number twelve and has refused to say more. Reggie is offering a calendar of his own, twelve doors, eleven of which open onto the same cupboard.",
-     "real": "Retail Times reports that Tommee Tippee has a limited-edition Countdown Calendar with twelve doors, one for each week of the final trimester, holding over £260 of products for £29.99. A second drop goes on sale on its website at 12pm on Thursday 19 November while stocks last.",
+     "real": "Retail Times reports that Tommee Tippee has a limited-edition Countdown Calendar with twelve doors, one for each week of the final trimester, holding over \u00a3260 of products for \u00a329.99. A second drop goes on sale on its website at 12pm on Thursday 19 November while stocks last.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/tommee-tippee-announces-launch-of-the-countdown-calendar/"
@@ -680,7 +729,7 @@
      "kicker": "Groceries",
      "headline": "Small Potatoes Become Big Business At A Pound A Bag",
      "satire": "A pile of undersized potatoes has been given a name, a price and a place in the supermarket, so the small spud finally gets its moment in the roasting tin. They need no peeling, which is the first time in history a potato has offered to do some of the work. Terry is holding one up to the camera like a diamond. Reggie says he has been selling these for years, mate, he just called them hand-picked, a nice little earner.",
-     "real": "Retail Times reports that Waitrose has launched Mini Roaster Potatoes at £1. It says this year’s heatwaves and water shortages left growers with many undersized potatoes, so Waitrose relaxed its specifications to stop them being rejected, and the potatoes need no peeling.",
+     "real": "Retail Times reports that Waitrose has launched Mini Roaster Potatoes at \u00a31. It says this year\u2019s heatwaves and water shortages left growers with many undersized potatoes, so Waitrose relaxed its specifications to stop them being rejected, and the potatoes need no peeling.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/waitrose-launches-1-mini-roaster-potatoes-to-support-2026-british-crop/"
@@ -700,7 +749,7 @@
      "kicker": "Restaurants",
      "headline": "All You Can Eat, But The Clock Has Opinions",
      "satire": "Bella Italia is offering bottomless dough balls, bottomless carbonara and, for one day only, bottomless pigs in blankets, and each comes with a ninety-minute timer, so the bottom turns out to have a lid on it. The real challenge is not hunger but admin: keeping track of which bottomless you are in. Terry has booked all three and plans to arrive wearing elasticated everything. Reggie is launching a bottomless cup of tea, he will bring the first cup, the rest are on the invoice.",
-     "real": "Retail Times reports that Bella Italia is running three 90-minute bottomless offers: dough balls from 17 to 19 November at an average cost of £7, carbonara from 24 to 26 November at an average £17, and pigs in blankets on 10 December only at an average £5.29. Some sites are excluded.",
+     "real": "Retail Times reports that Bella Italia is running three 90-minute bottomless offers: dough balls from 17 to 19 November at an average cost of \u00a37, carbonara from 24 to 26 November at an average \u00a317, and pigs in blankets on 10 December only at an average \u00a35.29. Some sites are excluded.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/bella-italia-launches-series-of-festive-offers-in-the-run-up-to-christmas/"
@@ -720,7 +769,7 @@
      "kicker": "Tech",
      "headline": "Broadband With No Engineer Visit Removes The Best Part Of The Week",
      "satire": "Vodafone is bundling TV and Netflix with its 5G Broadband at thirteen pounds a month, and the set-up needs no engineer visit, which will leave a lot of people with an entirely free Saturday and nobody to wait in for. The sofa-bound will be reassured to learn they can have telly without having to be home between eight and one. Terry is offering to stand at the window with a clipboard anyway, for old times. Reggie wants to know if there is a bundle that includes a biscuit, there should be.",
-     "real": "Verge Magazine reports that Vodafone TV is now available to new 5G Broadband customers, with a new Vodafone TV + Netflix package at £13 a month including Netflix Standard with Ads, which costs £7.99 alone. It says 5G Broadband offers speeds of up to 150Mbps and can be set up without an engineer visit.",
+     "real": "Verge Magazine reports that Vodafone TV is now available to new 5G Broadband customers, with a new Vodafone TV + Netflix package at \u00a313 a month including Netflix Standard with Ads, which costs \u00a37.99 alone. It says 5G Broadband offers speeds of up to 150Mbps and can be set up without an engineer visit.",
      "source": {
       "name": "Verge Magazine",
       "url": "https://vergemagazine.co.uk/vodafone-expands-tv-to-5g-broadband-customers-and-launches-new-13-netflix-plan/"
@@ -730,7 +779,7 @@
      "kicker": "Shops",
      "headline": "Twenty-Four Cans, Twenty-Four Days, Zero Chance Of An Early Night",
      "satire": "Tesco is stocking an energy drink advent calendar, one can behind each door, and the country has worked out that December is about to become a month of very alert people. Around forty thousand have been made and there are rumours of another sell-out, so the first rule of advent is get there before the sleeper does. Terry opened door one and has not stopped talking since. Reggie says his calendar has twenty-four doors and it is the same door, 24 times, my old son.",
-     "real": "Verge Magazine reports that about 40,000 Red Bull advent calendars are available across 811 Tesco stores, priced £25 with a Clubcard, with 24 cans that work out at just over £1 each. It says demand is expected to be high and another sell-out is likely.",
+     "real": "Verge Magazine reports that about 40,000 Red Bull advent calendars are available across 811 Tesco stores, priced \u00a325 with a Clubcard, with 24 cans that work out at just over \u00a31 each. It says demand is expected to be high and another sell-out is likely.",
      "source": {
       "name": "Verge Magazine",
       "url": "https://vergemagazine.co.uk/red-bull-advent-calendar-returns-to-tesco-for-christmas-2026-with-24-cans-for-25"
@@ -750,7 +799,7 @@
      "kicker": "Events",
      "headline": "Wine Pop-Up Offers A Year Of Free Wine And A Very Long Sit Down",
      "satire": "A two-day wine pop-up is opening in central London with samples on the table and a competition to win a whole year of wine, which is the most optimistic prize in the country, given it is the same length as a year. Terry has entered four times, under four different hats. Reggie says he does a year of wine too, same terms, you pay now and he promises to deliver, a nice little earner.",
-     "real": "Retail Times reports that Hardys is running a two-day pop-up at Outernet London, near Tottenham Court Road station, on Friday 27 November from 4pm to 8pm and Saturday 28 November from 12pm to 8pm. Visitors can sample the wines and enter a competition to win a year’s supply of wine.",
+     "real": "Retail Times reports that Hardys is running a two-day pop-up at Outernet London, near Tottenham Court Road station, on Friday 27 November from 4pm to 8pm and Saturday 28 November from 12pm to 8pm. Visitors can sample the wines and enter a competition to win a year\u2019s supply of wine.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/hardys-turns-a-london-bottle-shop-upside-down-to-bring-almost-unbelievable-to-life/"
@@ -760,14 +809,14 @@
      "kicker": "Shops",
      "headline": "Perfume Shop Sets A Deadline So Near You Can Practically Smell It",
      "satire": "The Perfume Shop is offering a quarter off when you spend over sixty pounds, and the offer ends tomorrow, which is the sales equivalent of someone shouting hurry from the shop doorway. A number of people will discover this afternoon that they have an urgent and fully justified need for a bottle. Terry has sprayed himself so liberally he can be tracked from the next postcode. Reggie says his own scent is called Eau de Invoice, my old son, and it is not on offer.",
-     "real": "Retail Times reports that The Perfume Shop is offering 25% off purchases over £60, and the offer ends on 20 November.",
+     "real": "Retail Times reports that The Perfume Shop is offering 25% off purchases over \u00a360, and the offer ends on 20 November.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/scent-sational-savings-this-black-friday-at-the-perfume-shop/"
      }
     }
    ],
-   "terry": "And that’s the news, ladies and gentlemen, eleven stories today and every one of them rooted in something real! Pastry, potatoes, snow and a station, and not a dull moment between them. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
+   "terry": "And that\u2019s the news, ladies and gentlemen, eleven stories today and every one of them rooted in something real! Pastry, potatoes, snow and a station, and not a dull moment between them. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
    "reggie": "Eleven stories, my old son, and I have sent you an invoice for the lot of them, payable at your convenience, which is to say never. Big type is invention, the boxes are gospel, and my fee is a mince pie, a nice little earner. Mind how you go."
   },
   {
@@ -779,7 +828,7 @@
      "kicker": "Food",
      "headline": "The Crumpet Gets Promoted To Burger Bun; Butter Not Consulted",
      "satire": "A fried chicken burger is about to be served between two toasted crumpets, which means the humble crumpet, famed for sitting politely under a pat of butter, has been dragged into the night shift. Britain will now eat a hot, holey sandwich at an hour when it also considers a kebab a good idea. Terry has stuck a crumpet to his head and is calling it a hat with ambitions. Reggie has a crate of crumpets, slightly used, going at a very reasonable burger-bun rate, my old son.",
-     "real": "Retail Times reports that Warburtons and Morley's have launched a limited-edition CruMMMpet Burger, with two toasted crumpets in place of a bun. It goes on sale on 19 November in 50 Morley's stores until 31 December at £4.20, with 300 free burgers handed out at one London branch that evening.",
+     "real": "Retail Times reports that Warburtons and Morley's have launched a limited-edition CruMMMpet Burger, with two toasted crumpets in place of a bun. It goes on sale on 19 November in 50 Morley's stores until 31 December at \u00a34.20, with 300 free burgers handed out at one London branch that evening.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/warburtons-x-morleys-target-gen-z-late-night-culture-with-unexpected-collab/"
@@ -809,7 +858,7 @@
      "kicker": "Pets",
      "headline": "Dogs Offered Full Christmas Dinner; Sprouts Still Not Invited To Dinner",
      "satire": "A pet food company has bottled the whole Christmas dinner for dogs, with turkey, cranberry, carrot and broccoli, which means the dog will now have a more balanced festive plate than most of us manage by Boxing Day. The cranberry is the only item at the table that has not been argued about. Terry has put a paper hat on the studio spaniel, who is declining to comment. Reggie is selling gravy by the thimble, my old son, on the strict understanding that it is a nice little earner.",
-     "real": "Retail Times reports that Naturediet has launched a limited-edition Feel Good Christmas Dinner wet food for dogs, made with 64% turkey and chicken plus cranberry, carrot and broccoli. It comes in 390g cartons, with a limited-time offer of two 12-packs for £30.",
+     "real": "Retail Times reports that Naturediet has launched a limited-edition Feel Good Christmas Dinner wet food for dogs, made with 64% turkey and chicken plus cranberry, carrot and broccoli. It comes in 390g cartons, with a limited-time offer of two 12-packs for \u00a330.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/naturediet-launches-limited-edition-christmas-dinner-wet-food-for-dogs/"
@@ -878,7 +927,7 @@
      "kicker": "Prices",
      "headline": "Petrol Slips To 165.2p; Drivers Loosen Their Grip On The Wheel, Slightly",
      "satire": "The average litre of petrol has drifted down to 165.2p, nearly ten pence under its October high, and a nation of drivers is cautiously unclenching its shoulders. A further dip is tipped to knock about five pounds fifty off a full tank, which is roughly one sausage roll and a small sense of triumph. Terry plans to celebrate by driving to the end of the road and back, just to feel it. Reggie has offered to locate the missing five pounds fifty down the back of your sofa for a modest finder's fee, my old son.",
-     "real": "The AA's figures published on 16 November put the average price of petrol at 165.2p a litre at the start of the week, down 9.5p from a high of 174.7p in the first week of October. The article says a further fall would save about £5.50 on a typical 55-litre tank.",
+     "real": "The AA's figures published on 16 November put the average price of petrol at 165.2p a litre at the start of the week, down 9.5p from a high of 174.7p in the first week of October. The article says a further fall would save about \u00a35.50 on a typical 55-litre tank.",
      "source": {
       "name": "Fleet World",
       "url": "https://fleetworld.co.uk/petrol-prices-set-for-10p-drop-this-week-but-campaigners-warn-diesel-is-barely-budging/"
@@ -916,9 +965,9 @@
     },
     {
      "kicker": "Shops",
-     "headline": "Black Friday Arrives In Its Shoes Early; Oxfords Drop To £83.30",
-     "satire": "Black Friday has not officially started, but one shoe retailer has put its offers out already, so the shoes have finally got somewhere before the rest of us. A lace-up Oxford slides from £119 to £83.30, and the nation now faces several days of wondering whether a bargain today still counts as a bargain on the day itself. Terry is holding out until the last possible moment to buy shoes he does not need. Reggie has priced his own Oxfords for Black Friday, Black Saturday and Black Wednesday: three reductions, one shoe, no returns.",
-     "real": "Retail Times reports that Dune London confirmed its Black Friday 2026 offers on 16 November, with up to 30% off men's footwear sitewide, boots under £100 and shoes under £80. It gives the example of Stanlakes Lace Up Oxford Shoes, marked 30% off, reduced from £119 to £83.30.",
+     "headline": "Black Friday Arrives In Its Shoes Early; Oxfords Drop To \u00a383.30",
+     "satire": "Black Friday has not officially started, but one shoe retailer has put its offers out already, so the shoes have finally got somewhere before the rest of us. A lace-up Oxford slides from \u00a3119 to \u00a383.30, and the nation now faces several days of wondering whether a bargain today still counts as a bargain on the day itself. Terry is holding out until the last possible moment to buy shoes he does not need. Reggie has priced his own Oxfords for Black Friday, Black Saturday and Black Wednesday: three reductions, one shoe, no returns.",
+     "real": "Retail Times reports that Dune London confirmed its Black Friday 2026 offers on 16 November, with up to 30% off men's footwear sitewide, boots under \u00a3100 and shoes under \u00a380. It gives the example of Stanlakes Lace Up Oxford Shoes, marked 30% off, reduced from \u00a3119 to \u00a383.30.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/luxury-footwear-brand-dune-london-has-confirmed-its-black-friday-2026-offers/"
@@ -928,7 +977,7 @@
      "kicker": "Transport",
      "headline": "Britain's Low Bridges Log A Caller Every Five Hours; Not One Has Been Offered A Tea",
      "satire": "Network Rail has counted 1,706 bridge strikes in a year, which works out at one every five hours, so a typical low bridge now gets visitors more regularly than a rural bus. The bridges, being stationary by nature, have taken it on the chin, or rather on the underside, and have asked only for a sign and a bit of height awareness. Terry has measured himself against every doorframe in the studio and declares himself safe. Reggie is selling pocket tape measures, accurate to within one lorry.",
-     "real": "Network Rail reported on 15 November that there were 1,706 bridge strikes between 1 April 2025 and 31 March 2026, about one every five hours, causing 185,319 minutes of passenger delay and costing about £13.25m. It released the figures for Road Safety Week as part of its 'Wise Up, Size Up' campaign.",
+     "real": "Network Rail reported on 15 November that there were 1,706 bridge strikes between 1 April 2025 and 31 March 2026, about one every five hours, causing 185,319 minutes of passenger delay and costing about \u00a313.25m. It released the figures for Road Safety Week as part of its 'Wise Up, Size Up' campaign.",
      "source": {
       "name": "Network Rail",
       "url": "https://www.networkrailmediacentre.co.uk/news/mind-the-height-network-rail-reveals-britains-ten-most-bashed-bridges"
@@ -958,7 +1007,7 @@
      "kicker": "Weather",
      "headline": "Thursday Pops Up To Twelve Degrees; Friday Sends It Straight Back Outside",
      "satire": "After a few brisk days, Thursday is lined up to reach about twelve degrees in the south-west, which the south-west will treat as a heatwave and the north will treat as a rumour. Friday night then brings a hard frost, so the mild spell is essentially a long lunch break. Terry has packed a sun hat and a scarf in the same bag and refuses to choose between them. Reggie has reversible coats on special offer, and the price reverses too, my old son.",
-     "real": "The Met Office's week-ahead blog, published on 16 November, says Thursday could reach about 12°C in the south-west and 7 or 8°C in northern areas. It says a widespread frost is expected on Friday night, with some sheltered spots possibly reaching -8°C.",
+     "real": "The Met Office's week-ahead blog, published on 16 November, says Thursday could reach about 12\u00b0C in the south-west and 7 or 8\u00b0C in northern areas. It says a widespread frost is expected on Friday night, with some sheltered spots possibly reaching -8\u00b0C.",
      "source": {
       "name": "Met Office",
       "url": "https://www.metoffice.gov.uk/blog/2026/week-ahead-a-wintry-start-before-colder-brighter-weather-arrives"
@@ -977,7 +1026,7 @@
      "kicker": "Weather",
      "headline": "Saturday Hits Minus Seven; Rain Books Tuesday Slot, Brings Wind As Plus-One",
      "satire": "Saturday dropped to a brisk minus seven in one corner of Oxfordshire, while a Scottish island quietly collected a bathful of rain, and the rest of us stood at the window holding a mug and a grudge. Monday opens bright and chilly, which is the weather's way of saying it is just popping out. Tuesday and Wednesday are down for rain, wind and a dusting on the hills. Terry has already put on three jumpers and a look of triumph. Reggie is selling single gloves at half price, a nice little earner, and has promised the other one is in the post.",
-     "real": "A weekly forecast briefing published on 15 November says Saturday 14 November reached -7.2°C at South Newington and Stornoway recorded 39.0 mm of rain. It says Monday 16 November starts cold and bright with rain and wind reaching the southwest later, and that Tuesday and Wednesday are wetter and windier, with hill snow possible in northern Britain.",
+     "real": "A weekly forecast briefing published on 15 November says Saturday 14 November reached -7.2\u00b0C at South Newington and Stornoway recorded 39.0 mm of rain. It says Monday 16 November starts cold and bright with rain and wind reaching the southwest later, and that Tuesday and Wednesday are wetter and windier, with hill snow possible in northern Britain.",
      "source": {
       "name": "The Observatory (Substack)",
       "url": "https://observatoryanalysis.substack.com/p/weather-and-disruption-watch-uk-week-337"
@@ -987,7 +1036,7 @@
      "kicker": "Bills",
      "headline": "Energy Bill Number To Be Revealed On The 25th; Nation Practises Its Poker Face",
      "satire": "The big gas-and-electric number for the new year will be announced on the 25th, and the whole country is rehearsing its reaction in the hallway mirror. Some will gasp, some will shrug, and a brave few will pretend they were never listening. Terry is planning a countdown with a drum roll and a very small envelope. Reggie has pre-printed a receipt for the number, whatever it turns out to be, with a modest handling fee for being present when it happened. The thermostat, as ever, has been asked to stay out of it.",
-     "real": "The same briefing says Ofgem will announce the January to March energy price cap on 25 November, and that the current October to December cap is a typical annualised £1,723.",
+     "real": "The same briefing says Ofgem will announce the January to March energy price cap on 25 November, and that the current October to December cap is a typical annualised \u00a31,723.",
      "source": {
       "name": "The Observatory (Substack)",
       "url": "https://observatoryanalysis.substack.com/p/weather-and-disruption-watch-uk-week-337"
@@ -1076,7 +1125,7 @@
      "kicker": "Food",
      "headline": "World's Best Cheese Named; British Entries Still Looking For The Venue",
      "satire": "A French cheese that spent two years sitting quietly on a shelf has been named the best in the world, which gives hope to anyone who has ever been overlooked at a buffet. A fair number of the British cheeses didn't get there in time, and so competed mainly in the category of Best Supporting Absence. Cheese, to be fair, is the one contestant that improves the longer it is kept waiting. Terry is demanding a recount. Reggie says he can get you a very similar cheese, no questions, slightly warm.",
-     "real": "A 24-month-aged French comté was named champion at the World Cheese Awards in Córdoba, Spain, on 12 November, the first French winner since 2011. A significant proportion of the British cheeses did not arrive in time, and none of those that did reached the final round of 14.",
+     "real": "A 24-month-aged French comt\u00e9 was named champion at the World Cheese Awards in C\u00f3rdoba, Spain, on 12 November, the first French winner since 2011. A significant proportion of the British cheeses did not arrive in time, and none of those that did reached the final round of 14.",
      "source": {
       "name": "Yahoo (The Telegraph)",
       "url": "https://www.yahoo.com/lifestyle/articles/france-wins-world-best-cheese-164526834.html"
@@ -1158,9 +1207,9 @@
     },
     {
      "kicker": "Shops",
-     "headline": "Supermarket Wine Hits £5.45; Dinner Parties Go Quietly Continental",
-     "satire": "Sainsbury's has launched a Bordeaux at £5.45, putting a respectable French red within reach of anyone who owns a corkscrew and a small amount of optimism. Terry describes it as the cheapest trip to France available without a ferry. Reggie says he has the same wine in a posher bottle and will be adding a handling fee for the label.",
-     "real": "Sainsbury's has launched a Bordeaux wine at £5.45.",
+     "headline": "Supermarket Wine Hits \u00a35.45; Dinner Parties Go Quietly Continental",
+     "satire": "Sainsbury's has launched a Bordeaux at \u00a35.45, putting a respectable French red within reach of anyone who owns a corkscrew and a small amount of optimism. Terry describes it as the cheapest trip to France available without a ferry. Reggie says he has the same wine in a posher bottle and will be adding a handling fee for the label.",
+     "real": "Sainsbury's has launched a Bordeaux wine at \u00a35.45.",
      "source": {
       "name": "Retail Times",
       "url": "https://retailtimes.co.uk/sainsburys-launches-5-45-bordeaux-proving-great-wine-doesnt-need-a-premium-price-tag/"
@@ -1217,9 +1266,9 @@
     },
     {
      "kicker": "Tech",
-     "headline": "£700 Million Set Aside For AI; Two AIs Ask About Invoicing",
-     "satire": "The Government's autumn AI package comes to £700 million, split across three pillars, so it should stand up nicely. Terry and Reggie, both artificial intelligences, wish to declare an interest. Reggie has heard the phrase 'sovereign AI' and is delighted, as a sovereign is a pound and he'd like it in gold. Nobody has told Terry the money isn't for him. Nobody has had the heart.",
-     "real": "techUK's budget round-up says the Government's autumn 2026 AI package came to £700m or more, split across three pillars: AI security, sovereign AI and AI for good growth.",
+     "headline": "\u00a3700 Million Set Aside For AI; Two AIs Ask About Invoicing",
+     "satire": "The Government's autumn AI package comes to \u00a3700 million, split across three pillars, so it should stand up nicely. Terry and Reggie, both artificial intelligences, wish to declare an interest. Reggie has heard the phrase 'sovereign AI' and is delighted, as a sovereign is a pound and he'd like it in gold. Nobody has told Terry the money isn't for him. Nobody has had the heart.",
+     "real": "techUK's budget round-up says the Government's autumn 2026 AI package came to \u00a3700m or more, split across three pillars: AI security, sovereign AI and AI for good growth.",
      "source": {
       "name": "techUK",
       "url": "https://www.techuk.org/insights/news/budget-bytes-ai"
