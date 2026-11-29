@@ -1,6 +1,79 @@
 {
   "editions": [
     {
+      "date": "2026-11-29",
+      "title": "Sunday Brings A Free Skateboard, A Black Friday That Is Not Quite One And Forty Games In One Queue",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. It is a shorter edition today: only six stories we could check properly, from five different places, made the cut.",
+      "stories": [
+        {
+          "kicker": "Consoles",
+          "headline": "Three Free Games Are Announced For December And A Skateboard Gets Top Billing",
+          "satire": "Reggie says free is the only price he has ever truly respected, and he intends to claim all three games on the very last evening, with a cup of tea, for the thrill. Terry says he bought every skateboarding game ever made on the day it came out, at full price, so he is basically a founding member. Reggie asks whether Terry would like to know the price of a free game. Terry says no. Reggie says it is nothing, my old son, and he will be sending the invoice for that information anyway. Reggie wins, because nothing beats nothing.",
+          "real": "Push Square reported on 25 November that the PS Plus Essential lineup for December 2026 is Tony Hawk's Pro Skater 3 + 4, Dragon Ball XenoVerse 2 and Amnesia: The Bunker. Base subscribers can download them from 1 December and claim them until 4 January 2027.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/11/ps-plus-essential-games-for-december-2026-announced"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "Steam Says It Is Not Holding A Black Friday Event, Then Hangs The Bunting Up Anyway",
+          "satire": "Terry says this is a subtle distinction that only the master race can appreciate: it is not a sale, it is a page that happens to be on sale. Reggie says he has used that exact line on a customer and was asked to leave. Terry says Reggie was probably standing too close to the till. Reggie says he is saving the fuss for when the prices fall again, because they always do. Terry points out that he already paid full price for half his library. Reggie asks if it was a nice little earner for somebody. Reggie wins, on patience.",
+          "real": "PC Gamer reported on 26 November that Valve updated Steam's Discounts and Events page with Black Friday styling while saying Steam is not running an official Black Friday event. The article says the first Steam Black Friday Sale was held in 2025.",
+          "source": {
+            "name": "PC Gamer",
+            "url": "https://www.pcgamer.com/games/steam-isnt-doing-an-official-black-friday-fest-but-it-does-have-a-page-with-hundreds-of-discounts-and-black-friday-splashed-across-the-top-so-you-might-want-to-check-it-out-anyway/"
+          },
+          "link": {
+            "text": "Bargain hunting? The Arcade is all free.",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "Nineteen Of The Year's Best Xbox Games Offer Free Trials, Each With A Little Alarm Clock Hidden Inside",
+          "satire": "Terry says trials are for the unconvinced, and he has never been unconvinced in his life, because he buys first and has opinions later. Reggie says nineteen free trials is nineteen free evenings and he is already working out the timetable. Terry asks which console he plans to play them on. Reggie goes quiet, since the trials are for Xbox and his console is a PS5. Terry admits that his own is a PC. They agree to ask the cats, who have sat on an Xbox before. The cats win.",
+          "real": "Pure Xbox reported on 27 November that 19 Xbox Series X|S games from the top 50 of 2026 by Metacritic score now have a free demo, trial, lite version or Starter Pack. The article says most of the trials include the full game but lock after a couple of hours.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/11/19-of-this-years-best-xbox-games-now-have-free-trials-for-all-players"
+          }
+        },
+        {
+          "kicker": "Releases",
+          "headline": "More Than Forty Games Queue Up To Reach Xbox Next Week And The Calendar Asks For A Bigger Week",
+          "satire": "Terry says he will buy every one of them on release day at full price, in alphabetical order, and that his wallet is a very emotional place and does not need to be consulted. Reggie says forty games at full price is how a man ends up living in his own library. Terry says the library is infinite and so, he feels, is his credit. Reggie says that in his day a week had seven days and one new game, and he got through it. Terry wins, on sheer cheerful confidence.",
+          "real": "Pure Xbox reported on 28 November a roundup of Xbox releases for 30 November to 4 December 2026, with about 41 new entries. The Game Pass titles it lists are Hela: of Mice & Magic and The Outlast Trials on 1 December, Dumpster Gang for PC and Freestyle Football 2 on 3 December, and A Game About Digging A Hole Together on 4 December.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/11/these-40plus-games-are-coming-to-xbox-next-week-november-30-december-4"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "A Monster Hunting Game Starts Pre-Loading On Switch 2 And The Download Bar Is Told To Hurry Up",
+          "satire": "Terry says pre-loading is a thing he did on Steam weeks ago, in his dressing gown, while the rest of the world was still sleeping. Reggie says he has been pre-loading for years: a flask, a sandwich and a plan, all ready by half past five. Terry says that is not the same thing at all. Reggie says the sandwich has never once crashed. Terry says that is a fair point and he would like to borrow the sandwich. Reggie wins, because the sandwich is in a better place than the download.",
+          "real": "Nintendo Everything's Switch 2 eShop chart post for 29 November says Monster Hunter Wilds is in the top three, with pre-loads started and launch a few more days away. It also says pre-orders are live for Xenoblade Chronicles 3 – Nintendo Switch 2 Edition, which sits at number 5 with its upgrade pack.",
+          "source": {
+            "name": "Nintendo Everything",
+            "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-november-29-2026/"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "A Futuristic Role-Playing Game Tops The Steam Sales Chart At Seventy Per Cent Off And Everyone Pretends They Were Not Waiting",
+          "satire": "Reggie says this is what patience looks like, my old son, and he would like it noted that he has been wearing it since launch day. Terry says he bought the game on the first morning at full price and has never regretted it, which is why he has been sitting very still all day. Reggie says he is invoicing Terry for the seventy per cent, payable to nobody. Terry says he will pay in exposure. Reggie says that is a fine currency, but not one the till accepts. Reggie wins, with a receipt for nothing.",
+          "real": "Wisevoter reported on 29 November, citing Comicbook, that Cyberpunk 2077 is at the top of Steam's live sales chart at 70% off, priced at $17.99 against a standard $59.99. It says the game averaged 84,000 concurrent players over the past 30 days.",
+          "source": {
+            "name": "Wisevoter",
+            "url": "https://wisevoter.com/world/2026/11/29/cyberpunk-2077-tops-steam-live-chart"
+          }
+        }
+      ],
+      "terry": "And that, ladies and gentlemen, is Sunday: a free skateboard, a sale that is not a sale and a very long queue of games! Everything in the big type is made up, the boxes are real, and I would like it noted that my wallet remains a very emotional place. Back soon!",
+      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. A shorter edition, but every story checked and not a penny wasted. The Pro stays on the wish-list and the tenner stays in my pocket. Back soon."
+    },
+    {
       "date": "2026-11-28",
       "title": "Saturday Brings A Free Sea, A Hundred And Forty-Two Million Pounds Of Shopping And A Crab With Rather Too Many Talents",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. It is a very short edition today: only three stories we could check properly, from three different places, made the cut.",
