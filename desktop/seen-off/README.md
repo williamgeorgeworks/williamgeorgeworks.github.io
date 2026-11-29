@@ -181,6 +181,17 @@ The AppImage was smoke-tested under Xvfb at 1280x800 with `SteamDeck=1` (`shots/
 
 The AppImage was smoke-tested under Xvfb at 1280x800 with `SteamDeck=1` after clearing the leftover box save (`shots/d12-06-appimage-xvfb.png` first-run picker, three Quills only, no Carry on as Terry, `shots/d12-08-appimage-menu.png` menu showing Carry On). No Mac build. Windows and Steam Deck were not run on real hardware.
 
+**Desktop build `dist/m3g/`** (built 29 Nov 2026, 09:19-09:22 Europe/London, from commit `98bcd345`, which adds the seven v2 card paintings (Nobody Minuted It, Wrong House, Mysterious Parcel, Catchphrase, Form 27B, Imaginary Invoice, Two-Page Spread) and everything in m3f; copies with `SHA256SUMS` in `/workspace/seen-off-steam/builds-m3g/`). Also at `/workspace/seen-off-steam/dist/m3g/` and `desktop/dist/m3g/` (gitignored). Not uploaded or published anywhere. `node tests/verify.js`: 267/267.
+
+| File | SHA256 |
+|---|---|
+| `Seen Off_0.1.0_amd64.AppImage` | `7c1f8866ea184fbc5c90f6493f1d7b8de1e1bb9fb7959c0a9079d2c855821308` |
+| `Seen Off_0.1.0_amd64.deb` | `4c22fc484adb8bcf53c006c0dbdc644bcdcd4ae8456e96a1dc66c09c560f20f0` |
+| `Seen Off_0.1.0_x64-setup.exe` | `db715b74087f83e2658f2049c506b4436292b47faa91b8b703d9e17b3769611b` |
+| `seen-off.exe` | `3727c1866c855e429397e3f2e93a5766bacef8e502e028f85172c7a2ec18e9d4` |
+
+The AppImage was smoke-tested under Xvfb at 1280x800 with `SteamDeck=1` after clearing the box save (`shots/d14-01-m3g-appimage-title.png` first-run picker, three Quills, no Carry on; `shots/d14-02-m3g-appimage-cat.png` cat pick after Start the Day). No Mac build. Windows and Steam Deck were not run on real hardware.
+
 
 **Enemy drawings (no AI):** the PLACEHOLDER stand-ups are replaced by canvas ink drawings in the same `ART` style as the pier
 enemies, so nothing here is an AI image and nothing needs adding to the AI content list. Done: Beach (Sandcastle, Jellyfish, Windbreak,
