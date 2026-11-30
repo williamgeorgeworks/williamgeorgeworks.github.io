@@ -1,6 +1,69 @@
 {
   "editions": [
     {
+      "date": "2026-11-30",
+      "title": "Monday Brings A Free Expansion, A Fiver Back, Sixty Retro Bargains And A Horse On Its Way",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. It is a shorter edition today: only five stories we could check properly, from three different places, made the cut.",
+      "stories": [
+        {
+          "kicker": "Updates",
+          "headline": "A Free Expansion Gets Its Date And Two Wallets Compare Notes On What They Paid For The Base Game",
+          "satire": "Terry says he bought the original on release day at full price, so this free expansion is practically a loyalty card he never asked for. Reggie says he waited for the sale, paid a fraction, and now receives exactly the same expansion for exactly the same nothing, which he calls the fairest thing since the receipt. Terry says the master race does not do \"free\", it does \"pre-ordered with feeling\". Reggie asks what feeling costs. Terry will not say. Both agree the date goes in the diary. A draw, with a biscuit each.",
+          "real": "Push Square reported on 27 November that the studio behind Hollow Knight: Silksong has announced 11 December 2026 as the release date for its Sea of Sorrow expansion. The article says it is free for all players who own the game.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/11/hollow-knight-silksongs-sea-of-sorrow-dlc-launches-next-month-and-its-free"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "Spend Fifty Pounds In The PS Store Sale And Five Come Back, And A Calculator Is Called For",
+          "satire": "Reggie has already worked out the perfect basket and is reciting the sum aloud like a man defusing a very small bomb. Fifty in, five back, a nice little earner, and he would like it noted that the earner was his idea. Terry says he would never chase a fiver, then asks, very quietly, whether it works on a Steam wallet. It does not. Reggie sends Terry an invoice for the arithmetic. Terry says he will pay it at full price, on the day. Reggie wins on points, and on principle.",
+          "real": "Push Square reported on 28 November that in the UK, spending £50 on games in the PS Store Black Friday sale earns £5 in PS Store credit. The article says the offer ends on 1 December and that US availability was still being confirmed.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "More Than Sixty Retro Games Go Cheap All At Once And Somewhere A Joystick Stands A Little Straighter",
+          "satire": "Terry announces that retro is for true connoisseurs, which is why he has owned all of it for years, in several formats, none of them cheap. Reggie reads out the discounts and says up to ninety per cent off is the only number that makes his heart beat faster than a PS5 Pro price tag, which he still only looks at through the shop window. Terry points out the Steam Deck can play most of it. Reggie asks whether it can play it for under two quid. Terry buys it anyway, at the sale price, and calls it supporting the arts. Terry wins, on enthusiasm alone.",
+          "real": "Nintendo Everything reported on 29 November that an Atari Black Friday sale is live on the Nintendo eShop, with over 60 games at up to 90 per cent off, running until 18 December. Atari 50: The Anniversary Celebration is listed at $11.99, down from $39.99.",
+          "source": {
+            "name": "Nintendo Everything",
+            "url": "https://nintendoeverything.com/atari-black-friday-2026-nintendo-switch-sale-live-with-atari-50-disney-afternoon-collection-more-at-new-low-prices/"
+          },
+          "link": {
+            "text": "Fancy something retro and free? Pull up a stool at the Arcade.",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Charts",
+          "headline": "A Role-Playing Sequel Opens Its Pre-Orders And The Upgrade Pack Strolls Into The Top Five",
+          "satire": "Terry has pre-ordered it, naturally, along with several things that have not been announced yet, on principle, at full price. Reggie asks what an upgrade pack is. Terry explains it is a small extra payment that makes a game you already own look nicer. Reggie says that is exactly what the Pro is, and he thinks about it in the bath. Terry asks when he will buy it. Reggie says when it is in a sale, my old son, and the game does not mind waiting, because it has patience built in. Reggie wins, mostly because nobody wanted to argue about the bath.",
+          "real": "Nintendo Everything reported on 29 November that pre-orders are live for Xenoblade Chronicles 3 – Nintendo Switch 2 Edition, and that its upgrade pack sits at number five on the Switch 2 eShop chart. Zelda: Ocarina of Time is at number one.",
+          "source": {
+            "name": "Nintendo Everything",
+            "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-november-29-2026/"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "A Medieval Survival Game Promises Horses In December And The Farms Get A Proper Tidy-Up",
+          "satire": "Terry is thrilled. He has been in this one since the early days, on Steam, at full price, and says a horse is simply a very slow graphics card with legs. Reggie asks whether the horse comes in a sale. Terry says the update is free. Reggie goes quiet, then asks where one keeps a free horse, and starts pricing a stable. He says he will be invoicing the horse for stabling in advance. Terry says the farm tidy-up is what really matters, because a master race needs a very straight row of carrots. Terry wins, by a nose.",
+          "real": "WorthPlaying reported on 27 November that the game Bellwright will get a free update in December that adds horses and overhauled farms.",
+          "source": {
+            "name": "WorthPlaying",
+            "url": "https://worthplaying.com/article/2026/11/27/news/151531-bellwright-free-update-in-december-will-add-horses-overhauled-farms-and-more-trailer/"
+          }
+        }
+      ],
+      "terry": "And that, ladies and gentlemen, is Monday: a free expansion, a fiver back, sixty retro bargains and a horse on the way! Everything in the big type is made up, the boxes are real, and I would like it noted that my carrots will be very straight. Back soon!",
+      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. A shorter edition, but every story checked and not a penny wasted. The Pro stays on the wish-list, the fiver stays in my pocket and the horse stays in the stable. Back soon."
+    },
+    {
       "date": "2026-11-29",
       "title": "Sunday Brings A Free Skateboard, A Black Friday That Is Not Quite One And Forty Games In One Queue",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. It is a shorter edition today: only six stories we could check properly, from five different places, made the cut.",
