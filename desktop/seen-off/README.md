@@ -192,6 +192,17 @@ The AppImage was smoke-tested under Xvfb at 1280x800 with `SteamDeck=1` after cl
 
 The AppImage was smoke-tested under Xvfb at 1280x800 with `SteamDeck=1` after clearing the box save (`shots/d14-01-m3g-appimage-title.png` first-run picker, three Quills, no Carry on; `shots/d14-02-m3g-appimage-cat.png` cat pick after Start the Day). No Mac build. Windows and Steam Deck were not run on real hardware.
 
+**Desktop build `dist/m3h/`** (built 30 Nov 2026, 09:12-09:14 Europe/London, from commit `d669329f`, which adds the 29 Nov layout fixes (mid-fight deck viewer, tall pages scroll, softer card sheen) and the Steam Deck shop d-pad fixes to everything in m3g; copies with `SHA256SUMS` in `/workspace/seen-off-steam/builds-m3h/`). Also at `/workspace/seen-off-steam/dist/m3h/` and `desktop/dist/m3h/` (gitignored). Not uploaded or published anywhere. `node tests/verify.js`: 295/295 (the two Esc-menu checks per window size only run when the scripted first fight is won, so the total is 295 or 297 depending on the draw).
+
+| File | SHA256 |
+|---|---|
+| `Seen Off_0.1.0_amd64.AppImage` | `586beb74985d48d62d2e17f12d2cae4c7311d5040c70aa33cc1697a505c5a344` |
+| `Seen Off_0.1.0_amd64.deb` | `2316b3c8050567800336c0d40d21d76f9b9c7831c02301c3250faec89afe6776` |
+| `Seen Off_0.1.0_x64-setup.exe` | `9b926d216d9193988c443c7e9537a5a2adb9f8bd513c86ca3d7355b67d08e54c` |
+| `seen-off.exe` | `d8269f2de460ddf4b5ba3eef9cbf75f824b95ee2ff59dd8bebaf8d5e738b7717` |
+
+The AppImage was smoke-tested under Xvfb at 1280x800 with `SteamDeck=1`, box save cleared before and after (`shots/d15-01-m3h-appimage-title.png` first-run picker, three Quills, no Carry on; `shots/d15-02-m3h-appimage-next.png` keyboard focus on the first Quill). No Mac build. Windows and Steam Deck were not run on real hardware.
+
 
 **Enemy drawings (no AI):** the PLACEHOLDER stand-ups are replaced by canvas ink drawings in the same `ART` style as the pier
 enemies, so nothing here is an AI image and nothing needs adding to the AI content list. Done: Beach (Sandcastle, Jellyfish, Windbreak,
