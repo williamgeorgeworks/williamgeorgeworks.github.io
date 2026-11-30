@@ -17,3 +17,5 @@ Both licences allow bundling in a commercial game; the licence texts ship in the
 The desktop wrapper uses Tauri 2 (MIT/Apache-2.0) and its Rust dependencies; on Windows it uses Microsoft Edge WebView2,
 on Linux WebKitGTK (LGPL-2.1, dynamically linked / bundled in the AppImage). A full Rust dependency licence list can be
 produced before release with `cargo about` or `cargo license` in `src-tauri/`.
+
+Card art candidates in `card-candidates/v3/` (Kindly Remit, Proofread, Quick Sketch, Bleed Edge; 30 Nov 2026) are AI-generated in the same way (Reggie and Terry from their portraits on williamgeorgeworks.co.uk) and are not shipped in the game or the desktop bundle. If Ben accepts one and it is copied into `web/cards/`, it becomes shipping pre-generated AI content under the Content Survey note above.
