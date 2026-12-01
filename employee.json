@@ -1,6 +1,6 @@
 {
-  "month": "2026-11",
-  "winner": "reggie",
+  "month": "2026-12",
+  "winner": "trixie",
   "names": {
     "reggie": "Reggie",
     "terry": "Terry",
@@ -13,6 +13,11 @@
   },
   "note": "Automatic from December 2026: on the 1st of each month a scheduled task draws the winner at random from the staff (Reggie, Terry and the six cats, skipping anyone who won in the last three months), changes 'month' and 'winner', adds the winner at the front of 'history', and rewrites the certificate on employee-of-the-month.html. The badge shows only while 'month' is the current UK month, so it switches itself off if left alone.",
   "history": [
+    {
+      "month": "2026-12",
+      "winner": "trixie",
+      "line": "Chosen on appearance, retained on merit, and still in the uniform."
+    },
     {
       "month": "2026-11",
       "winner": "reggie",
