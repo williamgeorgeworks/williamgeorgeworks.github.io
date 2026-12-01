@@ -14,7 +14,9 @@ Open `comic/issues/2026-12/reader.html` through a web server at the repository r
 - No claim of review or new writing by Reginald or Kenneth.
 
 ## Review and release gates
-- Browser page controls, keyboard, touch/mobile, text view, archive navigation and all sixteen rendered pages still require verification. Connected browser tool returned Unknown tool; cloud browser cannot reach the local development server.
+- Hosted desktop preview opened successfully. All sixteen page layouts inspected; next/previous, page selection, arrow-key navigation, text view and enlarge controls exercised. Two first-load art sheets (Arthur and Dexter) need a final loading check; GitHub blob hashes match local JPEGs. Mobile/touch and print validation remain outstanding.
+- Fixed a draft-only history URL bug caused by the relative base URL; final refresh check pending.
+- Initial connected browser tool returned Unknown tool; cloud browser could reach the hosted branch preview, but not the local development server.
 - Print layout is not certified; do not sell a print edition from this draft without proofing it.
 - Nothing is published by this PR. Only once the issue is approved and rendering checked: add December first in `comic/issues.json`, update the homepage comic feature and public reader badge/metadata, then preview the deployed edition.
 
