@@ -1,6 +1,45 @@
 {
   "editions": [
     {
+      "date": "2026-12-01",
+      "title": "A Wish List Gets Counted, A Small Game Un-Cancels A Version, And Fans Are Handed The Ballot Box",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. It is a very short edition today: only three stories we could properly check and date, from two places, made the cut, because most of our usual sources would not open for us this morning.",
+      "stories": [
+        {
+          "kicker": "Charts",
+          "headline": "A Most-Wanted List Gets Its Votes Counted And A Metroid Climbs Politely Into The Top Ten",
+          "satire": "Terry has read the list twice and announces that wanting a game very much is a PC tradition, which is why he has pre-ordered three games that do not have names yet. Reggie asks what wanting costs. Terry says nothing. Reggie says that is the only price he has ever respected, and that his wish list is mostly the Pro, which has been in the basket since the spring, quietly gathering dust and hope. Terry offers to lend him a Steam Deck to look at it through. Reggie says he would rather wait for the sale. Reggie wins, on patience alone.",
+          "real": "Nintendo Everything reported on 29 November on the latest Famitsu most-wanted games list, with Pokemon Winds / Waves at the top on 684 votes and Persona 6 second on 488. It says Metroid Ravenous has entered the top 10 at number eight with 201 votes, and that the votes were cast between 11 and 17 November.",
+          "source": {
+            "name": "Nintendo Everything",
+            "url": "https://nintendoeverything.com/famitsus-most-wanted-games-november-29-2026-metroid-ravenous-enters-the-top-10/"
+          }
+        },
+        {
+          "kicker": "Updates",
+          "headline": "A Small Game Sells Two Hundred Thousand Copies And Un-Cancels A Version It Had Already Waved Goodbye To",
+          "satire": "Reggie says this is the best kind of comeback and would like it entered into the books as a nice little earner, with an invoice to follow for services he has not yet performed. Terry says the master race has never had to un-cancel anything, because it simply buys the game on release day and moves on. Reggie asks what happens if the game is not on Steam. Terry goes very quiet and checks. It is. Terry wins this one, narrowly, but Reggie keeps the invoice, which he says is for moral support.",
+          "real": "Nintendo Everything reported on 30 November that Ratatan has sold over 200,000 copies worldwide across all platforms. It says a 1.3.0 update is due to begin rolling out next month, and that a Nintendo Switch 1 version is back in development after previously being cancelled.",
+          "source": {
+            "name": "Nintendo Everything",
+            "url": "https://nintendoeverything.com/ratatan-announces-1-3-0-update-over-200000-copies-sold-and-nintendo-switch-1-version-back-in-development-after-being-cancelled/"
+          }
+        },
+        {
+          "kicker": "Awards",
+          "headline": "Thirty Games Go Before The Public And The Public Is Asked To Choose Ten, Then Five, Then One",
+          "satire": "Terry has voted already, in all three rounds, in advance, with great feeling, and says the master race does not wait for a round to open. Reggie points out you can change your mind until each round closes, which he calls the first sensible rule he has ever heard from an awards show, because it is how he buys everything. Terry says changing your mind is not a thing a connoisseur does. Reggie says that is why he has a second basket. Reggie wins, mostly because the ceremony is on a Thursday and Terry has not cleared his diary.",
+          "real": "InvenGlobal reported on 30 November that The Game Awards has opened voting for its Players' Voice category, which it describes as fully fan-voted, with 30 nominees in round one. It says voting runs in three rounds, picking 10 of 30, then 5 of 10, then 1 of 5, and that the ceremony takes place on 10 December.",
+          "source": {
+            "name": "InvenGlobal",
+            "url": "https://www.invenglobal.com/articles/29289/the-game-awards-opens-voting-for-players-voice-category"
+          }
+        }
+      ],
+      "terry": "And that, ladies and gentlemen, is Tuesday: a list counted, a version un-cancelled and a ballot box wheeled out for the public! Everything in the big type is made up, the boxes are real, and I would like it noted that I have already voted, twice, with feeling. Back soon!",
+      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. A very short edition today, but every story checked and dated, and not a penny wasted. The Pro stays in the basket, the vote stays unspent and the fiver stays in my pocket. Back soon."
+    },
+    {
       "date": "2026-11-30",
       "title": "Monday Brings A Free Expansion, A Fiver Back, Sixty Retro Bargains And A Horse On Its Way",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. It is a shorter edition today: only five stories we could check properly, from three different places, made the cut.",
