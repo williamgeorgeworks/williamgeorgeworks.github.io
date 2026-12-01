@@ -493,6 +493,8 @@ Every shipping card now has painted art, including the Ferret's full set (starte
 
 **v3 candidates (30 Nov 2026, not in the game):** after a card-by-card audit of all 100 card images, four were repainted as candidates in `card-candidates/v3/` for Ben to choose from: Kindly Remit (garbled lettering on the tower top, pseudo-writing on the scroll), Proofread (scribbled pseudo-writing), Quick Sketch (pseudo-writing instead of a sketch) and Bleed Edge (green halo round Terry). One generation each, no retries; Proofread's tower band lettering was painted out by hand. Details and how to accept one: `card-candidates/v3/README.md`. These are AI-generated (Reggie and Terry from their portraits) and are logged in THIRD_PARTY_NOTICES as candidates; they become shipping AI content only if copied into `web/cards/`.
 
+**v4 candidates (1 Dec 2026, not in the game):** a wider audit (postcards, capsules, cats, the Ferret's cards and portrait, a stricter second look at the player cards; enemy, boss, keepsake and place art are code-drawn, no AI) found three more to repaint: Long Story (painted "Z z" letters and empty speech bubbles), Sales Patter (empty speech bubbles) and the B&B postcard (blank glowing rectangles in the windows and a blank sign). Candidates in `card-candidates/v4/` and `postcard-candidates/v4/`, details in `card-candidates/v4/README.md`. One generation each plus one retry on Long Story. Logged in THIRD_PARTY_NOTICES as candidates.
+
 ## What the desktop bundle changes
 
 * **Removed (all network + site chrome):** Google Fonts link, `hits.js`, `share.js`, `badges.js`, `quickscore.js`,
