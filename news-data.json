@@ -1,6 +1,75 @@
 {
  "editions": [
   {
+   "date": "2026-12-01",
+   "title": "A December That Begins In Shirtsleeves, A Gatwick Express That Doubles Up, A Sunday Train Back From The Seventies And A Sale That Has Finally Said Goodnight",
+   "standfirst": "A short edition today: six stories from Terry and Reggie, each drawn from real news of the last few days. Everything in big type is made up. Everything in the boxes is real.",
+   "stories": [
+    {
+     "kicker": "Weather",
+     "headline": "December Opens At Fifteen Degrees And Immediately Changes Its Mind; Nation Asked To Keep Its Scarf Within Reach",
+     "satire": "The first week of winter has arrived dressed for a garden party, then spotted the forecast and gone back for its coat. Mid-teens on Tuesday, frost by Wednesday night: it is the weather doing a quick-change act behind a very thin curtain. Wool jumpers across the land are said to be holding an emergency meeting about which of them is on duty. Terry has been standing at his window in shirtsleeves since breakfast and will not be moved. Reggie has a reversible season, my old son, summer on one side, winter on the other, invoice enclosed.",
+     "real": "The Met Office said temperatures of 15 to 16C were possible in sheltered spots on Tuesday, very mild for the start of meteorological winter. It expects much colder, drier high-pressure weather from Thursday, with frost, ice and fog likely at times.",
+     "source": {
+      "name": "Met Office",
+      "url": "https://www.metoffice.gov.uk/blog/2026/week-ahead-heavy-rain-followed-by-colder-and-quieter-weather"
+     }
+    },
+    {
+     "kicker": "Food",
+     "headline": "London Sets Out Eleven New Restaurants For December; Oysters Reach One Pound And A Pizza Offer Reaches One Hundred",
+     "satire": "Eleven restaurants are queuing to open in London this month, which is roughly one for every present nobody has bought yet. One is moving into an old department store, a familiar building suddenly asked to serve starters instead of scarves. A seafood place is offering oysters for a pound, a price at which the oyster is reported to feel unusually popular. Elsewhere, a hundred free pizzas have been promised for an opening weekend, and the weekend is said to be doing stretches. Terry has booked a table at all eleven and will attend in shifts. Reggie offers a reservation in a nice quiet corner, my old son, strictly imaginary.",
+     "real": "Time Out London lists 11 new restaurants opening in the capital in December 2026. They include a branch opening on the site of the former Debenhams building on Oxford Street, and a seafood restaurant with a \u00a31 oyster happy hour. A pizza restaurant opening in Battersea is offering 100 free pizzas over its opening weekend.",
+     "source": {
+      "name": "Time Out London",
+      "url": "https://www.timeout.com/london/news/best-new-restaurants-december-2026-113026"
+     }
+    },
+    {
+     "kicker": "Transport",
+     "headline": "Gatwick Express To Run Four Trains An Hour; The Fifteen-Minute Wait Becomes A Fifteen-Minute Wait To Be Told About It",
+     "satire": "The Gatwick Express is doubling up, going from two trains an hour to four, which means the platform will now be looked at twice as often by people who have only just arrived. Waiting passengers will be able to say 'one will be along in a moment' and, for the first time in years, be correct. The timetable has been seen practising a very confident glance at its watch. Terry has offered to stand on the platform and announce each train as if it were a new baby. Reggie is selling quarter-hours in bulk, my old son, they come four to a pack and I will throw in a spare.",
+     "real": "A new timetable starts on Sunday 13 December. According to an overview of the changes, the Gatwick Express will run four trains an hour between London Victoria and Gatwick Airport, Monday to Saturday, instead of two.",
+     "source": {
+      "name": "Taylor Tailored",
+      "url": "https://www.taylortailored.co.uk/uk-news/december-2026-rail-timetable-extra-trains-routes"
+     }
+    },
+    {
+     "kicker": "Transport",
+     "headline": "Lincoln To Sleaford Line Gets Sunday Trains; Sundays There Finally Offered Something To Sit On",
+     "satire": "A line in Lincolnshire is about to have a Sunday train, and Sunday is said to be thrilled, having waited a very long time at the station with a flask. Six departures each way, roughly every two hours, which is the sort of schedule you can plan a roast around. The nearest roast potato has been told to keep warm until further notice. Terry says it is the most exciting thing to happen to a Sunday since the second biscuit. Reggie has a bench for sale, my old son, prime position, view of a timetable, one careful owner.",
+     "real": "The same overview of the 13 December timetable says East Midlands Railway will run six trains each way on Sundays between Lincoln and Sleaford, roughly every two hours. It describes this as the first Sunday train service on the line since the 1970s.",
+     "source": {
+      "name": "Taylor Tailored",
+      "url": "https://www.taylortailored.co.uk/uk-news/december-2026-rail-timetable-extra-trains-routes"
+     }
+    },
+    {
+     "kicker": "Shops",
+     "headline": "Frozen Food Chain Rolls Out Shop-Floor Signs That Count Who Looked Without Looking; Fish Fingers Report Feeling Observed",
+     "satire": "A supermarket is putting digital signs in hundreds of stores, and the signs are quietly counting who glanced at them, with no cameras, which is reported to be a relief to every pea. Somewhere a bag of peas is trying to look casual next to the ice cream. The sensors know only that somebody went past, which is also what they know about the weather. Terry walked past a screen four times to improve the numbers and has asked for a commission. Reggie will happily count passers-by for you, my old son: one, two, a pigeon, invoice.",
+     "real": "Retail Technology Innovation Hub reports that Iceland Foods and The Food Warehouse are using in-store digital signage with camera-free sensor analytics across 766 locations to check whether in-store adverts are seen, without using biometric data.",
+     "source": {
+      "name": "Retail Technology Innovation Hub",
+      "url": "https://retailtechinnovationhub.com/home/2026/11/30/strongpoint-inventai-and-retail-insight-tie-ups-put-iceland-foods-in-rtihs-retailers-of-the-year-series"
+     }
+    },
+    {
+     "kicker": "Shops",
+     "headline": "Two-Week Cyber Monday Event Closes At Midnight; Basket Asked To Please Leave Quietly By The Side Door",
+     "satire": "The sale that began as a Friday and kept going for a fortnight finished at midnight, like a dinner guest who has said goodbye at the door six times already. Shoppers were told the countdown had reached ten minutes, which is the shopping equivalent of the lights coming up in a pub. Millions of virtual baskets are said to be standing in a quiet row, holding one last thing each, uncertain if it is a bargain or a bin liner. Terry watched the clock tick down with a bag of crisps for company. Reggie will sell you tomorrow's sale at today's price, my old son, a nice little earner, all calendars final.",
+     "real": "TechRadar's live blog said many UK Cyber Monday sales were due to end at midnight on 30 November, after the sale had run as a two-week event at major UK retailers.",
+     "source": {
+      "name": "TechRadar",
+      "url": "https://www.techradar.com/live/news/cyber-monday-deals-uk-2026-november-29"
+     }
+    }
+   ],
+   "terry": "And that's the news, ladies and gentlemen, six stories and every one rooted in something real! A mild December that cannot make up its mind, eleven new places to eat, two bits of good news for the timetable and a sale that has finally gone home. The big print is all ours, the boxes underneath are the truth. Join us tomorrow!",
+   "reggie": "Six stories, my old son, and I have invoiced you for every one: a reversible season, a pound oyster, four quarter-hours to the pack and a bench with a view of a timetable, all payable at your leisure and none of it refundable. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
+  },
+  {
    "date": "2026-11-29",
    "title": "A Black Friday In Two Places At Once, A Forecast Heavy On Drizzle, A Timetable With Twenty-Three Extra Trains And A Phone Signal That Has Been To The Gym",
    "standfirst": "A short edition today: four stories from Terry and Reggie, each drawn from real news of the last few days. Everything in big type is made up. Everything in the boxes is real.",
