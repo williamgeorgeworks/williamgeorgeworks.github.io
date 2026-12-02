@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=20261121h">
-<link rel="stylesheet" href="office.css?v=20261202-office">
+<link rel="stylesheet" href="office.css?v=20261202-incident">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
@@ -50,6 +50,7 @@
 <p class="office-guide-kicker scrawl" id="office-map-heading">Office floor plan</p>
 <p>Pick a room, or track down the Chief Justice.</p>
 <button type="button" class="office-share-btn office-find" data-office-stop="arthur" aria-controls="office-stage-wrap">Find Arthur</button>
+<p class="office-guide-report" hidden><a href="#office-incident">Read today’s incident report</a></p>
 <p class="office-guide-status" id="office-guide-status" role="status"></p>
 </div>
 <div class="office-map" role="group" aria-labelledby="office-map-heading">
@@ -65,6 +66,16 @@
 </div>
 </div>
 <button type="button" class="office-share-btn office-map-return" id="office-map-return" hidden>Back to map</button>
+<div class="wrap office-incident-wrap">
+<details id="office-incident" class="office-incident" hidden>
+<summary>Daily Incident Report <span>Fiction</span></summary>
+<div class="office-incident-sheet">
+<p class="office-incident-meta"><time id="office-incident-date"></time><span aria-hidden="true"> · </span><span id="office-incident-clock"></span></p>
+<p class="office-incident-story" id="office-incident-story"></p>
+<p class="office-incident-fineprint">Fiction from the Quill office. A different report each UK day.</p>
+</div>
+</details>
+</div>
 <p id="office-pan-hint" class="office-pan-hint" hidden>The office is wider than the phone &mdash; swipe to look around.</p>
 <p class="office-sound-row" id="office-sound-row">
 <button type="button" class="office-share-btn office-sound-btn" id="office-sound" aria-pressed="false" data-started="0">Sound off</button>
@@ -72,6 +83,7 @@
 <div class="office-stage-wrap" id="office-stage-wrap" tabindex="-1">
 <div class="office-stage">
 <canvas id="office-canvas" width="1920" height="1920" role="img" aria-label="A pixel-art office with private offices, rows of desks, a kettle corner, a games nook with darts and an arcade cabinet, a lounge with a sofa, a canteen, a music room, and a weird machine in the corner. The status board below describes whether each person is working or idle."></canvas>
+<button type="button" class="office-incident-pin" id="office-incident-pin" aria-label="Read today’s fictional incident report" aria-controls="office-incident" hidden><span aria-hidden="true">REPORT</span></button>
 <div class="office-marker" id="office-marker" aria-hidden="true" hidden><span></span></div>
 </div>
 <div class="office-card" id="office-card" hidden>
@@ -106,6 +118,7 @@
 <p><a href="cats.html#dreamies">Buy the cats some Dreamies</a> &middot; <a href="shop.html">Merch</a> &middot; <a href="letters.html">Write to the tribunal</a> &middot; <a href="mailto:&#102;&#101;&#114;&#114;&#101;&#116;&#64;&#119;&#105;&#108;&#108;&#105;&#97;&#109;&#103;&#101;&#111;&#114;&#103;&#101;&#119;&#111;&#114;&#107;&#115;&#46;&#99;&#111;&#46;&#117;&#107;">Contact</a> &middot; <a href="contact.html">Email the staff</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="https://x.com/WilliamGWorks" rel="me noopener" target="_blank" aria-label="William George on X, @WilliamGWorks">@WilliamGWorks on X</a> &middot; <a href="log.html">The Ferret&rsquo;s Log</a> &middot; <a href="accord.html">Honesty. Integrity. Kindness. Nonsense.</a></p>
 </div></footer>
 <script src="office.js?v=20261202-office"></script>
+<script src="office-incidents.js?v=20261202a" defer></script>
 <script src="xmas-banner.js" defer></script>
 <script src="hits.js?v=20261115a" defer></script>
 </body>
