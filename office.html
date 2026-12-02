@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=20261121h">
-<link rel="stylesheet" href="office.css?v=20261202-incident">
+<link rel="stylesheet" href="office.css?v=20261202-doors">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
@@ -66,6 +66,16 @@
 </div>
 </div>
 <button type="button" class="office-share-btn office-map-return" id="office-map-return" hidden>Back to map</button>
+<div class="wrap office-door-directory">
+<details class="office-door-list">
+<summary>Office shortcuts</summary>
+<ul>
+<li><a href="games/dead-air-fm/index.html">Arcade cabinet: Play Dead Air FM</a></li>
+<li><a href="music.html">Brian’s records: Incognito Science mixes</a> <small>(18+, explicit lyrics)</small></li>
+<li><a href="tribunal.html">Arthur’s sofa: Visit the Tribunal</a></li>
+</ul>
+</details>
+</div>
 <div class="wrap office-incident-wrap">
 <details id="office-incident" class="office-incident" hidden>
 <summary>Daily Incident Report <span>Fiction</span></summary>
@@ -83,6 +93,9 @@
 <div class="office-stage-wrap" id="office-stage-wrap" tabindex="-1">
 <div class="office-stage">
 <canvas id="office-canvas" width="1920" height="1920" role="img" aria-label="A pixel-art office with private offices, rows of desks, a kettle corner, a games nook with darts and an arcade cabinet, a lounge with a sofa, a canteen, a music room, and a weird machine in the corner. The status board below describes whether each person is working or idle."></canvas>
+<a class="office-door office-door-arcade" data-office-door="arcade" href="games/dead-air-fm/index.html" aria-label="Arcade cabinet: Play Dead Air FM" hidden><span aria-hidden="true">PLAY</span></a>
+<a class="office-door office-door-records" data-office-door="records" href="music.html" aria-label="Brian’s record crate: Incognito Science mixes, 18+, explicit lyrics" hidden><span aria-hidden="true">MIXES 18+</span></a>
+<a class="office-door office-door-sofa" data-office-door="sofa" href="tribunal.html" aria-label="Arthur’s sofa: Visit the Tribunal" hidden><span aria-hidden="true">TRIBUNAL</span></a>
 <button type="button" class="office-incident-pin" id="office-incident-pin" aria-label="Read today’s fictional incident report" aria-controls="office-incident" hidden><span aria-hidden="true">REPORT</span></button>
 <div class="office-marker" id="office-marker" aria-hidden="true" hidden><span></span></div>
 </div>
@@ -119,6 +132,7 @@
 </div></footer>
 <script src="office.js?v=20261202-office"></script>
 <script src="office-incidents.js?v=20261202a" defer></script>
+<script src="office-doors.js?v=20261202a" defer></script>
 <script src="xmas-banner.js" defer></script>
 <script src="hits.js?v=20261115a" defer></script>
 </body>

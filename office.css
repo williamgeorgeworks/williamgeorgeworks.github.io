@@ -333,3 +333,33 @@ html.office-embed :is(.office-guide, .office-marker, .office-map-return) { displ
   outline: 3px solid var(--red); outline-offset: 3px;
 }
 html.office-embed :is(.office-incident-wrap,.office-incident-pin) { display:none !important; }
+
+/* Little brass labels hint at discoveries; the directory is a keyboard-friendly alternative. */
+.office-door-directory { margin: 0 auto 12px; }
+.office-door-list { color: var(--ink); border-left: 3px solid var(--line); padding: 0 12px; }
+.office-door-list summary {
+  cursor: pointer; min-height: 44px; align-content: center;
+  font-weight: 700; line-height: 1.25;
+}
+.office-door-list ul { padding-left: 1.3em; margin: 0 0 4px; }
+.office-door-list li { line-height: 1.45; padding-bottom: 5px; }
+.office-door-list small { color: var(--faint); }
+.office-door {
+  position: absolute; z-index: 3; transform: translate(-50%, -50%);
+  display: grid; place-items: end center; min-width: 44px; min-height: 44px;
+  text-decoration: none; touch-action: manipulation;
+}
+.office-door[hidden] { display: none; }
+.office-door span {
+  display: block; white-space: nowrap; pointer-events: none;
+  color: #25190e; background: #ffdfa0; border: 2px solid #543921;
+  box-shadow: 2px 2px 0 #211610; padding: 3px 4px;
+  font: 800 clamp(9px, 1vw, 12px)/1 system-ui, sans-serif;
+  letter-spacing: .04em;
+}
+.office-door-records span { align-self: start; }
+.office-door:hover span, .office-door:focus-visible span { color: white; background: #a91625; border-color: #401921; }
+.office-door:focus-visible, .office-door-list summary:focus-visible {
+  outline: 3px solid #ffe786; outline-offset: 3px; box-shadow: 0 0 0 2px #241911;
+}
+html.office-embed :is(.office-door-directory,.office-door) { display: none !important; }
