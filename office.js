@@ -1924,6 +1924,7 @@ function paintScenery() {
   ctx.drawImage(ensurePlanks(), 0, 0);
   p(0, 0, W, TOP_H + 6, "#efe6d4");
   drawCarpet(FLOOR_BLOCK.x, FLOOR_BLOCK.y, FLOOR_BLOCK.w, FLOOR_BLOCK.h);
+  desks.forEach(d => { if (!d.private && DESK_LAMPS.has(d.id)) paintDeskLight(d); });
   drawNook();
   drawKettleCorner();
   drawWaterCooler(KETTLE.x + 6, KETTLE.y + 162);
@@ -2379,6 +2380,111 @@ function drawAmenityFurniture(r) {
   }
 }
 
+/* Desk-specific pixel props. Coordinates are local to each workstation. */
+const DESK_PROPS = {
+  percy: "proofs", george: "plans", archie: "joystick", brian: "records",
+  filament: "arthur", frank: "chips", keith: "tank", sheila: "rota",
+  stockley: "boxes", vinnie: "camera"
+};
+const DESK_LAMPS = new Set(["percy", "archie", "filament", "sheila", "vinnie"]);
+
+function paintDeskLight(desk) {
+  const x = desk.x + desk.w - 25, y = desk.y + 52;
+  const dim = currentSky() !== "day";
+  const g = ctx.createRadialGradient(x, y, 8, x, y, 86);
+  g.addColorStop(0, dim ? "#ffdc9190" : "#ffdc916a");
+  g.addColorStop(.55, dim ? "#ffc47147" : "#ffc47132");
+  g.addColorStop(1, "#ffca7100");
+  ctx.fillStyle = g;
+  ctx.fillRect(x - 86, y - 86, 172, 172);
+}
+
+function drawDeskProp(desk, kind) {
+  const x = desk.x + 14, y = desk.y + 49;
+  switch (kind) {
+    case "proofs":
+      for (let i = 0; i < 4; i++) {
+        const n = i % 2 ? 5 : 0;
+        box(x + n, y - 9 - i * 8, 35 - i * 2, 10, i === 2 ? "#eed19c" : "#fff0cf", "#554a40");
+        p(x + n + 7, y - 7 - i * 8, 12, 2, "#a59a86");
+      }
+      p(x + 7, y - 35, 20, 3, "#aa2c37"); // red proofing pencil
+      break;
+    case "plans":
+      box(x, y - 26, 35, 26, "#346b9a", "#173d58");
+      p(x + 7, y - 20, 20, 2, "#c7e5e7");
+      p(x + 7, y - 20, 2, 13, "#c7e5e7");
+      p(x + 7, y - 8, 14, 2, "#c7e5e7");
+      p(x + 19, y - 16, 2, 9, "#c7e5e7");
+      break;
+    case "joystick":
+      box(x, y - 16, 39, 16, "#452e4d", "#211c2b");
+      p(x + 13, y - 31, 5, 20, "#bfc4bb");
+      disc(x + 15, y - 30, 7, "#db3750");
+      p(x + 26, y - 12, 7, 4, "#ffc94d");
+      break;
+    case "records":
+      box(x, y - 22, 39, 21, "#9e6d3b", "#39281d");
+      ["#be5564", "#d5a547", "#53a7a3", "#b59ac7"].forEach((c, i) => {
+        p(x + 5 + i * 7, y - 33 + (i % 2) * 3, 7, 19, "#191a26");
+        p(x + 6 + i * 7, y - 32 + (i % 2) * 3, 4, 7, c);
+      });
+      p(x + 4, y - 12, 31, 3, "#d2a76b");
+      break;
+    case "arthur":
+      box(x, y - 8, 38, 8, "#7a3f4d", "#3f2735");
+      p(x + 4, y - 18, 29, 11, "#eee0c8");
+      p(x + 22, y - 28, 13, 14, "#eee0c8");
+      p(x + 22, y - 31, 4, 6, "#8c796f");
+      p(x + 31, y - 32, 4, 7, "#8c796f");
+      p(x + 25, y - 23, 8, 5, "#9c8272");
+      p(x + 26, y - 24, 2, 2, "#27597a");
+      p(x + 32, y - 24, 2, 2, "#27597a");
+      p(x + 1, y - 23, 4, 10, "#a78174"); // failed tail, going the wrong way
+      break;
+    case "chips":
+      box(x, y - 16, 39, 16, "#e2c185", "#543f31");
+      [1, 4, 2, 5, 0].forEach((n, i) => p(x + 5 + i * 6, y - 20 - n, 4, 12 + n, "#ffcf69"));
+      p(x + 8, y - 7, 20, 3, "#ad5748");
+      break;
+    case "tank":
+      box(x, y - 31, 39, 31, "#5da7a6", "#293d47");
+      p(x + 4, y - 24, 31, 2, "#d8f0cb");
+      p(x + 14, y - 16, 11, 5, "#a373b7");
+      p(x + 11, y - 17, 4, 7, "#a373b7");
+      p(x + 24, y - 20, 3, 3, "#e7f7e6");
+      p(x + 4, y - 6, 31, 3, "#b9a076");
+      break;
+    case "rota":
+      box(x, y - 28, 36, 28, "#f3e4b5", "#4f3a31");
+      p(x + 12, y - 28, 13, 5, "#821e36");
+      for (let i = 0; i < 5; i++) {
+        p(x + 5 + i * 5, y - 19, 3, 6, i < 3 ? "#427e72" : "#b9654e");
+        p(x + 5 + i * 5, y - 10, 3, 5, "#b5a27f");
+      }
+      break;
+    case "boxes":
+      box(x, y - 16, 40, 16, "#ad7744", "#64452e");
+      box(x + 5, y - 28, 23, 14, "#d09a61", "#64452e");
+      p(x + 15, y - 27, 4, 10, "#e3c08b");
+      p(x + 24, y - 12, 10, 6, "#eadbbc");
+      break;
+    case "camera":
+      box(x + 5, y - 24, 29, 17, "#3c414e", "#231c2a");
+      disc(x + 28, y - 15, 6, "#6f8a9f");
+      p(x + 9, y - 21, 4, 3, "#f45353");
+      p(x + 15, y - 7, 7, 7, "#372a30");
+      break;
+  }
+  if (DESK_LAMPS.has(desk.id)) {
+    const lx = desk.x + desk.w - 24;
+    p(lx - 3, y - 27, 5, 26, "#65442e");
+    p(lx - 10, y - 1, 17, 4, "#4b3327");
+    box(lx - 11, y - 36, 23, 11, "#eabc62", "#614735");
+    p(lx - 6, y - 28, 13, 3, "#ffe8a7");
+  }
+}
+
 function drawDesk(d) {
   const x = d.x, y = d.y, w = d.w;
   /* empty chair first, behind the desk; person may cover it */
@@ -2436,11 +2542,8 @@ function drawDesk(d) {
     p(qx + 6, y + 9, 6, 9, lite("#d1202f", 0.25));
     p(qx + 12, y + 18, 6, 24, "#f4f0e4");
     p(qx + 12, y + 39, 3, 9, "#3d2a1c");
-  } else if (d.id === "percy" || d.id === "george") {
-    const mx = d.x + 8;
-    box(mx, y + 30, 18, 18, "#f4f0e4", "#141414");
-    p(mx + 3, y + 33, 12, 6, "#d1202f");
-    p(mx + 18, y + 36, 6, 9, "#f4f0e4");
+  } else if (!d.private && DESK_PROPS[d.id]) {
+    drawDeskProp(d, DESK_PROPS[d.id]);
   } else if (!d.private) {
     /* A bit of desk clutter, so the rows do not look like a showroom. */
     const k = STAFF.indexOf(d.staff) % 4;
@@ -4862,3 +4965,102 @@ function setupOfficeShare() {
 }
 
 setupOfficeShare();
+
+function setupOfficeDirectory() {
+  if (EMBED || !canvas || !ctx) return;
+  const guide = document.getElementById("office-guide");
+  const stageWrap = document.getElementById("office-stage-wrap");
+  const marker = document.getElementById("office-marker");
+  const message = document.getElementById("office-guide-status");
+  const back = document.getElementById("office-map-return");
+  if (!guide || !stageWrap || !marker || !message || !back) return;
+  const markerLabel = marker.querySelector("span");
+  const centre = r => ({ x: r.x + r.w / 2, y: r.y + r.h / 2 });
+  const stops = {
+    offices: ["Private offices", { x: NOOK.x / 2, y: TOP_H / 2 }],
+    games: ["Games nook", centre(NOOK)], desks: ["Desk floor", centre(FLOOR_BLOCK)],
+    kettle: ["Kettle corner", centre(KETTLE)], lounge: ["Sofa", centre(SOFA)],
+    canteen: ["Canteen", centre(rooms.find(r => r.id === "canteen"))],
+    music: ["Music room", centre(rooms.find(r => r.id === "music"))],
+    machine: ["The machine", { x: MACHINE.cx, y: MACHINE.cy }]
+  };
+  const contains = (r, x, y) => x >= r.x && x <= r.x + r.w && y >= r.y && y <= r.y + r.h;
+  function catLocation(cat) {
+    if (Math.abs(cat.x - CLOCK.cx) < sx(25) && Math.abs(cat.y - CLOCK.cy) < sx(35)) return "by the clock";
+    const room = roomAt(cat.x, cat.y);
+    if (room) return room.id === "canteen" ? "in the canteen" :
+      room.id === "music" ? "in the music room" : "in the private offices";
+    if (contains(LOUNGE, cat.x, cat.y)) return "in the lounge";
+    if (contains(KETTLE, cat.x, cat.y)) return "by the kettle";
+    if (contains(NOOK, cat.x, cat.y)) return "in the games nook";
+    if (contains(FLOOR_BLOCK, cat.x, cat.y)) return "among the desks";
+    if (contains(MACHINE_CORNER, cat.x, cat.y)) return "near the machine";
+    return "in the corridor";
+  }
+  let tracked = null, expires = 0, timer = 0, dismiss = 0;
+  let guideVisible = true, stageVisible = false, previous = null;
+  function place(p) {
+    marker.style.left = (p.x / W * 100) + "%";
+    marker.style.top = (p.y / H * 100) + "%";
+  }
+  function follow() {
+    if (!tracked || performance.now() >= expires) return;
+    place({ x: tracked.x, y: tracked.y - sx(10) });
+    timer = requestAnimationFrame(follow);
+  }
+  function clearMark() {
+    tracked = null;
+    cancelAnimationFrame(timer);
+    clearTimeout(dismiss);
+    marker.hidden = true;
+  }
+  guide.addEventListener("click", ev => {
+    const button = ev.target.closest("button[data-office-stop]");
+    if (!button) return;
+    const key = button.dataset.officeStop;
+    const cat = key === "arthur" ? cats.find(c => c.id === "arthur") : null;
+    if (key === "arthur" && !cat) return;
+    const stop = cat ? ["Arthur", { x: cat.x, y: cat.y - sx(10) }] : stops[key];
+    if (!stop) return;
+    clearMark();
+    previous = button;
+    const [label, point] = stop;
+    markerLabel.textContent = label;
+    place(point);
+    marker.hidden = false;
+    message.textContent = cat ? "Arthur is " + catLocation(cat) + ". All appeals denied." : label + " highlighted on the floor.";
+    const canvasRect = canvas.getBoundingClientRect();
+    const wrapRect = stageWrap.getBoundingClientRect();
+    const behavior = REDUCE ? "instant" : "smooth";
+    const left = stageWrap.scrollLeft + (canvasRect.left - wrapRect.left) +
+      point.x / W * canvasRect.width - stageWrap.clientWidth / 2;
+    stageWrap.scrollTo({ left: Math.max(0, left), behavior });
+    stageWrap.focus({ preventScroll: true });
+    window.scrollBy({ top: canvasRect.top + point.y / H * canvasRect.height - window.innerHeight * .46, behavior });
+    if (cat) dismiss = setTimeout(clearMark, 6500);
+    if (cat && !REDUCE) {
+      tracked = cat;
+      expires = performance.now() + 6500;
+      timer = requestAnimationFrame(follow);
+    }
+  });
+  back.addEventListener("click", () => {
+    (previous || guide.querySelector("button")).focus({ preventScroll: true });
+    guide.scrollIntoView({ behavior: REDUCE ? "instant" : "smooth", block: "start" });
+    clearMark();
+  });
+  if (typeof IntersectionObserver === "function") {
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (entry.target === guide) guideVisible = entry.isIntersecting;
+        if (entry.target === stageWrap) stageVisible = entry.isIntersecting;
+      }
+      back.hidden = guideVisible || !stageVisible;
+    });
+    observer.observe(guide);
+    observer.observe(stageWrap);
+  }
+  guide.hidden = false;
+}
+
+setupOfficeDirectory();

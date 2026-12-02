@@ -235,3 +235,61 @@ html.office-embed .office-card { display: none !important; }
   color: #fffdf7;
 }
 html.office-embed .office-sound-row { display: none !important; }
+
+/* The directory is HTML so it is usable without hunting for a canvas sprite. */
+.office-guide { margin: 0 auto 16px; }
+.office-guide[hidden], .office-marker[hidden], .office-map-return[hidden] { display: none; }
+.office-guide-inner {
+  display: grid; grid-template-columns: minmax(9rem, 1fr) minmax(17rem, 1.65fr);
+  align-items: start; gap: 18px; background: var(--card, #fffdf7);
+  border: 3px solid var(--ink); box-shadow: 5px 5px 0 var(--ink); padding: 14px;
+}
+.office-guide-copy p { margin: 0 0 6px; }
+.office-guide-kicker { font-size: 21px; color: var(--red); }
+.office-guide-copy .office-guide-status { min-height: 1.35em; margin: 10px 0 0; font-size: 14px; }
+.office-find.office-share-btn { background: var(--red); color: #fff; min-height: 44px; }
+.office-map {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-areas: "offices offices games" "desks desks kettle" "desks desks lounge" "canteen music machine";
+  gap: 3px; padding: 3px; background: var(--ink);
+}
+.office-map button {
+  display: grid; place-items: center; min-width: 0; min-height: 44px;
+  box-sizing: border-box; padding: 4px; border: 2px solid transparent; cursor: pointer;
+  font: 600 13px/1.2 var(--body, sans-serif); text-align: center; color: #141414;
+  background: #efe2cb;
+}
+.office-map button:hover { border-color: #141414; }
+.office-map button:focus-visible, .office-stage-wrap:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.office-map button[data-office-stop="offices"] { grid-area: offices; }
+.office-map button[data-office-stop="games"] { grid-area: games; background: #f3c2c9; }
+.office-map button[data-office-stop="desks"] { grid-area: desks; background: #b9cddc; }
+.office-map button[data-office-stop="kettle"] { grid-area: kettle; background: #d5e3ca; }
+.office-map button[data-office-stop="lounge"] { grid-area: lounge; background: #c0dfdb; }
+.office-map button[data-office-stop="canteen"] { grid-area: canteen; background: #f1d9a4; }
+.office-map button[data-office-stop="music"] { grid-area: music; background: #ddc9e4; }
+.office-map button[data-office-stop="machine"] { grid-area: machine; background: #f1db7e; }
+.office-stage { position: relative; }
+.office-marker {
+  position: absolute; z-index: 4; transform: translate(-50%, -50%); pointer-events: none;
+  width: 42px; height: 42px; border: 3px solid #ffe786; border-radius: 50%;
+  box-shadow: 0 0 0 2px #241911, inset 0 0 0 1px #241911; line-height: 1.1;
+}
+.office-marker span {
+  position: absolute; left: 50%; bottom: calc(100% + 5px); transform: translateX(-50%);
+  color: #141414; background: #ffe786; border: 2px solid #141414;
+  white-space: nowrap; padding: 4px 7px; font: 700 13px/1.1 var(--body, sans-serif);
+}
+.office-map-return.office-share-btn {
+  position: fixed; bottom: max(12px, env(safe-area-inset-bottom)); right: 14px; min-height: 44px;
+  z-index: 10;
+}
+html.office-embed :is(.office-guide, .office-marker, .office-map-return) { display: none !important; }
+@media(max-width: 620px) {
+  .office-guide-inner { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 10px; }
+  .office-guide-copy .office-guide-status:empty { display: none; }
+}
+/* Narrow viewports pan from the true left edge, not a centred oversized canvas. */
+@media(max-width: 639px) {
+  .office-stage-wrap { text-align: left; }
+}
