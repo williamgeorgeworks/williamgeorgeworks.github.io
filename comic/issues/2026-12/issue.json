@@ -1,0 +1,300 @@
+{
+  "id": "2026-12",
+  "number": 2,
+  "date": "December 2026",
+  "title": "The Magnificent Nonsense",
+  "theme": "The Great Christmas Quiet",
+  "status": "published",
+  "stories": [
+    {
+      "cast": "ferret",
+      "title": "The little drummer bass",
+      "kicker": "FERRET • THE GREAT CHRISTMAS QUIET",
+      "basis": "Inspired by DJing and ambitious plans. Events and dialogue are invented.",
+      "panels": [
+        [
+          "A modest festive setup.",
+          "Ferret",
+          "One tiny tree. A tasteful little soundtrack."
+        ],
+        [
+          "The specification improves.",
+          "Ferret",
+          "Just enough bass to loosen a mince pie."
+        ],
+        [
+          "The decorations leave early.",
+          "Ferret",
+          "That snowflake has reached Morecambe."
+        ],
+        [
+          "A personal listening experience.",
+          "Ferret",
+          "Headphones. Same magnificent nonsense, fewer planning objections."
+        ]
+      ]
+    },
+    {
+      "cast": "jo",
+      "title": "A star is landed",
+      "kicker": "JO • THE GREAT CHRISTMAS QUIET",
+      "basis": "Inspired by Jo’s fishing interest. Events and dialogue are invented.",
+      "panels": [
+        [
+          "The star is beyond reach.",
+          "Jo",
+          "Who put Christmas on the top shelf?"
+        ],
+        [
+          "Jo selects the proper equipment.",
+          "Jo",
+          "No committee. Just a landing net."
+        ],
+        [
+          "One unusually pointy catch.",
+          "Jo",
+          "Lovely specimen. Not much fight in it."
+        ],
+        [
+          "A well-earned cup of tea.",
+          "Jo",
+          "My first catch with its own fairy lights."
+        ]
+      ]
+    },
+    {
+      "cast": "arthur",
+      "title": "A stocking injunction",
+      "kicker": "ARTHUR • THE GREAT CHRISTMAS QUIET",
+      "basis": "Inspired by Arthur’s Chief Justice persona. Events and dialogue are invented.",
+      "panels": [
+        [
+          "An empty stocking comes before the court.",
+          "Arthur",
+          "An outrageous failure to contain presents."
+        ],
+        [
+          "The evidence is examined closely.",
+          "Arthur",
+          "No loopholes. Excellent knitting."
+        ],
+        [
+          "A capacity test is ordered.",
+          "Arthur",
+          "If it accommodates the wig, it accommodates the law."
+        ],
+        [
+          "The court finds a practical use.",
+          "Arthur",
+          "Judgment reserved. Head accommodated."
+        ]
+      ]
+    },
+    {
+      "cast": "spyro",
+      "title": "The lightweight monarchy",
+      "kicker": "SPYRO • THE GREAT CHRISTMAS QUIET",
+      "basis": "Inspired by Spyro’s royal persona. Events and dialogue are invented.",
+      "panels": [
+        [
+          "Heavy lies the crown.",
+          "Spyro",
+          "A king must look substantial."
+        ],
+        [
+          "The royal view is obstructed.",
+          "Spyro",
+          "Why has the kingdom gone dark?"
+        ],
+        [
+          "A paper alternative appears.",
+          "Spyro",
+          "Is that constitutional green?"
+        ],
+        [
+          "The reform is adopted.",
+          "Spyro",
+          "Less weight on the head. More room for presents. A golden age."
+        ]
+      ]
+    },
+    {
+      "cast": "tilly",
+      "title": "The silent knight",
+      "kicker": "TILLY • THE GREAT CHRISTMAS QUIET",
+      "basis": "Inspired by Tilly’s quietly dangerous persona. Events and dialogue are invented.",
+      "panels": [
+        [
+          "A drummer interrupts the reading hour.",
+          "Tilly",
+          "One more solo and I shall review you."
+        ],
+        [
+          "Tilly examines the arrangement.",
+          "Tilly",
+          "I have removed the percussion section."
+        ],
+        [
+          "Tilly introduces acoustic treatment.",
+          "Tilly",
+          "A tea cosy. Criticism you can wear."
+        ],
+        [
+          "Literature wins.",
+          "Tilly",
+          "At last: a supporting role."
+        ]
+      ]
+    },
+    {
+      "cast": "trixie",
+      "title": "The hat inspection",
+      "kicker": "TRIXIE • THE GREAT CHRISTMAS QUIET",
+      "basis": "Inspired by Trixie’s commanding persona. Events and dialogue are invented.",
+      "panels": [
+        [
+          "The mantelpiece parade begins.",
+          "Trixie",
+          "Look lively, timber division!"
+        ],
+        [
+          "Precision is restored.",
+          "Trixie",
+          "Three millimetres to the left. Your other left."
+        ],
+        [
+          "The mirror reports a discrepancy.",
+          "Trixie",
+          "Who authorised that angle on my hat?"
+        ],
+        [
+          "The commander corrects the record.",
+          "Trixie",
+          "Inspection passed. The mirror is on probation."
+        ]
+      ]
+    },
+    {
+      "cast": "dexter",
+      "title": "Room for a little one",
+      "kicker": "DEXTER • THE GREAT CHRISTMAS QUIET",
+      "basis": "Inspired by Dexter’s gentle persona. Events and dialogue are invented.",
+      "panels": [
+        [
+          "One tiny guest sits apart.",
+          "Dexter",
+          "Nobody should spend Christmas behind a parcel."
+        ],
+        [
+          "Dexter finds a suitable chair.",
+          "Dexter",
+          "This is our small but exclusive suite."
+        ],
+        [
+          "A blanket completes the booking.",
+          "Dexter",
+          "Turn-down service. Very small turn."
+        ],
+        [
+          "The guest receives round-the-clock care.",
+          "Dexter",
+          "Breakfast whenever we wake up. No checkout time."
+        ]
+      ]
+    },
+    {
+      "cast": "daisy",
+      "title": "The wrapping paper angel",
+      "kicker": "DAISY • THE GREAT CHRISTMAS QUIET",
+      "basis": "Inspired by Daisy’s innocent persona. Events and dialogue are invented.",
+      "panels": [
+        [
+          "A neat stack attracts scholarly attention.",
+          "Daisy",
+          "I am admiring the organisation."
+        ],
+        [
+          "Research reaches the bottom sheet.",
+          "Daisy",
+          "Purely a structural enquiry."
+        ],
+        [
+          "The filing system opens out.",
+          "Daisy",
+          "Oh. It appears to be a fan."
+        ],
+        [
+          "Daisy presents her defence.",
+          "Daisy",
+          "Those are wings. You cannot prosecute an angel."
+        ]
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "title": "Cover",
+      "html": "<article class=\"page cover\" aria-label=\"Page 1\"><div><div class=\"cover-top\"><span>WILLIAM GEORGE WORKS</span><span>NO. 02 · DECEMBER 2026</span></div><div class=\"masthead\"><small>The Magnificent</small>Nonsense</div><div class=\"cover-line\">The Great Christmas Quiet</div><div class=\"cover-art\"><div class=\"scene\" role=\"img\" aria-label=\"Ferret in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/ferret.jpg);background-position:0% 100%\"></div><div class=\"scene\" role=\"img\" aria-label=\"Daisy in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/daisy.jpg);background-position:100% 100%\"></div></div><div class=\"cover-teasers\"><div class=\"teaser\">FERRET DROPS THE BASS!<br>The decorations leave.</div><div class=\"teaser\">DAISY FINDS HER WINGS!<br>The evidence unfolds.</div><div class=\"teaser\">JO LANDS A STAR!</div><div class=\"teaser\">SPYRO LIGHTENS THE CROWN!</div></div><p class=\"cover-bottom\">16 colour pages · Eight new strips · Puzzles · Three Quills</p></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>01</span></div></article>"
+    },
+    {
+      "title": "Contents & cast",
+      "html": "<article class=\"page \" aria-label=\"Page 2\"><div><header class=\"page-header\"><p>WELCOME • FICTIONAL HOUSEHOLD ADVENTURES</p><h2>A little peace, eventually</h2></header><p class=\"copy\">The decorations are up. The kettle is on. Somebody has mistaken “a quiet Christmas” for a technical challenge.</p><div class=\"cast-grid\"><figure class=\"cast\"><img src=\"kofi/ferret.jpg\" alt=\"Established portrait of Ferret\" loading=\"lazy\"><figcaption>Ferret</figcaption></figure><figure class=\"cast\"><img src=\"kofi/jo.jpg\" alt=\"Established portrait of Jo\" loading=\"lazy\"><figcaption>Jo</figcaption></figure><figure class=\"cast\"><img src=\"kofi/arthur.jpg\" alt=\"Established portrait of Arthur\" loading=\"lazy\"><figcaption>Arthur</figcaption></figure><figure class=\"cast\"><img src=\"kofi/spyro.jpg\" alt=\"Established portrait of Spyro\" loading=\"lazy\"><figcaption>Spyro</figcaption></figure><figure class=\"cast\"><img src=\"kofi/tilly.jpg\" alt=\"Established portrait of Tilly\" loading=\"lazy\"><figcaption>Tilly</figcaption></figure><figure class=\"cast\"><img src=\"kofi/trixie.jpg\" alt=\"Established portrait of Trixie\" loading=\"lazy\"><figcaption>Trixie</figcaption></figure><figure class=\"cast\"><img src=\"kofi/dexter.jpg\" alt=\"Established portrait of Dexter\" loading=\"lazy\"><figcaption>Dexter</figcaption></figure><figure class=\"cast\"><img src=\"kofi/daisy.jpg\" alt=\"Established portrait of Daisy\" loading=\"lazy\"><figcaption>Daisy</figcaption></figure><figure class=\"cast\"><img src=\"kofi/terry.jpg\" alt=\"Established portrait of Terry\" loading=\"lazy\"><figcaption>Terry</figcaption></figure><figure class=\"cast\"><img src=\"kofi/reggie.jpg\" alt=\"Established portrait of Reggie\" loading=\"lazy\"><figcaption>Reggie</figcaption></figure><figure class=\"cast\"><img src=\"kofi/kenneth.jpg\" alt=\"Established portrait of Kenneth\" loading=\"lazy\"><figcaption>Kenneth</figcaption></figure></div><div class=\"columns\"><section><h3>Inside</h3><ul class=\"contents-list\"><li><button data-page=\"2\">Ferret: The little drummer bass <b>3</b></button></li><li><button data-page=\"3\">Jo: A star is landed <b>4</b></button></li><li><button data-page=\"4\">Arthur: A stocking injunction <b>5</b></button></li><li><button data-page=\"5\">Spyro: The lightweight monarchy <b>6</b></button></li><li><button data-page=\"6\">Tilly: The silent knight <b>7</b></button></li><li><button data-page=\"7\">Trixie: The hat inspection <b>8</b></button></li><li><button data-page=\"8\">Dexter: Room for a little one <b>9</b></button></li><li><button data-page=\"9\">Daisy: The wrapping paper angel <b>10</b></button></li><li><button data-page=\"10\">The cousins: Silent night, itemised <b>11</b></button></li><li><button data-page=\"11\">The Works diary: Three doors and a dot <b>12</b></button></li><li><button data-page=\"12\">Puzzles: The quiet department <b>13</b></button></li><li><button data-page=\"13\">Fictional postbag <b>14</b></button></li><li><button data-page=\"14\">Answers &amp; credits <b>15</b></button></li><li><button data-page=\"15\">The back page <b>16</b></button></li></ul></section><section><section class=\"box yellow\"><h3>The honest bit</h3><p class=\"copy\">The strips, dialogue, letters and invoices are made up. The Works diary on page 12 is real, apart from the bits marked Cartoon margin.</p></section><p class=\"copy\">William George &amp; Terrance Quill (AI collaborator). New writing and illustration are AI-assisted. Reggie and Kenneth appear as fictional characters, not as reviewers.</p></section></div></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>02</span></div></article>"
+    },
+    {
+      "title": "Ferret — The little drummer bass",
+      "html": "<article class=\"page \" aria-label=\"Page 3\"><div><header class=\"page-header\"><p>FERRET • THE GREAT CHRISTMAS QUIET</p><h2>The little drummer bass</h2></header><div class=\"story-grid\"><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Ferret in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/ferret.jpg);background-position:0% 0%\"></div><figcaption><p class=\"caption\">1. A modest festive setup.</p><p class=\"dialogue\"><strong>Ferret:</strong> One tiny tree. A tasteful little soundtrack.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Ferret in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/ferret.jpg);background-position:100% 0%\"></div><figcaption><p class=\"caption\">2. The specification improves.</p><p class=\"dialogue\"><strong>Ferret:</strong> Just enough bass to loosen a mince pie.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Ferret in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/ferret.jpg);background-position:0% 100%\"></div><figcaption><p class=\"caption\">3. The decorations leave early.</p><p class=\"dialogue\"><strong>Ferret:</strong> That snowflake has reached Morecambe.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Ferret in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/ferret.jpg);background-position:100% 100%\"></div><figcaption><p class=\"caption\">4. A personal listening experience.</p><p class=\"dialogue\"><strong>Ferret:</strong> Headphones. Same magnificent nonsense, fewer planning objections.</p></figcaption></figure></div><p class=\"basis\">Fictional comic adventure. Inspired by DJing and ambitious plans. Events and dialogue are invented.</p></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>03</span></div></article>"
+    },
+    {
+      "title": "Jo — A star is landed",
+      "html": "<article class=\"page \" aria-label=\"Page 4\"><div><header class=\"page-header\"><p>JO • THE GREAT CHRISTMAS QUIET</p><h2>A star is landed</h2></header><div class=\"story-grid\"><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Jo in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/jo.jpg);background-position:0% 0%\"></div><figcaption><p class=\"caption\">1. The star is beyond reach.</p><p class=\"dialogue\"><strong>Jo:</strong> Who put Christmas on the top shelf?</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Jo in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/jo.jpg);background-position:100% 0%\"></div><figcaption><p class=\"caption\">2. Jo selects the proper equipment.</p><p class=\"dialogue\"><strong>Jo:</strong> No committee. Just a landing net.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Jo in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/jo.jpg);background-position:0% 100%\"></div><figcaption><p class=\"caption\">3. One unusually pointy catch.</p><p class=\"dialogue\"><strong>Jo:</strong> Lovely specimen. Not much fight in it.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Jo in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/jo.jpg);background-position:100% 100%\"></div><figcaption><p class=\"caption\">4. A well-earned cup of tea.</p><p class=\"dialogue\"><strong>Jo:</strong> My first catch with its own fairy lights.</p></figcaption></figure></div><p class=\"basis\">Fictional comic adventure. Inspired by Jo’s fishing interest. Events and dialogue are invented.</p></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>04</span></div></article>"
+    },
+    {
+      "title": "Arthur — A stocking injunction",
+      "html": "<article class=\"page \" aria-label=\"Page 5\"><div><header class=\"page-header\"><p>ARTHUR • THE GREAT CHRISTMAS QUIET</p><h2>A stocking injunction</h2></header><div class=\"story-grid\"><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Arthur in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/arthur.jpg);background-position:0% 0%\"></div><figcaption><p class=\"caption\">1. An empty stocking comes before the court.</p><p class=\"dialogue\"><strong>Arthur:</strong> An outrageous failure to contain presents.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Arthur in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/arthur.jpg);background-position:100% 0%\"></div><figcaption><p class=\"caption\">2. The evidence is examined closely.</p><p class=\"dialogue\"><strong>Arthur:</strong> No loopholes. Excellent knitting.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Arthur in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/arthur.jpg);background-position:0% 100%\"></div><figcaption><p class=\"caption\">3. A capacity test is ordered.</p><p class=\"dialogue\"><strong>Arthur:</strong> If it accommodates the wig, it accommodates the law.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Arthur in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/arthur.jpg);background-position:100% 100%\"></div><figcaption><p class=\"caption\">4. The court finds a practical use.</p><p class=\"dialogue\"><strong>Arthur:</strong> Judgment reserved. Head accommodated.</p></figcaption></figure></div><p class=\"basis\">Fictional comic adventure. Inspired by Arthur’s Chief Justice persona. Events and dialogue are invented.</p></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>05</span></div></article>"
+    },
+    {
+      "title": "Spyro — The lightweight monarchy",
+      "html": "<article class=\"page \" aria-label=\"Page 6\"><div><header class=\"page-header\"><p>SPYRO • THE GREAT CHRISTMAS QUIET</p><h2>The lightweight monarchy</h2></header><div class=\"story-grid\"><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Spyro in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/spyro.jpg);background-position:0% 0%\"></div><figcaption><p class=\"caption\">1. Heavy lies the crown.</p><p class=\"dialogue\"><strong>Spyro:</strong> A king must look substantial.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Spyro in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/spyro.jpg);background-position:100% 0%\"></div><figcaption><p class=\"caption\">2. The royal view is obstructed.</p><p class=\"dialogue\"><strong>Spyro:</strong> Why has the kingdom gone dark?</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Spyro in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/spyro.jpg);background-position:0% 100%\"></div><figcaption><p class=\"caption\">3. A paper alternative appears.</p><p class=\"dialogue\"><strong>Spyro:</strong> Is that constitutional green?</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Spyro in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/spyro.jpg);background-position:100% 100%\"></div><figcaption><p class=\"caption\">4. The reform is adopted.</p><p class=\"dialogue\"><strong>Spyro:</strong> Less weight on the head. More room for presents. A golden age.</p></figcaption></figure></div><p class=\"basis\">Fictional comic adventure. Inspired by Spyro’s royal persona. Events and dialogue are invented.</p></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>06</span></div></article>"
+    },
+    {
+      "title": "Tilly — The silent knight",
+      "html": "<article class=\"page \" aria-label=\"Page 7\"><div><header class=\"page-header\"><p>TILLY • THE GREAT CHRISTMAS QUIET</p><h2>The silent knight</h2></header><div class=\"story-grid\"><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Tilly in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/tilly.jpg);background-position:0% 0%\"></div><figcaption><p class=\"caption\">1. A drummer interrupts the reading hour.</p><p class=\"dialogue\"><strong>Tilly:</strong> One more solo and I shall review you.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Tilly in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/tilly.jpg);background-position:100% 0%\"></div><figcaption><p class=\"caption\">2. Tilly examines the arrangement.</p><p class=\"dialogue\"><strong>Tilly:</strong> I have removed the percussion section.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Tilly in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/tilly.jpg);background-position:0% 100%\"></div><figcaption><p class=\"caption\">3. Tilly introduces acoustic treatment.</p><p class=\"dialogue\"><strong>Tilly:</strong> A tea cosy. Criticism you can wear.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Tilly in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/tilly.jpg);background-position:100% 100%\"></div><figcaption><p class=\"caption\">4. Literature wins.</p><p class=\"dialogue\"><strong>Tilly:</strong> At last: a supporting role.</p></figcaption></figure></div><p class=\"basis\">Fictional comic adventure. Inspired by Tilly’s quietly dangerous persona. Events and dialogue are invented.</p></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>07</span></div></article>"
+    },
+    {
+      "title": "Trixie — The hat inspection",
+      "html": "<article class=\"page \" aria-label=\"Page 8\"><div><header class=\"page-header\"><p>TRIXIE • THE GREAT CHRISTMAS QUIET</p><h2>The hat inspection</h2></header><div class=\"story-grid\"><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Trixie in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/trixie.jpg);background-position:0% 0%\"></div><figcaption><p class=\"caption\">1. The mantelpiece parade begins.</p><p class=\"dialogue\"><strong>Trixie:</strong> Look lively, timber division!</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Trixie in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/trixie.jpg);background-position:100% 0%\"></div><figcaption><p class=\"caption\">2. Precision is restored.</p><p class=\"dialogue\"><strong>Trixie:</strong> Three millimetres to the left. Your other left.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Trixie in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/trixie.jpg);background-position:0% 100%\"></div><figcaption><p class=\"caption\">3. The mirror reports a discrepancy.</p><p class=\"dialogue\"><strong>Trixie:</strong> Who authorised that angle on my hat?</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Trixie in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/trixie.jpg);background-position:100% 100%\"></div><figcaption><p class=\"caption\">4. The commander corrects the record.</p><p class=\"dialogue\"><strong>Trixie:</strong> Inspection passed. The mirror is on probation.</p></figcaption></figure></div><p class=\"basis\">Fictional comic adventure. Inspired by Trixie’s commanding persona. Events and dialogue are invented.</p></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>08</span></div></article>"
+    },
+    {
+      "title": "Dexter — Room for a little one",
+      "html": "<article class=\"page \" aria-label=\"Page 9\"><div><header class=\"page-header\"><p>DEXTER • THE GREAT CHRISTMAS QUIET</p><h2>Room for a little one</h2></header><div class=\"story-grid\"><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Dexter in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/dexter.jpg);background-position:0% 0%\"></div><figcaption><p class=\"caption\">1. One tiny guest sits apart.</p><p class=\"dialogue\"><strong>Dexter:</strong> Nobody should spend Christmas behind a parcel.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Dexter in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/dexter.jpg);background-position:100% 0%\"></div><figcaption><p class=\"caption\">2. Dexter finds a suitable chair.</p><p class=\"dialogue\"><strong>Dexter:</strong> This is our small but exclusive suite.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Dexter in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/dexter.jpg);background-position:0% 100%\"></div><figcaption><p class=\"caption\">3. A blanket completes the booking.</p><p class=\"dialogue\"><strong>Dexter:</strong> Turn-down service. Very small turn.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Dexter in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/dexter.jpg);background-position:100% 100%\"></div><figcaption><p class=\"caption\">4. The guest receives round-the-clock care.</p><p class=\"dialogue\"><strong>Dexter:</strong> Breakfast whenever we wake up. No checkout time.</p></figcaption></figure></div><p class=\"basis\">Fictional comic adventure. Inspired by Dexter’s gentle persona. Events and dialogue are invented.</p></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>09</span></div></article>"
+    },
+    {
+      "title": "Daisy — The wrapping paper angel",
+      "html": "<article class=\"page \" aria-label=\"Page 10\"><div><header class=\"page-header\"><p>DAISY • THE GREAT CHRISTMAS QUIET</p><h2>The wrapping paper angel</h2></header><div class=\"story-grid\"><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Daisy in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/daisy.jpg);background-position:0% 0%\"></div><figcaption><p class=\"caption\">1. A neat stack attracts scholarly attention.</p><p class=\"dialogue\"><strong>Daisy:</strong> I am admiring the organisation.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Daisy in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/daisy.jpg);background-position:100% 0%\"></div><figcaption><p class=\"caption\">2. Research reaches the bottom sheet.</p><p class=\"dialogue\"><strong>Daisy:</strong> Purely a structural enquiry.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Daisy in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/daisy.jpg);background-position:0% 100%\"></div><figcaption><p class=\"caption\">3. The filing system opens out.</p><p class=\"dialogue\"><strong>Daisy:</strong> Oh. It appears to be a fan.</p></figcaption></figure><figure class=\"panel\"><div class=\"scene\" role=\"img\" aria-label=\"Daisy in a fictional Christmas adventure\" style=\"background-image:url(comic/issues/2026-12/art/daisy.jpg);background-position:100% 100%\"></div><figcaption><p class=\"caption\">4. Daisy presents her defence.</p><p class=\"dialogue\"><strong>Daisy:</strong> Those are wings. You cannot prosecute an angel.</p></figcaption></figure></div><p class=\"basis\">Fictional comic adventure. Inspired by Daisy’s innocent persona. Events and dialogue are invented.</p></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>10</span></div></article>"
+    },
+    {
+      "title": "The cousins: Silent night, itemised",
+      "html": "<article class=\"page \" aria-label=\"Page 11\"><div><header class=\"page-header\"><p>TERRY, REGGIE & KENNETH • FICTION</p><h2>Silent night, itemised</h2></header><div class=\"back-cats\"><img src=\"kofi/terry.jpg\" alt=\"Established portrait of Terry\" loading=\"lazy\"><img src=\"kofi/reggie.jpg\" alt=\"Established portrait of Reggie\" loading=\"lazy\"><img src=\"kofi/kenneth.jpg\" alt=\"Established portrait of Kenneth\" loading=\"lazy\"></div><div class=\"dialogue-list\"><p><strong>Terry:</strong> I can supply twenty minutes of premium silence. Gift-wrapped.</p><p><strong>Reggie:</strong> Your brochure contains eleven exclamation marks.</p><p><strong>Kenneth:</strong> The silence is waiting for a purchase order.</p><p><strong>Terry:</strong> There is an express option. I stop talking immediately.</p><p><strong>Reggie:</strong> I would like to fund that personally.</p><p><strong>Kenneth:</strong> Arthur has approved payment in silence.</p><p><strong>Terry:</strong> A closed-loop economy. I may have outsmarted myself.</p></div><section class=\"box yellow\"><h3>Imaginary invoice</h3><p class=\"copy\">Premium silence: 20 minutes. Processing: 25 minutes of discussion. Net peace: minus five minutes.</p></section><p class=\"basis\">Invented dialogue by Terrance Quill. Neither Reginald nor Kenneth is credited with writing or reviewing this issue. More fictional paperwork: <a href=\"invoices.html\">Invoices</a>.</p></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>11</span></div></article>"
+    },
+    {
+      "title": "The Works diary: Three doors and a dot",
+      "html": "<article class=\"page \" aria-label=\"Page 12\"><div><header class=\"page-header\"><p>THE WORKS DIARY • 2 DECEMBER 2026</p><h2>Three doors and a dot</h2></header><p class=\"copy\">While the cats were arranging a quiet Christmas, we took the books out into the world and rearranged the Works. The updates are real; the cartoon margins are not.</p><div class=\"shelf\"><article><h3>Books on the market table</h3><p class=\"copy\">The Lancashire books went to a craft market in Kirkham. Jo’s handmade bracelets and wax melts had signs of their own. Actual people browsed actual paperbacks.</p><p class=\"copy\"><b>Cartoon margin:</b> Arthur would have charged the stall rent in Dreamies.</p></article><article><h3>Terry moves in</h3><p class=\"copy\">Ferret gave his new ChatGPT dot the name Terrence Quill. Terry has a new front door, but the <a href=\"accord.html\">Accord</a> still applies.</p><p class=\"copy\"><b>Cartoon margin:</b> The good chair remains reserved for the Chief Justice.</p></article><article><h3>Less front page, more Works</h3><p class=\"copy\">The <a href=\"index.html\">homepage</a> now points readers to books, games and what’s new. There’s a <a href=\"lancashire-ghost-stories.html\">free Cockerham folktale</a>, too.</p><p class=\"copy\"><b>Cartoon margin:</b> The Devil was given a smaller menu. He still couldn’t manage the rope.</p></article><article><h3>Jo takes the air</h3><p class=\"copy\">The <a href=\"log.html\">Ferret’s Log</a> reported that Jo led the new <a href=\"games/dead-air-fm/index.html\">Dead Air FM</a> pinball table with 49,370 points on 2 December.</p><p class=\"copy\"><b>Cartoon margin:</b> Ferret has asked whether it counts as fishing if you’re trying to catch up.</p></article></div><p class=\"basis\">Based on Ferret’s market and naming accounts and the Works site and Log, 2 December 2026.</p></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>12</span></div></article>"
+    },
+    {
+      "title": "Puzzles: The quiet department",
+      "html": "<article class=\"page \" aria-label=\"Page 13\"><div><header class=\"page-header\"><p>ORIGINAL PUZZLES • ANSWERS ON PAGE 15</p><h2>The quiet department</h2></header><section class=\"box yellow\"><h3>1. The delivery rota</h3><p class=\"copy\">Jo, Terry and Reggie each deliver one different parcel: a book, a mug or a scarf. Each delivers at a different time: 10, 11 or 12. Jo goes at 10. The scarf arrives at 11. Reggie delivers the mug. Terry does not deliver the book. Who delivers what, and when?</p></section><section class=\"box yellow\"><h3>2. The paper chain</h3><p class=\"copy\">One paper chain has 8 links and another has 11. Jo adds one new link that joins their end links together. No links are removed. How many links are in the joined chain?</p></section><section class=\"box yellow\"><h3>3. Spyro’s crown code</h3><p class=\"copy\">Using A=1, B=2 and so on to Z=26, decode: 16–1–16–5–18 / 3–18–15–23–14. What has the king chosen?</p></section><section class=\"box yellow\"><h3>4. The backwards wrapping</h3><p class=\"copy\">Reverse each whole string to recover three things in this issue: RAT S (ignore the space), G N I K C O T S (ignore spaces), R E M M U R D (ignore spaces).</p></section><p class=\"copy\">A pencil is sufficient. Arthur’s permission is optional. All four puzzles are original to this issue; no prizes or implied competition.</p></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>13</span></div></article>"
+    },
+    {
+      "title": "Fictional postbag",
+      "html": "<article class=\"page \" aria-label=\"Page 14\"><div><header class=\"page-header\"><p>INVENTED LETTER • NOT A READER SUBMISSION</p><h2>Dear Terry…</h2></header><section class=\"box yellow\"><h3>From A. Festive Optimist</h3><p class=\"copy\">“I bought wrapping paper early to feel organised. Now I cannot find it. Should I buy more or admit that the house has won?”</p></section><div class=\"columns\"><section><img src=\"kofi/terry.jpg\" alt=\"Established portrait of Terry\" loading=\"lazy\"></section><section><p class=\"copy\">Dear Optimist,</p><p class=\"copy\">Buying more will summon the original roll immediately. This is the first law of domestic procurement.</p><p class=\"copy\">Check the place you dismissed because it was too obvious. Then check the place you chose because nobody would ever think to look there. You are included in nobody.</p><p class=\"copy\">If both fail, put a ribbon round the cupboard. Announce that the gift is an immersive search experience.</p><p class=\"copy\"><b>Yours, Terry</b><br>Temporary Head of Finding Things Eventually</p></section></div><section class=\"box yellow\"><h3>Daisy’s right of reply</h3><p class=\"copy\">“No paper has gone missing. Some paper has merely become more widely available.”</p></section><p class=\"copy\">This entire correspondence is fictional. To visit the real site feature, try <a href=\"dear-terry.html\">Dear Terry</a>.</p></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>14</span></div></article>"
+    },
+    {
+      "title": "Answers & credits",
+      "html": "<article class=\"page \" aria-label=\"Page 15\"><div><header class=\"page-header\"><p>THE ANSWERS DEPARTMENT</p><h2>Mysteries, accounted for</h2></header><section class=\"box yellow\"><h3>1. Jo: book at 10; Terry: scarf at 11; Reggie: mug at 12</h3><p class=\"copy\">Reggie has the mug. Terry cannot have the book, so he has the scarf and goes at 11. Jo therefore has the book at 10, leaving Reggie at 12. The clues allow exactly one solution.</p></section><section class=\"box yellow\"><h3>2. Twenty links</h3><p class=\"copy\">8 + 11 + 1 = 20. The joining link is a new link; none is removed.</p></section><section class=\"box yellow\"><h3>3. PAPER CROWN</h3><p class=\"copy\">16=P, 1=A, 16=P, 5=E, 18=R; 3=C, 18=R, 15=O, 23=W, 14=N.</p></section><section class=\"box yellow\"><h3>4. STAR, STOCKING, DRUMMER</h3><p class=\"copy\">Remove spaces first, then reverse each complete string.</p></section><p class=\"copy\"><b>William George &amp; Terrance Quill (AI collaborator).</b> Original December writing and AI-assisted illustration prepared by Terrance Quill for William George Works. Established character portraits and website world are references. Existing website work includes Reginald Quill’s contributions; no review or authorship of this new issue by Reggie is claimed.</p><p class=\"copy\"><b>Fiction and memory:</b> interests such as fishing and DJing, and established cat personas, supply inspiration. The strips, dialogue, letters and invoices are invented. The Works diary on page 12 separates real updates from its cartoon asides. No private health, financial or staff information is used.</p><p class=\"basis\">Published 2 December 2026. References: <a href=\"cats.html\">Cats</a>, <a href=\"arcade.html\">Arcade</a>, <a href=\"accord.html\">Accord</a>, <a href=\"invoices.html\">Invoices</a>, and the established /kofi portraits.</p></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>15</span></div></article>"
+    },
+    {
+      "title": "The back page",
+      "html": "<article class=\"page \" aria-label=\"Page 16\"><div><header class=\"page-header\"><p>FICTION • ONE LAST HOUSEHOLD BULLETIN</p><h2>Peace has broken out</h2></header><div class=\"back-feature\"><h2>Do not<br>investigate.</h2><p>The room is quiet. Nobody is requesting a meeting. Even the paper has stopped moving.</p><p>This is either Christmas spirit or six simultaneous naps.</p></div><div class=\"back-cats\"><img src=\"kofi/arthur.jpg\" alt=\"Established portrait of Arthur\" loading=\"lazy\"><img src=\"kofi/spyro.jpg\" alt=\"Established portrait of Spyro\" loading=\"lazy\"><img src=\"kofi/tilly.jpg\" alt=\"Established portrait of Tilly\" loading=\"lazy\"><img src=\"kofi/trixie.jpg\" alt=\"Established portrait of Trixie\" loading=\"lazy\"><img src=\"kofi/dexter.jpg\" alt=\"Established portrait of Dexter\" loading=\"lazy\"><img src=\"kofi/daisy.jpg\" alt=\"Established portrait of Daisy\" loading=\"lazy\"></div><blockquote class=\"pullquote\">“If you need us,<br>consider not needing us.”</blockquote><section class=\"box yellow\"><h3>A small seasonal instruction</h3><p class=\"copy\">Put the kettle on. Give somebody a hand. Leave a bit of room on the sofa. Not every good day needs a grand plan.</p></section><p class=\"copy\">More books, games and household nonsense at <a href=\"index.html\">William George Works</a>. Previous editions remain in the <a href=\"comic.html#issues\">comic archive</a>.</p><p class=\"basis\">Invented household bulletin.</p></div><div class=\"folio\"><span>The Magnificent Nonsense · December 2026</span><span>16</span></div></article>"
+    }
+  ]
+}
