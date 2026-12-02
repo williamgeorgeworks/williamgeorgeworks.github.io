@@ -482,7 +482,12 @@ function dayWord(n){ return n === 1 ? "1 day" : n + " days"; }
    --------------------------------------------------------------- */
 (function(){
   var $ = function(id){ return document.getElementById(id); };
-  var now = new Date();
+  // Use the same UK calendar day as the site-wide Advent banner.
+  var date = {};
+  new Intl.DateTimeFormat("en-GB", {timeZone:"Europe/London", year:"numeric", month:"numeric", day:"numeric"}).formatToParts(new Date()).forEach(function(part){
+    date[part.type] = Number(part.value);
+  });
+  var now = new Date(date.year, date.month - 1, date.day, 12);
   var params = new URLSearchParams(window.location.search);
   var pv = parseInt(params.get("day"), 10);
   var previewDay = (pv >= 1 && pv <= 24) ? pv : 0;
@@ -506,7 +511,7 @@ function dayWord(n){ return n === 1 ? "1 day" : n + " days"; }
     if(previewDay){ s.textContent = "Doors 1 to " + previewDay + " are open for the preview."; }
     else if(limit === 0){ var d = daysUntilDecFirst(now); s.textContent = "The first door opens on 1 December. " + (d > 0 ? dayWord(d) + " to go." : ""); }
     else if(m === 11 && limit < 24){ s.textContent = "It is the " + limit + (limit % 10 === 1 && limit !== 11 ? "st" : limit % 10 === 2 && limit !== 12 ? "nd" : limit % 10 === 3 && limit !== 13 ? "rd" : "th") + " of December. Doors 1 to " + limit + " are open."; }
-    else if(m === 11){ s.textContent = "It is Christmas Eve, and every door is open."; }
+    else if(m === 11){ s.textContent = now.getDate() === 24 ? "It is Christmas Eve, and every door is open." : "Every door is open. Merry Christmas from Arthur."; }
     else { s.textContent = "Christmas has been and gone, but the doors stay open. Come back on 1 December."; }
     if(previewDay){ var p = $("preview"); p.style.display = "block"; p.textContent = "Preview mode: this is not saved with your real doors. Remove ?day=" + previewDay + " from the address to see the calendar as visitors will."; }
   })();

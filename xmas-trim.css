@@ -1,0 +1,50 @@
+/* No animation: the site is wearing decorations, not changing clothes. */
+.wgw-xmas header.site .logo { position: relative; }
+.wgw-xmas header.site .logo::after {
+  content: ""; position: absolute; width: 24px; height: 18px; inset-inline-end: -8px; top: -12px;
+  pointer-events: none;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 36'%3E%3Cpath d='M23 27C8 25 4 20 1 7c6 3 9 1 12-3 3 8 8 7 13 5-2 6 0 9 4 12z' fill='%232b674a' stroke='%2316251b' stroke-width='2'/%3E%3Cpath d='M25 25C26 10 34 8 44 2c-1 8 0 11 4 14-8 0-10 5-10 8-4-2-8 2-13 1z' fill='%23497e53' stroke='%2316251b' stroke-width='2'/%3E%3Cpath d='M10 12l15 13m13-14L25 25' stroke='%2391b17d' stroke-width='1.5'/%3E%3Cg fill='%23d41f2c' stroke='%23631923' stroke-width='1.4'%3E%3Ccircle cx='21' cy='27' r='4.8'/%3E%3Ccircle cx='30' cy='27' r='4.8'/%3E%3Ccircle cx='25' cy='32' r='4'/%3E%3C/g%3E%3C/svg%3E");
+}
+.wgw-xmas footer.site::before {
+  content: ""; display: block; position: absolute; left: 0; right: 0; top: -4px; height: 17px;
+  pointer-events: none; opacity: .86;
+  background: left top / 128px 17px repeat-x url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 17'%3E%3Cpath d='M0 3q16 6 32 0t32 0t32 0t32 0' fill='none' stroke='%23141414' stroke-width='1.5'/%3E%3Cg stroke='%23141414' stroke-width='.9'%3E%3Cpath d='M14 7h4c3 4 3 7-2 8-5-1-5-4-2-8z' fill='%23dd3442'/%3E%3Cpath d='M46 2h4c3 4 3 7-2 8-5-1-5-4-2-8z' fill='%23e8b747'/%3E%3Cpath d='M78 7h4c3 4 3 7-2 8-5-1-5-4-2-8z' fill='%23498265'/%3E%3Cpath d='M110 2h4c3 4 3 7-2 8-5-1-5-4-2-8z' fill='%23dda184'/%3E%3C/g%3E%3C/svg%3E");
+}
+.wgw-xmas-quiet header.site .logo::after { opacity: .72; width: 19px; }
+.wgw-xmas-quiet footer.site::before { opacity: .51; }
+.wgw-xmas-banner button:focus-visible { outline: 2px solid #f1c65f; outline-offset: -4px; }
+[data-wgw-xmas][hidden] { display: none !important; }
+.wgw-xmas-home { padding-top: 20px; padding-bottom: 10px; }
+.wgw-xmas-counter {
+  padding: clamp(15px, 3vw, 26px); background: #173529; color: #fbefd4;
+  border: 3px solid #141414; box-shadow: 6px 6px 0 #141414;
+}
+.wgw-xmas-counter .scrawl { color: #f5c866; margin: 0 0 6px; }
+.wgw-xmas-counter h2 { color: inherit; margin: 0 0 16px; }
+.wgw-xmas-picks { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.wgw-xmas-pick {
+  color: #141414; background: #fff4dc; text-decoration: none; min-height: 112px;
+  border: 2px solid #141414; display: grid; grid-template-columns: clamp(58px, 8vw, 100px) minmax(0,1fr);
+}
+.wgw-xmas-pick:visited { color: #141414; }
+.wgw-xmas-pick:hover { background: #fffaf0; color: #141414; }
+.wgw-xmas-pick:focus-visible { outline: 3px solid #f5c866; outline-offset: 3px; }
+.wgw-xmas-pick img, .wgw-xmas-comic-stamp { box-sizing: border-box; width: 100%; height: 100%; min-height: 100%; border-right: 2px solid #141414; }
+.wgw-xmas-pick img { object-fit: cover; object-position: 50% 42%; }
+.wgw-xmas-comic-stamp { display: grid; align-content: center; gap: 4px; text-align: center; color: #fff4dc; background: #a81e2a; padding: 4px; }
+.wgw-xmas-comic-stamp b { font: 400 clamp(15px, 2vw, 26px)/1 var(--display, sans-serif); }
+.wgw-xmas-comic-stamp small { font: 750 clamp(7px, 1vw, 9px)/1.1 system-ui, sans-serif; }
+.wgw-xmas-pick-copy { display: grid; align-content: center; gap: 5px; padding: 9px 11px; line-height: 1.2; }
+.wgw-xmas-pick-copy strong { font: 400 clamp(17px, 2vw, 23px)/1.15 var(--display, sans-serif); text-transform: uppercase; }
+.wgw-xmas-pick-copy span:last-child { font-size: 15px; }
+.wgw-xmas-kicker { color: #a01e27; font: 800 11px/1.15 system-ui, sans-serif; text-transform: uppercase; letter-spacing: .07em; }
+.wgw-xmas-extra { margin-block: 0 16px; }
+.wgw-xmas-ticket {
+  margin: 0; padding: 10px 13px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 11px;
+  background: #173529; color: #fff4dc; border: 2px solid #141414; box-shadow: 3px 3px 0 #141414;
+  font-size: clamp(15px, 2vw, 17px); line-height: 1.3;
+}
+.wgw-xmas-ticket strong { color: #f5c866; font-family: var(--display, sans-serif); font-weight: 400; text-transform: uppercase; }
+.wgw-xmas-ticket a { color: #f5c866; text-decoration: underline; }
+.wgw-xmas-arcade .wgw-xmas-ticket { background: #311824; }
+@media(max-width: 640px) { .wgw-xmas-picks { grid-template-columns: minmax(0,1fr); } }
