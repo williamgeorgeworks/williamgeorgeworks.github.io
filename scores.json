@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-22",
+ "updated": "2026-12-02",
  "games": {
   "red-light-green-light": {
    "label": "points",
@@ -342,7 +342,13 @@
    "top": 10,
    "title": "Dead Air FM",
    "unit": "points",
-   "entries": []
+   "entries": [
+    {
+     "name": "Jo",
+     "score": 38990,
+     "date": "2026-12-02"
+    }
+   ]
   }
  }
 }
