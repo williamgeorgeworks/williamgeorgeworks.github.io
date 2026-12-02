@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-22",
+ "updated": "2026-12-02",
  "games": {
   "red-light-green-light": {
    "label": "points",
@@ -27,6 +27,11 @@
     },
     {
      "name": "Jo",
+     "score": 2964,
+     "date": "2026-12-02"
+    },
+    {
+     "name": "Jo",
      "score": 2943,
      "date": "2026-11-15"
     },
@@ -34,6 +39,11 @@
      "name": "Ryan",
      "score": 2008,
      "date": "2026-11-17"
+    },
+    {
+     "name": "Jo",
+     "score": 1150,
+     "date": "2026-12-02"
     }
    ],
    "cap": 20000,
@@ -77,6 +87,11 @@
      "name": "Ferret",
      "score": 6400,
      "date": "2026-11-18"
+    },
+    {
+     "name": "Jo",
+     "score": 6110,
+     "date": "2026-12-02"
     },
     {
      "name": "Ferret",
@@ -137,14 +152,34 @@
      "date": "2026-11-15"
     },
     {
+     "name": "Jo",
+     "score": 1587,
+     "date": "2026-12-02"
+    },
+    {
      "name": "Ferret",
      "score": 1473,
      "date": "2026-11-16"
     },
     {
      "name": "Jo",
+     "score": 1147,
+     "date": "2026-12-02"
+    },
+    {
+     "name": "Jo",
      "score": 1062,
      "date": "2026-11-15"
+    },
+    {
+     "name": "Jo",
+     "score": 1036,
+     "date": "2026-12-02"
+    },
+    {
+     "name": "Jo",
+     "score": 906,
+     "date": "2026-12-02"
     },
     {
      "name": "BanditBurns",
@@ -297,6 +332,11 @@
      "name": "Ferret",
      "score": 3478,
      "date": "2026-11-22"
+    },
+    {
+     "name": "Jo",
+     "score": 935,
+     "date": "2026-12-02"
     }
    ]
   },
@@ -329,6 +369,11 @@
      "date": "2026-11-22"
     },
     {
+     "name": "Jo",
+     "score": 65,
+     "date": "2026-12-02"
+    },
+    {
      "name": "TheFerret",
      "score": 25,
      "date": "2026-11-22"
@@ -342,7 +387,38 @@
    "top": 10,
    "title": "Dead Air FM",
    "unit": "points",
-   "entries": []
+   "entries": [
+    {
+     "name": "Jo",
+     "score": 49370,
+     "date": "2026-12-02"
+    },
+    {
+     "name": "Jo",
+     "score": 45020,
+     "date": "2026-12-02"
+    },
+    {
+     "name": "Jo",
+     "score": 42300,
+     "date": "2026-12-02"
+    },
+    {
+     "name": "Jo",
+     "score": 38990,
+     "date": "2026-12-02"
+    },
+    {
+     "name": "Jo",
+     "score": 38690,
+     "date": "2026-12-02"
+    },
+    {
+     "name": "Jo",
+     "score": 37890,
+     "date": "2026-12-02"
+    }
+   ]
   }
  }
 }
