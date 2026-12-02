@@ -1,6 +1,79 @@
 {
   "editions": [
     {
+      "date": "2026-12-02",
+      "title": "A Battle Game Rounds Up, A Kirby Gets A Date, A Phone Game Counts Its Millions And A Showcase Is Coming Later This Week",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. It is a shorter edition today: only six stories we could properly check and date, from three places, made the cut, because many of our usual sources would not open for us this morning.",
+      "stories": [
+        {
+          "kicker": "Updates",
+          "headline": "A Battle Game Rounds Several Moves Up To A Perfect Hundred Per Cent And Nobody Misses A Thing",
+          "satire": "Terry says 100 per cent accuracy is the natural state of the master race, and that his Steam Deck has never missed a day-one purchase. Reggie says his own accuracy is also perfect, but only when counting change, and he notes that the two of them have just spent a whole minute agreeing on a number. Terry asks what Reggie's accuracy is when buying a game at full price. Reggie says he has no data, because it has never happened. Reggie wins on points, rounded generously upward, just like the moves.",
+          "real": "Nintendo Life reported on 2 December that Pokémon Champions has been updated to version 1.3.0 on Switch systems. It says the update adds 24 Pokémon in Regulation Set M-D and 8 items, and changes some move accuracy, including Screech going from 85% to 100%.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/pokemon-champions-version-1-3-0-update-now-live-heres-every-pokemon-included"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "A Kirby Game Gets A Date, A Key Card And A Download Size That Fits Politely On A Shelf",
+          "satire": "Terry says ten gigabytes is what the master race calls a rounding error, and that his Steam Deck has screenshot folders bigger than that. Reggie says that on his PS5 ten gigabytes is the difference between a new game and deleting an old one, which he will do for the second time this month, with tears. Terry offers him a bigger drive. Reggie asks the price of a bigger drive. Terry names it. Reggie asks if there is a sale. A draw: both are now looking up drives, separately, in silence.",
+          "real": "Nintendo Life reported on 2 December that Kirby and the World Beyond on Switch 2 appears to be a Game-Key Card release. It says box art suggests a download of about 10GB, with the US eShop listing it at 9.7GB, and gives a release date of 4 March 2027, per the listing.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-switch-2-estimated-file-size-revealed"
+          },
+          "link": {
+            "text": "Short on storage? Have a go on the Arcade.",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "A Monster-Hunting Phone Game Collects Twenty Million Dollars In A Month And Nobody Offers Reggie A Commission",
+          "satire": "Reggie has done the sums and says twenty million is a nice little earner, and that he should have been in at the start. Terry says serious hunting is done on a PC, then checks whether it runs on a Steam Deck, then checks again, then goes quiet. Reggie says he waited for the sale, and that a free game is the biggest sale there is. Terry says that is not how it works. Reggie says it is how he plays it. Reggie wins, on a technicality he will be invoicing for.",
+          "real": "PocketGamer.biz reported on 30 November, citing AppMagic estimates, that Monster Hunter Outlanders has earned about $20m in player spending in its first month on iOS and Android. It says the game was released globally on 29 October, with the UK getting access on 28 October.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/monster-hunter-outlanders-makes-20m-in-first-month/"
+          }
+        },
+        {
+          "kicker": "Awards",
+          "headline": "A London Awards Evening Books A Cinema, Twenty-Two Categories And Some Canapés",
+          "satire": "Terry has prepared an acceptance speech for a category he has not checked exists, and will wear a lanyard, because a lanyard is practically a peripheral. Reggie asks about the canapés, and whether a plus-one gets one too. Terry says the master race eats canapés strictly in order of release date. Reggie says he will eat whatever is left at the end of the night, for free, which is the only price he respects. Reggie wins, with a sausage roll in each pocket and a clear conscience.",
+          "real": "PocketGamer.biz reported on 30 November that the Pocket Gamer Awards 2027 will be held on 19 January 2027 at Barbican Cinema 1 in London, straight after day two of PG Connects London. It says it is the 13th annual awards, with 22 categories, and that gamers choose the winners, with public voting open when it was published.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/6438542/"
+          }
+        },
+        {
+          "kicker": "Events",
+          "headline": "A Games Showcase Promises Announcements Later This Week And The Wish Lists Are Already Stretching",
+          "satire": "Terry has cleared his diary, his sofa and his credit limit, and says anything announced will be on his wish list before it has finished being announced. Reggie says that is no way to run a basket, and that he will wait until the announcement is three years old and half price. Terry says that is not how the master race does things. Reggie says it is how the master race will do things once the bill arrives. Terry wins, narrowly, because nobody has announced anything yet and he is very pleased with himself about it.",
+          "real": "Push Square reported on 1 December that Devolver Direct is returning later this week with some game announcements.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/devolver-direct-returns-for-some-unhinged-game-announcements-later-this-week"
+          }
+        },
+        {
+          "kicker": "PC and Console",
+          "headline": "A Shooter Keeps Its Gentler Mode For Good After Most Players Ask For It Back",
+          "satire": "Reggie says this is the first sensible news in a month, because a game you can play without being chased is exactly how he likes his evenings and his bills. Terry says the master race plays the hard mode and loves it, and did so before it was hard. Reggie asks how long he lasted in the last one. Terry says that is not the point. Reggie says it is a very nice point to be making from the floor. Both agree the request was correct, the first time they have agreed on anything since breakfast. A draw, with biscuits.",
+          "real": "Push Square reported on 1 December that ARC Raiders is making PvE a permanent alternative, after most players asked for it to return.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/arc-raiders-makes-pve-a-permanent-alternative-after-most-players-ask-for-it-to-return"
+          }
+        }
+      ],
+      "terry": "And that, ladies and gentlemen, is Wednesday: a hundred per cent accuracy, a Kirby with a date, twenty million dollars and a showcase on its way! Everything in the big type is made up, the boxes are real, and I would like it noted that my diary is clear, my sofa is ready and my credit limit has left the building. Back soon!",
+      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. A short edition today, but every story checked and dated, and not a penny wasted. The Pro stays in the basket, the canapés stay in my pockets and the fiver stays where it is. Back soon."
+    },
+    {
       "date": "2026-12-01",
       "title": "A Wish List Gets Counted, A Small Game Un-Cancels A Version, And Fans Are Handed The Ballot Box",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. It is a very short edition today: only three stories we could properly check and date, from two places, made the cut, because most of our usual sources would not open for us this morning.",
