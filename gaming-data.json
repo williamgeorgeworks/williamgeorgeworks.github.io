@@ -1,6 +1,143 @@
 {
   "editions": [
     {
+      "date": "2026-12-03",
+      "title": "A Games Console Opens A Ballot Box, A Wasteland Hands Out Pets, A Soundtrack Runs For Five Hours And A Showcase Keeps The UK Up Until Ten",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one checked and dated, from five different places.",
+      "stories": [
+        {
+          "kicker": "PlayStation",
+          "headline": "A Games Console Opens Its Own Ballot Box And Nineteen Categories Of Opinion Are Let Loose",
+          "satire": "Terry says nineteen categories is a lot of boxes to tick, when the master race has only ever needed the one marked Steam. Reggie says a vote with no entry fee is the finest thing ever put in front of him, and he will fill in every box before the deadline and then ask if there is a second ballot. Terry says he has not finished a single game from this year, having bought them all on day one and then bought the next ones. Reggie wins: he has finished eleven, and every one was in a sale.",
+          "real": "Push Square reported on 1 December that the PlayStation Blog's Game of the Year vote for PS5 games has 19 categories, including Best Game and Best Use of DualSense, and stays open until 10 December. It says only titles released by 30 November are eligible, and winners get Bronze, Silver, Gold or Platinum awards.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/sony-wants-you-to-pick-your-fave-ps5-games-of-2026"
+          }
+        },
+        {
+          "kicker": "Events",
+          "headline": "A Publisher Promises A Show Called Volvy's Game Factory And The UK Is Asked To Stay Up Until Ten",
+          "satire": "Reggie says ten at night is peak trading hours and he will watch with a flask and a notebook. Terry says the master race watches every showcase live, at full volume, on a Steam Deck propped against a teapot. Reggie asks what the teapot is for. Terry says it is the stand. Reggie says that is the most expensive teapot in Lancashire and he would like to see the receipt. Terry wins: he has already booked the evening off, while Reggie is still checking whether a showcase counts as a free night out.",
+          "real": "Push Square reported on 1 December that Devolver Digital's presentation, Volvy's Game Factory, is due on 3 December at 2pm Pacific, which is 10pm in the UK. It says viewers can watch on Devolver Digital's YouTube or Twitch channels.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/devolver-direct-returns-for-some-unhinged-game-announcements-later-this-week"
+          }
+        },
+        {
+          "kicker": "Updates",
+          "headline": "A Wasteland Game Hands Out Pets, And A Cat Is Offered The Job Of Chief Supervisor",
+          "satire": "Terry says a pet that levels up alongside its owner is simply what the master race calls a save file with fur. Reggie says every cat he has ever met has refused to level up and still demanded payment every morning. Terry asks if any of them can be told to stay. Reggie says that is not how cats work, my old son, and neither is the idea of a free dog. A draw: both agree a pet that follows you around and costs nothing is the only fair trade in the wasteland.",
+          "real": "Push Square reported on 2 December that Fallout 76's free World Pets update is live on PS5 and PS4. It says players can take dogs, cats, radhogs and deathclaws along as companions that level up with them, and players without a pet can claim a free Black German Shepherd from the Atomic Shop.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/fallout-76-even-has-pets-now-part-of-new-ps5-update"
+          },
+          "link": {
+            "text": "Cat caper of your own? Try Grand Theft Kitty.",
+            "url": "grand-theft-kitty.html"
+          }
+        },
+        {
+          "kicker": "Expansions",
+          "headline": "A Free Game Plans A Water City With Fifteen Thousand Residents And Not One Of Them Has Booked A Table",
+          "satire": "Reggie says fifteen thousand people who all respond when you speak to them is more than he has ever managed at a car boot. Terry says the master race loves a crowd that reacts, because his Steam Deck is the only thing that has ever been that attentive. Reggie asks how many of the boats are for hire. Terry says over five hundred. Reggie says he will take a fleet on the never-never. Reggie wins: the whole expansion is free, so his shopping list is finally the right price.",
+          "real": "Push Square reported on 1 December that NetEase has announced the Jiangnan expansion for the free-to-play PS5 game Where Winds Meet, due 25 December. It says the expansion is set in the water city of Hangzhou, with over 15,000 responsive characters and more than 500 vessels, and more details are due in a 4 December livestream.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/where-winds-meets-free-xmas-day-ps5-update-looks-unfathomably-huge"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "A Handheld Soundtrack Of A Hundred And Twenty-Three Tracks Arrives And Somebody's Commute Gets Much Longer",
+          "satire": "Terry says five hours of music is a good start, but the master race has a playlist that runs from breakfast until the next breakfast. Reggie says five hours of music is five hours in which nobody is asking him to buy anything. Terry says the tracks can be stretched to an hour each. Reggie says that is the best value he has heard all week, and he will play one on loop until the neighbours complain. Reggie wins: an hour of one tune for the price of a membership he already has.",
+          "real": "Nintendo Life reported on 2 December that the Pokémon Pokopia soundtrack, 123 in-game tracks totalling about 5 hours 13 minutes, is now streamable on Nintendo Music. It says 114 tracks support Extended-Playback, which can stretch them to an hour, and an active Nintendo Switch Online membership is needed.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/the-best-switch-2-soundtrack-has-finally-been-added-to-nintendo-music"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "An Older Game Gets A Newer Console, A Seventy-Five Per Cent Discount And A Sequel Standing Behind It Politely",
+          "satire": "Reggie says seventy-five per cent off is the most beautiful sentence in the English language, and he has already written it on the fridge. Terry says the master race has a 60 frames per second mode as standard and does not have to choose between that and a 30. Reggie says a choice is a luxury, and he is happy to have two. Terry asks what a frame rate is worth. Reggie says about as much as a day-one price. A draw: both will be there on the day, one at full price and one at a quarter.",
+          "real": "Nintendo Life reported on 1 December that Demon Turf is due on Switch 2 on 22 December, with a 60fps performance mode at 1080p and a 30fps quality mode. It says Switch 1 owners get no free upgrade but can buy it at 75% off, and the sequel, Demon Tides, follows on 21 January 2027.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/ahead-of-demon-tides-the-original-demon-turf-is-getting-a-switch-2-edition"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "A Monster-Hunting Game Moves To Switch 2 And The UK Price Is Thirty-Four Pounds And Ninety-Nine Pence",
+          "satire": "Terry says the master race has been hunting these monsters for ages and was front of the queue on day one, at full price, with snacks. Reggie says thirty-four ninety-nine is a price he can respect, and that he plans to hunt the monsters at precisely the moment it drops to twenty. Terry says the reviews are already in. Reggie says he will read all six and then wait anyway. Reggie wins: patience is a bargain, and so far it is the only thing he has ever bought in bulk.",
+          "real": "Nintendo Life reported on 3 December that Monster Hunter Wilds comes to Switch 2 on 4 December at £34.99 in the UK. It says its round-up gathers reviews from six outlets, with scores from 7.5/10 to 9/10.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-monster-hunter-wilds-switch-2-port"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "Fifteen Games Arrive On A Subscription In A Fortnight And Three Of Them Are Remasters Of The Same Seaside City",
+          "satire": "Reggie says fifteen games for one subscription is the sort of deal that makes a man misty-eyed, and he has sent himself an invoice for the saving, payable on receipt. Terry says the master race buys games one at a time, in full, and is quietly baffled by the idea of getting fifteen in a lump. Reggie asks what the Grinch has to do with it. Terry says he is not sure, but he plans to be there on the tenth for the three remasters, in order. Terry wins: Reggie's invoice has bounced, and he cannot work out why.",
+          "real": "Pure Xbox reported on 1 December that 15 games are coming to Xbox Game Pass between 2 and 17 December, including The Grinch 2: Saving Christmas, The Precinct and Doki Doki Literature Club Plus!. It says three BioShock remasters are due on 10 December.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/12/these-15-games-are-coming-to-xbox-game-pass-december-2-17"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "Thirteen Games Are Marked Leaving Soon And The Back Catalogue Is Asked To Finish Its Tea",
+          "satire": "Terry says leaving soon is a phrase the master race has never had to read, because a Steam library does not have a closing time. Reggie says a closing time is the best thing that ever happened to a bargain, and that he will play all thirteen in one weekend with a flask. Terry asks which two he will finish. Reggie says it is not about finishing, it is about the thrill of the chase. Reggie wins: he now has a deadline, and Terry has only a very large pile.",
+          "real": "Pure Xbox reported on 1 December that 13 games are leaving Xbox Game Pass in December 2026, including For The King II, Final Fantasy and Lost Records: Bloom & Rage. It says six go on 15 December and seven on 31 December.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/12/13-games-are-leaving-xbox-game-pass-in-december-2026"
+          }
+        },
+        {
+          "kicker": "Steam Deck",
+          "headline": "A Handheld's Most-Played Chart Puts A Card Game On Top And A Wizard Stands Politely Behind The Sofa",
+          "satire": "Terry says a Steam Deck chart is the master race's league table, and that he checked it twice before breakfast and once afterwards for luck. Reggie says a chart that is topped by a card game is a chart he can understand, because he has been playing a few hands of the same kind for years in the pub. Terry says the list covers a whole month. Reggie says that is a long time to hold a handful of cards. A draw: both go and find a card game, and neither of them can say who is winning.",
+          "real": "GamingOnLinux reported on 1 December that Slay the Spire 2 tops its list of the 50 most-played Steam Deck games for 2 November to 1 December, followed by Cyberpunk 2077 and Stardew Valley. It says four new games entered the chart, including Warhammer Survivors and Phantom Blade Zero.",
+          "source": {
+            "name": "GamingOnLinux",
+            "url": "https://www.gamingonlinux.com/2026/12/heres-the-top-50-most-played-steam-deck-games-for-november-2026/"
+          },
+          "link": {
+            "text": "Want a hand of your own? Try Seen Off.",
+            "url": "slay-the-pier.html"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "A Block Game Sequel Gets A Big Patch And A Handheld Gold Star All On The Same Morning",
+          "satire": "Reggie says a free update with daily and weekly trials is the best sort of update, because daily and weekly are the only two intervals at which he is prepared to spend nothing. Terry says the master race got a Steam Deck gold star for it and has framed the screenshot. Reggie asks what a gold star costs. Terry says nothing. Reggie says that is the exact price he has always wanted. Terry wins: the game was verified for his handheld, and Reggie has had to ask what verified means.",
+          "real": "GamingOnLinux reported on 1 December that Minecraft Dungeons II, released on 29 September 2026, has a major patch and the Humblers Awaken DLC, and is now Steam Verified for Steam Deck and Steam Machine. It says the free update adds Daily and Weekly Trials, gilded gear and new weapons and armour.",
+          "source": {
+            "name": "GamingOnLinux",
+            "url": "https://www.gamingonlinux.com/2026/12/minecraft-dungeons-ii-is-now-verified-on-steam-deck-and-steam-machine/"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "A Monthly Games Bundle Lands For Fifteen Dollars And Somebody Does The Maths Out Loud",
+          "satire": "Reggie says a bundle is a lovely thing: lots of games, one price, and a free chance to say he got a bargain. Terry says the master race buys every game on its own, on release, at full price, and calls it a lifestyle. Reggie asks how much the lifestyle costs this month. Terry says he does not look at that number. Reggie says it is a very large number, and has sent him a pretend invoice for the advice. Reggie wins: the bundle is the cheapest way yet to say the word bargain.",
+          "real": "Steam Deck HQ reported on 2 December that the December 2026 Humble Choice bundle includes Echo Point Nova, Neva, Star Trucker and Turnip Boy Robs a Bank. It says Humble Choice is a monthly subscription that costs $15.",
+          "source": {
+            "name": "Steam Deck HQ",
+            "url": "https://steamdeckhq.com/news/the-humble-choice-december-2026-bundle/"
+          }
+        }
+      ],
+      "terry": "And that, ladies and gentlemen, is Thursday: a ballot box, a wasteland of pets, a five-hour playlist and a showcase at ten o'clock at night! Everything in the big type is made up, the boxes are real, and I would like it noted that my Steam Deck is charged, my teapot is in position and my credit limit is still looking for its coat. Back soon!",
+      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. Twelve stories, all of them checked, and not one of them bought at full price. The Pro stays in the basket, the canapés stay in my pockets and the fiver stays where it is. Back soon."
+    },
+    {
       "date": "2026-12-02",
       "title": "A Battle Game Rounds Up, A Kirby Gets A Date, A Phone Game Counts Its Millions And A Showcase Is Coming Later This Week",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. It is a shorter edition today: only six stories we could properly check and date, from three places, made the cut, because many of our usual sources would not open for us this morning.",
