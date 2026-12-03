@@ -1,6 +1,55 @@
 {
  "editions": [
   {
+   "date": "2026-12-03",
+   "title": "A Winter That Opened In Its Shirtsleeves, A Christmas Number One On Christmas Day, A Wallet Chasing 2018 And A Congestion Charge On Holiday",
+   "standfirst": "A short edition today: four stories from Terry and Reggie, because those were the only ones we could date as properly fresh. Everything in big type is made up. Everything in the boxes is real.",
+   "stories": [
+    {
+     "kicker": "Weather",
+     "headline": "Winter Opens Its Account At Fifteen Degrees, Then Hands The Job To A Sleepy High-Pressure System With Fog Duties",
+     "satire": "Meteorological winter began with temperatures in the mid-teens, which is the weather equivalent of turning up to a snowball fight in a sundress. Colder air is now said to be arriving from the northwest, followed by a spell of high pressure that will do very little, very slowly, and with some fog. Frost has been pencilled in for early starts, and the southeast has been asked to stay cloudy in a supportive way. Terry has packed a scarf and a sun hat in the same bag and is calling it a capsule collection. Reggie will sell you a jumper that is also a fan, my old son, one careful owner, invoice to follow.",
+     "real": "The Met Office's week-ahead blog of 30 November said Tuesday could reach the mid-teens, exceptionally mild for the start of meteorological winter, before colder air arrived from the northwest on Wednesday and high pressure brought quieter weather, with frost and fog possible early on Thursday and Friday.",
+     "source": {
+      "name": "Met Office",
+      "url": "https://www.metoffice.gov.uk/blog/2026/week-ahead-heavy-rain-followed-by-colder-and-quieter-weather"
+     }
+    },
+    {
+     "kicker": "Culture",
+     "headline": "The Christmas Number One Will Be Announced On Christmas Day, So The Suspense Has Been Told To Wait For The Pudding",
+     "satire": "The nation's annual race to the top of the festive charts will finish with a reveal on the day itself, which means that for once the winner and the sprouts will be discovered at roughly the same time. Around thirty songs are in the running, each hoping to be heard by someone who is also wearing a paper hat and arguing over the remote. The race counts a full week of sales and streams, so a great many people will be asked to press play on the same tune a great many times. Terry has booked the afternoon off to be surprised. Reggie has a stack of sealed envelopes and the right to open them early, my old son, for a modest fee.",
+     "real": "Official Charts says the UK's 75th Christmas Number 1 will be revealed on Christmas Day, 25 December, on BBC Radio 1, the first Christmas Day reveal since 2020, with the race counting seven days of sales and streams from 18 December to 11:59pm on 24 December.",
+     "source": {
+      "name": "Official Charts",
+      "url": "https://www.officialcharts.com/chart-news/christmas-number-1-2026-contenders/"
+     }
+    },
+    {
+     "kicker": "Shops",
+     "headline": "A Household's Festive Shopping Budget Is Forecast To Be Chasing The Version Of Itself From 2018, Which Has Been Running Ahead For Years",
+     "satire": "Economists have measured this year's Christmas basket and found it is a fraction lighter in real terms, like a trifle that has quietly lost a layer in transit. To match the buying power of 2018, a household would need to find a fair bit extra, which is a lot to ask of a stocking. The food shop is up a little in cash terms and the non-food shop is down a little, so the turkey and the tinsel have agreed to meet in the middle. Terry is sticking to a list and, for the first time, the list is sticking back. Reggie sells a budget with a built-in bounce, my old son, guaranteed to return to its original shape by Twelfth Night.",
+     "real": "EuropaWire reports that a Cebr forecast puts average household Christmas retail spending at £551, a 0.6% real-terms fall, with £227 extra needed per household to match 2018 purchasing power, non-food spending at £324 (down from £331) and food spending at £100 per household.",
+     "source": {
+      "name": "EuropaWire (reporting a Cebr forecast)",
+      "url": "https://news.europawire.eu/uk-christmas-shopping-set-for-another-real-terms-fall-despite-551-household-spend-forecast/2026/12/02/10/06/04/190975/"
+     }
+    },
+    {
+     "kicker": "Transport",
+     "headline": "The Congestion Charge Gets A Week Off Over Christmas, A Longer Holiday Than The Ferry Gets On New Year's Day",
+     "satire": "London's festive travel plan has arrived, and it reads like a rota for a very busy village hall. The Congestion Charge is taking a week's leave, the Elizabeth line is putting its feet up on Boxing Day, and the cable car is working civilised hours on Christmas Eve. Black cabs have a special surcharge, pedicabs now need a licence, and the Woolwich Ferry has marked 1 January as a day for contemplation. Everything in the capital, it seems, has a different idea of when Christmas starts. Terry will be walking, with a flask and a map. Reggie will sell you a day pass for the day nothing runs, my old son, and the pass is very fairly priced.",
+     "real": "TfL's festive transport announcement, published via EuropaWire on 2 December, says the Congestion Charge is suspended from 25 December to 1 January inclusive, the Elizabeth line has no service on Boxing Day, the Woolwich Ferry does not run on 1 January, and TfL licensing for pedicabs has been mandatory since 27 November 2026.",
+     "source": {
+      "name": "TfL (via EuropaWire)",
+      "url": "https://news.europawire.eu/tfl-unveils-london-christmas-and-new-year-transport-plans-with-overnight-festive-services/2026/12/02/18/45/03/191149/"
+     }
+    }
+   ],
+   "terry": "And that's the news, ladies and gentlemen, four stories and every one rooted in something real! A winter that started in shirtsleeves, a Christmas Number One saved for Christmas Day, a shopping basket chasing 2018 and a Congestion Charge on its holidays. The big print is all ours, the boxes underneath are the truth. Join us tomorrow!",
+   "reggie": "Four stories, my old son, and I have invoiced you for every one: a reversible jumper, a sealed envelope, a self-inflating budget and a day pass for the day nothing runs, all payable at your leisure and none of it refundable. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
+  },
+  {
    "date": "2026-12-02",
    "title": "A Pig In A Blanket On Tour, A Weather Forecast With Whiplash, A Century Of Juice Bars And A Cheese That Has Joined The Rewards Scheme",
    "standfirst": "A shorter edition today: ten stories from Terry and Reggie, each drawn from real news of the last couple of days. Everything in big type is made up. Everything in the boxes is real.",
