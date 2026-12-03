@@ -142,6 +142,18 @@ body.playing .eq li{animation:bounce var(--d) ease-in-out var(--delay) infinite 
 .record,body.playing .record,body.playing .eq li{animation:none}
 .eq li{height:var(--top)}
 }
+/* Incognito Science’s year-end listening shelf */
+.dj-playback{border-top:1px solid var(--deck2)}
+.dj-playback .dj-playback-card{margin-top:22px;padding:clamp(16px,4vw,30px);border:2px solid var(--cyan);background:linear-gradient(135deg,var(--deck2),var(--deck) 64%);box-shadow:6px 6px 0 var(--hot)}
+.dj-playback .dj-player-tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:12px 0}
+.dj-playback label{display:block;color:var(--text);font-weight:700;margin-bottom:6px}
+.dj-playback select{display:block;width:100%;min-width:0;min-height:46px;padding:7px 13px;border:1px solid var(--dim);border-radius:0;background:var(--night);color:var(--text);font:inherit}
+.dj-playback select:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.dj-playback .dj-embed-slot:not(:empty){margin:16px 0 10px;background:#121212}
+.dj-playback iframe{display:block;width:100%;height:166px;border:0}
+.dj-playback .dj-fallback{margin:0}
+.dj-playback .dj-track-credit{color:var(--dim);font-size:.92em;margin:10px 0 0}
+.dj-playback .dj-playback-actions{padding-bottom:4px}
 </style>
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -169,7 +181,7 @@ y.addEventListener('click',function(){try{localStorage.setItem(k,'yes')}catch(e)
 <h1>Incognito Science</h1>
 <div>
 <p class="lede">Remixes and mashups by Ferret, who DJs under this name. He mixes every track himself, by hand. Terry makes the videos and Reggie built this page.</p>
-<p class="btns"><a class="btn" href="#holiday">F*** The Holiday!</a><a class="btn alt" href="#loco-renegades">Loco meets Renegades!</a><a class="btn alt" href="#now-playing">Super Chop</a><a class="btn alt" href="#live-deck">Live session</a><a class="btn alt dj-sub" href="https://www.youtube.com/@Incognitoscience" target="_blank" rel="noopener"><img class="dj-badge" src="incognito-science-icon-112.png" alt="" width="30" height="30">Subscribe</a><a class="btn alt" href="#crew">Who does what</a></p>
+<p class="btns"><a class="btn" href="#holiday">F*** The Holiday!</a><a class="btn alt" href="#loco-renegades">Loco meets Renegades!</a><a class="btn alt" href="#now-playing">Super Chop</a><a class="btn alt" href="#live-deck">Live session</a><a class="btn alt" href="#playback-2026">2026 Playback</a><a class="btn alt dj-sub" href="https://www.youtube.com/@Incognitoscience" target="_blank" rel="noopener"><img class="dj-badge" src="incognito-science-icon-112.png" alt="" width="30" height="30">Subscribe</a><a class="btn alt" href="#crew">Who does what</a></p>
 </div>
 <div class="platter" aria-hidden="true"><div class="record"><div class="label"><img src="thumb-loco-renegades.jpg" alt="" width="1280" height="720"></div></div></div>
 </div>
@@ -179,6 +191,102 @@ y.addEventListener('click',function(){try{localStorage.setItem(k,'yes')}catch(e)
 <section class="dj-adv" aria-label="Age advisory"><div class="wrap">
 <aside class="dj-advisory" role="note"><span class="dj-age" aria-hidden="true">18+</span><p><strong>Adults only.</strong> Some lyrics in these mixes are explicit and not suitable for anyone under 18. Headphones on, kids out of the room.</p></aside>
 </div></section>
+
+<section class="dj-section dj-playback" id="playback-2026" aria-labelledby="playback-2026-title"><div class="wrap">
+<h2 id="playback-2026-title">2026 Playback</h2>
+<p>What Incognito Science actually had on repeat. Fifty tracks in SoundCloud&rsquo;s original order: jungle, drum &amp; bass, bootlegs and a disco detour.</p>
+<div class="dj-playback-card">
+<label for="dj-playback-track">Pick a track</label>
+<select id="dj-playback-track" aria-describedby="dj-playback-credit">
+<option value="eaxsound/mickey-finn-jungle-fever-vs-amazon-jungle-gathering-2012">1. Mickey Finn &amp; MCs Shabba &amp; Spyda @ Jungle Fever vs Amazon Jungle Gathering (2012)</option>
+<option value="synapse-dnb/liquor-cigarettes-remix">2. Chase &amp; Status x Hedex – Liquor &amp; Cigarettes (SYNAPSE Bootleg)</option>
+<option value="patrick-hernandez-official/born-to-be-alive-reborn-1">3. Patrick Hernandez – Born to Be Alive (Reborn Extended)</option>
+<option value="djtonydunne/djs-collective-rock-to-the">4. DJ’s Collective – Rock to the Rhythm (Tony Dunne Remix)</option>
+<option value="daniel-slessor/galantis-runaway-u-isless-bootleg-free-download">5. Galantis – Runaway (U &amp; I) (Sless Bootleg)</option>
+<option value="kojiaikendnb/the-buggles-video-killed-the">6. The Buggles – Video Killed the Radio Star (Koji Aiken, PINEO &amp; LOEB, Becca Remix)</option>
+<option value="duncanell2/duncanell-repetitive-part2-for">7. DuncanEll – Repetitive [Part 2] – For LM [26]</option>
+<option value="firebrandrecords/prodigy-vs-cypress-hill-the">8. Prodigy vs Cypress Hill – The Funky Poison (Matty Hatt Remix)</option>
+<option value="adri_sz/galantis-runaway-dnb-remix">9. Galantis – Runaway (DnB Remix)</option>
+<option value="sd44music/sd44-teardrops">10. SD44 – Teardrops</option>
+<option value="general-levy/bubble-watch-de-gyal">11. General Levy – Bubble “Watch de Gyal”</option>
+<option value="raverz1975/for-the-original-oldskool-90s">12. For the Original Oldskool – 90s Style Rave Anthems</option>
+<option value="georgie-scott-139243587/thisismymusic3">13. GEOMETRIKK – THIS IS MY MUSIC III</option>
+<option value="wearestudio/mind-vortex-dj-set-ohlala">14. Mind Vortex – Ohlala Festival 2026 DJ Set</option>
+<option value="pathogenixdnb/boomtown2026">15. Pathogenix – Boomtown 2026</option>
+<option value="official_dijy/bounce-dijy-vindicate-remix">16. Dijy &amp; Vindicate – Bounce (Remix)</option>
+<option value="icuofficialuk/galantis-peanut-butter-jelly-icu-bootleg-free-download">17. Galantis – Peanut Butter Jelly (I.C.U Bootleg)</option>
+<option value="sparki-dee/sparki-dee-music-turns-me-on-radio">18. Sparki Dee – Music Turns Me On (Radio Edit)</option>
+<option value="general-levy/dangerous-desk-mix">19. General Levy – Dangerous Desk Mix</option>
+<option value="cu_ste/bin-day">20. Cú Ste – Bin Day</option>
+<option value="riotdubsrecs/dope-ammo-b2b-shroomz-b2b-yi">21. Dope Ammo b2b Shroomz b2b Yi-Ching live @ Bass Syndicate</option>
+<option value="schaff_dnb/mr-schaff-inhibit-boosted-v1">22. Mr Schaff Closing Set – Andromedik, Villa, Perth</option>
+<option value="limpbizkit/rollin-air-raid-vehicle-1">23. Limp Bizkit – Rollin’ (Air Raid Vehicle)</option>
+<option value="djfaydz/dj-faydz-rave-mix-2026">24. DJ FAYDZ – Rave Mix 2026</option>
+<option value="section23/man-of-steal-filthy-habits-jeopardize-remix">25. Vinyl Syndicate – Man of Steal (Filthy Habits &amp; Jeopardize Remix)</option>
+<option value="db7offical/hypnotize-bootleg">26. The Notorious B.I.G. – Hypnotize (DB7 Bootleg)</option>
+<option value="hannahboleyn/teardrop-friction-subsonic">27. Hannah Boleyn – Teardrop (Friction &amp; Subsonic Remix)</option>
+<option value="vanessacarlton/a-thousand-miles">28. Vanessa Carlton – A Thousand Miles</option>
+<option value="duncanell2/duncanell-vs-lm-the-throwback">29. DuncanEll vs LM – The Throwback [26]</option>
+<option value="ilsleyuk/swedish-house-mafia-dont-you-worry-child-ilsley-bootleg0-free-dl">30. Swedish House Mafia – Don’t You Worry Child (ILSLEY Bootleg)</option>
+<option value="peejay_vinyl/peejay-neon-dont-mess-with">31. Code Zero – Neon (Don’t Mess With This Beat) (Remix)</option>
+<option value="kruziencl/fatboy-slim-right-here-right-now-kruzie-drum-bass-bootleg-free-dl">32. Fatboy Slim – Right Here Right Now (Kruzie Bootleg)</option>
+<option value="user-790868107/lm-the-ambition-26-1">33. LM – The Ambition [26]</option>
+<option value="hannahboleyn/teardrop">34. Hannah Boleyn – Teardrop</option>
+<option value="keffyy/lmtai">35. Ida Corr &amp; Fedde Le Grand – Let Me Think About It (Kefrennnn Remix)</option>
+<option value="jayfor/jayfor-live-from-a-rooftop-2">36. Jayfor – Summer 2026 Mix (Live from a Rooftop)</option>
+<option value="nicky-allen-daz-mclean/wind-it-up-rave-house-allen">37. Nicky Allen &amp; Daz Mclean – Wind It Up (Rave House)</option>
+<option value="junglecakes/hot-gyal">38. Swaz, MDot (UK), Logan_olm – Hot Gyal</option>
+<option value="djveerush/house-of-pain-vs-prodigy-jump-around-vs-poison-dj-vee-rush-remix">39. House of Pain vs Prodigy – Jump Around vs Poison (Dj Vee Rush Mashup)</option>
+<option value="daddyfreddyofficial/bun-dem-out-gold-dubs">40. Daddy Freddy – Bun Dem Out (GOLD Dubs &amp; Raggamuffin Sound Remix)</option>
+<option value="born-on-road/selecta-j-man-spyda-no-sound-can-test-clip">41. Selecta J-Man &amp; Spyda – No Sound Can Test</option>
+<option value="officialyussi/fleetwood-mac-the-chain-yussi-remix">42. Fleetwood Mac – The Chain (YUSSI Remix)</option>
+<option value="jonvoid/ownboss-sevek-move-your-body-jon-void-bootleg">43. Öwnboss &amp; Sevek – Move Your Body (Jon Void Bootleg)</option>
+<option value="dreadnaughtuk/cold-blooded">44. DREADNAUGHT – Cold Blooded</option>
+<option value="dieselrecordings/drf021-the-prodigy-diesel-power-perpetual-present-2019-remix-free-download">45. The Prodigy – Diesel Power (Perpetual Present 2019 Remix)</option>
+<option value="inmotion-audio/heads-will-roll-inmotion-bootleg-yeah-yeah-yeahs-free-download">46. Yeah Yeah Yeahs – Heads Will Roll (inmotion Bootleg)</option>
+<option value="bisonuk/t2-heartbroken-bison-refix">47. T2 – Heartbroken (Bison Refix)</option>
+<option value="absoluteprimate/thrive">48. Primate &amp; MAZE – Thrive</option>
+<option value="cammie-hyslop/interceptor-17">49. Cammie Hyslop – Interceptor 17</option>
+<option value="hi-resolution-recordings/eternity">50. Bladerunner – Eternity</option>
+</select>
+<div class="dj-player-tools dj-playback-actions">
+<button type="button" class="btn small" id="dj-playback-load">Load SoundCloud player</button>
+<a id="dj-playback-link" href="https://soundcloud.com/eaxsound/mickey-finn-jungle-fever-vs-amazon-jungle-gathering-2012" target="_blank" rel="noopener noreferrer">Open this track on SoundCloud</a>
+</div>
+<div id="dj-playback-slot" class="dj-embed-slot"></div>
+<p class="dj-fallback" id="dj-playback-status" aria-live="polite">The player connects to SoundCloud only when you load it. Some tracks may have playback restrictions.</p>
+<p id="dj-playback-credit" class="dj-track-credit">A listening list, not Incognito Science releases. Audio comes from the original SoundCloud uploads.</p>
+<noscript><p>In-page listening needs JavaScript. You can still open the first track on SoundCloud.</p></noscript>
+</div>
+</div></section>
+<script>
+(function(){
+  var select=document.getElementById('dj-playback-track'), gate=document.getElementById('dj-gate');
+  var link=document.getElementById('dj-playback-link'), slot=document.getElementById('dj-playback-slot');
+  var load=document.getElementById('dj-playback-load'), status=document.getElementById('dj-playback-status');
+  var active=false;
+  function trackUrl(){return 'https://soundcloud.com/'+select.value;}
+  function showTrack(){
+    if(gate && !gate.hidden)return;
+    var frame=document.createElement('iframe');
+    frame.title='SoundCloud player: '+select.options[select.selectedIndex].textContent.trim();
+    frame.src='https://w.soundcloud.com/player/?url='+encodeURIComponent(trackUrl())+'&auto_play=false&show_artwork=false&show_teaser=false&color=%23ff5500';
+    frame.allow='autoplay'; frame.referrerPolicy='strict-origin-when-cross-origin';
+    slot.textContent='';slot.appendChild(frame);
+    status.textContent='Press Play in the SoundCloud player. If the track won’t play here, use the SoundCloud link.';
+  }
+  select.addEventListener('change',function(){link.href=trackUrl();if(active)showTrack();});
+  load.addEventListener('click',function(){
+    if(gate && !gate.hidden)return;
+    if(active){
+      slot.textContent='';active=false;load.textContent='Load SoundCloud player';
+      status.textContent='The player connects to SoundCloud only when you load it. Some tracks may have playback restrictions.';
+      return;
+    }
+    active=true;load.textContent='Close SoundCloud player';showTrack();
+  });
+})();
+</script>
 
 <section class="dj-section" id="holiday"><div class="wrap">
 <h2>Now playing</h2>
@@ -279,7 +387,7 @@ y.addEventListener('click',function(){try{localStorage.setItem(k,'yes')}catch(e)
 <li><span class="dj-role">Pictures</span><span class="dj-name">Terrance Quill</span><p>Makes the videos and artwork that go with each track. Does not make the noise.</p></li>
 <li><span class="dj-role">Words</span><span class="dj-name">Reginald Quill</span><p>Writes the descriptions, builds the page and offers moral support. Has raised an imaginary invoice for supervising.</p></li>
 </ul>
-<p class="dj-more">Every track also lives on <a href="https://www.youtube.com/@Incognitoscience" target="_blank" rel="noopener">the Incognito Science YouTube channel</a>. More tracks will land here as they are finished, and not before. Looking for the books? They are on <a href="books.html">the books page</a>.</p>
+<p class="dj-more">The Incognito Science mixes also live on <a href="https://www.youtube.com/@Incognitoscience" target="_blank" rel="noopener">the Incognito Science YouTube channel</a>. More tracks will land here as they are finished, and not before. Looking for the books? They are on <a href="books.html">the books page</a>.</p>
 </div></section>
 
 </main>
