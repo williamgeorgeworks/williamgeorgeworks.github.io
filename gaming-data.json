@@ -1,6 +1,147 @@
 {
   "editions": [
     {
+      "date": "2026-12-04",
+      "title": "A Console Restock Makes A Basket Tremble, A Kart Game Counts Its Mushrooms, A Sandbox Goes 64-Bit And An Infinite Event Declines To Explain Itself",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one checked and dated, from eight different places.",
+      "stories": [
+        {
+          "kicker": "Hardware",
+          "headline": "A UK Shop Restocks A PS5 Pro Bundle And Reggie's Shopping Basket Develops A Slight Tremor",
+          "satire": "Reggie says he has been saving for the Pro since before the Pro existed, and a bundle with a spare controller and a disc drive is practically a gift, if only the gift came with a four-figure discount. Terry says the master race has never needed a restock alert, because a PC turns up whenever it likes and then keeps arriving, one component at a time. Reggie says he will wait for the sale. Terry says nobody has ever had a sale on a bundle that has just left the search page. Terry wins: Reggie bookmarked it, and then bookmarked the bookmark.",
+          "real": "GamesRadar's live tracker reported on 3 December that Very restocked a PS5 Pro bundle in the UK that morning, priced at £1,087 and including GTA 6, Modern Warfare 4, Ace Combat 8, an extra DualSense controller and a disc drive. It says the bundle was later removed from Very's search page but could still be bought through a direct link.",
+          "source": {
+            "name": "GamesRadar",
+            "url": "https://www.gamesradar.com/live/news/ps5-ps5-pro-restocks-live-tracker-dec-week-1/"
+          },
+          "link": {
+            "text": "Price tag giving you the wobbles? The arcade is all free.",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "A Kart Game's Replays Get Their Mushroom Count Fixed And The Steering Stops Wandering Off",
+          "satire": "Terry says a replay that miscounts its own Dash Mushrooms is exactly what the master race would spot at once, from a Steam Deck, on a bus, in the rain. Reggie says he has watched exactly one replay in his life, it was somebody else's, and he would like those two minutes back. He has already invoiced the kart for them. Terry asks what the invoice says. Reggie says it says 'one mushroom, unaccounted for, plus VAT'. A draw: both agree that a game that tidies up after itself is a rare thing, and that neither of them has ever done it.",
+          "real": "Nintendo Life reported on 4 December that Mario Kart World has been updated to version 1.9.1, released on 3 December. It lists bug fixes only, including fixes for replays viewed from the main menu and from Time Trials, where a Dash Mushroom was not counted correctly, and for odd vehicle turning with Smart Steering on some races.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://nintendolife.com/news/2026/12/mario-kart-world-has-been-updated-to-version-1-9-1-here-are-the-full-patch-notes"
+          },
+          "link": {
+            "text": "Fewer replays, more whiskers: Kitty Grand Prix.",
+            "url": "kitty-grand-prix.html"
+          }
+        },
+        {
+          "kicker": "Hardware",
+          "headline": "A Phone Controller Gets A PlayStation Button And A Trick For Beaming Windows PCs To The Sofa",
+          "satire": "Terry says streaming a PC to a phone is the master race finally spreading its wings, from the settee, to a screen the size of a biscuit. Reggie says a controller with its own PlayStation button is the first accessory that has ever spoken to him personally, and he has hidden the biscuit tin from the Pro fund. Terry says his PC is only in the next room anyway. Reggie says that is the first time he has heard the PC and the sofa described as separate countries. A draw: both agree a phone is just a very small telly that occasionally rings.",
+          "real": "TechCrunch reported on 3 December that Backbone announced PC Remote Play, which streams games from a Windows PC to phones and supported smart TVs, and a new Backbone Neo controller, made with Sony Interactive Entertainment, at $99.99. It says the controller has two TMR thumbsticks, a dedicated PlayStation button and remappable rear buttons, and connects by USB-C or Bluetooth.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "An Old Sandbox Game Makes Its Bigger Version The Default And Gives The Smaller One A Polite Name Tag",
+          "satire": "Terry says the master race has been sixty-four-bit since before it was fashionable, and the little label on the other window is just a name tag at a party. Reggie says he is thirty-two-bit and proud of it: half the bits, half the memory, half the bill. Terry says that is not how bits work. Reggie says it is not how anything he has ever paid for works either, and he would like the other half knocked off for cash. Reggie wins: the name tag, he says, is the nearest thing to a discount sticker the whole patch contains.",
+          "real": "ConsolePCGaming reported on 3 December that Garry's Mod's December patch makes the 64-bit Windows client the default and adds a '32-bit' label to the window title of the 32-bit client. It says the patch also fixes regressions, crashes and memory leaks, and recommends that servers and players update promptly.",
+          "source": {
+            "name": "ConsolePCGaming",
+            "url": "https://consolepcgaming.com/garrys-mods-december-patch-makes-the-64-bit-client-default/"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "A PS5 System Update Rolls Out In Phases And Reggie Takes A Seat In The Queue",
+          "satire": "Reggie says a free update is the finest gift a console can give: no box, no price, no gift receipt. He has refreshed the settings menu every ten minutes since breakfast, because the update arrives in phases and he intends to be in the first one. Terry says a Steam Deck updates itself while he is still talking about it, and that phases are for people who enjoy waiting. Reggie says waiting is a skill, my old son, and he has the certificates. Reggie wins: the update turned up at his door at lunchtime, and Terry was still on a loading bar called 'a quick restart'.",
+          "real": "PlayStation LifeStyle reported on 3 December that PS5 system software update 26.08-14.40.00 is rolling out, with security fixes and improvements to performance and stability. It says the update is being released in phases.",
+          "source": {
+            "name": "PlayStation LifeStyle",
+            "url": "https://www.playstationlifestyle.net/2026/12/03/ps5-system-update-december-3-2026-patch-notes"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "A Free Game Opens Its Doors At One In The Morning UK Time And Asks Every Hard Drive To Budge Up",
+          "satire": "Terry says the master race pre-loaded days ago and has been stood at the door since one o'clock in a dressing gown, because eighteen gigabytes is a light snack. Reggie says the PC version has no controller support at launch, so his PS5 pad stays in the drawer, and anyway he will wait until it is in a sale. Terry says it is free. Reggie says free is only a starting price and he has seen things come down from lower. Reggie wins: waiting for a sale on a game that costs nothing is the purest form of his craft.",
+          "real": "Notebookcheck reported on 1 December, updating on 2 December, that Petit Planet pre-loads were live on PC, iOS and Android ahead of a free-to-play launch on 4 December at 01:00 GMT. It says the recommended PC specs include 18 GB of free storage, and that controller input is not supported at launch.",
+          "source": {
+            "name": "Notebookcheck",
+            "url": "https://www.notebookcheck.net/Petit-Planet-pre-loads-live-with-release-times-and-PC-specs.1464521.0.html"
+          },
+          "link": {
+            "text": "Not got 18GB to spare? The arcade needs about none.",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Updates",
+          "headline": "A Blocky Test Build Arrives With Fifteen Bug Fixes And Not One New Thing To Look At",
+          "satire": "Reggie says fifteen repairs and nothing new is the most honest shop window in Lancashire: here are fifteen things we mended, please admire the glue. He would offer a fifteen-point service for a tenner and a handshake. Terry says the master race got the test build on day one, at full price, and the bargain was that it was free. Reggie says nobody pays full price for free. Terry says that is what makes it full price. Reggie says that is the finest sentence he has heard all year, and he will be repeating it, uncredited, to creditors.",
+          "real": "Gaming Route reported on 2 December that Minecraft Java Edition 26.4 Pre-Release 3, released on 1 December, lists no new features and contains 15 bug fixes. It says Mojang has given no date for 26.4 and that work on bug fixes and improvements continues as the full release gets closer.",
+          "source": {
+            "name": "Gaming Route",
+            "url": "https://gamingroute.com/minecraft-26-4-pre-release-3/"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "A Pocket Monster Game Opens A Tropical Paradise In December And A Shiny Sea Cucumber Turns Up On Day One",
+          "satire": "Reggie says a tropical paradise in Lancashire in December is an optimistic name for a bus shelter. Terry says even the master race will stand in a car park in the drizzle for a shiny, and it is the only game he plays away from his desk, under a false name. Reggie says the free pass is the only pass for him, because the deluxe one would take a bite out of the Pro fund. Terry says the paradise lasts a week. Reggie says so does his patience. Draw: both agree the sea cucumber has had the easiest week of anybody.",
+          "real": "Gaming Route reported on 2 December that Pokémon GO's Tropical Paradise event runs from 1 to 7 December, with Pyukumuku debuting in three-star raids and Shiny from its debut. It says Mega Slowbro can reach Super Max Level for the first time, and the GO Pass is free, with Deluxe passes at US$4.99 and US$6.99.",
+          "source": {
+            "name": "Gaming Route",
+            "url": "https://gamingroute.com/pokemon-go-tropical-paradise/"
+          }
+        },
+        {
+          "kicker": "Events",
+          "headline": "A Battle Game Invites Everybody To Become Infinite On Saturday And Declines To Say What That Means",
+          "satire": "Reggie says he has been invited to become infinite and nobody has mentioned the price, so he would like the small print, a receipt for eternity and a payment plan. He is preparing the invoice already: one forever, to be settled in instalments. Terry says the master race has been infinite since the day he bought a second monitor. Reggie says that is two. Terry says that is how it starts. Reggie wins: infinite is only a worry if you pay for it, and he will wait until it is reduced to finite.",
+          "real": "Gaming Route reported on 1 December that Epic's website points to Saturday 5 December for Fortnite Infinite. It says a one-time-only musical performance will close out Chapter 7, that a Fortnite Infinite site offers a first look at a Season 1 map, and that what Fortnite Infinite actually is has not been confirmed.",
+          "source": {
+            "name": "Gaming Route",
+            "url": "https://gamingroute.com/fortnite-infinite-dec-5/"
+          }
+        },
+        {
+          "kicker": "Remasters",
+          "headline": "A 1996 Corridor Shooter Is Polished Up For PS5 With A Progress Tracker And Promised For Next Year",
+          "satire": "Reggie says he remembers 1996, when a game came in a box the size of a toaster and nobody knew how far through they were until the credits, and he is delighted that there will now be a tracker to tell him. Terry says the master race has never needed a tracker because he keeps a spreadsheet about his spreadsheets. Reggie says he will buy it the day it goes into a sale. Terry says it is not out until 2027. Reggie says then the sale is in 2028 and he has a very long memory and a very short wallet.",
+          "real": "Push Square reported on 4 December that Nightdive is remastering the 1996 PS1 first-person shooter Alien Trilogy for PS5 and PS4, due in 2027. It says the remaster has updated visuals with new textures and spritework, a mission progress tracker, an upgraded HUD, an improved save system and a new, harder difficulty.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/ps1-fps-alien-trilogy-revived-by-nightdive-for-ps5"
+          }
+        },
+        {
+          "kicker": "Demos",
+          "headline": "A Remake Offers A Long Free Demo On 18 December And Promises To Keep Your Save For The Real Thing",
+          "satire": "Reggie says a free demo that carries your progress over is his favourite kind of present: he tries everything before buying, which is why he has never bought anything. Terry says the master race buys on day one and calls demos trailers with homework. Reggie says he will play the whole opening act for nothing and then wait for the first price drop. Terry says the full game is out on 28 January. Reggie says he has a calendar and a long memory, and the calendar is on the fridge next to the sale leaflets. Reggie wins.",
+          "real": "Push Square reported on 4 December that a demo of Fate/Extra Record will be available on PS5 and PS4 from 18 December, covering the game's opening act from the start of the story. It says progress carries over to the full game, due on 28 January 2027 on PS5 and PS4, a ground-up remake of the 2010 PSP game Fate/Extra.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/expansive-fateextra-record-demo-lets-you-try-the-long-awaited-ps5-rpg-for-yourself"
+          }
+        },
+        {
+          "kicker": "Releases",
+          "headline": "A Survival Game Sets A March Date On PC And Promises The PS5 Version Some Time Next Year",
+          "satire": "Terry says PC first is how nature intended it, and the master race will buy it in March at full price and watch it grow like a houseplant. Reggie says the PS5 gets the finished one later, in a sale, by which time the houseplant will have flowered and been repotted. Terry says early access is a privilege. Reggie says so is a free pen at a bank. Terry wins: he has already named the houseplant, and Reggie has not yet named the sale.",
+          "real": "Push Square reported on 2 December that State of Decay 3 will launch in Early Access on PC on 2 March 2027, with the full 1.0 version coming to PS5 at some point in 2027. It says the game is also listed for Xbox Series X|S, and that publisher Secret Mode is behind the Early Access release.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/state-of-decay-3-debuts-first-in-early-access-on-pc-with-a-full-ps5-version-later"
+          }
+        }
+      ],
+      "terry": "And that, ladies and gentlemen, is Friday: a restock, a mushroom count, a sixty-four-bit name tag and an event that will not explain itself! Everything in the big type is made up, the boxes are real, and I would like it noted that my Steam Deck is charged, my houseplant is named and my second monitor is, strictly speaking, a first of many. Back soon!",
+      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. Twelve stories, all checked, and not one bought at full price, although the Pro bundle did give my basket a turn. Mind how you go over the weekend, and keep your eyes on the sale leaflets. Back soon."
+    },
+    {
       "date": "2026-12-03",
       "title": "A Games Console Opens A Ballot Box, A Wasteland Hands Out Pets, A Soundtrack Runs For Five Hours And A Showcase Keeps The UK Up Until Ten",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one checked and dated, from five different places.",
