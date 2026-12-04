@@ -1,6 +1,85 @@
 {
  "editions": [
   {
+   "date": "2026-12-04",
+   "title": "A Winter Waiting To Decide, A Stain Remover With Insurance, An Easter Egg In January And A Pub That Is Still A Drawing",
+   "standfirst": "A shorter edition today: seven stories from Terry and Reggie, because those were the only ones we could date as properly fresh and safely light-hearted. Everything in big type is made up. Everything in the boxes is real.",
+   "stories": [
+    {
+     "kicker": "Weather",
+     "headline": "The Winter Forecast Offers A Forty Per Cent Chance Of Colder, And Christmas Week Is Waiting To See Which Way The Lows Go",
+     "satire": "The Met Office has given the coming winter a better-than-usual chance of being chilly, which is the weather equivalent of a waiter saying the soup might be hot. The next fortnight is pencilled in as dry in the south, with fog before breakfast and the north left to deal with the rain. Christmas week depends on which road the Atlantic's low-pressure systems decide to take, and nobody has asked them. Terry has packed wellies, sandals and a sledge. Reggie will rent you a snow forecast by the hour, my old son, results not guaranteed, invoice in the post.",
+     "real": "The Independent, via AOL, reported on 3 December that the Met Office puts the chance of a colder-than-average winter at 40%, roughly double the usual odds, with high pressure keeping the south and southwest mostly dry from 7 to 16 December and Christmas week depending on the track of Atlantic low-pressure systems.",
+     "source": {
+      "name": "The Independent (via AOL)",
+      "url": "https://www.aol.com/articles/christmas-weather-tracker-met-office-143517000.html"
+     }
+    },
+    {
+     "kicker": "Shops",
+     "headline": "A Stain Remover Offers Christmas Insurance For Twelve Spills, So The Gravy Boat Can Finally Be Passed With A Straight Face",
+     "satire": "A cleaning brand has promised that if its product fails to shift one of twelve classic Christmas stains, it will clean or replace the sofa or carpet in question. Red wine, gravy, chocolate and Champagne are all covered, so the dinner table now has a safety net and the sprouts are the only guests with nothing to fear. The small print asks customers to follow the instructions on the pack first, which writes the great British habit of reading the label after the disaster straight into the policy. Terry will be wearing white. Reggie will sell you a tablecloth with a certificate of bravery, my old son.",
+     "real": "Retail Times reported on 3 December that Dr. Beckmann has launched It's All Gravy, a Christmas stain promotion covering 12 common stains with claims open from 24 November 2026 to 5 January 2027, and that a OnePoll survey of 2,000 Brits found 16% would avoid hosting Christmas over potential home damage.",
+     "source": {
+      "name": "Retail Times",
+      "url": "https://retailtimes.co.uk/christmas-stain-insurance-dr-beckmann-launches-its-all-gravy-policy/"
+     }
+    },
+    {
+     "kicker": "Food",
+     "headline": "Easter Eggs Are Pencilled In For January, Giving The Chocolate Calendar A Second Wind Before The First One Is Finished",
+     "satire": "A biscuit maker has revealed two Easter eggs themed around the Digestive and the Hobnob, each arriving with a two-pack of biscuits tucked alongside, in case an egg alone is not quite enough snack for the walk to the car. They reach shops from January, which gives the Easter Bunny a very long run-up and a to-do list of heroic length. A gnome and a penguin are also joining the chocolate rota at a pound each. Terry is already planning an egg hunt for a Tuesday in February. Reggie has an egg that doubles as a bauble, my old son, a rare two-season item, priced in tinsel.",
+     "real": "Retail Times reported on 2 December that pladis is launching McVitie's Digestives and Hobnobs milk chocolate loaded Easter eggs, each with an RRP of £13 and a two-pack of the biscuits, rolling out from January 2027 alongside £1 Jaffa Gnome and Easter Penguin treats.",
+     "source": {
+      "name": "Retail Times",
+      "url": "https://retailtimes.co.uk/mcvities-moves-into-easter-eggs-for-the-first-time/"
+     }
+    },
+    {
+     "kicker": "Pubs",
+     "headline": "A Pub With Room For 238 Has Been Approved Beside A Railway Station, Though It Does Not Yet Have A Name, A Date Or A Single Brick",
+     "satire": "A two-floor Wetherspoons has been given the green light near Paddington station, with space for 238 people, three shop units' worth of floor and a mezzanine for anyone who likes to look down on their breakfast. There is no opening date, no name and no building work, so for now it exists mainly as a very confident drawing. Breakfast will start at half past six, with drinks from eight, giving the morning commute a generously early starting gun. Terry has put his name down for the first stool. Reggie is selling pre-loved opening-day tickets, my old son, for a pub whose price is yet to be confirmed.",
+     "real": "Time Out reported on 2 December that a two-floor Wetherspoons for 238 people, spread over three retail units at One Paddington Square, has been approved, with construction not yet started, no opening date or name, and breakfast from 6.30am with alcohol sales from 8am.",
+     "source": {
+      "name": "Time Out",
+      "url": "https://www.timeout.com/london/news/wetherspoons-paddington-square-approval-120226"
+     }
+    },
+    {
+     "kicker": "Tech",
+     "headline": "Nine In Ten Homes Can Now Get Gigabit Broadband, As The Old Landline Network Is Handed A Closing Date At The End Of January",
+     "satire": "Ofcom's yearly check-up of the nation's connections found that gigabit-capable broadband now reaches 90 per cent of homes, up from 87 the year before, so most of us are technically equipped to download a film faster than we can pick one. Meanwhile the old landline network is due to close on 31 January 2027, which gives the hallway telephone table a quiet retirement. Somewhere in a cupboard a cream-coloured handset is being told it has had a good run. Terry is putting a rotary dial on the mantelpiece as a tribute. Reggie has a job lot of phone cord, my old son, sold by the metre, pre-tangled.",
+     "real": "ISPreview reported on 1 December, citing Ofcom's Connected Nations 2026 report, that gigabit-capable coverage reached 90% of UK homes, up from 87% in 2025, and that the old landline (PSTN) network is due to close on 31 January 2027.",
+     "source": {
+      "name": "ISPreview",
+      "url": "https://www.ispreview.co.uk/index.php/2026/12/ofcom-gigabit-broadband-reaches-90-percent-of-uk-as-5g-tops-97-percent.html"
+     }
+    },
+    {
+     "kicker": "Shops",
+     "headline": "Six Aldi Stores Open In One Day, Which Is Six Ribbons, Six Trolley Bays And One Very Busy Pair Of Scissors",
+     "satire": "Aldi opened six shops on 3 December, in Wellington, Lower Gornal, Rednal, Chatham, Epsom and Dumbarton, an itinerary that would need a rail pass and a very understanding diary. Three more follow before Christmas, in Driffield, Egremont and Canford Bottom, so the middle aisle is clearly planning to be everywhere at once. Somewhere a local resident is about to discover a garden chair they were not looking for and cannot now live without. Terry has drawn up a route for the ribbon-cutting. Reggie is a one-man delivery fleet, my old son, and the van has been invoiced for mileage.",
+     "real": "Grocery Gazette reported on 30 November that Aldi planned to open six UK stores on 3 December, in Wellington, Lower Gornal, Rednal, Chatham, Epsom and Dumbarton, with two more due on 10 December and one on 18 December, part of a £370m investment in its UK estate this year.",
+     "source": {
+      "name": "Grocery Gazette",
+      "url": "https://www.grocerygazette.co.uk/2026/11/30/aldi-set-to-open-six-new-stores-in-a-day-this-december/"
+     }
+    },
+    {
+     "kicker": "Work",
+     "headline": "Two Thirds Of Surveyed Workers Admit To Inventing A Reason To Miss The Office Christmas Party, And The Cat Has Never Been So Busy",
+     "satire": "A survey of 550 working adults found that 66 per cent have invented an excuse to skip a workplace Christmas do, which means a very large number of cats have urgently needed letting in this month. Even so, 48 per cent said they value the party and look forward to it, so the tinsel and the dread are, statistically, sharing the same room. The party itself has no idea and is busy choosing a playlist. Terry always replies yes and then remembers a dentist's appointment he has not booked. Reggie sells a pack of twelve excuses, my old son, one for each day, one careful owner, invoice enclosed.",
+     "real": "Allwork.Space reported on 1 December a MyPerfectCV survey of 550 employed adults in the UK, which found that 66% had invented an excuse to skip a company Christmas party or seasonal workplace event, while 48% said they value company holiday parties and look forward to attending.",
+     "source": {
+      "name": "Allwork.Space",
+      "url": "https://allwork.space/2026/12/two-thirds-of-u-k-workers-have-made-up-excuses-to-skip-office-christmas-parties"
+     }
+    }
+   ],
+   "terry": "And that's the news, ladies and gentlemen, seven stories and every one rooted in something real! A winter that cannot make up its mind, a stain remover with a safety net, an Easter egg in January, a pub that is still a drawing, a landline on its last month, six shops in a day and a nation of excuses. The big print is all ours, the boxes underneath are the truth. Join us tomorrow!",
+   "reggie": "Seven stories, my old son, and I have invoiced you for every one: a snow forecast by the hour, a certificate of bravery for a tablecloth, a two-season egg, a pre-loved pub ticket, a metre of phone cord, a mileage claim for a van and a dozen excuses, all payable at your leisure and none of it refundable. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
+  },
+  {
    "date": "2026-12-03",
    "title": "A Winter That Opened In Its Shirtsleeves, A Christmas Number One On Christmas Day, A Wallet Chasing 2018 And A Congestion Charge On Holiday",
    "standfirst": "A short edition today: four stories from Terry and Reggie, because those were the only ones we could date as properly fresh. Everything in big type is made up. Everything in the boxes is real.",
