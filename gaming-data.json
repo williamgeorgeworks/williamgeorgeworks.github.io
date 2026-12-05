@@ -1,6 +1,95 @@
 {
   "editions": [
     {
+      "date": "2026-12-05",
+      "title": "A Crime Game's Radio Runs Late, Game Pass Digs A Hole, A Stopwatch Gets Fixed And A Tree Wants Five Hundred Points",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Eight stories today, every one checked and dated, from six different places.",
+      "stories": [
+        {
+          "kicker": "Big Games",
+          "headline": "A Crime Game's Radio Remembers Thanksgiving Several Days Late And Nobody Can Say Who Told It",
+          "satire": "Terry says a radio that checks the real calendar before it plays an advert is exactly the polish the master race deserves, and he heard it on day one, at full price, in the rain. Reggie says he heard it on day nine, in a sale, and the advert thanked him for shopping. Terry says that is not how adverts work. Reggie says it is how his wallet works. Reggie wins: it is the only advert in the game that turned up late and still got a thank-you.",
+          "real": "Game Informer reported on 1 December that players of Grand Theft Auto VI, released on 19 November, have been hearing a Thanksgiving-themed radio advert for a fictional shop chain around the real holiday, though nobody on its team noticed Thanksgiving content before then. It says Rockstar may have added it in an update or built content to appear around real-world dates.",
+          "source": {
+            "name": "Game Informer",
+            "url": "https://gameinformer.com/2026/12/01/satirical-holiday-ads-suddenly-appearing-in-grand-theft-auto-vi"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "Game Pass Lines Up Fifteen Games, A Grinch Sequel And A Game About Digging A Hole Together",
+          "satire": "Terry says a game about digging a hole together is the master race at its purest: all that hardware, and the best thing to do with it is dig. Reggie says he has been digging a hole for years, it is called the Pro fund, and it keeps getting deeper with nothing in it. He has invoiced the hole for one spade, a nice little earner. Terry says Reggie owns a PS5. Reggie says the Grinch is on his side, being a fellow who also resents full price at Christmas. Reggie wins, on the Grinch.",
+          "real": "Pure Xbox reported on 1 December that fifteen games are joining Xbox Game Pass between 2 and 17 December, including The Outer Worlds 2 on 2 December, A Game About Digging A Hole Together on 4 December, The Grinch 2: Saving Christmas on 8 December, and BioShock Remastered and Schedule I on 10 December.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/12/these-12-games-are-coming-to-xbox-game-pass-december-2-17"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "A Handheld's Timetable Fits Nine Games Into The First Ten Days Of December",
+          "satire": "Reggie says nine games in ten days is the first Christmas timetable that has ever treated his wallet like a person, one at a time, with room to breathe between. Terry says the master race bought all nine on the day and a tenth that he made up. Reggie says a Switch 2 Edition upgrade pack costs about what a pizza does, and a pizza has never once needed patching. Terry says that is not a fair comparison. Reggie says it is a fair comparison on Fridays. A draw: both agree ten days is a very short month.",
+          "real": "Notebookcheck reported on 1 December that nine games are due on Nintendo Switch 2 between 1 and 10 December, including Xenoblade Chronicles 3 Switch 2 Edition and Rayman Legends Retold on 3 December, Riders Republic Premium Edition on 9 December and Professor Layton and the New World of Steam on 10 December.",
+          "source": {
+            "name": "Notebookcheck",
+            "url": "https://www.notebookcheck.net/Monster-Hunter-Wilds-and-Layton-lead-Switch-2-s-December-lineup.1464175.0.html"
+          }
+        },
+        {
+          "kicker": "Online",
+          "headline": "A Loot Game Adds A Setting Called Ceasefire And Everybody Remembers Their Manners",
+          "satire": "Terry says the master race will accept a ceasefire graciously, with a small bow to the opposition, while still arriving first. Reggie says a map with fewer players and slightly lower loot is the clearance rack of extraction games: a bit dented, but cheaper to live in. Terry says loot does not work like that. Reggie says everything works like that if you wait. He intends to loot nothing and invoice the map for the peace and quiet. Reggie wins: nobody has ever been ambushed by a clearance rack.",
+          "real": "MassivelyOP reported on 1 December that Embark Studios is making PvE a permanent option in ARC Raiders from 8 December through a map condition called Ceasefire, which rotates between maps. It says loot value is slightly lower, player collision and Bull Rush are removed, those maps have fewer players, and enemy ARCs are tougher.",
+          "source": {
+            "name": "MassivelyOP",
+            "url": "https://massivelyop.com/2026/12/01/arc-raiders-permanently-brings-pve-back-december-8-as-a-lower-tension-option-between-pvpve-sessions/"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "A Remake Gets A Patch That Fixes One Thing, And It Is A Stopwatch In A Hall Of Fallen Foes",
+          "satire": "Terry says a one-line patch note is adorable, and that his Steam library receives forty a day, each read aloud to his Steam Deck. Reggie says one line is the correct length for a patch note and for a bill, and he would like a word with every company that sends two pages. Terry asks which companies. Reggie says all of them, and the gas people twice. Terry wins: a fixed stopwatch is still a stopwatch, and he has been timing Reggie's sulks on one for years.",
+          "real": "Nintendo Life reported on 1 December that version 1.1.3 of The Legend of Zelda: Ocarina of Time on Switch 2 is live, about a week after 1.1.2. It says Nintendo's patch notes list one fix, for the time attack in Hall of Fallen Foes not being recorded correctly.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/zelda-ocarina-of-time-ver-1-1-3-live-on-switch-2-here-are-the-patch-notes"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "The Online Nintendo Shop Offers A Tree Decoration For Five Hundred Points Plus Postage",
+          "satire": "Terry says the master race decorates with RGB, and his tree is lit entirely by a graphics card that is also, technically, the star on top. Reggie says five hundred points plus postage is the first price in history that sits between a sale and nothing at all, which is his favourite place to live. Terry says that is not a price, it is a rumour. Reggie says an ocarina on a bauble is the only instrument he can play. Reggie wins: the ornament is the first thing on the tree that will not need a fan.",
+          "real": "Nintendo Life reported on 4 December that the online Nintendo Store in the US and Canada added a Zelda: Ocarina of Time holiday ornament as a Switch 2 reward, costing 500 Platinum Points plus shipping fees. It says the ornament is four inches square and shows young Link playing the ocarina against a golden background.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/nintendo-store-adds-new-zelda-ocarina-of-time-switch-2-reward-north-america"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "A Battle Royale Arrives On Linux In Beta And The Steam Deck Is Asked To Wait In The Hall",
+          "satire": "Terry says Linux support is the master race stretching its legs, and he will have it running by Sunday, on a distribution whose name he has not yet decided how to pronounce. Reggie notes that the Steam Deck is not on the list and says he has never heard Terry go quiet so politely. Terry says it is a temporary reshuffle. Reggie says a PS5 has never asked him for a Secure Boot key, only a Tuesday and a spare controller. Reggie wins: for once the Deck is waiting for something too, and he is delighted to have company.",
+          "real": "GamingOnLinux reported on 2 December that Epic Games announced a Fortnite beta for Linux, which requires Secure Boot with a recognised key. It says Epic has tested Bazzite, CachyOS, Fedora, Omarchy and Ubuntu, and that Steam Deck and Steam Machine are not currently supported because SteamOS does not support the Secure Boot features required.",
+          "source": {
+            "name": "GamingOnLinux",
+            "url": "https://www.gamingonlinux.com/2026/12/fortnite-arrives-on-linux-in-beta-but-not-for-steamos-yet/"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "A Monthly League Table Of Handheld-Friendly Games Is Topped By Nine Kings And Nobody Argues With Royalty",
+          "satire": "Terry says a list of twenty Steam Deck Verified games is merely his library with the lights on, and he bought all twenty on release day, at full price, in one heroic afternoon. Reggie says a top twenty only becomes useful once all twenty are in a sale, and he has pencilled the first for Easter. Terry asks who verified Reggie. Reggie says the bank, twice. A draw: both agree that nine kings is still the most crowded royal family in gaming.",
+          "real": "GamingOnLinux published on 1 December a list of the best-rated Steam Deck Verified games released in November 2026, ranked by user reviews, leaving out games with an AI content disclosure on Steam. It puts 9 Kings, Warhammer Survivors and Lightyear Frontier at the top.",
+          "source": {
+            "name": "GamingOnLinux",
+            "url": "https://www.gamingonlinux.com/2026/12/check-out-some-of-the-best-rated-steam-deck-verified-games-from-november-2026/"
+          }
+        }
+      ],
+      "terry": "And that, ladies and gentlemen, is Saturday: a late advert, a hole, a stopwatch and a tree decoration! Everything in the big type is made up, the boxes are real, and I would like it noted that my Steam Deck is charged, my library is verified and my Linux pronunciation is coming along nicely. Back soon!",
+      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. Eight stories, all checked, and not one bought at full price, although the Grinch did give me a fellow feeling. Mind how you go this weekend, and keep your eyes on the sale leaflets. Back soon."
+    },
+    {
       "date": "2026-12-04",
       "title": "A Console Restock Makes A Basket Tremble, A Kart Game Counts Its Mushrooms, A Sandbox Goes 64-Bit And An Infinite Event Declines To Explain Itself",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one checked and dated, from eight different places.",
