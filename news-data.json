@@ -1,6 +1,115 @@
 {
  "editions": [
   {
+   "date": "2026-12-05",
+   "title": "A Beige Weekend Forecast, A Cheese Shop With A Diary, A Wine Cooler At Sea And A Disco On A Bus That Is Not Going Anywhere",
+   "standfirst": "A slightly shorter edition today: ten stories from Terry and Reggie, because those were the ones we could date as properly fresh and safely light-hearted. Everything in big type is made up. Everything in the boxes is real.",
+   "stories": [
+    {
+     "kicker": "Weather",
+     "headline": "The Weekend Forecast Promises Cloud With Occasional Brightness, And Next Week Has Been Told To Look More Interesting",
+     "satire": "The Met Office has set out a weekend of rain in the northwest, cloud in the middle and highs of eleven or twelve degrees, which is the weather equivalent of a beige cardigan. A touch of frost is pencilled in for Sunday morning, so the car can enjoy a small scraping workout before breakfast. The forecasters say the pattern next week should become more interesting, which puts the entire weather system on notice that it has been a bit dull. Terry has dressed for all conditions and arrived as a layered cake.",
+     "real": "The Met Office's weekend weather blog, published on 4 December, said Saturday would bring rain to western Scotland and Northern Ireland that spreads southeast, with England and Wales mostly cloudy but dry and highs of 11-12C, Sunday would be cooler with highs of 9-10C, and the pattern looks set to become more interesting next week.",
+     "source": {
+      "name": "Met Office",
+      "url": "https://www.metoffice.gov.uk/blog/2026/weekend-weather-cloudy-skies-some-rain-and-brighter-spells"
+     }
+    },
+    {
+     "kicker": "Shops",
+     "headline": "A Fitzrovia Cheese Shop Opens By Appointment Only, So The Queue Has Finally Been Given A Diary",
+     "satire": "A survey says the average Briton will spend more than six hours queuing over the festive season, so a London cheese shop has opened where you book a slot and walk straight in. It is the first time cheese has been invited to arrive by appointment instead of by elbow. The shop offers free half-hour private sessions, which is long enough to choose a wedge, change your mind and ask whether a truckle counts as a personality. Somewhere a till queue is checking its calendar and wondering where everybody went.",
+     "real": "Retail Times reported on 1 December that an Asda survey of 2,000 adults put the average time spent queuing over the festive season at 6 hours 12 minutes, and that Asda's pop-up cheese shop La Palaverie, at 41 Whitfield Street in Fitzrovia, opened on 2 December with free 30-minute private appointments that must be booked in advance.",
+     "source": {
+      "name": "Retail Times",
+      "url": "https://retailtimes.co.uk/brits-to-spend-over-six-hours-queuing-this-christmas-as-britains-fanciest-cheese-shop-la-palaverie-opens/"
+     }
+    },
+    {
+     "kicker": "Drinks",
+     "headline": "A Japanese Whisky Takes Over Canary Wharf For A Month, So The Rush Hour Gets A Screen Full Of Barrel",
+     "satire": "A whisky brand has booked advertising around Canary Wharf for the whole of December, including the screens by the Jubilee line station entrance and exit at the end of the working day. Commuters leaving the train can now be reminded about a barrel at precisely the moment they are trying to find their ticket. A nearby restaurant has three cocktails and three flights on the menu, and a wine shop will hand out tasters on three evenings, which is a lot of December to cover. Reggie says the lamp-post outside is also available for a quick advertising rental, my old son, subject to the usual invoice.",
+     "real": "Retail Times reported on 3 December that Nikka Whisky is running a Canary Wharf campaign for all of December, including screens at the Jubilee Line station entrance and exit during evening rush hour, ROKA offering three Nikka cocktails and three whisky flights from £35 to £75, and sampling at Nicolas Canary Wharf from 4 to 7pm on 8, 9 and 10 December.",
+     "source": {
+      "name": "Retail Times",
+      "url": "https://retailtimes.co.uk/nikka-whisky-is-heading-to-londons-canary-wharf-this-month/"
+     }
+    },
+    {
+     "kicker": "Food",
+     "headline": "A Cheese Toastie Shop Opens In Covent Garden For Christmas, And The Cracker Has Finally Met Its Match",
+     "satire": "A Covent Garden shop is serving four toasties made from Yorkshire Wensleydale and cheddar until early January, with a signature Christmas one that splits the cheese exactly down the middle, like a very polite divorce. Cranberry and apple chutney has been invited, as has spring onion, and the whole menu is backed by a baked cheesecake for anyone who feels one cheese course is not enough. Jumpers, tree decorations and crackers are on sale next to the cheese, so a gift and a snack can be bought in one trip. Terry has asked for a toastie with extra toastie.",
+     "real": "ianVisits reported on 3 December that a Wallace & Gromit-themed Cheese-mas Toastie shop, run with the Wensleydale Creamery, has opened at 40 Tavistock Street in Covent Garden, open daily until 3 January 2027, with four cheese toasties made from Yorkshire Wensleydale and Yorkshire cheddar, plus a baked Basque cheesecake, a speculoos slice and Christmas gifts.",
+     "source": {
+      "name": "ianVisits",
+      "url": "https://www.ianvisits.co.uk/articles/a-wallace-gromit-cheese-mas-toastie-shop-has-opened-in-covent-garden-94565/"
+     }
+    },
+    {
+     "kicker": "Culture",
+     "headline": "A Famous Space Helmet Is Heading To The Science Museum, Where It Will Be Asked To Explain The Science",
+     "satire": "The Science Museum has announced a free trail of nine stops marking fifty years of a galaxy far, far away, with a helmet and a lightsaber as the guests of honour. Real museum objects will stand beside screen props to work out whether the imaginary technology could ever work, which is a lot to ask of a laser sword with a very good agent. An adults-only evening on the first night promises a screening, and a shop opens the same day so nobody has to leave empty-handed. It all begins in January, which gives everyone time to practise the breathing. Terry will be going as a stormtrooper who has lost the group.",
+     "real": "ianVisits reported on 3 December that a free nine-stop trail marking 50 years since the first Star Wars film will open at the Science Museum on 20 January 2027 and run until the end of August 2027, showing a helmet and a lightsaber alongside museum objects, with a free adults-only Star Wars Lates on opening night and a Star Wars shop opening the same day.",
+     "source": {
+      "name": "ianVisits",
+      "url": "https://www.ianvisits.co.uk/articles/darth-vaders-helmet-to-go-on-display-at-the-science-museum-94589/"
+     }
+    },
+    {
+     "kicker": "Culture",
+     "headline": "A Wine Cooler Has Been Hosting A Naval Battle For Centuries, And Nobody Thought To Mention It At Dinner",
+     "satire": "A free exhibition at the Wallace Collection includes a wine cooler more than four and a half centuries old with a sea battle painted on the inside of its blue bowl. That is a lot of drama for something designed to hold a bottle, and the ice must have found it unsettling. The same display features a turtle with a sail and a motto about making haste slowly, which would make a good office poster for anyone's inbox. Only five objects are on show, which is the right number for a display and a good rule for a tidy shelf. Reggie can supply a smaller wine cooler with a rowing boat in it, my old son, an absolute bargain.",
+     "real": "ianVisits reported on 3 December that the Wallace Collection's free exhibition Cosimo I de' Medici: Art and Dynasty, running until 21 March 2027, shows five objects including a wine cooler more than 450 years old with a naval battle scene in its blue interior, and a turtle-with-a-sail emblem representing the motto make haste slowly.",
+     "source": {
+      "name": "ianVisits",
+      "url": "https://www.ianvisits.co.uk/articles/a-naval-battle-is-raging-in-a-wine-cooler-at-the-wallace-collection-94581/"
+     }
+    },
+    {
+     "kicker": "Tech",
+     "headline": "Some Broadband Customers Wake Up With Speeds They Did Not Order, And The Router Is Keeping Very Quiet",
+     "satire": "A handful of customers on one provider have noticed their broadband running faster than the package they pay for, in some cases landing at five hundred megabits without any form being filled in. The news arrived without a letter, a leaflet or a man in a van, which is a strange way to receive an upgrade. Nobody can say whether it is one corner of the network or the start of something bigger, and the company has so far chosen the strategy of a very quiet hum. Terry has already tested it by downloading the same film nine times in a row.",
+     "real": "ISPreview reported on 3 December that some Virgin Media customers on roughly 100Mbps to 350Mbps packages said they had received a free and unexpected speed boost, in some cases up to 500Mbps, and that ISPreview had asked Virgin Media whether the cases were isolated or part of a wider rollout but had not yet received a reply.",
+     "source": {
+      "name": "ISPreview",
+      "url": "https://www.ispreview.co.uk/index.php/2026/12/some-virgin-media-uk-customers-reporting-free-broadband-speed-boosts.html"
+     }
+    },
+    {
+     "kicker": "Prices",
+     "headline": "A Mobile Plan Costs Three Pounds A Month, Which Is Roughly One Coffee And One Gigabyte Of Looking At A Map",
+     "satire": "A mobile network has launched its cheapest ever monthly plan, offering a gigabyte of data, unlimited calls and texts and a little roaming for the price of a sandwich side. A sign-up offer bumps the data to three gigabytes until the first week of January, so the first scroll of the new year comes with room to spare. The plan rolls month to month, so it never gets as far as a commitment, which is how most of us prefer our relationships with telephones. Reggie has a pocket calculator that can do the same sums for even less, my old son.",
+     "real": "ISPreview reported on 2 December that giffgaff has launched a £3 a month, rolling 30-day SIM-only plan with 1GB of data, unlimited calls and texts and 1GB of EU roaming data, with a sign-up offer of 3GB of data instead of 1GB until 5 January 2027.",
+     "source": {
+      "name": "ISPreview",
+      "url": "https://www.ispreview.co.uk/index.php/2026/12/giffgaff-launch-cheap-3-per-month-30-day-sim-only-1gb-uk-mobile-plan.html"
+     }
+    },
+    {
+     "kicker": "Daft",
+     "headline": "Regent Street Goes Traffic-Free For An Afternoon And Three Buses Arrive Anyway, One With A Disco On Board",
+     "satire": "Regent Street will be closed to traffic on Saturday afternoon, which makes room for three red buses that are not allowed to go anywhere. One is for looking at the lights, one is for wreath-making by booking, and one has a DJ on board, which is the first time a bus has been a better party than the pavement. Free gift-wrapping is on offer with a receipt from a shop on the street, so a present can be bought and tied up without leaving the pavement. Terry is hoping the night bus has a dance floor.",
+     "real": "Time Out reported on 3 December that Regent Street will go traffic-free on Saturday 5 December, from 2pm to 9pm, with three vintage red buses (a light-viewing bus, a disco bus with DJs and a bus with wreath-making workshops that need booking in advance), plus free gift-wrapping with a receipt from a street shop.",
+     "source": {
+      "name": "Time Out",
+      "url": "https://www.timeout.com/london/news/best-free-things-to-do-in-london-this-weekend-december-4-6-2026-120326"
+     }
+    },
+    {
+     "kicker": "Books",
+     "headline": "A Notting Hill Bookshop Gives Away A Mystery Book, And The Mystery Is How It Fits In The Bag",
+     "satire": "A bookshop in Notting Hill is giving the first hundred visitors a wrapped book they have not chosen, plus a free soda, which turns the shelves into a very polite lucky dip. Anyone who buys a three-pound soda from the café also gets a free book, so the drink is effectively a bookmark with fizz. The weekend run means the book can arrive unread and leave unread, which is how many of us treat the pile by the bed. Reggie would like to point out that he also sells mystery packages, my old son, though the contents are mostly string.",
+     "real": "Time Out reported on 3 December that the Notting Hill Bookshop at 13 Blenheim Crescent is giving the first 100 visitors a free wrapped mystery book and a free soda from Friday 4 December to Sunday 6 December, and that buying a £3 soda from its café also gets a free book, with proceeds going to the Ministry of Stories.",
+     "source": {
+      "name": "Time Out",
+      "url": "https://www.timeout.com/london/news/best-free-things-to-do-in-london-this-weekend-december-4-6-2026-120326"
+     }
+    }
+   ],
+   "terry": "And that's the news, ladies and gentlemen, ten stories and every one rooted in something real! A weekend wearing beige, a cheese shop you have to book, a whisky on the Jubilee line, a toastie with a Christmas jumper, a helmet at the museum, a wine cooler at sea, a speed boost nobody ordered, a three pound phone plan, a disco bus going nowhere and a book that is a mystery. The big print is all ours, the boxes underneath are the truth. Join us tomorrow!",
+   "reggie": "Ten stories, my old son, and I have invoiced you for every one: a coat for each kind of cloud, a stopwatch for the cheese queue, a barrel in your eyeline, a toastie insurance policy, a certificate of authenticity for a laser sword, a lifeboat for the ice bucket, a gigabyte by the slice, a disco ticket for a bus that is parked, and a piece of string in a very mysterious parcel. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
+  },
+  {
    "date": "2026-12-04",
    "title": "A Winter Waiting To Decide, A Stain Remover With Insurance, An Easter Egg In January And A Pub That Is Still A Drawing",
    "standfirst": "A shorter edition today: seven stories from Terry and Reggie, because those were the only ones we could date as properly fresh and safely light-hearted. Everything in big type is made up. Everything in the boxes is real.",
