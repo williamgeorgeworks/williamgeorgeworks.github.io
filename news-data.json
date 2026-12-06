@@ -1,6 +1,135 @@
 {
  "editions": [
   {
+   "date": "2026-12-06",
+   "title": "A Ten-Day Forecast Losing Its Nerve, A Pizza For Every Kevin, A Cheese Pull Contest And A Pig With Hidden Angles",
+   "standfirst": "Twelve stories today from Terry and Reggie, every one dated from the last few days and chosen to be light-hearted. Everything in big type is made up. Everything in the boxes is real.",
+   "stories": [
+    {
+     "kicker": "Weather",
+     "headline": "The Ten-Day Forecast Says High Pressure Is Staying Put, Which Is More Than Can Be Said For The Forecasters' Confidence",
+     "satire": "The Met Office's ten-day outlook has a patch of high pressure settling over the UK like a guest who said they were only popping in for a cup of tea. There is frost and fog in the north, drizzle in the south and rain in Scotland on Saturday, and by next week the forecasters admit their confidence is falling, which is the weather equivalent of trailing off mid-sentence. It is too early to forecast Christmas, which will not stop the nation asking. Terry has packed an umbrella and sunglasses and is wearing both.",
+     "real": "The Met Office's 10-day trend blog, published on 3 December, said high pressure would bring quieter spells between rain, with Saturday's rain heaviest in Scotland and rain next week mainly in northern and western areas, that confidence falls for next week, and that it was too early to forecast Christmas.",
+     "source": {
+      "name": "Met Office",
+      "url": "https://www.metoffice.gov.uk/blog/2026/10-day-trend-high-pressure-but-will-it-stay-dry"
+     }
+    },
+    {
+     "kicker": "Pubs",
+     "headline": "Britain's Hundred Best Pubs Have Been Ranked, And Fourteen Are In London, So The Phrase 'Just The One' Has Been Given More Work",
+     "satire": "The Good Food Guide has named its hundred best pubs in Britain, and fourteen are in London, up from twelve last year. That is two more places where 'I'll just pop in' is now a light work of fiction. Somewhere in the ranking one pub is second, and every pub in third place is practising a gracious nod. The pubs outside London are quietly polishing their glasses with great dignity and a hint of 'we have a car park'.",
+     "real": "Time Out reported on 5 December that the Good Food Guide's 100 Best Pubs in Britain for 2026 includes 14 London pubs, up from 12 on the 2025 list, and that The Cow in Notting Hill ranked second in Britain.",
+     "source": {
+      "name": "Time Out",
+      "url": "https://www.timeout.com/london/news/good-food-guide-all-london-pubs-2026-120526"
+     }
+    },
+    {
+     "kicker": "Food",
+     "headline": "A Pizza Chain Has Free Pizza For Anyone Called Kevin, The First Time A Name Has Doubled As A Lunch Voucher",
+     "satire": "A pizza chain is handing out a free cheese pizza to rewards members called Kevin, which is a very narrow door into dinner. Somewhere a man called Keith is rehearsing 'it's pronounced Kevin' in the hall mirror. The app, which has asked for your name a few times, is about to find out how many people have suddenly remembered theirs. The Kevins have been told to check their phones, the Keiths have been told to check their conscience.",
+     "real": "Gold Flamingo's London guide, published on 5 December, said Papa John's Rewards members named Kevin can claim a free cheese pizza through the app at UK branches between 24 November and 19 December.",
+     "source": {
+      "name": "Gold Flamingo",
+      "url": "https://www.gold-flamingo.com/2026/12/05/whats-on-in-london-7-13-december-2026-2/"
+     }
+    },
+    {
+     "kicker": "Daft",
+     "headline": "Twenty-Four Contestants Will Try To Stretch A Cheese Pull Along Shaftesbury Avenue, And Somebody Has To Hold The Ruler",
+     "satire": "On 9 December twenty-four competitors will gather to see who can make the longest cheese pull, with a year's supply of hot chicken and melted cheese for the winner. The judges will need a very long ruler and a very steady hand, and the audience will need to hold back an 'ooh' at every inch. A tape measure has been briefed and is bracing itself for the most delicate job of its career. Reggie says he can supply the string, at a modest fee.",
+     "real": "Gold Flamingo's 5 December guide said Dave's Hot Chicken is holding The Great British Pull Off on 9 December at 40 Shaftesbury Avenue, where 24 competitors try to make the longest cheese pull and the winner gets a year's supply of Dave's Hot Chicken and Hot Mozz.",
+     "source": {
+      "name": "Gold Flamingo",
+      "url": "https://www.gold-flamingo.com/2026/12/05/whats-on-in-london-7-13-december-2026-2/"
+     }
+    },
+    {
+     "kicker": "Christmas",
+     "headline": "Twelve Giant Elves Are Posted Around Central London, Taller Than Most Commuters And Better Behaved Than All Of Them",
+     "satire": "Twelve hand-painted elves, each about 1.9 metres tall, are standing at landmarks across central London. They are taller than the average commuter and calmer than every one of them. They never tut, never block the doors and never ask anyone to move down inside the carriage. A free trail lets you tick them all off, provided you can tell which one is the elf and which one is a person waiting for a bus. Terry is rumoured to have asked one for an autograph.",
+     "real": "Gold Flamingo's 5 December guide said a free Elf on the Shelf Scout Elves trail runs from 16 November to 29 December, with twelve hand-painted elves, each about 1.9 metres tall, at 12 central London landmarks including Buckingham Palace and Trafalgar Square.",
+     "source": {
+      "name": "Gold Flamingo",
+      "url": "https://www.gold-flamingo.com/2026/12/05/whats-on-in-london-7-13-december-2026-2/"
+     }
+    },
+    {
+     "kicker": "Shopping",
+     "headline": "More Than One In Twenty Gift Reviews Mention Buying The Same Present For Yourself, Which Is Santa With A Loyalty Card",
+     "satire": "A retailer went through nearly two thousand Christmas gift reviews and found that more than one in twenty mention buying, wanting or planning to buy the same thing for the reviewer too. It is the gift-wrapping equivalent of buying a round and quietly ordering a second drink for yourself. The scented candle, it seems, is the most generous present of all, because it is wrapped once and bought twice. The wrapping paper reports that it has been used on both and feels fine about it.",
+     "real": "Retail Times reported on 3 December that Oliver Bonas found more than 1 in 20 of 1,968 Christmas gift reviews mentioned buying, wanting or planning to buy the same gift for themselves, across items such as jewellery, glassware and home fragrance.",
+     "source": {
+      "name": "Retail Times",
+      "url": "https://retailtimes.co.uk/christmas-gift-envy-more-than-one-in-20-reviews-mention-buying-for-yourself-oliver-bonas-finds/"
+     }
+    },
+    {
+     "kicker": "Pets",
+     "headline": "A Pet Shop Will Deliver Presents For Pets Within The Hour, Which Is Quicker Than Most Dogs Can Hide Them",
+     "satire": "A pet shop chain will deliver Christmas presents for pets free of charge and within an hour, from 9 to 23 December, to anyone within six miles of a store. The pets, who were not consulted about the delivery window, will wait until the paper comes off before showing any interest in the actual present. The box will be a hit. The present will be second. Somewhere a parrot has already signed for the parcel twice and is refusing to discuss it.",
+     "real": "Retail Times reported on 4 December that Jollyes Pets and Uber Direct will offer free delivery of pet gifts, promised within an hour, from 9 to 23 December to customers within six miles of a Jollyes store who order on its website, and that more than half of UK pet owners buy Christmas presents for their pets.",
+     "source": {
+      "name": "Retail Times",
+      "url": "https://retailtimes.co.uk/jollyes-pets-and-uber-direct-team-up-to-get-tails-wagging-with-free-rapid-pet-gift-delivery-this-christmas/"
+     }
+    },
+    {
+     "kicker": "Shops",
+     "headline": "One Pair Of Pants Was Sold Every Four And A Half Seconds Over Black Friday, And Nobody Has Said Who Was Counting",
+     "satire": "An underwear brand says it sold a pair every 4.5 seconds over Black Friday and Cyber Monday, which is faster than most of us can find the other sock. At that rate somebody was timing it with a stopwatch, a spreadsheet and a very straight face. The nation's drawers, meanwhile, have been topped up at roughly the speed of a metronome. Reggie has offered to sell the stopwatch, the spreadsheet and the straight face as a bundle.",
+     "real": "Retail Times reported on 3 December that one pair of Stripe & Stare knickers was sold every 4.5 seconds over Black Friday and Cyber Monday.",
+     "source": {
+      "name": "Retail Times",
+      "url": "https://retailtimes.co.uk/one-pair-of-stripe-stare-knickers-sold-every-4-5-seconds-over-black-friday-and-cyber-monday/"
+     }
+    },
+    {
+     "kicker": "Eating Out",
+     "headline": "A London Sushi Restaurant Sold Out Its Bookings In Six Minutes, Making The Queue The Politest Stampede In History",
+     "satire": "A London sushi restaurant is reported to have sold out in six minutes, which is said to be harder than getting a festival ticket. Six minutes is also about how long it takes most of us to decide which tab the booking page is in. Thousands of people refreshing their screens at the same moment have formed a stampede in which nobody is allowed to run and everybody says sorry. The reservation system has asked for a lie-down.",
+     "real": "ianVisits' London Buzz round-up of 4 December reported a Guardian piece saying London restaurant Endo sold out its sushi bookings in six minutes and was harder to book than Glastonbury.",
+     "source": {
+      "name": "ianVisits",
+      "url": "https://www.ianvisits.co.uk/articles/the-london-buzz-4th-dec-2026-94620/"
+     }
+    },
+    {
+     "kicker": "Daft",
+     "headline": "A Council Meeting Has Heard That Romford Is In Essex, And Every Map In The Country Has Gone Quiet",
+     "satire": "A council chairman has insisted at a meeting that Romford is in Essex, the sort of sentence that makes a map sit up and check its own edges. Romford has been told where it lives, and the postcode is nodding politely and saying nothing. The satnavs have asked to be consulted, the signposts have asked to be left out of it, and a roundabout somewhere has declined to take a view.",
+     "real": "ianVisits' 4 December London Buzz, citing the Romford Recorder, reported that the chairman of Essex County Council insisted at a meeting that Romford is in Essex.",
+     "source": {
+      "name": "ianVisits",
+      "url": "https://www.ianvisits.co.uk/articles/the-london-buzz-4th-dec-2026-94620/"
+     }
+    },
+    {
+     "kicker": "Christmas",
+     "headline": "London Hotels Are In A Tree-Off, With One Decorated In Three Thousand Feathers And Another Billed As A Wonky Treehouse",
+     "satire": "London hotels have entered a tree-off. One has decorated its tree with 3,000 feathers and another has gone for a wonky treehouse, so the ordinary tree in your living room, with its tinsel and its one bauble on a hook, is watching nervously from the corner. The fairy lights have asked if they are expected to dress for it. A single feather has been seen leaving the party early, muttering that three thousand is a crowd.",
+     "real": "ianVisits' 4 December London Buzz said CN Traveller's list of London hotel Christmas trees for 2026 includes one decorated with 3,000 feathers and another described as a wonky treehouse.",
+     "source": {
+      "name": "ianVisits",
+      "url": "https://www.ianvisits.co.uk/articles/the-london-buzz-4th-dec-2026-94620/"
+     }
+    },
+    {
+     "kicker": "Culture",
+     "headline": "Six Unseen Photos Of A Giant Inflatable Pig Have Surfaced, So It Turns Out The Pig Was Keeping Its Best Angles To Itself",
+     "satire": "Six previously unseen photos have turned up of a giant inflatable pig floating above a power station, proving that the pig was in front of cameras far more often than anyone realised. It has kept its best angles to itself all this time, with the quiet confidence of a very large pink balloon. Somewhere a photographer is saying 'I knew I put them somewhere' and a drawer is feeling slightly vindicated.",
+     "real": "ianVisits' London Buzz round-up of 3 December reported that Londonist had published six previously unseen photos of Pink Floyd's inflatable pig Algie above Battersea Power Station.",
+     "source": {
+      "name": "ianVisits",
+      "url": "https://www.ianvisits.co.uk/articles/the-london-buzz-3rd-dec-2026-94594/"
+     }
+    }
+   ],
+   "terry": "And that's the news, ladies and gentlemen, twelve stories and every one rooted in something real! A forecast that lost its confidence, a list of best pubs, a pizza for every Kevin, a cheese pull contest, a trail of giant elves, a present for yourself, a pet parcel on the hurry, a pants stopwatch, a six minute sell-out, a place that has been told where it lives, a tree-off and a pig with something to hide. The big print is all ours, the boxes underneath are the truth. Join us tomorrow!",
+   "reggie": "Twelve stories, my old son, and I have invoiced you for every one: a brolly with sunglasses attached, a round of 'just the one', a name badge saying Kevin, a very long ruler, a ladder for the elf trail, a second candle for yourself, a squeaky toy on a motorbike, a stopwatch for the pants, a waiting list for the sushi, a map with the edges rubbed out, a feather for every branch and a very flattering light for the pig. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
+  },
+  {
    "date": "2026-12-05",
    "title": "A Beige Weekend Forecast, A Cheese Shop With A Diary, A Wine Cooler At Sea And A Disco On A Bus That Is Not Going Anywhere",
    "standfirst": "A slightly shorter edition today: ten stories from Terry and Reggie, because those were the ones we could date as properly fresh and safely light-hearted. Everything in big type is made up. Everything in the boxes is real.",
