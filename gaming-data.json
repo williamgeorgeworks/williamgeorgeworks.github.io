@@ -1,6 +1,97 @@
 {
   "editions": [
     {
+      "date": "2026-12-06",
+      "title": "A Family Mode Pours Orange Juice, A Wallpaper Turns Twenty-Five, A Pro Bundle Costs A Postcode And Thirty-Four Games Share One Week",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Seven stories today, every one checked and dated, from five different places.",
+      "stories": [
+        {
+          "kicker": "Racing",
+          "headline": "A Racing Game Adds A Family Mode And A Test Of Whether You Can Carry A Cup Of Orange Juice",
+          "satire": "Terry says the master race has been steering a wobbly cup of juice round corners since day one, at full price, and the ambulance is merely the warm-up. Reggie says he handles his money the same way: slowly, upright, nothing sloshed over the edge, with a coaster underneath for the Pro fund. Terry says that is not racing. Reggie says it is, over eighteen months. Terry wins: Reggie admitted the juice stays in the cup and the Pro stays in the shop.",
+          "real": "Push Square reported on 5 December that a free Gran Turismo 7 update due on 10 December adds a Family Mode, described as racing-themed minigames for kids, including driving through rings, controlling an ambulance and driving carefully so orange juice does not spill from a cup. The update also brings back the Autumn Ring circuit and adds seven new cars.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents"
+          },
+          "link": {
+            "text": "Kitty Grand Prix",
+            "url": "kitty-grand-prix.html"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "A Platform Game Turns Twenty-Five And Throws Itself A Party With Wallpaper And No New Game",
+          "satire": "Terry says a free wallpaper is a nice gesture, but the master race likes its anniversaries to arrive as a new game, preferably at full price, preferably today. Reggie says a wallpaper, four free avatars and a game he already owns on his PS5 is the best birthday party he has ever not paid for. Terry says nobody is ever satisfied by free. Reggie says he has been satisfied by free all year, and he is writing a thank-you note on headed paper. Reggie wins: he left with a wallpaper and the party never mentioned a bill.",
+          "real": "Push Square reported on 5 December that Jak & Daxter: The Precursor Legacy turned 25, marked with a PS5 Welcome Hub wallpaper, four free PSN avatars and free wallpapers based on unreleased concept art, but no new game. It adds that the original is playable on PS5 through an emulated version with Trophy support.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/jak-and-daxters-25th-anniversary-celebrated-with-ps5-theme-free-avatars-more"
+          }
+        },
+        {
+          "kicker": "UK",
+          "headline": "A UK Shop Puts A PS5 Pro Bundle Back On The Shelf And The Price Has A Postcode Of Its Own",
+          "satire": "Reggie says one thousand and eighty-seven pounds is not a price, it is a postcode, and he has been walking round it all morning in his good coat. Terry says the master race treats a four-figure basket as a Tuesday. Reggie says he has already invoiced the bundle for one wistful look through a shop window, a nice little earner. Terry says it was a website. Reggie says dignity makes no distinction. Terry wins: a website has no window to fog up.",
+          "real": "GamesRadar's live restock tracker, published on 3 December and updated on 4 December, reported that the PS5 Pro returned to UK shelves at Very on 3 December in a bundle costing £1,087, which includes GTA 6, a Call of Duty title, Ace Combat 8, an extra DualSense controller and a disc drive. It said the price was still within RRP.",
+          "source": {
+            "name": "GamesRadar",
+            "url": "https://www.gamesradar.com/live/news/ps5-ps5-pro-restocks-live-tracker-dec-week-1/"
+          },
+          "link": {
+            "text": "The Arcade",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "A Plant-Pulling Game Sets A Second Exam And Insists You Pass The First One Before You Sit It",
+          "satire": "Terry says the master race sat the first exam on day one and passed with a note of congratulations from itself. Reggie says he has a PS5 and has never needed a certificate to buy more homework, and he will wait for the second set to come down in a sale, like a sensible adult. Terry says Pikmin is not on his Steam Deck. Reggie says it is not on his PS5 either, so they are sitting it together in the corridor with a flask. A draw: nobody wants to be the first to ask the teacher.",
+          "real": "My Nintendo News reported on 3 December that Pikmin 4 Exam Set 2 arrives on 7 December, and that players must first complete an exam stage from the previous set.",
+          "source": {
+            "name": "My Nintendo News",
+            "url": "https://mynintendonews.com/2026/12/03/nintendo-download-for-3rd-december-2026/"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "A Minigame Pack Brings Thirty Games And Gives Away Ten Of Them To Anyone Walking By",
+          "satire": "Reggie says ten free games out of thirty is the first sale he has ever respected, and he will play all ten with his coat on so nobody can say he got comfortable. Terry says the master race prefers its minigames in a full-price collection with a proper page on Steam. Reggie says he has invoiced the free ones for goodwill, at nought pounds. Terry says that is not how invoices work. Reggie says it is exactly how they work, my old son, as long as nobody asks for the nought. Reggie wins: Terry could not find the nought either.",
+          "real": "My Nintendo News reported on 3 December that Pictonico! Game Pack Vol. 3 adds 30 minigames for purchase, and that 10 minigames are free.",
+          "source": {
+            "name": "My Nintendo News",
+            "url": "https://mynintendonews.com/2026/12/03/nintendo-download-for-3rd-december-2026/"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "One Week On A Console Is Handed Thirty-Four Games And Friday Is Asked To Take Twelve Of Them",
+          "satire": "Reggie says thirty-four games in five days is thirty-four chances for one of them to be cheaper by Christmas, and he has started a spreadsheet with a column headed Later. Terry says the master race will begin Friday's twelve at the stroke of midnight, with a snack and a free-to-play game that has been waiting two years to be properly finished. Reggie asks which snack. Terry says the one with the longest patch notes. Terry wins: Reggie could only name the busiest day of his Pro fund, and it was a Tuesday.",
+          "real": "PPC Land reported on 5 December that Xbox's Next Week on Xbox post lists 34 games for 7 to 11 December by its count, with Friday the busiest day at 12. It says three carry a Game Pass badge, and that Path of Exile 2 version 1.0 releases on 11 December as a free-to-play game.",
+          "source": {
+            "name": "PPC Land",
+            "url": "https://ppc.land/three-of-34-new-xbox-games-due-dec-7-to-11-carry-a-game-pass-badge/"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "A Handheld Chart Puts A Card Game On Top, A Neon City Second And A Cowboy Third",
+          "satire": "Terry says the top three places on a Steam Deck chart are the master race in its natural habitat, all of them on his lap. Reggie says the only things on his lap are a cat and a sale leaflet, and both are doing very well. Terry says that is not how charts work. Reggie says a chart is only a sale that has not happened yet. Reggie wins: Terry admitted the cat is statistically very comfortable.",
+          "real": "Steam Deck HQ reported on 5 December that Slay the Spire 2 sits at number one on its list of the most-played Steam Deck games for 29 November to 4 December, with Cyberpunk 2077 second and Red Dead Redemption 2 third. The ranking comes from Steam's weekly chart.",
+          "source": {
+            "name": "Steam Deck HQ",
+            "url": "https://steamdeckhq.com/news/top-50-steam-deck-games-november-29-december-4"
+          },
+          "link": {
+            "text": "Seen Off",
+            "url": "slay-the-pier.html"
+          }
+        }
+      ],
+      "terry": "And that, ladies and gentlemen, is Sunday: a cup of juice, a wallpaper, a postcode, a corridor exam, thirty-four games and a chart with me in it! Everything in the big type is made up, the boxes are real, and I would like it noted that my Deck is charged and my juice is upright. Back soon!",
+      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. Seven stories, all checked, and not one bought at full price, although the free ten did make me nervous. Mind how you go this Sunday, and keep your eyes on the sale leaflets. Back soon."
+    },
+    {
       "date": "2026-12-05",
       "title": "A Crime Game's Radio Runs Late, Game Pass Digs A Hole, A Stopwatch Gets Fixed And A Tree Wants Five Hundred Points",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Eight stories today, every one checked and dated, from six different places.",
