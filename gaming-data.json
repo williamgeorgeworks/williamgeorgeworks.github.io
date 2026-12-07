@@ -1,6 +1,89 @@
 {
   "editions": [
     {
+      "date": "2026-12-07",
+      "title": "A Live Event Fills A Lobby, Eight Free Games Test A Wallet, A Steel Case Sells Out Twice As Fast As Reggie Can Blink And A Wolverine Gets One Go",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Seven stories today, every one dated and sourced, from four different places.",
+      "stories": [
+        {
+          "kicker": "Fortnite",
+          "headline": "A Live Event Lets Nineteen Million Players Watch The Clock Run Out And Then Hands Everyone A First-Person Mode",
+          "satire": "Terry says nineteen million people in one place is what the master race calls a quiet Saturday, and he was in the front row with the Deck charged. Reggie says nineteen million people and not one of them was asked to bring a plate, which is a catering disgrace. Terry says the new first-person mode lets you barge into somebody else's match uninvited. Reggie says he has been doing that at buffets for years and has never once been thanked. Terry wins: Reggie admitted he would queue for a free mode but not for a full-price one.",
+          "real": "Push Square reported on 5 December (updated 6 December) that Fortnite's Out of Time live event topped 19 million players across all platforms, according to Fortnite's own post. The new Infinite season adds a time-limited first-person Battle Royale mode in which players can invade another match with their weapons intact.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/fortnite-live-event-breaks-concurrent-player-record-adds-fps-mode-in-new-infinite-season"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "Steam Lines Up Eight Free Games Before Christmas And Somebody's Wallet Is Left Standing In The Hall",
+          "satire": "Reggie says eight free games is the finest sentence in the English language, and he has cleared a shelf and put the kettle on. Terry says the master race does not do free, it does day-one and full price, and a no-cost game feels like turning up to a wedding in slippers. Reggie says the slippers are warm and cost nothing. Terry says that is exactly the problem. Reggie wins: Terry was seen quietly adding one to his library and saying it was research.",
+          "real": "GameRant reported on 4 December that eight free games arrive on Steam between 4 and 25 December, including Path of Exile 2 and The Lords Next Door on 11 December and Alderun on 25 December. It notes that the list is not exhaustive and that one entry, Car Rental Simulator: Prologue, is a prologue rather than a traditional free game.",
+          "source": {
+            "name": "GameRant",
+            "url": "https://gamerant.com/steam-adds-new-free-games-december-2026"
+          },
+          "link": {
+            "text": "Short on storage? Have a go on the Arcade.",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "A Garden Defence Classic Arrives On Apple Arcade With No Adverts And A Shop That Only Takes Pretend Money",
+          "satire": "Reggie says a game with no adverts and no in-app purchases is the only kind of shop he has ever trusted, because the only till takes pretend coins and nobody leans on his elbow. Terry says the master race remembers buying this one the first time round, and then again, and then in a bundle. Reggie says that is precisely what the pretend coins are for: a nice little earner that earns nothing. Reggie wins: Terry could not name a single time he had been asked to open a real wallet.",
+          "real": "Mobi.gg reported on 5 December that Plants vs. Zombies: Replanted has arrived on Apple Arcade for iPhone, iPad, Mac, Apple TV and Apple Vision Pro, with controller support and cross-progression. It says the game has no ads or in-app purchases, and that the only shop, Crazy Dave's, accepts in-game currency only.",
+          "source": {
+            "name": "Mobi.gg",
+            "url": "https://mobi.gg/en/news/release-of-plants-vs-zombies-replanted-apple-arcade/"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "A Special Edition With A Steel Case And A Little Figure Is Restocked And Gone Again Before The Kettle Boils",
+          "satire": "Terry says one hundred and nineteen dollars ninety-nine is a bargain, and that the master race refreshes its basket faster than a restock can say hello. Reggie says he watched the whole thing from his chair, wounded, and has sent the restock a bill for emotional wear and tear, three pounds fifty, mates' rates. Terry says it vanished in seconds. Reggie says so did his appetite. Terry wins: the standard edition is still on order and Reggie has stopped pretending he is above a steel case.",
+          "real": "Nintendo Life reported on 4 December that a US restock of the Metroid Ravenous Special Edition, priced at $119.99 and including the game, a SteelBook and an amiibo, sold out almost immediately. It adds that pre-orders for the standard physical edition, at $69.99, remained open in the US.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-special-edition-gets-restocked-in-the-us-and-its-already-sold-out"
+          }
+        },
+        {
+          "kicker": "Releases",
+          "headline": "A Platform Game's Bonus Is Packed Inside The Remake And Told, Politely, Not To Leave Without It",
+          "satire": "Reggie says a bonus game that only comes inside a bigger box is the oldest trick in the market, and he respects it, he has done it with a tin of beans and a free biscuit. Terry says the master race likes to know exactly what it is getting and when, which in this case is everything, today, in one go. Reggie says he would like the biscuit separately. Terry says that is not how biscuits work. Draw: they agreed the bundle is lovely and neither of them has opened the receipt.",
+          "real": "Nintendo Life reported on 5 December that Ubisoft says Rayman Origins: Enhanced Edition will only be available with Rayman Legends Retold on Switch 2 for now, and will not be sold separately. It adds that the existing versions of Rayman Origins and Rayman Legends remain available.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "A Superhero Patch Adds A New Suit, More Trials And A Mode Where You Only Get One Go",
+          "satire": "Reggie says a mode where you only get one go is how he handles every sale: one look, one decision, no take-backs, and a very long think beforehand. Terry says the master race would never restrict itself to one attempt, it would simply buy the game again at full price. Reggie says that is the most expensive save slot he has ever heard of. Terry says it comes with a new suit. Reggie wins: the patch is free, so he got the suit and kept the bank balance.",
+          "real": "Push Square reported on 4 December that a free Marvel's Wolverine patch for PS5, numbered 1.003.000, adds a new suit, more Nightmare Trials, new abilities and a permadeath mode.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "A Creature-Collecting Game Announces A Winter Season With Sixty-Nine New Pets And A Singing Sea",
+          "satire": "Terry says sixty-nine new creatures is a very respectable number and the master race will be collecting every one before breakfast, on release day, at full price. Reggie says sixty-nine creatures is sixty-nine mouths, and somebody will have to feed them, and he would like to know who is holding the tin opener. Terry says it is a game. Reggie says so is his heating bill. Terry wins: Reggie asked which one was the smallest and the cheapest to keep, and Terry said that is exactly the right question.",
+          "real": "Mobi.gg reported on 6 December that Aniimo Season 2, called Echoes of the Singing Sea, launches on 10 December with 69 new Aniimo, fresh locations and winter events.",
+          "source": {
+            "name": "Mobi.gg",
+            "url": "https://mobi.gg/en/news/aniimo-season-2/"
+          }
+        }
+      ],
+      "terry": "And that, ladies and gentlemen, is Monday: nineteen million in a lobby, eight free games, a steel case that vanished, and a bonus in a bigger box! Everything in the big type is made up, the boxes are real, and I would like it noted that my Deck is charged and my wallet is open. Back soon!",
+      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. Seven stories, every one dated, and not one bought at full price, although the steel case did give me a turn. Mind how you go this Monday, and keep your eyes on the sale leaflets. Back soon."
+    },
+    {
       "date": "2026-12-06",
       "title": "A Family Mode Pours Orange Juice, A Wallpaper Turns Twenty-Five, A Pro Bundle Costs A Postcode And Thirty-Four Games Share One Week",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Seven stories today, every one checked and dated, from five different places.",
