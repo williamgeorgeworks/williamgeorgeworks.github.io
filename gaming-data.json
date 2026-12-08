@@ -1,6 +1,79 @@
 {
   "editions": [
     {
+      "date": "2026-12-08",
+      "title": "A Flute Shop Checks Your Homework, A Free Game Needs A Very Big Drawer, A Convention Books A Date In 2028 And Forty-One Games Turn Up In One Week",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Six stories today, every one dated and sourced, from four different places.",
+      "stories": [
+        {
+          "kicker": "Nintendo",
+          "headline": "A Shop Wants Proof You Have Played Ten Hours Before It Will Sell You A Wooden Flute",
+          "satire": "Terry says a till that checks your homework before it sells you a flute is the most honest shop in Europe, and the master race would have cleared the ten hours in an afternoon if it owned the console, which it does not, because Steam does not do ocarinas. Reggie says he loves a queue where the haggling is done in advance by email, and he has been practising four notes on a tin whistle from the pound shop. Terry says that is cheating. Reggie says it is called preparation, my old son. Reggie wins: Terry was heard humming the tune in the bath and denying it.",
+          "real": "Nintendo Life reported (updated 7 December) that invites to buy Nintendo's playable Ocarina of Time ocarina (£29.99) and HORI's electric ocarina (£41.99) go out in Europe on 8 December. Buyers had to register in advance and have at least 10 hours in the Switch 2 Ocarina of Time game. Each customer can buy one of each, and stock is limited.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/order-invites-for-zelda-playable-and-electric-ocarinas-will-be-going-out-tomorrow-europe"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "A Free Game Turns Up At A Hundred And Fifty Gigabytes And Asks If You Have Cleared A Drawer",
+          "satire": "Reggie says free is a lovely word until the download arrives, at which point he is sending his router a bill for services rendered, forty quid, cash, no questions. Terry says the master race has a four-terabyte drive and has been clearing space since breakfast, and he will happily wait while it installs, standing very still for emphasis. Reggie says his PS5 has deleted three games and a calendar to make room, and he would like it noted he asked first whether it was free. Terry wins: Reggie has been seen on the doorstep at midnight, waiting for a download that cannot be pre-loaded.",
+          "real": "Push Square reported on 7 December that Path of Exile 2's 1.0 release on 11 December is about 150GB, that new players cannot pre-load it on console, including PS5, and that the game becomes free for everyone with 1.0.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/path-of-exile-2-finally-goes-free-to-play-this-week-but-theres-no-1-0-pre-load-for-new-ps5-players"
+          },
+          "link": {
+            "text": "No room for 150GB? The Arcade fits in a pocket.",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Events",
+          "headline": "A Convention Books Its Next Date For November 2028 And Leaves 2027 Free For Everybody's Diary",
+          "satire": "Reggie says two years is plenty of time to save for a PS5 Pro, provided nothing else is bought in the meantime, including food. Terry says the master race will be first in the queue in Anaheim, having booked the flight on release day at full price. Reggie says you cannot book a flight on release day, there is no such thing. Terry says that has never stopped him paying. Reggie wins: Terry was asked which airport and said, with great confidence, the big one.",
+          "real": "Gamereactor reported on 8 December that Blizzard said in its year-end blog post on 7 December that there will be no BlizzCon in 2027, with a Blizzard Showcase of developer-led game spotlights in the first half of 2027 instead. BlizzCon returns to the Anaheim Convention Center on 18 and 19 November 2028.",
+          "source": {
+            "name": "Gamereactor",
+            "url": "https://www.gamereactor.eu/blizzcon-2028-dates-announced-skips-2027/"
+          }
+        },
+        {
+          "kicker": "Switch 2",
+          "headline": "A Creature-Collecting Sequel Is Announced At A PC Show For A Different Machine, With A London Spelled Backwards",
+          "satire": "Terry says it was revealed at a PC show, so the master race is practically playing it already and would like the creatures sent round. Reggie says the date says March, the box says Switch 2 and the map says Nodnol, which is London spelled backwards and, in his experience, how the Tube feels at half five. Terry says there are over two hundred and fifty creatures and he wants every one, day one, full price, once the machine question is settled. Reggie says that is a long sentence for a man with no Switch 2. Reggie wins: Terry has started a spreadsheet called Nodnol Options.",
+          "real": "Nintendo Life reported on 7 December that Cassette Beasts 2002, the sequel to Cassette Beasts, is due on 4 March 2027 as a Switch 2 exclusive. It has over 250 creatures, multiplayer from day one and a story set in the London-inspired Nodnol, and was announced during the PC Gaming Show: Most Wanted.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/cassette-beasts-switch-2-sequel-mixes-up-march-2027-release"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "A Fighting Game Gives A Famous Wrestler A Metal Suit And A Date On The Seventeenth",
+          "satire": "Reggie says a suit of shiny armour for a sumo wrestler is just the kind of thing he will wait for in a sale, and he has pencilled in the first week of January with a cup of tea. Terry says the master race will have it at one minute past midnight on the seventeenth and a screenshot by two minutes past. Reggie says the seventeenth is a Thursday, far too early in the week to spend money. Terry says that is the whole point of day one. Draw: both agreed he looks marvellous, and both want to know who has to polish him.",
+          "real": "Push Square reported on 8 December that Street Fighter 6 is getting a new E. Honda outfit called Mecha Honda, which turns him into a metallic, armoured fighter. It is available from 17 December.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/okay-street-fighter-6-this-new-e-honda-outfit-is-insane"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "Forty-One Games Are Pencilled In For One Week And The Calendar Asks For A Longer Sofa",
+          "satire": "Reggie says forty-one games in five days is not a release schedule, it is a pile of washing, and he would like it sold by the pound. Terry says the master race owns a backlog of six hundred and adds to it with pride, like a man feeding ducks. Reggie says a backlog is just a sale you have not finished. Terry says that is the nicest thing Reggie has ever said, and it is a lie. Draw: Terry has the backlog, Reggie has the receipts, and neither has opened the three BioShocks they already own.",
+          "real": "Pure Xbox reported on 5 December that 34 new Xbox releases and 7 Game Pass titles are due between 7 and 11 December. They include Hollow Knight: Silksong - Sea of Sorrow on 11 December and three BioShock titles on Game Pass on 10 December.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/12/these-30plus-games-are-coming-to-xbox-next-week-december-7-11"
+          }
+        }
+      ],
+      "terry": "And that, ladies and gentlemen, is Tuesday: a flute with homework, a free game with a very large appetite, a convention with a diary for 2028 and forty-one games in a week! Everything in the big type is made up, the boxes are real, and I would like it noted that my drive is cleared and my wallet is open. Back soon!",
+      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. Six stories, every one dated, and not one bought at full price, although the flute did give me a turn. Mind how you go this Tuesday, and keep your eyes on the sale leaflets. Back soon."
+    },
+    {
       "date": "2026-12-07",
       "title": "A Live Event Fills A Lobby, Eight Free Games Test A Wallet, A Steel Case Sells Out Twice As Fast As Reggie Can Blink And A Wolverine Gets One Go",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Seven stories today, every one dated and sourced, from four different places.",
