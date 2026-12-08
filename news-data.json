@@ -1,6 +1,65 @@
 {
  "editions": [
   {
+   "date": "2026-12-08",
+   "title": "A Weekend Told To Stick To The Plan, A Blobby Bid For The Top, A Perfectly Flat Christmas And A London Day Without A Tube",
+   "standfirst": "A short edition today: five stories from Terry and Reggie, because only five of the recent ones passed our checks for being both fresh and light-hearted. Everything in big type is made up. Everything in the boxes is real.",
+   "stories": [
+    {
+     "kicker": "Weather",
+     "headline": "The Weekend Forecast Said 'Cloudy But Mostly Dry', The Weather's Way Of Saying 'We Did Try'",
+     "satire": "The Met Office's outlook for the weekend promised a lot of cloud, a bit of drizzle and temperatures that sit somewhere between 'coat' and 'slightly bigger coat'. It is the sort of forecast that does not so much arrive as shrug. Britain, ever hopeful, checked it eleven times in case the sky changed its mind. Terry has asked whether cloudy-but-mostly-dry can be served with gravy. Reggie has priced up a very large grey umbrella that he describes as 'ambient'.",
+     "real": "The Met Office's weekend forecast, published on 4 December, said Saturday would be cloudy but mostly dry across most of England and Wales with highs around 11 to 12C, and that Sunday would be cooler and mostly cloudy, with possible drizzle and highs of about 9 to 10C.",
+     "source": {
+      "name": "Met Office",
+      "url": "https://www.metoffice.gov.uk/blog/2026/weekend-weather-cloudy-skies-some-rain-and-brighter-spells"
+     }
+    },
+    {
+     "kicker": "Music",
+     "headline": "The Race For Christmas Number One Is Open To A Giant Spotty Television Character, So The Charts Have Developed A Nervous Twitch",
+     "satire": "The 75th Christmas Number One race is about to begin, and the entry list is a proper pub-quiz round: seasonal heavyweights, a few hopefuls and a famously spotty character who has been in training since the last time anyone tried this. The race lasts exactly one week, which is roughly how long the average Christmas song takes to get stuck in your head for good. The winner will be revealed on Christmas Day, between the sprouts and the argument about the board game. Reggie can supply a campaign bus, at a modest fee.",
+     "real": "Official Charts said on 7 December that the race for the 75th Christmas Number 1 runs from Friday 18 December to 11:59pm on Thursday 24 December, with the winner revealed on Christmas Day on BBC Radio 1's Official Chart show, and that the contenders include Mr Blobby alongside several long-standing festive favourites.",
+     "source": {
+      "name": "Official Charts",
+      "url": "https://www.officialcharts.com/chart-news/christmas-number-1-2026-contenders/"
+     }
+    },
+    {
+     "kicker": "Shopping",
+     "headline": "Christmas Spending Is Forecast To Be Flat At £22.7 Billion, The Nation's Wallet Doing A Very Polite Impression Of A Pancake",
+     "satire": "A forecast says festive spending will be almost exactly the same as last year, with the average adult parting with the same £428 as before. That is the money equivalent of ordering 'the usual' and being handed exactly the usual. More of it will go through a screen, so the shops have been quietly leaning on the door like pubs at five to eleven. The gift receipt, meanwhile, has announced that it will be working at full capacity from 26 December. Reggie notes that a flat Christmas is still a nice little earner if you are holding the iron.",
+     "real": "IUX24 reported on 7 December a forecast that UK festive spending will be virtually flat at £22.7 billion, with average spend per adult unchanged at £428 and online projected to make up 64% of festive purchases, the highest share since the pandemic.",
+     "source": {
+      "name": "IUX24",
+      "url": "https://www.iux24.com/news/uk-retailers-face-flat-christmas-spending-as-consumer-confidence-dips-20261207/"
+     }
+    },
+    {
+     "kicker": "Transport",
+     "headline": "London's Tube, Buses And Trams Are All Taking Christmas Day Off, And For Once Nobody Can Blame The Leaves",
+     "satire": "Transport for London's festive timetable has no Tube, no buses and no trams on Christmas Day, which means the whole network gets to put its feet up and the announcer finally gets a day to herself. The famous warning to mind the gap has been given the day off too, and the gap is delighted. Londoners will spend it walking to relatives with a bag of presents and the quiet confidence of someone who has checked three apps. The Oyster card has been seen in a paper hat.",
+     "real": "TravelWiseWay reported on 4 December that Transport for London's festive timetable, running from 24 December to 3 January, means no Tube, London bus or tram services on Christmas Day.",
+     "source": {
+      "name": "TravelWiseWay",
+      "url": "https://www.travelwiseway.com/section-news/news-london-to-have-no-tube-services-on-christmas-day-how-to-reach-heathrow-and-luton-airports-04-12-2026.html"
+     }
+    },
+    {
+     "kicker": "Transport",
+     "headline": "The Piccadilly Line Will Be The Only Rail Link To Heathrow From Boxing Day, And It Has Been Told To Look Busy",
+     "satire": "For a few days after Christmas, the Piccadilly line will be the only rail link between central London and Heathrow, a bit like being the one friend who answered the group chat. It has been given a clipboard and a lanyard and asked to be everywhere at once. The suitcase wheels are preparing a chorus. Meanwhile the other routes are on a short break and have promised to be back by New Year's Eve, tanned and well rested.",
+     "real": "TravelWiseWay reported on 4 December that Heathrow Express and Elizabeth line services will not serve Heathrow from 25 to 30 December, that from 26 December the Piccadilly line is the only rail link between central London and Heathrow, and that those services resume on 31 December.",
+     "source": {
+      "name": "TravelWiseWay",
+      "url": "https://www.travelwiseway.com/section-news/news-london-to-have-no-tube-services-on-christmas-day-how-to-reach-heathrow-and-luton-airports-04-12-2026.html"
+     }
+    }
+   ],
+   "terry": "And that's the news, ladies and gentlemen, five stories and every one rooted in something real! A weekend that was cloudy but mostly dry, a Christmas number one race with a very spotty entrant, a Christmas as flat as a pancake, a Tube that has taken the day off and a Piccadilly line carrying the whole airport on its back. The big print is all ours, the boxes underneath are the truth. Join us tomorrow!",
+   "reggie": "Five stories, my old son, and I have invoiced you for every one: a large grey umbrella, ambient, a campaign bus with a spot painted on the side, a gift receipt on a long-term hire, a paper hat for an Oyster card and a lanyard for the Piccadilly line. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
+  },
+  {
    "date": "2026-12-06",
    "title": "A Ten-Day Forecast Losing Its Nerve, A Pizza For Every Kevin, A Cheese Pull Contest And A Pig With Hidden Angles",
    "standfirst": "Twelve stories today from Terry and Reggie, every one dated from the last few days and chosen to be light-hearted. Everything in big type is made up. Everything in the boxes is real.",
