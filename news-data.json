@@ -1,6 +1,105 @@
 {
  "editions": [
   {
+   "date": "2026-12-09",
+   "title": "A Mild And Unsettled Week, A Dearer Christmas Dinner, A Salad Cream Sensation, A Sixty-Ticket Mince Pie Hunt And A Broadband Goodbye",
+   "standfirst": "Nine stories today from Terry and Reggie, a few short of the usual dozen, because only nine passed our checks for being recent, properly sourced and light-hearted. Everything in big type is made up. Everything in the boxes is real.",
+   "stories": [
+    {
+     "kicker": "Weather",
+     "headline": "The Week Ahead Has Been Described As Mild And Unsettled, Just Like A Pub Quiz Team Before The Tie-Break",
+     "satire": "The Met Office has studied the next few days and returned a sort of medium-sized grey. There is rain on Tuesday, more rain on Thursday and, on Friday, a dry spell so brief the sun will barely have time to find its glasses. Shetland has been warned about gales; everyone else has been asked to stay faintly damp but in good spirits. The forecasters admit they are unsure how far the colder air will travel, which is the weather's way of saying 'ask me on Friday'. Terry wants to know if mild comes with chips. Reggie is selling a coat that is seasonally ambivalent.",
+     "real": "The Met Office's week-ahead forecast, published on 7 December, said the week would be largely cloudy and unsettled but mild for December, with rain on Tuesday and Thursday, gales in Shetland on Tuesday and Wednesday, and a drier Friday with highs of about 7 to 8C in the east and some uncertainty over how far colder North Sea air will spread.",
+     "source": {
+      "name": "Met Office",
+      "url": "https://www.metoffice.gov.uk/blog/2026/week-ahead-mild-conditions-spells-of-rain-and-strong-winds"
+     }
+    },
+    {
+     "kicker": "Prices",
+     "headline": "A Christmas Dinner For Four Now Costs £33.58, While Chocolate Has Quietly Got Cheaper, So Everyone Knows What They're Having For Starters",
+     "satire": "Someone has priced up the traditional Christmas dinner and found the total creeping upwards, like a relative towards the last roast potato. Chocolate, meanwhile, is cheaper than a year ago, which means the nation's first course is now a sound financial decision. Households will be doing the sums over the sprouts, preferably out of earshot of the in-laws. Terry calls it the most delicious spreadsheet of the season. Reggie can arrange a gravy-based payment plan, no questions asked and very few answered.",
+     "real": "Worldpanel by Numerator figures, reported by London Business News on 8 December, put UK grocery price inflation at 3.2% in November, with a traditional Christmas dinner for four up 3.3% to £33.58, while chocolate confectionery prices were 2.3% lower than a year earlier.",
+     "source": {
+      "name": "London Business News",
+      "url": "https://londonlovesbusiness.com/food-inflation-rebounds-just-weeks-before-christmas-as-shoppers-face-higher-bills/"
+     }
+    },
+    {
+     "kicker": "Shopping",
+     "headline": "Salad Cream Is Now Waitrose's Top Seller At A Chain Of American Shops, Proving Nothing Says Premium Like A Squeezy Bottle",
+     "satire": "Waitrose own-label groceries are now on shelves in fifty overseas markets, and the biggest seller at one American chain is a bottle of salad cream. Somewhere, a lettuce is being told it will be going on an international tour. Chocolate honeycomb came second, so the whole thing sounds like a very polite school fete with a passport. Terry has asked if the bottle gets its own seat on the plane. Reggie has invoiced for brand ambassadorship, squeezy division, plus a small supplement for the hand gestures.",
+     "real": "Grocery Gazette reported on 7 December that Waitrose own-label groceries are now sold in 50 international markets, and that at US retailer World Market, which stocks them in 253 stores, Essential Salad Cream is the top seller, followed by chocolate honeycomb and the No. 1 Belgian Biscuit Selection.",
+     "source": {
+      "name": "Grocery Gazette",
+      "url": "https://www.grocerygazette.co.uk/2026/12/07/waitrose-takes-own-label-range-to-50-overseas-markets-as-salad-cream-tops-us-sales/"
+     }
+    },
+    {
+     "kicker": "Advertising",
+     "headline": "A Convenience Store Has Made Tiny Dramas About Popping Out For Supplies, So Every Queue In Britain Is Now Technically Method Acting",
+     "satire": "Co-op has built its Christmas campaign around micro-dramas, which means the humble last-minute dash for party food has been promoted to prestige television. Expect tension, a cliffhanger over whether there is any cranberry sauce left and a Christmas jumper handed out to staff and influencers, because knitwear now has a job title. The whole thing will run across social media and in 2,300 stores, so the plot is never more than a few aisles away. Terry predicts a bidding contest for the role of Man Holding A Single Baguette. Reggie is available as a script consultant; the twist is that he has already been paid.",
+     "real": "Grocery Gazette reported on 7 December that Co-op's Christmas campaign includes a micro-drama series and two short festive ads, launching from 11 December on platforms including Instagram and TikTok and focused on last-minute family trips for food and drink, across 2,300 stores.",
+     "source": {
+      "name": "Grocery Gazette",
+      "url": "https://www.grocerygazette.co.uk/2026/12/07/co-op-unveils-christmas-campaign/"
+     }
+    },
+    {
+     "kicker": "Parcels",
+     "headline": "The Post Office Will Hold Your Parcel For Seven Days, A Window Long Enough To Lose The Collection Code And Find It Again",
+     "satire": "The Post Office has agreed to be the place where one online shop's parcels can be picked up or dropped off, starting with about 1,200 branches. Customers get up to seven days to collect, which is just long enough to misplace the collection code and not quite long enough to remember which coat pocket it went into. Britain's famous queue has been told to prepare for more of the thing it does best. Terry asked whether the parcel can be given a little cuddle on arrival. Reggie offers a premium service in which he holds your parcel and your place in the queue, for a modest fee and an unmodest tip.",
+     "real": "The Post Office said on 7 December that it has agreed a parcel partnership with Joybuy, with Parcel Pickup and Parcel Drop Off services starting at about 1,200 branches, and that customers will have up to seven days to collect eligible parcels.",
+     "source": {
+      "name": "Post Office",
+      "url": "https://www.mynewsdesk.com/uk/post-office/pressreleases/post-office-secures-the-uks-first-parcel-partnership-with-joybuy-3486029"
+     }
+    },
+    {
+     "kicker": "Work",
+     "headline": "Tesco Has Pre-Wrapped Presents For 'The Co Worker' And 'The Distant Relative', So Awkwardness Now Comes Sorted By Category",
+     "satire": "Research for Tesco suggests 13 million of us will take part in Secret Santa over the next two weeks, and just over a fifth call it the most stressful part of the season. The supermarket has responded with 2,000 free pre-wrapped presents, labelled for the co-worker, the distant relative and the person who has everything, which is every person anyone has ever struggled to shop for. They go first come, first served between 11am and noon, so expect brisk, polite and very British hovering. Terry wants to know who buys the Secret Santa for the Secret Santa. Reggie has priced up a gift receipt for the gift receipt.",
+     "real": "Grocery Gazette reported on 7 December that Tesco research says 13 million people will take part in Secret Santa over the next two weeks, and that Tesco is giving away 2,000 free pre-wrapped presents, 200 per store, until 12 December, curated for The Co Worker, The Distant Relative and The Person Who Has Everything.",
+     "source": {
+      "name": "Grocery Gazette",
+      "url": "https://www.grocerygazette.co.uk/2026/12/07/tesco-gifts-2000-pre-wrapped-secret-santa-presents/"
+     }
+    },
+    {
+     "kicker": "Food",
+     "headline": "Sixty Golden Tickets Are Hidden In Boxes Of Mince Pies, So The Nation Is About To Eat Pastry With Forensic Intensity",
+     "satire": "Iceland has hidden 60 golden tickets in packs of its luxury mince pies, with prizes from £25 to £200 and £5,000 in total. For the next few days, shoppers will hold a box up to the light, shake it beside one ear and, in at least one case, ask it politely. The pies themselves have been left out of the conversation entirely, which they take rather personally. Terry calls it the most exciting thing to happen to a sultana since the invention of brandy butter. Reggie says a golden ticket is a nice little earner, my old son, and he has already sent the invoice to the mince pie.",
+     "real": "What's The Jam reported on 7 December that Iceland is hiding 60 tickets in packs of its Luxury Mince Pies, which list at £3 for six, with prizes of £25 to £200 as Iceland e-gift vouchers worth £5,000 in total, and tickets going into packs from 7 to 11 December.",
+     "source": {
+      "name": "What's The Jam",
+      "url": "https://whatsthejam.com/uk-news/iceland-hides-golden-tickets-worth-up-to-200"
+     }
+    },
+    {
+     "kicker": "Music",
+     "headline": "The Charts Have Looked Three Weeks Ahead Of Christmas And Found The Same Festive Songs Waiting Patiently, Like Relatives In A Hallway",
+     "satire": "With the big day still a fair way off, the Christmas charts have a calm, familiar look: one song about last Christmas in front, a revised song about stepping into Christmas close behind and a certain song about wanting only one thing lurking at number three, being patient, as it has done for decades. The race is a bit like the Christmas dinner table: everyone knows who is going to turn up and in roughly what order. The winner is announced on 25 December, which leaves plenty of time to hum. Terry says it is a three-horse race but every horse is wearing tinsel. Reggie holds the rights to a fourth song, 'Next Christmas'. It is not written yet but the invoice is.",
+     "real": "Official Charts said on 6 December that its first look at the singles chart had 'Last Christmas' heading for Number 1, with a revised 'Step Into Christmas' close behind and 'All I Want For Christmas Is You' at No. 3, and that the Christmas Number 1 will be announced on 25 December.",
+     "source": {
+      "name": "Official Charts",
+      "url": "https://www.officialcharts.com/chart-news/wham-last-christmas-elton-john-cmat-step-into-christmas-number-1-single-update/"
+     }
+    },
+    {
+     "kicker": "Tech",
+     "headline": "A Mobile Network Is Closing Its Broadband Service To Focus On Mobile, The Internet's Way Of Saying It's Not You, It's The Router",
+     "satire": "giffgaff has announced it is closing its broadband service by the end of April 2027 to concentrate on mobile, which is the corporate equivalent of a chef announcing he will now focus entirely on the toast. Customers can move to a Virgin Media deal at their current price and leave without fees, so the whole thing has the air of a very polite break-up where everybody keeps the router. Terry has asked whether the Wi-Fi gets custody of the cat videos. Reggie can supply a router of excellent sentimental value, forty quid or nearest offer, no refunds on feelings.",
+     "real": "ISPreview reported on 8 December that giffgaff will close its full fibre broadband service by the end of April 2027 to focus on mobile, that customers can move to a 12-month Virgin Media deal at the price they pay now, and that they can leave without cancellation fees, even during a minimum term.",
+     "source": {
+      "name": "ISPreview",
+      "url": "https://www.ispreview.co.uk/index.php/2026/12/shock-and-surprise-as-giffgaff-set-to-close-uk-full-fibre-broadband-service.html"
+     }
+    }
+   ],
+   "terry": "And that's the news, ladies and gentlemen, nine stories and every one rooted in something real! A mild and unsettled week, a Christmas dinner with a price tag, a salad cream conquering America, tiny dramas in the biscuit aisle, a parcel with a seven-day holiday, a Secret Santa sorted into boxes, a mince pie with a golden secret, a chart with a very patient queue and a broadband service heading for the exit. The big print is all ours, the boxes underneath are the truth. Join us tomorrow!",
+   "reggie": "Nine stories, my old son, and I have invoiced you for every one: a seasonally ambivalent coat, a gravy-based payment plan, a squeezy-bottle ambassador, a script consultancy with a twist, a queue-holding service with tip, a gift receipt for a gift receipt, a mince pie interview, a fourth Christmas song not yet written and a router with sentimental value. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
+  },
+  {
    "date": "2026-12-08",
    "title": "A Weekend Told To Stick To The Plan, A Blobby Bid For The Top, A Perfectly Flat Christmas And A London Day Without A Tube",
    "standfirst": "A short edition today: five stories from Terry and Reggie, because only five of the recent ones passed our checks for being both fresh and light-hearted. Everything in big type is made up. Everything in the boxes is real.",
