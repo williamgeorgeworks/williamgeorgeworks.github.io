@@ -1,6 +1,113 @@
 {
   "editions": [
     {
+      "date": "2026-12-09",
+      "title": "A Novelty App Sends You For A Coffee, A Telly Learns To Stream A Blockbuster, Signing Up Takes Fourteen Seconds And Racing Comes To A Demolition Game",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Nine stories today, every one dated and sourced, from five different places.",
+      "stories": [
+        {
+          "kicker": "PS5",
+          "headline": "A Novelty App Sends Your Other Half On A Mission For A Coffee, Complete With A Map",
+          "satire": "Terry says the master race has sent its other half on quests for years, it is called asking for a cup of tea, and he would happily add a map and a loading bar. Reggie says he has drawn up a rate card for the app, three stars for the coffee and a bonus for the biscuits, invoice to follow, and the biscuits are non-negotiable. Terry says the app is a novelty and not a business. Reggie says everything is a business if you squint, my old son. Terry wins: Reggie was sent for a coffee on Sunday and came back four hours later with a meal deal and no coffee.",
+          "real": "Push Square reported on 9 December that a GTA 6 Missions App, listed at dangertesting.com, lets you send a real-life partner on errand-style missions such as picking up a coffee or snacks. It uses a real-world map to choose locations and copies the look of the game's interface. The article describes it as a lighthearted novelty.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/gta-6-missions-app-lets-you-make-quests-for-your-real-life-partner"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "A Console Offers To Sum Up Your Year In Slides And Throws In A Free Avatar For Being A Good Sport",
+          "satire": "Reggie says a slideshow of his year on the PS5 is the last thing he needs, because the first slide will be the sale he waited three months for and the second will be the same sale again. Terry says the master race keeps its yearly recap framed in the hall, a thousand hours in one game bought at full price on release day, and he has not finished the tutorial. Reggie says that is not a recap, that is a receipt. Reggie wins: the avatar is free, and Terry has now asked three times whether his can be swapped for a Steam one.",
+          "real": "Push Square reported on 8 December that Sony's annual PlayStation Wrap-Up, a recap of what players used on PS5 and PS4 in 2026, rolls out in stages from 9 to 10 December. It shows playtime, games played and achievements in slides that can be shared on social media. It stays available until 8 January 2027, and anyone who takes part gets a themed avatar.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/playstation-wrap-up-2026-available-this-week-share-your-year-in-gaming"
+          }
+        },
+        {
+          "kicker": "Mods",
+          "headline": "A Futuristic Role-Player Gets More Than Seventy Mods On Console And A Knife With Ambitions",
+          "satire": "Terry says the master race had seventy mods installed before breakfast, and that a console getting them is like a toddler being handed stabilisers. Reggie says his PS5 got the lot with one button and no folder called Do Not Open, and would Terry kindly say that again, slower. Terry says he is fond of the folder. Reggie says the folder is fond of him. Reggie wins: Terry's game now starts as a spreadsheet, while Reggie's starts with a knife that has been promoted.",
+          "real": "Push Square reported on 8 December that CD Projekt Red released Cyberpunk 2077 version 2.51 on PS5, adding more than 70 mods and a long list of bug fixes. The Boar Carver knife becomes an Iconic weapon with a unique effect, and the patch adds a Clear Mod Data option to non-Switch 2 platforms.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/cyberpunk-2077-ps5-update-2-51-out-now-adds-more-console-mods"
+          }
+        },
+        {
+          "kicker": "Switch 2",
+          "headline": "A Big Adventure Picks Up A New Text Language And Leaves The Voices Exactly As They Were",
+          "satire": "Terry says the master race has a fan patch for every language going and would have done this over a long weekend, and the only thing missing from his Steam Deck is, well, Zelda. Reggie says a free update with no price tag is the loveliest sentence in English, and he plans to install it slowly in case it goes up. Terry says you cannot haggle with an update. Reggie says he has never been told that before. Terry wins: Reggie was spotted at the shop counter asking whether the patch came with a discount.",
+          "real": "Nintendo Life reported on 9 December that version 1.5.0 of The Legend of Zelda: Tears of the Kingdom, released on 8 December, adds Thai as a supported text language on Switch 2, chosen through the console's Thai/English setting. Voiceover stays in the language picked in the Options menu because Thai voice acting is not supported, and the patch is also live on Switch.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/zelda-tears-of-the-kingdom-update-now-live-version-1-5-0-here-are-the-patch-notes"
+          }
+        },
+        {
+          "kicker": "Cloud",
+          "headline": "A Smart Telly Learns To Stream The Latest Rockstar Blockbuster And The Front Room Gets A Promotion",
+          "satire": "Terry says a telly is a telly and a rig is a rig, and the master race would no more play on a Samsung than eat soup with a fork. Reggie says the set in his front room has only ever shown snooker and is now a games machine at no extra cost, which is what he calls a nice little earner, and he is already charging the neighbours a pound for the good seat. Terry says the free plan comes with adverts. Reggie says an advert is only a sale he has not asked for yet. Reggie wins: Terry has been seen holding his Steam Deck at arm's length for the cinema effect.",
+          "real": "Pure Xbox reported on 8 December that Xbox Cloud Gaming now works on Samsung Smart TVs from 2021 onward, so owners of GTA 6 can stream it there through Game Pass cloud playtime, paid cloud time or free ad-supported streaming. Xbox also added cloud streaming for GTA 5, Red Dead Redemption 2 and more Rockstar Games titles for anyone who owns them.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-gta-6-for-samsung-tvs-and-brings-more-rockstar-titles-to-cloud-gaming"
+          },
+          "link": {
+            "text": "Big games, no big box: have a go in the Arcade.",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "Signing Up For An Account Now Takes Fourteen Seconds, Which Somebody Has Already Worked Out Is Twelve Faster",
+          "satire": "Terry says the master race signs up for everything on Steam in six seconds and has timed it, in the bath, with a stopwatch. Reggie says twelve seconds saved is twelve seconds earned, and he is invoicing Terry for them at the standard rate, payable by Friday. Terry says nobody has ever been billed for time they did not spend. Reggie says that is exactly what a bill is. Reggie wins: the stopwatch from the bath turned out to read fourteen seconds, and Terry has asked for the original to be returned.",
+          "real": "Windows Central reported on 7 December that eligible adults can now create an Xbox account using an existing Google or Apple account on console, PC, web and mobile, including Minecraft. Xbox says this cuts sign-up time from about 26 seconds to 14 seconds, and the Microsoft account option remains available.",
+          "source": {
+            "name": "Windows Central",
+            "url": "https://www.windowscentral.com/gaming/xbox/xbox-finally-lets-you-sign-up-with-google-or-apple-cutting-account-creation-time-in-half"
+          }
+        },
+        {
+          "kicker": "Racing",
+          "headline": "A Free Update Adds Twelve-Player Racing To A Game Best Known For Knocking Things Over",
+          "satire": "Terry says it is free, it is on Steam, and the master race has already bought a second copy of the base game for a friend, at full price, on principle. Reggie says it is on his PS5 as well, the first time he and Terry have shared a racing line, and he is waiting for the base game to turn up in a sale. Terry says he drove into a wall for eleven minutes and was thrilled. Reggie says that is also how he parks. Terry wins: the update was in his library before the kettle boiled, while Reggie is still on the product page, checking the price again.",
+          "real": "Windows Central reported on 8 December that Teardown Rally is a free title update for Teardown on Xbox Series X|S, PS5 and Steam, adding a 12-player online racing mode across eight new tracks. Playing online on Xbox requires an active Xbox Game Pass subscription, and you still need to own the base game.",
+          "source": {
+            "name": "Windows Central",
+            "url": "https://www.windowscentral.com/gaming/teardown-just-dropped-a-totally-free-rally-update-on-xbox-so-you-can-smash-voxels-off-your-friends"
+          },
+          "link": {
+            "text": "More racing: Kitty Grand Prix.",
+            "url": "kitty-grand-prix.html"
+          }
+        },
+        {
+          "kicker": "Free Games",
+          "headline": "A Publisher Gives Away One Game A Day And Asks You To Come Back Tomorrow For The Next",
+          "satire": "Reggie says a free game a day is the finest loyalty scheme ever invented, because all the loyalty is on the customer's side, and he has set four alarms. Terry says the master race treats free as a rumour and a price tag as a handshake. Reggie says it is for North American accounts and he has spent an hour working out whether Lancashire counts as north. Terry says it does not. Reggie says he knows, he just wanted somebody to say it out loud. Terry wins: he has no Switch, and was spared the whole map.",
+          "real": "Nintendo Life reported (updated 7 December) that No Gravity Games' yearly giveaway runs from 7 to 17 December, with one game free each day and two on the final day, for North American eShop accounts. Players must own one No Gravity title or sign up for the publisher's newsletter to start, and each day's game must be redeemed to unlock the next.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/no-gravity-games-is-giving-away-11-free-switch-games-this-month-north-america"
+          }
+        },
+        {
+          "kicker": "Online",
+          "headline": "Two Online Extraction Games Add Modes Against The Computer And Call Of Duty Joins In",
+          "satire": "Terry says the master race has no need for a mode where nobody comes after you, because it has a reputation to protect. Reggie says extraction is only leaving with the goods before the price changes, which is how he does his shopping, and an Expedition mode sounds to him like a coach trip. Terry says that is called a basket, not an extraction. Reggie says a coach trip with a basket is the dream, my old son. Reggie wins: Terry took the new mode for a spin and was seen leaving with nothing, very calmly.",
+          "real": "GamesRadar reported on 8 December that Arc Raiders update 2.9.0 adds a Ceasefire map condition that disables PvP, and Marathon's Symbiosis update adds a new Expedition roguelite mode. The article says both games were adding PvE modes that day, and that Call of Duty's DMZ is also adding a PvE playlist toggle.",
+          "source": {
+            "name": "GamesRadar",
+            "url": "https://www.gamesradar.com/games/fps/arc-raiders-and-marathon-are-both-adding-pve-today-if-youre-wondering-how-extraction-shooters-are-doing"
+          }
+        }
+      ],
+      "terry": "And that, ladies and gentlemen, is Wednesday: a coffee run with a map, a telly with ambitions, twelve seconds saved and a racing mode for a game about breaking things! Everything in the big type is made up, the boxes are real, and I would like it noted that my stopwatch is being returned. Back soon!",
+      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. Nine stories, every one dated, and not one of them bought at full price, not even the biscuits. Mind how you go this Wednesday, and keep an eye on the sale leaflets. Back soon."
+    },
+    {
       "date": "2026-12-08",
       "title": "A Flute Shop Checks Your Homework, A Free Game Needs A Very Big Drawer, A Convention Books A Date In 2028 And Forty-One Games Turn Up In One Week",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Six stories today, every one dated and sourced, from four different places.",
