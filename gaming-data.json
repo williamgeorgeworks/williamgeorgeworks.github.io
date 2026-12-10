@@ -1,6 +1,147 @@
 {
   "editions": [
     {
+      "date": "2026-12-10",
+      "title": "An Awards Show Keeps Britain Up, A Free Game Hides Behind A Curtain, A Handheld Learns To Count To Thirty And A Controller Becomes A Mouse",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced, from twelve different places.",
+      "stories": [
+        {
+          "kicker": "Awards",
+          "headline": "An Awards Show Starts At Half Past Midnight British Time And Asks A Grown Man To Stay Up",
+          "satire": "Terry says the master race does not go to bed on awards night, it dresses for it, and he has laid out a velvet jacket and a family bag of crisps for the world premieres. Reggie says half past twelve is a disgraceful hour to be offered anything, and he will watch the lot over breakfast at no cost to his beauty. Terry says by then every trailer will be spoiled. Reggie says spoiled is how he likes his breakfast. Terry will be asleep in the velvet by quarter to one, my old son, and Reggie has already billed him for the crisps.",
+          "real": "PC Gamer reported on 10 December that The Game Awards take place live in Los Angeles at 4.30pm Pacific on Thursday 10 December, which is 12.30am on Friday 11 December in London. Places to watch include YouTube, Twitch and Facebook, with award presentations alongside new trailers, music and guest appearances.",
+          "source": {
+            "name": "PC Gamer",
+            "url": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/"
+          }
+        },
+        {
+          "kicker": "Free games",
+          "headline": "A Shop Hides A Free Game Behind A Curtain Until Four O'Clock And Expects Everyone To Behave",
+          "satire": "Terry says he has already guessed the mystery game, then guessed again, and has bought all of his guesses at full price this morning to be on the safe side. Reggie says that is the single most upsetting thing he has heard since postage went up. A free game with a surprise in it is the finest product in retail, and he has set an alarm, a second alarm and a neighbour. Terry says the master race does not queue for freebies. Reggie says then kindly shift, because you are stood in it. Reggie takes this one without spending a penny.",
+          "real": "Everything Edinburgh reported on 8 December that the Epic Games Store's first mystery free game of its holiday season unlocks at 4pm UK time on Thursday 10 December and stays free to claim until 4pm on 17 December. Epic had not named it. The store's Holiday Sale starts at the same time and runs to 7 January 2027.",
+          "source": {
+            "name": "Everything Edinburgh",
+            "url": "https://everythingedinburgh.com/games/gaming/epic-mystery-games-2026/"
+          }
+        },
+        {
+          "kicker": "Steam Deck",
+          "headline": "A Handheld Gets An Update So Thirty Frames A Second Can Finally Mean Thirty",
+          "satire": "Terry says this is the greatest day in the history of frames and he has read the patch notes aloud to the dog, twice. His frame limiter now limits with real manners, and no other human being could feel the difference as keenly as he does. Reggie says he has been getting thirty frames on certain things for years and nobody sent him an announcement. Terry says it is about timing. Reggie says so is buying a Pro, and he is timing his beautifully, for roughly the next decade. Honours to Terry, until Reggie asks what he was playing and the answer is the settings menu.",
+          "real": "Valve's Steam news page announced SteamOS 3.9.8 for all Steam Deck users on 9 December. It improves frame timing when using the framerate limiter, both with and without VRR, and fixes a case where a game capped at a multiple of the limit, such as 30 frames a second under a 60 limit, could drop below it.",
+          "source": {
+            "name": "Steam News",
+            "url": "https://store.steampowered.com/news/app/1675200/view/687524796634759350"
+          }
+        },
+        {
+          "kicker": "Switch",
+          "headline": "A Cosy Creature Game Hands Out A Drone Camera And Room For Two Hundred Holiday Snaps",
+          "satire": "Reggie says two hundred photos is a dangerous number to give a man, and he can see Terry taking a hundred and ninety of the same bench. Terry says it is a very good bench and the drone will do it justice from above. Reggie says in that case he will be setting up as a wedding photographer to the creatures, packages from three berries, drone shots extra. Terry says the master race would have modded in a thousand slots. Reggie says the master race cannot find the one picture it wants out of the three on its desktop. Reggie has the better album, which is to say fewer benches.",
+          "real": "GAMINGbible reported on 9 December that the free Pokémon Pokopia version 3.0.0 update raises the photo album limit from 80 to 200, adds a drone camera and photo decorating, allows up to three Cloud Islands per user and increases the number of Pokémon that can appear in a single town.",
+          "source": {
+            "name": "GAMINGbible",
+            "url": "https://www.gamingbible.com/news/platform/nintendo/pokemon-pokopia-adds-feature-free-3-0-update-003553-20261209"
+          }
+        },
+        {
+          "kicker": "Minecraft",
+          "headline": "A Block-Building Game Teaches A Controller To Be A Mouse If You Lay It Down On Something Flat",
+          "satire": "Terry stands up. At last, he cries, the consoles have discovered the mouse, and he would like it known that he was there first with a mat, a wrist rest and a name for it. The mouse is called Gerald. Reggie says Gerald can sit down, because a thing that is a controller on Monday and a mouse on Tuesday is two for the price of one, and that is retail poetry. Terry says it still needs a flat surface. Reggie says he has an ironing board that has been waiting years for a career. Gerald loses on value, and the ironing board has been promoted.",
+          "real": "Nintendo Life reported on 9 December that Minecraft's free Deep Freeze content drop officially adds Joy-Con 2 mouse mode on Switch 2, with a new settings page for it, and increases the maximum storage for world data. It also brings a new ice cave biome and a frosty creature called the Frostbite.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/minecrafts-deep-freeze-content-drop-adds-two-welcome-updates-on-switch-2"
+          }
+        },
+        {
+          "kicker": "PS Plus",
+          "headline": "A Subscription Wheels Out A Little Robot, A Space Epic And A Toy Brick Party For Christmas",
+          "satire": "Reggie says he is a PS5 man and this is his Christmas, hamper and all, and he will be rationing the little robot so it lasts until Easter. Terry says the master race owns everything outright and bows to no monthly fee, then asks, ever so casually, whether he could come round on the twenty-second for the brick party. Reggie says certainly, admission is a tin of biscuits and a written admission that the console is lovely. Terry brings the biscuits and says the console is adequate. Reggie keeps the lid on the tin and calls it a draw, which for Reggie is a defeat.",
+          "real": "Kotaku reported on 9 December that Astro Bot, Mass Effect Legendary Edition and Dynasty Warriors: Origins join the PS Plus Extra and Premium catalogue on 15 December, with LEGO Party!, Marvel Cosmic Invasion and Tales of the Shire following on 22 December. The Alters was added on 9 December.",
+          "source": {
+            "name": "Kotaku",
+            "url": "https://kotaku.com/the-december-2026-ps-plus-catalog-update-is-unbelievably-good-2001006735"
+          }
+        },
+        {
+          "kicker": "PS5",
+          "headline": "A Diver Gets A Free Giant Monster, Provided You Collect It Before New Year",
+          "satire": "Reggie says free, giant and a deadline are the three most beautiful words in the language, and he does not care that it is four. He has claimed it and he does not even own the game yet. Terry says that is madness, you cannot hoard a monster for a game you have not bought. Reggie says watch me, my old son, the game will be in a sale by spring and the monster will be sat there waiting, paid for in full with nothing. Terry asks whether the master race gets one, notices the box says PS5, and goes very quiet. Reggie's round, and he is insufferable about it.",
+          "real": "Push Square reported on 9 December that Dave the Diver's Godzilla Content Pack is free on PS5 until it is delisted on 31 December, and anyone who redeems it before then keeps it. The Godzilla content unlocks after Chapter 5 of the main game.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/dave-the-divers-godzilla-dlc-free-before-ps5-delisting"
+          },
+          "link": {
+            "text": "Fond of things in the water? Try Ferret's Ditch.",
+            "url": "ferrets-ditch.html"
+          }
+        },
+        {
+          "kicker": "Retro",
+          "headline": "Three Games From The First Xbox Wander Onto PC And One Of Them Brought A Motorbike",
+          "satire": "Terry says welcome home, lads, as though he has been keeping the porch light on for a gladiator school and a mummy for two decades. He has installed all three and will play none until he has chosen a controller. Reggie says he had these the first time round on a disc from a market stall, and paying twice for your youth is how they get you. Terry says one of them is a motorbike game with stunts. Reggie says he did a stunt on a moped in Fulham once and is still owed for the dustbin. Terry keeps the porch light, and Reggie keeps the grievance.",
+          "real": "Windows Central reported on 9 December that MX Unleashed, Sphinx and the Cursed Mummy and Gladius have joined Xbox backwards compatibility on PC. Crimson Skies, Morrowind and Fuzion Frenzy have also been given achievements on both PC and Xbox consoles.",
+          "source": {
+            "name": "Windows Central",
+            "url": "https://www.windowscentral.com/gaming/xbox/3-underrated-og-xbox-games-come-to-pc-alongside-achievements-for-the-elder-scrolls-iii-morrowind-crimson-skies-and-fuzion-frenzy"
+          },
+          "link": {
+            "text": "Fancy two wheels, or four paws? Try Kitty Grand Prix.",
+            "url": "kitty-grand-prix.html"
+          }
+        },
+        {
+          "kicker": "Hardware",
+          "headline": "A Chunky Retro Handheld Arrives In British Shops With A Trackball On It, Because Of Course It Has",
+          "satire": "Reggie says a trackball on a handheld is the most civilised thing since the heated towel rail, and over two hundred games is under seventy-five pence apiece, which he worked out on the bus. Terry says the master race has ten thousand games and a Steam Deck with two trackpads. Reggie says two flat squares are not a ball, and you cannot give a square a good spin. Terry has a go at spinning a trackpad and is still there. The ball wins. Reggie will now wait for it to come down in price, ideally to a figure he can find down the sofa.",
+          "real": "Time Extension reported on 8 December that My Arcade's Atari Gamestation Go is now shipping in the UK and Europe, priced at £149.99 at Argos and Menkind. It has a 7-inch screen, a paddle, a trackball and a keypad, with more than 200 built-in games.",
+          "source": {
+            "name": "Time Extension",
+            "url": "https://www.timeextension.com/news/2026/12/the-atari-gamestation-go-handheld-console-is-now-shipping-in-uk-and-eu"
+          },
+          "link": {
+            "text": "Bargain-hunting? Have a free go in the Arcade.",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "A Game Moves Onto Phones And Hands Over The First Four Episodes Without Asking For A Penny",
+          "satire": "Terry says he bought it on day one, at full price, on a proper machine, and finds this free sample business deeply unserious. Reggie says four episodes for nothing is a complete evening, and he intends to be very satisfied at the halfway point and never find out what happens. Terry says you cannot do that, it is a story. Reggie says he has not seen the end of a film since the video shop shut. Terry offers to tell him the ending. Reggie says it will cost Terry, not him, invoice in the post, and somehow Terry is the one reaching for his wallet.",
+          "real": "Notebookcheck reported on 7 December that Dispatch was due on iOS and Android on 9 December, with Google Play Games on PC support the same day. The first four of its eight episodes are free, and a one-time purchase of $19.99, with prices varying by region, unlocks the full game.",
+          "source": {
+            "name": "Notebookcheck",
+            "url": "https://www.notebookcheck.net/Dispatch-mobile-launch-release-date-price-and-free-episodes.1470715.0.html"
+          }
+        },
+        {
+          "kicker": "UK charts",
+          "headline": "The British Games Chart Looks At Its Top Five And Decides Nobody Needs To Move",
+          "satire": "Terry says the master race does not trouble itself with boxes, and what is a boxed chart anyway, a museum. Reggie says a box is a thing you can sell afterwards, lend at interest or prop under a wobbly table, and he would like to see Terry do that with a download. Terry says his downloads never wobble. Reggie says the top five have not wobbled either, they are sat there like regulars at the bar. Terry admits he would quite like a box to hold. Reggie happens to have one, empty, very reasonable. Sold, to the man who does not do boxes.",
+          "real": "Nintendo Everything reported on 7 December that in the UK software sales chart for the week ending 5 December, Grand Theft Auto VI stayed first, followed by EA Sports FC 27, The Legend of Zelda: Ocarina of Time, Nintendo Switch Sports Resort and Mario Kart World. Rayman Legends: Retold debuted at number seven.",
+          "source": {
+            "name": "Nintendo Everything",
+            "url": "https://nintendoeverything.com/uk-software-sales-chart-for-the-week-ending-december-5-2026-zelda-in-the-top-3-rayman-legends-retold-debuts/"
+          }
+        },
+        {
+          "kicker": "Announcements",
+          "headline": "A British Studio Is Making A Detective Game That Looks Deliberately Like Your Old Console",
+          "satire": "Terry says he has waited all his life to point and click at a cup of coffee in glorious chunky pixels, and has pre-prepared a slice of pie. Reggie says a modern game dressed up as an old one is a liberty, because he still has the old console and the old telly and could have had his eyes go square for free. Terry says the master race will run it at an enormous frame rate. Reggie says a pixel the size of a paving slab does not care how often you look at it. For once Terry has no answer, so he eats the pie. Reggie calls that theft, and he was not even offered a crust.",
+          "real": "VGC reported on 9 December that UK studio Observer Interactive is developing an official Twin Peaks detective game for PS5, Xbox Series X/S, Switch 2 and PC, with a deliberately pixelated look in the style of the original PlayStation era.",
+          "source": {
+            "name": "VGC",
+            "url": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/"
+          }
+        }
+      ],
+      "terry": "And that, ladies and gentlemen, is Thursday: a late night for the awards, a surprise at four, a drone over a bench and an ironing board with a new job! Everything in the big type is made up, the boxes are real, and Gerald the mouse would like it known he is not upset. Back soon!",
+      "reggie": "Facts in the boxes, my old son, patter on top, no extra charge. Twelve stories, one apiece from twelve places, which is what I call spreading your custom. Claim your freebies, mind the deadlines, and if anyone asks after my pie, I never got any. Back soon."
+    },
+    {
       "date": "2026-12-09",
       "title": "A Novelty App Sends You For A Coffee, A Telly Learns To Stream A Blockbuster, Signing Up Takes Fourteen Seconds And Racing Comes To A Demolition Game",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Nine stories today, every one dated and sourced, from five different places.",
