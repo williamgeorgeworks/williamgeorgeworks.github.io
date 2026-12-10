@@ -1,6 +1,135 @@
 {
  "editions": [
   {
+   "date": "2026-12-10",
+   "title": "A Confused Big Coat, A Twelve-Hour Beef Log, A Toilet Card Swap, A Robin On A Mission And A Great Many Brooding Visitors",
+   "standfirst": "A full dozen today from Terry and Reggie. Everything in big type is made up. Everything in the boxes is real.",
+   "stories": [
+    {
+     "kicker": "Weather",
+     "headline": "Monday Could Reach 16 Degrees In Places, So The Nation's Big Coat Has Asked For Clarification",
+     "satire": "The Met Office has served up the full buffet: frost, showers, a spot of hill snow and then, on Monday, a mild turn that could leave parts of eastern Scotland and eastern England feeling oddly pleased with themselves. Britain will now spend the weekend scraping a windscreen and the start of the week carrying a jumper under one arm like an unwanted baguette. Beyond that the jet stream is considering its options. Terry has dressed for all five forecasts at once and can no longer fit through the studio door. Reggie is renting out half a coat, by the sleeve, my old son.",
+     "real": "The Met Office's 10-day forecast, published on 9 December, said Saturday would start with a sharp frost in eastern areas before rain arrived from the west, with possible hill snow over central Scotland, and that Monday 14 December would turn much milder, with 15 to 16C possible in eastern Scotland and eastern England.",
+     "source": {
+      "name": "Met Office",
+      "url": "https://www.metoffice.gov.uk/blog/2026/10-day-trend-brief-cold-before-milder-and-unsettled-conditions"
+     }
+    },
+    {
+     "kicker": "Travel",
+     "headline": "A Direct Train To The Alps Is Back, And Your Skis Can Come Too, Provided You Can Actually Lift Them",
+     "satire": "From London on a Saturday morning, a train will carry you towards the French Alps, with one change at Lille and a luggage allowance that includes your skis. There is no weight limit, only the stern requirement that you carry the bags yourself, which turns every holidaymaker into a competitor in an unadvertised strongman event. Some trains offer nothing but a vending machine on the final leg, so the true Alpine delicacy may be a bag of crisps bought in a hurry. Terry has packed a fondue set. Reggie will carry it for you at a rate best discussed once you are moving.",
+     "real": "Yahoo News UK, republishing The Independent on 9 December, reported that Eurostar Snow will leave St Pancras at 9.01am on Saturdays from 19 December, changing at Lille and reaching Bourg-Saint-Maurice around 6pm, with up to two bags, a hand bag and skis or a snowboard included.",
+     "source": {
+      "name": "Yahoo News UK",
+      "url": "https://uk.news.yahoo.com/eurostar-launches-winter-ski-trains-162540157.html"
+     }
+    },
+    {
+     "kicker": "Advertising",
+     "headline": "A Burger Chain Has Replaced The Yule Log With Twelve Hours Of Beef, And The Armchair Has Never Been So Confused",
+     "satire": "Where once there crackled a log, there now sizzles Wagyu, for twelve uninterrupted hours, on the television, doing a very passable impression of a cosy evening. Families will gather round, warm their hands on absolutely nothing and slowly develop strong opinions about brioche. Grandad will insist the beef needs turning. The cat will sit in front of the screen and file a formal complaint about the lack of actual dinner. Terry has already watched it twice, which is mathematically a full day. Reggie is selling the smell separately, in a tasteful jar, no refunds once sniffed.",
+     "real": "Retail Times reported on 9 December that Burger King UK has released a 12-hour looping video called the Camembert Wagyule Log, which swaps burning logs for Wagyu beef cooking over the brand's flame, on its YouTube channel to promote its festive menu.",
+     "source": {
+      "name": "Retail Times",
+      "url": "https://retailtimes.co.uk/burger-king-uk-creates-12-hour-virtual-fireplace-video-of-wagyu-beef-for-its-new-christmas-marketing-campaign/"
+     }
+    },
+    {
+     "kicker": "Prices",
+     "headline": "A Christmas Dinner For Eight Now Costs £8.47 With A Loyalty Card, Leaving Plenty Over For An Argument About Who Does The Washing Up",
+     "satire": "Eight people can be fed for £1.06 a head, which is a remarkable sum and roughly what it costs to lose a cracker joke down the side of the sofa. The vegetables are 8p a bag, so the humble parsnip has never been so affordable or so smug. Hosts will now have to find something else to sigh about, such as the chairs, of which there are six. Terry plans to invite forty people and see what happens to the maths. Reggie offers a premium seating package, an upturned crate and a cushion with history, at a price that makes the turkey look like charity.",
+     "real": "Brit Brief reported on 9 December that Tesco has launched a Christmas dinner deal for eight at £8.47 for Clubcard members, including a 3kg turkey at £7.05 and potatoes, carrots, parsnips and sprouts at 8p each, running from 19 December to Christmas Day.",
+     "source": {
+      "name": "Brit Brief",
+      "url": "https://britbrief.co.uk/business/retail/tesco-launches-847-christmas-dinner-deal-for-members.html"
+     }
+    },
+    {
+     "kicker": "Food",
+     "headline": "Six In Ten Would Never Remove A Christmas Dinner Food, Even If Nobody Else Likes It, So The Sprout Has Tenure",
+     "satire": "A survey has confirmed what every table already knew: somewhere there is one person guarding a dish that nobody else will touch, and they will not be moved. It might be cranberry sauce, which was the subject of particular interest, given who paid for the research. It might be something grey in a bowl that has appeared every December since before records began. Roast potatoes, naturally, need no bodyguard. Terry would defend his trifle with a garden rake. Reggie has a protection service for unpopular side dishes, one spoonful guaranteed eaten per year, invoice follows the pudding.",
+     "real": "Brit Brief reported on 9 December that a survey commissioned by cranberry brand Ocean Spray found 60% of people have foods they would never remove from the Christmas dinner table even if they were the only one who liked them, while 79% said roast potatoes should feature.",
+     "source": {
+      "name": "Brit Brief",
+      "url": "https://britbrief.co.uk/business/consumers/third-eat-festive-foods-for-nostalgia-survey-finds.html"
+     }
+    },
+    {
+     "kicker": "Sweet Things",
+     "headline": "The Chocolate Orange Matchstick Has Moved Into A Doughnut, Without Telling The After Dinner Mint",
+     "satire": "Two of December's most trusted objects have been introduced to one another and appear to be getting on. The slim chocolate stick, usually found being rationed from a long box by someone's aunt, has now taken up residence on a ring of fried dough. Purists will ask whether it is still a Matchmaker if you cannot use it to pretend you are conducting an orchestra. Terry has tried to, with a whole dozen, and the studio carpet will never recover. Reggie is offering the hole from the middle of each doughnut as a separate limited edition, very light, easy to post.",
+     "real": "Retail Times reported on 9 December that Krispy Kreme UK and Ireland's Christmas range includes a new Chocolate Orange Matchmakers Doughnut, with single doughnuts priced from £2.79.",
+     "source": {
+      "name": "Retail Times",
+      "url": "https://retailtimes.co.uk/krispy-kreme-celebrates-the-festive-season-with-the-launch-of-its-christmas-range-including-new-matchmakers-doughnut/"
+     }
+    },
+    {
+     "kicker": "Phones",
+     "headline": "Two Thirds Of Us Use Group Chats Over Christmas, Mostly So Someone Can Ask What Time Dinner Is",
+     "satire": "Research has peered into the nation's phones and found the festive group chat hard at work: planning, gifting and, above all, being funny at people who are sitting in the same room. One cousin will announce they are five minutes away from a location forty miles off. Somebody's mum will reply to a message from Tuesday. A photograph of a collapsed gingerbread house will receive more feedback than any work you did all year. Terry is in sixty-three group chats and has muted himself. Reggie runs a tidy sideline leaving groups on your behalf, discreetly, with a thumbs up.",
+     "real": "Retail Times reported on 7 December that research by Snapchat among 2,000 Britons found 67% use group chats over Christmas, mainly for planning, gifting and humour.",
+     "source": {
+      "name": "Retail Times",
+      "url": "https://retailtimes.co.uk/snapchat-research-shows-the-group-chat-is-reshaping-christmas-shopping-habits/"
+     }
+    },
+    {
+     "kicker": "Tech",
+     "headline": "A Speed Testing App Has Had A Redesign, So You Can Now Watch Your Slow Wi-Fi In Dark Mode",
+     "satire": "The buffering has been given a makeover. There is a fresh gauge, a light theme and a dark theme, so the number that disappoints you can now do so in the shade of your choosing. The household ritual is unchanged: one person stands in the kitchen holding a phone aloft like a lantern while another shouts from upstairs that it was fine a minute ago. For the technically minded there is more detail; for everyone else there is a needle that wobbles and a long, long sigh. Terry has tested his connection to the vending machine. Reggie can boost your signal with a coat hanger, installation extra.",
+     "real": "ISPreview reported on 9 December that nPerf has released a redesigned version of its speed testing app for iOS, Android and PC or Mac, with a new speed gauge, light and dark themes and two levels of detail.",
+     "source": {
+      "name": "ISPreview",
+      "url": "https://www.ispreview.co.uk/index.php/2026/12/nperf-launch-new-fixed-broadband-and-mobile-speed-testing-app.html"
+     }
+    },
+    {
+     "kicker": "Local",
+     "headline": "A Cornish Town's Toilet Card Has Stopped Working, And Holders Must Trade It In Like A Vintage Collectable",
+     "satire": "In Looe, the old card and the new entry system are no longer on speaking terms. Residents must exchange it at the library, bringing proof of address, in what is surely the most bureaucratic route yet devised to a very simple appointment. The replacement allows up to thirty uses a month, a figure someone has clearly sat down and thought about at length, possibly with a chart. Regulars will want to budget wisely towards the end of the month. Terry is demanding a loyalty stamp on every tenth visit. Reggie is trading unused visits on the secondary market, strictly cash, no time wasters.",
+     "real": "CornishStuff reported on 9 December that Looe Town Council's old Residents' Toilet Cards no longer work with its updated entry system, and that a new card, for PL13 residents, costs a one-off £5 and allows up to 30 uses a month.",
+     "source": {
+      "name": "CornishStuff",
+      "url": "https://cornishstuff.com/looe/looes-residents-toilet-card-old-cards-no-longer-work/"
+     }
+    },
+    {
+     "kicker": "Books",
+     "headline": "A New Bookshop Already Has Gaps On Its Shelves, Which In Most Houses Would Be Called Finally Having Room",
+     "satire": "Less than a month after opening near Wadebridge, a bookshop has run into the happiest of problems: people keep taking the stock home, having paid for it. The staff are now restocking around what customers ask for, which means somewhere a van is racing through the lanes with a box of local maps and nature writing. Meanwhile, millions of households have bedside piles of unread books and would like it known that they, too, are an independent outlet. Terry has bought a walking guide and has not walked. Reggie offers books by the yard for video calls, spines only, very learned.",
+     "real": "CornishStuff reported on 8 December that Corners Bookshop at Hawksfield, near Wadebridge, which opened on 18 November, already has gaps on its shelves and is restocking around customer requests before Christmas.",
+     "source": {
+      "name": "CornishStuff",
+      "url": "https://cornishstuff.com/wadebridge/hawksfields-new-bookshop-is-already-leaving-gaps-on-its-shelves/"
+     }
+    },
+    {
+     "kicker": "Outdoors",
+     "headline": "A Robin Has Been Given A Mission In A Cornish Wood, And Children Are Expected To Audit The Results",
+     "satire": "At Cardinham Woods a robin is travelling through the forest attempting to spread festive cheer to the wildlife, and young visitors must find out whether it works. No pressure on the bird, then. The squirrels are reportedly hard to impress, the owl wants to see the paperwork and the badger has not opened the door since October. Parents, meanwhile, will discover the true purpose of any winter trail, which is to get everyone tired enough to sit down. Terry has offered the robin a chat show slot. Reggie has offered to manage it, taking a very modest fifteen worms in the hundred.",
+     "real": "CornishStuff reported on 9 December that a Christmas trail called Robin's Merry Mission is running at Cardinham Woods near Bodmin, starting from the Callywith Wood Walk, with children finding out whether Robin's mission to cheer the woodland wildlife succeeds.",
+     "source": {
+      "name": "CornishStuff",
+      "url": "https://cornishstuff.com/forestry-england/cardinham-woods-christmas-trail-help-robin-with-his-merry-mission/"
+     }
+    },
+    {
+     "kicker": "Culture",
+     "headline": "Stately Homes Are Bracing For A Fresh Wave Of Visitors, All Hoping To Stride Across A Lawn Looking Brooding",
+     "satire": "A new screen Pride and Prejudice has arrived, and the country's grand houses know what comes next. Car parks will fill with people practising a meaningful glance at a gravel path. The tearoom will run low on scones. At least one gentleman in a cagoule will emerge from the shrubbery expecting applause and receive only directions to the toilets. Gardeners are preparing to be asked, forty times a day, which window is the window. Terry has bought a frilled shirt and is not taking it off. Reggie is hiring out damp-look hair at a sensible hourly rate, lake not included.",
+     "real": "ITV News reported on 6 December that the National Trust expects more visitors after Netflix's Pride and Prejudice adaptation, in which West Wycombe Park plays Netherfield, and that annual visits to Lyme, used in the 1995 BBC version, rose from about 50,000 before 1995 to about 350,000 now.",
+     "source": {
+      "name": "ITV News",
+      "url": "https://www.itv.com/news/2026-12-05/national-trust-prepares-for-boom-in-visitors-after-netflix-pride-and-prejudice"
+     }
+    }
+   ],
+   "terry": "What a show, ladies and gentlemen, twelve stories and not a quiet one among them! A coat in crisis, skis on the train, beef on the telly, dinner for eight, a sprout with a job for life, a doughnut with a stick in it, a group chat that never sleeps, buffering in two colours, a toilet card for the scrapbook, a bookshop running short of books, a robin under review and a frilled shirt I refuse to remove. The big print is nonsense, the boxes are real. See you tomorrow!",
+   "reggie": "Twelve of the finest, my old son, and the paperwork is attached. One coat sleeve, hired. One fondue set, carried. One jar of beef aroma, sniffed and therefore sold. A crate with a cushion, a bodyguard for a trifle, a bag of doughnut holes, a discreet exit from your cousin's group chat, a coat hanger, some second-hand toilet visits, a yard of spines, a robin's management fee and damp hair by the hour. Total: a nice little earner, payable by Friday. Mind how you go."
+  },
+  {
    "date": "2026-12-09",
    "title": "A Mild And Unsettled Week, A Dearer Christmas Dinner, A Salad Cream Sensation, A Sixty-Ticket Mince Pie Hunt And A Broadband Goodbye",
    "standfirst": "Nine stories today from Terry and Reggie, a few short of the usual dozen, because only nine passed our checks for being recent, properly sourced and light-hearted. Everything in big type is made up. Everything in the boxes is real.",
