@@ -1,6 +1,147 @@
 {
   "editions": [
     {
+      "date": "2026-12-11",
+      "title": "A Big Game Cleans Up Overnight, A Mystery Turns Out To Be A Boat, Dogs Do Their Own Research And A Moomin Door Is Left Open",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced, from twelve different places.",
+      "stories": [
+        {
+          "kicker": "Awards",
+          "headline": "Britain Wakes To Find A Very Large Game Has Taken Most Of The Silverware While It Slept",
+          "satire": "Terry stayed up in the velvet jacket and says he saw every award with his own eyes, apart from the ones that happened behind his eyelids. Reggie slept like a lord, got the whole lot with his toast, and is therefore eight hours fresher at no extra cost. Terry says a true champion buys the winner on day one. Reggie says a wiser one waits until the winner has been marked down, then enjoys the trophies for nothing. Terry says that is not the same as playing it. Reggie says nor is snoring through it. A draw, with crumbs.",
+          "real": "VGC reported on 11 December that Grand Theft Auto VI won Game of the Year at The Game Awards, along with other awards including Best Narrative and Best Score & Music. Best Art Direction went to The Legend of Zelda: Ocarina of Time.",
+          "source": {
+            "name": "VGC",
+            "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
+          }
+        },
+        {
+          "kicker": "Remasters",
+          "headline": "A Cartoon Family Gets Its Old Car Back, And Grown Adults Pretend They Are Not Thrilled",
+          "satire": "Terry is on his feet. He says he has waited since before he owned a waistcoat for this, and he will buy it at one second past midnight in summer 2027 at whatever they care to ask. Reggie says the motor first appeared in 2003, so by his reckoning it is a classic, and classics should be had for classic money. He is prepared to wait until summer 2028. Terry says the master race drives it first. Reggie says the master race can go ahead and find the potholes. Terry does a lap of the sofa making engine noises and clips the pouffe. Reggie takes the round without leaving his chair.",
+          "real": "GameSpot reported on 10 December that The Simpsons: Hit & Run, first released in 2003, is getting a full remaster due in summer 2027 on PS5, Xbox Series X|S, Nintendo Switch 2 and PC. Beenox is developing it and Activision is publishing.",
+          "source": {
+            "name": "GameSpot",
+            "url": "https://www.gamespot.com/articles/the-simpsons-hit-and-run-returns-in-summer-2027/"
+          },
+          "link": {
+            "text": "More daft driving: Kitty Grand Prix",
+            "url": "kitty-grand-prix.html"
+          }
+        },
+        {
+          "kicker": "Free games",
+          "headline": "The Thing Behind The Curtain Turns Out To Be A Boat, And Three Boats Inside It",
+          "satire": "Terry reminds the room that he bought all of his guesses yesterday, and is now going through the receipts looking for a boat. Reggie, who set two alarms and a neighbour, has claimed the lot for nothing and is already calling himself Admiral. Terry says no member of the master race takes orders from a man who got his fleet free. Reggie says three ships, my old son, and he is open to chartering two of them at very reasonable day rates. Terry asks to hire one. Reggie takes a deposit. Terry then remembers it is free on his own account and asks for the money back. Reggie says the tide has gone out.",
+          "real": "Notebookcheck reported on 10 December that the Epic Games Store's first mystery free game of the holiday season is Skull and Bones Deluxe Edition, a naval action game, claimable until 17 December. The giveaway includes a boost with three fully equipped ships and some materials.",
+          "source": {
+            "name": "Notebookcheck",
+            "url": "https://www.notebookcheck.net/Epic-Games-Store-reveals-first-mystery-free-game-of-the-holiday-season-and-it-s-an-open-world-pirate-RPG.1474295.0.html"
+          },
+          "link": {
+            "text": "Big games, small prices: the arcade",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "Twenty-Seven Games Queue Up Outside One Console And Several Of Them Want Spring",
+          "satire": "Reggie has the dates on the back of a gas bill and has gone a bit pale. January, February, April twice, May: he says no honest wallet can be in that many places. Terry says simply buy them all on the day, it is very restful, you never have to think again. Reggie says you never have to eat again either. Terry says he has a spreadsheet for pre-orders with colours in it. Reggie has a spreadsheet too, and every row says 'wait'. By May he expects the January ones to be reduced, which will fund nothing but his sense of superiority. He wins the spring on patience alone.",
+          "real": "The PlayStation Blog listed 27 games for PS5 from The Game Awards on 10 December. They include Until Dawn 2 on 28 January 2027, Metro 2039 on 4 February, Spyro: A Realm Beyond on 2 April, Exodus on 7 April and God of War Laufey on 20 May.",
+          "source": {
+            "name": "PlayStation Blog",
+            "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/"
+          }
+        },
+        {
+          "kicker": "Technology",
+          "headline": "Technology That Will Change Your Future Turns Out To Be Inside A Video Game",
+          "satire": "Terry had cleared a shelf. He had told the postman. He was fully prepared to have his future changed by teatime and had already decided what he would do with the old one. Reggie says he has seen this before down the market: marvellous glowing gadget, comes with its own initials, only works if you live in the story. Terry says a hand that lights up green would still look tremendous next to his rig. Reggie offers him a bicycle lamp and a mitten for a fiver. Terry says the master race does not wear mittens. Then he asks if the lamp does other colours. Sold, my old son.",
+          "real": "PC Gamer reported on 11 December that the new technology teased before The Game Awards is the Secure Optical Uploader, or SOUL, a glowing green hand implant that exists inside the narrative shooter Judas. The game is due in 2027.",
+          "source": {
+            "name": "PC Gamer",
+            "url": "https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/"
+          }
+        },
+        {
+          "kicker": "Hardware",
+          "headline": "A Console Puts On A Deep Red Outfit And Leaves The Game Out Of The Box",
+          "satire": "Reggie has read it three times. A special console, a special dock, special red controllers, and for the game itself you apply elsewhere. He says you get the whole theatre and book the actor separately, which is grand opera, and he takes his hat off. Terry wants one immediately, and a second to keep sealed, and says the Japanese menus are no obstacle to a man of his breeding. Reggie asks him to say 'settings' in Japanese. Terry says he navigates by instinct. Twenty minutes into the pretend demonstration he has set the clock to the wrong continent and renamed himself by accident.",
+          "real": "Nintendo Everything reported on 11 December that Nintendo has announced a Switch 2 The Duskbloods Limited Edition, due on 18 March 2027 at 62,980 yen including tax, with deep red Joy-Con 2 and a themed dock. The Japanese-language system version does not include the game.",
+          "source": {
+            "name": "Nintendo Everything",
+            "url": "https://nintendoeverything.com/nintendo-switch-2-the-duskbloods-limited-edition-revealed-collectors-edition-amiibo/"
+          }
+        },
+        {
+          "kicker": "Fishing",
+          "headline": "A Small Game Invites You To Catch A Hundred Million Fish Before Tea",
+          "satire": "Terry has it on the Steam Deck already and says he is on his fourteenth fish, which at this rate puts him home some time after the pyramids wear down. Reggie says a hundred million fish is not a hobby, it is a wholesale operation, and he would like the chip shop contract. There is a discount until the eighteenth, so for once he buys before Terry has finished boasting. Terry says a real angler pays full price. Reggie says a real angler would be paying extra for the same haddock. Terry looks at the receipt, then at the sea. Reggie lands this one.",
+          "real": "A Games Press release dated 8 December announced that Fish Them All!, an incremental fishing game about catching 100 million fish, had launched on Steam. It lists Windows, macOS and Steam Deck, a price of US$5.99 with 20% off until 18 December, and a free demo.",
+          "source": {
+            "name": "Games Press",
+            "url": "https://www.gamespress.com/en-US/Fish-Them-All-an-Incremental-Fishing-Game-About-Catching-100-Million-F"
+          },
+          "link": {
+            "text": "Quieter waters: Ferret's Ditch",
+            "url": "ferrets-ditch.html"
+          }
+        },
+        {
+          "kicker": "Cosy",
+          "headline": "A Moomin Opens A Little Door Every Day And Two Men Cannot Be Trusted With It",
+          "satire": "Reggie says one door a day, as nature intended, with a cup of tea and a moment of quiet. Terry has opened them all in one sitting, up to and including Christmas Eve, and is now wandering about on the eleventh asking when the turkey is. Reggie says this is what comes of buying things the minute they exist. Terry says it is allowed, the game lets you, he checked. Reggie says the game also lets you show a bit of restraint. Then Reggie is found peeping at door nineteen behind a newspaper. He says he was inspecting the hinge. Nobody wins, but the tree looks lovely.",
+          "real": "Gamer Social Club reported on 9 December that Moomintroll: Winter's Warmth has a free Advent Calendar update, with a new encounter each day from 1 to 24 December as Moomintroll and friends prepare for Christmas. Players can open a door daily or play them all in one go.",
+          "source": {
+            "name": "Gamer Social Club",
+            "url": "https://gamersocialclub.ca/2026/12/09/free-advent-calendar-available-in-moomintroll-winters-warmth/"
+          }
+        },
+        {
+          "kicker": "Indies",
+          "headline": "Dogs Take On The Robots, And Research Is Carried Out From The Rear",
+          "satire": "Terry, who has hosted many programmes but never one like this, reads out that sniffing another dog lets you enter its inner world, and has to have a lie down. Reggie says it is the most efficient interview technique he has ever heard of and wonders why chat shows persist with questions. Terry says the master race would require a very high resolution nose. Reggie says the one thing no amount of graphics card has yet delivered, thank heavens. Terry says give it time. Reggie opens a window. He then offers to be the dogs' agent at ten per cent of all parcels recovered. Terry is outvoted by the spaniel.",
+          "real": "GamingOnLinux reported on 10 December that Dogs vs Robots, shown at Day of the Devs, is an online co-op adventure from Tender Claws in which packs of dogs fight back against a machine-dominated world. Sniffing other dogs' backsides lets you enter their surreal inner worlds.",
+          "source": {
+            "name": "GamingOnLinux",
+            "url": "https://www.gamingonlinux.com/2026/12/heres-everything-shown-at-day-of-the-devs-the-game-awards-digital-showcase-2026/"
+          }
+        },
+        {
+          "kicker": "Sport",
+          "headline": "A Whole Shelf Of Sports Games Goes Free For The Weekend And The Sofa Fills Up",
+          "satire": "Reggie has cancelled everything until Sunday night. He intends to be a footballer, an ice hockey player, a golfer and something in shoulder pads, all on the house, and has laid in biscuits. Terry says he owns his favourites already, at full price, on the day, and wears this like a rosette. Reggie says then you have paid for a weekend the rest of us are getting with the compliments of the management. Terry says his Steam Deck can do sport in the bath. Reggie says this is not about the bath. Come Monday he has tried everything and bought nothing, and describes it as his finest season.",
+          "real": "Xbox Wire announced on 10 December that EA SPORTS Free Play Days run from 10 to 13 December, with games including FC 27, Madden NFL 27, NHL 27, UFC 6 and PGA TOUR free to play for all Xbox members. F1 25 is included for Game Pass members.",
+          "source": {
+            "name": "Xbox Wire",
+            "url": "https://news.xbox.com/en-us/2026/12/10/free-play-days-ea-sports-takeover-december-2026/"
+          }
+        },
+        {
+          "kicker": "Festive",
+          "headline": "Eight Little Christmas Faces Arrive And Choosing One Takes The Entire Evening",
+          "satire": "Terry cannot decide between a festive Mario, a festive Luigi and a festive Toad, and says the occasion calls for all three and a rota. Reggie says you have one face, so wear one hat. Terry says the master race has had animated avatars with sparkles for years. Reggie says and has it made them any happier? There is a long silence. Terry admits his current one is a default grey outline he has been meaning to sort out since the spring. Reggie, deeply moved, picks Toad for him, wraps nothing, and sends an invoice for styling services: one consultation, one mushroom, payable by Twelfth Night.",
+          "real": "My Nintendo News reported on 7 December that Nintendo has released eight Christmas-themed Nintendo Switch Online profile icons, including Mario, Luigi and Toad, which can be customised. They are found in the Nintendo Switch Online section on Switch and Switch 2.",
+          "source": {
+            "name": "My Nintendo News",
+            "url": "https://mynintendonews.com/2026/12/07/christmas-themed-nintendo-switch-online-profile-icons-now-available/"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "A Walking Game Brings Out A Classic Edition Whose Big Feature Is Nothing New",
+          "satire": "Reggie is on his feet with respect. No new content, he says, and they have said so on the front, which is the most honest bit of salesmanship since 'sold as seen'. He proposes a Classic Reggie, identical to the current model, available now. Terry says he pays full price precisely for things that are new. Reggie says then walk past it. Terry says he cannot, it uses his real location, and he has already marched to the end of the garden to find a monster by the bins. A conqueror of worlds, in slippers, in December. Reggie watches from the kitchen window with a mince pie and declares victory indoors.",
+          "real": "Pocket Gamer's 10 December round-up of new mobile games lists Orna Classic for iOS and Android, a turn-based, pixel-art RPG tied to your real-world location. It describes it as the classic version of Orna: The GPS RPG, with no new content.",
+          "source": {
+            "name": "Pocket Gamer",
+            "url": "https://www.pocketgamer.com/new-weekly-mobile-games/december-10th-2026/"
+          }
+        }
+      ],
+      "terry": "And that, my glorious night owls, is Friday: a trophy cabinet, a flotilla, a spaniel with unusual methods and a Moomin calendar I have completely used up! Big type is invented, the boxes are real, and if anyone has a spare Christmas Eve I would be very grateful. Back soon!",
+      "reggie": "Boxes straight, patter crooked, my old son, which is how you like it. Mind the end dates on the freebies and the discount, open your doors one at a time, and if you spot Terry by the bins with his phone, leave him be. He is on a quest. Back soon."
+    },
+    {
       "date": "2026-12-10",
       "title": "An Awards Show Keeps Britain Up, A Free Game Hides Behind A Curtain, A Handheld Learns To Count To Thirty And A Controller Becomes A Mouse",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced, from twelve different places.",
