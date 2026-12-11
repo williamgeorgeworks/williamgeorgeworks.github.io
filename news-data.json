@@ -1,6 +1,139 @@
 {
  "editions": [
   {
+   "date": "2026-12-11",
+   "title": "A Frost With A Rinse, A Mint In Charge, A Dog Off The Hook, Horses In Two Halves And A Santa On Wheels",
+   "standfirst": "Twelve more for your Friday. The big print is pure invention; the boxes are where the facts live.",
+   "stories": [
+    {
+     "kicker": "Weather",
+     "headline": "Saturday Plans A Hard Frost Followed By Rain, So Windscreens Are Being Scraped Purely For The Pleasure Of Wetting Them",
+     "satire": "The weekend has arrived as a two-course meal: ice to start, then a generous ladle of wet. In the coldest spots you will need gloves, a scraper and the old loyalty card you sacrifice every winter, only for the whole job to be rinsed later on. Sunday offers sunny spells to some and persistent rain to others, which guarantees one relative on the phone describing blue skies in a tone nobody can forgive. Terry has gone out in sunglasses and snow boots. Reggie has a job lot of umbrellas, nearly all of them with a full set of ribs.",
+     "real": "A Met Office blog published on 10 December said Saturday would be frosty in central and eastern England, possibly down to -7 or -8C in places, before rain spread east, with Sunday brighter for some and persistent rain elsewhere.",
+     "source": {
+      "name": "Met Office",
+      "url": "https://www.metoffice.gov.uk/blog/2026/weekend-weather-frosty-start-gives-way-to-rain-before-brighter-spells-on-sunday"
+     },
+     "link": {
+      "text": "Peer at our own weather page",
+      "url": "weather.html"
+     }
+    },
+    {
+     "kicker": "Night Sky",
+     "headline": "Up To 120 Shooting Stars An Hour Are Possible, Which Is A Great Many Wishes For Someone Who Only Wanted A Parking Space",
+     "satire": "The universe is putting on a free show and the entry requirements are brutal: go somewhere dark, wait about half an hour and do not look at your phone. Half an hour! Without a phone! Millions will manage ninety seconds, check the time, undo all their hard work and report that space was a bit quiet. Those who persist will lie on a freezing lawn saying 'there's one' just after it has gone, to people looking the other way. The cheapest night out of the year still ends in a dispute about whether that was a plane.",
+     "real": "ITV News reported on 10 December that the Geminid meteor shower peaks overnight from 13 to 14 December, with up to 120 meteors an hour possible in ideal conditions, though most people will see fewer, and advised allowing about 30 minutes for eyes to adjust.",
+     "source": {
+      "name": "ITV News",
+      "url": "https://www.itv.com/news/2026-12-10/geminid-meteor-shower-up-to-120-shooting-stars-an-hour-expected-this-weekend"
+     }
+    },
+    {
+     "kicker": "Broadband",
+     "headline": "One Neighbourhood Averages 724 Megabits And Another Under Four, So Loading A Page Now Depends On Your Postcode's Mood",
+     "satire": "At one end of the table, a whole film arrives before you have sat down. At the other, the little spinning circle has been there so long that the family has given it a name and a place at Christmas lunch. The study does point out that this reflects what people have signed up for and how they tested, not just what is available, so somewhere a perfectly good fibre connection is waiting politely to be asked. Terry has started downloading the Christmas specials for 2029. Reggie, my old son, is selling patience in handy multipacks.",
+     "real": "ISPreview reported on 10 December that Broadband Genie's analysis of speed tests found Hendon the slowest neighbourhood at about 3.6Mbps and Northwick Park the fastest at about 724.4Mbps, though results reflect take-up and test conditions.",
+     "source": {
+      "name": "ISPreview",
+      "url": "https://www.ispreview.co.uk/index.php/2026/12/the-top-fastest-and-slowest-uk-neighbourhoods-for-broadband-speed-in-2026.html"
+     }
+    },
+    {
+     "kicker": "Food",
+     "headline": "The After Eight Mint Has Topped A Poll Of Retro Christmas Treats, And Is Already Putting Its Empty Wrapper Back In The Box",
+     "satire": "A triumph for the thinnest thing on the table. The mint that taught generations to say 'just the one' while holding four has seen off all comers, with trifle breathing down its neck in a manner trifle was never designed for. Expect a Christmas of great elegance: little dark envelopes, a wobbling glass bowl and someone announcing that this is how it used to be done, before asking where the remote is. The box will be found in March, apparently full, containing nothing but paper. Nobody did it. It was like that when we got here.",
+     "real": "Retail Times reported on 7 December that a survey of 2,000 UK adults commissioned by Gousto found 81% chose at least one retro food or drink they would like back on the Christmas menu, with After Eight mints first at 31% and trifle next at 29%.",
+     "source": {
+      "name": "Retail Times",
+      "url": "https://retailtimes.co.uk/brits-reveal-the-retro-foods-they-want-on-the-christmas-table/"
+     }
+    },
+    {
+     "kicker": "Gifts",
+     "headline": "More Than A Third Say Nobody Is Particularly Hard To Buy For, And Everyone Else Would Like To Know Their Secret",
+     "satire": "Mums have edged out dads in the league table of people who are difficult to shop for, a result both will receive by saying they don't want anything, honestly, don't waste your money. This sentence has ruined more Decembers than sleet. Meanwhile a large and serene group breezes about as though every loved one has written a clear list with links. These people are either organised beyond belief or giving everybody socks. Terry has bought his entire family the same novelty mug. Reggie offers a Gift Consultancy: you pay, he says 'a nice candle', you both move on.",
+     "real": "Retail Times reported on 7 December that a Marks & Spencer survey of 2,000 UK adults found 37% say no one is particularly difficult to buy for, while mums (10%) and dads (9%) topped the list of the hardest, with an average planned gift spend of £187.48.",
+     "source": {
+      "name": "Retail Times",
+      "url": "https://retailtimes.co.uk/britons-expected-to-spend-10bn-on-gifts-this-christmas-ms-reports/"
+     }
+    },
+    {
+     "kicker": "Grooming",
+     "headline": "Four In Ten Have Booked A Festive Hair Or Beauty Appointment, All So That A Paper Hat Can Be Plonked On Top",
+     "satire": "The nation is investing seriously in looking its best for a day spent bending over an oven and falling asleep sideways on a settee. Hours of careful styling will meet the steam off a pan of sprouts and lose in under a minute. Then comes the cracker, and with it a tissue crown in a colour that flatters no living person. The photographs will be taken at that exact moment. Salons are doing a brisk trade, and good luck to them. Terry has had a blow-dry so large that visits to it are by appointment.",
+     "real": "Retail Times reported on 9 December that Monzo Business research found 42% of Brits have booked a hair or beauty appointment for a festive occasion, and that 67% expect to spend on such treatments before New Year's Day, at an average of £66.",
+     "source": {
+      "name": "Retail Times",
+      "url": "https://retailtimes.co.uk/festive-glow-up-monzo-business-reveals-how-much-brits-are-spending-to-look-their-best-over-the-holidays/"
+     }
+    },
+    {
+     "kicker": "Shopping",
+     "headline": "Most Of Us Still Buy Presents In Actual Shops, Where You Can Hold The Thing Before Putting It Back Somewhere It Does Not Live",
+     "satire": "The high street experience remains undefeated: picking up a candle, sniffing it with total authority, then carrying it for twenty minutes before abandoning it among the saucepans. A fifth even make it a romantic date, and nothing says passion like standing in a doorway with six bags while someone just has one more look. Online shopping cannot offer this. It cannot offer the escalator, the coat that is too warm indoors or the sudden loss of the car on level three. Reggie has been guarding bags outside the changing rooms, strictly at an hourly rate.",
+     "real": "Brit Brief reported on 10 December that research by Westfield found 83% of Brits still buy Christmas presents in person, 34% have bought something unexpected because it caught their eye, and 21% make Christmas shopping a romantic date.",
+     "source": {
+      "name": "Brit Brief",
+      "url": "https://britbrief.co.uk/business/retail/eight-in-ten-brits-still-buy-christmas-presents-in-person.html"
+     }
+    },
+    {
+     "kicker": "Fashion",
+     "headline": "A Spill-Proof Christmas Jumper Has Appeared, So The Dog May Soon Run Out Of Things To Be Blamed For",
+     "satire": "Science has finally turned its attention to gravy. For years the drill has been the same: a splash, a swift glance round the room, a napkin placed with enormous casualness and a long meal spent guarding it with one elbow. Now a knit arrives that is treated to repel such things, which is marvellous news for the wearer and less so for the host's cream sofa, since whatever bounces off has to land somewhere. Terry has tested his with a full boat of cranberry sauce while standing next to the studio curtains. The curtains were not treated.",
+     "real": "Brit Brief reported on 9 December that an Aldi survey of 2,027 UK adults found 57% of Christmas celebrators had made a festive mess at someone's home and covered it up, 6% by blaming the pet, and that Aldi is launching a limited-edition Spill-Proof Christmas Jumper.",
+     "source": {
+      "name": "Brit Brief",
+      "url": "https://britbrief.co.uk/business/retail/aldi-spill-proof-christmas-jumper-as-brits-confess-cover-ups.html"
+     }
+    },
+    {
+     "kicker": "Kitchen",
+     "headline": "Three Quarters Have Forgotten Something Essential For Christmas, Presumably Including The List They Wrote To Prevent It",
+     "satire": "It always begins calmly. The turkey is in, the table is laid, the music is on. Then a small voice asks where the foil is. A search party is formed. Cupboards are opened that have been closed since the last general tidy, revealing three jars of cloves and no foil whatsoever. Somebody offers to 'just pop out', is gone for an hour and returns with crisps, batteries and a scented diffuser. Terry once forgot the entire dinner and served a very confident cheeseboard. Reggie keeps a boot full of stuffing for emergencies. Prices on application.",
+     "real": "Brit Brief reported on 10 December that a Deliveroo-commissioned study found 77% of UK adults had forgotten at least one essential Christmas item, and that forgotten items account for 31% of Christmas meltdowns.",
+     "source": {
+      "name": "Brit Brief",
+      "url": "https://britbrief.co.uk/business/consumers/forgotten-items-spark-31-of-christmas-meltdowns-data-shows.html"
+     }
+    },
+    {
+     "kicker": "Buses",
+     "headline": "Cornwall Is Putting On Extra Buses This December, And The Seasoned Passenger Is Reading The Timetable Twice",
+     "satire": "More buses. Not fewer, not a replacement, not a laminated notice flapping on a pole, but additional vehicles with seats and a driver. This is the sort of news that has to be sat down for, ideally in a shelter. Bude gets a run to Truro on two Wednesdays, which gives you plenty of time to plan an outfit. Passengers are advised to check times with the operator first, the traditional British blessing. Terry intends to ride every one while waving. Reggie is renting out his place in the queue, warm and barely stood in.",
+     "real": "CornishStuff reported on 10 December that extra buses will run on some Cornish routes this month, funded by a Department for Transport grant, including Bude to Truro on 16 and 23 December and Sunday Truro Park and Ride services from 13 December to 3 January.",
+     "source": {
+      "name": "CornishStuff",
+      "url": "https://cornishstuff.com/transport/extra-buses-in-cornwall-this-december-including-bude-to-truro/"
+     }
+    },
+    {
+     "kicker": "Sport",
+     "headline": "More Than Twenty Pantomime Horses Are To Race In Greenwich, Raising Urgent Questions About Who Has To Be The Back",
+     "satire": "Under the traditional design, each runner holds two people and one of them cannot see. That is the whole sport, and it is perfect. The front half gets the view, the glory and the fresh air. The back half gets a bent spine, a faceful of lining and instructions shouted through felt. A photo finish will need careful study, since horses have been known to arrive in two instalments. The form guide is useless, though experts like anything with matching legs. Terry is commentating at a speed no horse could reach. Reggie has a modest financial interest in a left leg.",
+     "real": "Time Out reported on 10 December that the Greenwich Pantomime Horse Race takes place on Sunday 13 December at Devonport House, with more than 20 pantomime horses racing through Greenwich for charity, followed by an after-party.",
+     "source": {
+      "name": "Time Out",
+      "url": "https://www.timeout.com/london/news/6-best-free-things-to-do-weekend-december-11-13-2026-121026"
+     }
+    },
+    {
+     "kicker": "Cycling",
+     "headline": "Cyclists Are Invited To Ride Laps With Santa, Who Has Finally Been Spotted Doing Some Training",
+     "satire": "Tonight an outdoor road circuit gains its most heavily bearded competitor. Nobody will want to overtake him, for obvious list-related reasons, so expect a very long, very polite pack crawling behind a red suit. Bring your own bike and helmet. Those who have not ridden since the summer will discover that their tyres have formed their own opinions. There is a lap of honour at the end, for anyone who still has honour and feeling in their fingers. Reggie is on the gate hiring out bicycle clips, one careful owner, one slightly careless one.",
+     "real": "Time Out reported on 10 December that Cycle with Santa takes place at Lee Valley VeloPark on Friday 11 December from 6pm to 7pm on the outdoor road circuit, ending with a lap of honour alongside Santa, with riders bringing their own bike and helmet.",
+     "source": {
+      "name": "Time Out",
+      "url": "https://www.timeout.com/london/news/6-best-free-things-to-do-weekend-december-11-13-2026-121026"
+     }
+    }
+   ],
+   "terry": "Friday, you magnificent people! We've had frost, falling stars, a postcode that buffers, a mint with a crown, a mum who wants nothing, a hairdo under a paper hat, a candle left among the saucepans, a jumper that laughs at gravy, a missing roll of foil, extra buses, horses in two parts and Santa in the saddle! I need a lie down and a chocolate. Just the one. Four. See you tomorrow!",
+   "reggie": "A very tidy day's trading, my old son. To wit: one umbrella (most ribs), a multipack of patience, one gift consultation, bag guarding by the hour, a boot of stuffing, a warm spot in a bus queue, a share in one pantomime leg and two bicycle clips. Invoice number one of one. I've rounded it up out of respect for the season, and cash would not offend me."
+  },
+  {
    "date": "2026-12-10",
    "title": "A Confused Big Coat, A Twelve-Hour Beef Log, A Toilet Card Swap, A Robin On A Mission And A Great Many Brooding Visitors",
    "standfirst": "A full dozen today from Terry and Reggie. Everything in big type is made up. Everything in the boxes is real.",
