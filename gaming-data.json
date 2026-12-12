@@ -1,6 +1,143 @@
 {
   "editions": [
     {
+      "date": "2026-12-12",
+      "title": "A Sea Comes Free, A Puzzle Must Not Be Spoken Of, A Voucher Starts Ticking And A Record Shop Opens On The Beat",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced.",
+      "stories": [
+        {
+          "kicker": "Free add-ons",
+          "headline": "A Bug Kingdom Hands Out A Whole New Sea And Asks For Nothing At All",
+          "satire": "Terry has read the word 'free' and is distraught. He had his card out. He had warmed it in his hand. He asks whether there is a version that costs something, for gentlemen, and is told no. Reggie has never looked so well. He says a free sea is the finest sea there is, and he will be taking it in one lump, with a biscuit. Terry says the master race likes to feel it has invested. Reggie offers to accept the investment personally and hold it somewhere safe, namely his back pocket. Terry hands over two pounds before he catches himself. Reggie is two pounds and one ocean up.",
+          "real": "Pure Xbox reported on 11 December that Sea of Sorrow, an expansion for Hollow Knight: Silksong, was releasing that day and is completely free. It lists it for Xbox Series X|S, PC and Cloud.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/12/10plus-new-xbox-games-are-launching-today-plus-a-free-dlc-drop-for-silksong-december-11"
+          }
+        },
+        {
+          "kicker": "Puzzles",
+          "headline": "Half A Million Copies Of A Puzzle Game Go Out And Everybody Is Asked To Keep The Answers Quiet",
+          "satire": "Terry bought it on the day, naturally, and has solved a puzzle involving matchsticks. He is now being asked not to tell anyone, which for a chat-show host is like asking a kettle not to boil. He has gone purple. He is mouthing it. Reggie, who is waiting for a discount, has his hands over his ears and is singing. Terry says surely a tiny clue, among the master race. Reggie says one syllable and I send the matchsticks round. Terry writes the answer on a napkin and eats the napkin. It is the bravest thing anyone has seen him do, and he would like that mentioned.",
+          "real": "Nintendo Life reported on 10 December that Level-5 announced Professor Layton and The New World of Steam has sold over 500,000 units, having launched on 9 December. It noted that Level-5 has asked players not to post puzzle solutions online.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/new-professor-layton-game-has-already-cleared-half-a-million-sales"
+          }
+        },
+        {
+          "kicker": "Hardware",
+          "headline": "A Box That Plays Computer Games Turns Up In Japanese Electrical Shops, Between The Other Appliances",
+          "satire": "Terry is overcome. He says the master race may now be purchased in person, over a counter, near the rice cookers, and he wishes to fly out and stand beside one looking knowledgeable. Reggie says you already have one sort of Steam thing, what do you want with standing next to another one abroad. Terry says prestige. Reggie says for the price of the flight he could get a PS5 Pro, then remembers who would be paying, and goes very quiet. He offers to sell Terry a photograph of a shop instead. Terry asks if it is in 4K. It is on the back of a receipt. Sold.",
+          "real": "Gaming On Steam reported on 10 December that Valve's Japanese distributor, KOMODO, began selling the Steam Machine that day in EDION electronics stores, with hands-on demos as well as sales. Buyers are asked to check stock with each store.",
+          "source": {
+            "name": "Gaming On Steam",
+            "url": "https://gamingonsteam.com/2026/12/10/steam-deck-news-steamos-3-9-8-stable-steam-machine-japan"
+          }
+        },
+        {
+          "kicker": "Reminders",
+          "headline": "A Voucher Bought Last January Clears Its Throat And Mentions It Has A Date",
+          "satire": "Reggie has gone the colour of putty. He has one. He has been saving it for the perfect moment, which by his standards is a moment when nothing whatsoever could be better, and no such moment has turned up. It is in a tin, under a button collection. Terry says he would have spent it in the queue. Reggie says that is how people end up with things. He now has until the end of January to choose, and has drawn up a shortlist, a shorter list, and a committee of one. Terry suggests just picking. Reggie has not been so insulted since Terry mentioned frame rates. Terry wins on points.",
+          "real": "Nintendo Life reported on 10 December that Nintendo stopped selling Switch Game Vouchers at the end of January 2026, and that vouchers bought on 30 January 2026 can be used until 30 January 2027.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/psa-switch-game-vouchers-expire-at-the-end-of-january-2027"
+          }
+        },
+        {
+          "kicker": "Music",
+          "headline": "A Game Soundtrack Books A Stadium With Eighty Thousand Seats For A Summer Two Years Away",
+          "satire": "Terry is already dressing for it. He has settled on the cravat, the second cravat and an emotional expression he intends to rehearse until July 2028. Reggie says eighty thousand seats, my old son, that is a lot of cushions, and he has the hire of them in mind. Terry says you do not sit on a cushion at a great work of art. Reggie says you do after the second movement. Terry means to buy his ticket the second they go on sale. Reggie means to wait for somebody to have a cold that week. Neither has asked whether they are free in 2028. Both insist they are booked already.",
+          "real": "VGC reported on 11 December that the final show of the Clair Obscur: Expedition 33 concert tour, A Painted Symphony, is set for 29 July 2028 at the Stade de France, with organisers aiming to fill about 80,000 seats. Tickets go on sale on 14 December.",
+          "source": {
+            "name": "VGC",
+            "url": "https://www.videogameschronicle.com/news/clair-obscur-expedition-33-tour-finale-will-be-the-largest-ever-video-game-concert/"
+          }
+        },
+        {
+          "kicker": "Sales",
+          "headline": "A Winter Sale Opens, A Courtroom Full Of Old Cases Is Marked Down, And One Man Starts Trembling",
+          "satire": "This is Reggie's Christmas, his birthday and his Cup Final. He is walking round in his sheepskin shouting 'Objection' at full price. Terry says he bought every one of those long ago, for the proper money, like a patron of the arts. Reggie says and very generous it was, somebody had to. Terry says a discount takes the shine off. Reggie says he has looked at the shine and it is not worth the difference. Then he finds these are for the PC, and he owns a PS5. There is a terrible silence. Terry gently offers the loan of the Steam Deck. The invoice for this humiliation is in the post.",
+          "real": "VGC reported on 11 December that Fanatical's Winter Sale had started, discounting PC Steam games including the Ace Attorney series. The Phoenix Wright: Ace Attorney Trilogy was listed at $8.69, usually $29.99.",
+          "source": {
+            "name": "VGC",
+            "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-started-including-big-discounts-on-the-entire-ace-attorney-series/"
+          },
+          "link": {
+            "text": "Cheap thrills: the arcade",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Sequels",
+          "headline": "A Two-Player Game Gets A Sequel And Immediately The Sofa Becomes An Issue",
+          "satire": "Terry says at last, a game in which he and Reggie may work together in perfect harmony, with Terry in charge. Reggie says split screen, is it, so that is half a telly each, and he would like the half with the better corner. Terry says his rig deserves a whole screen to itself. Reggie says your rig is not coming round, it does not fit on the bus. Terry says 2028. Reggie says good, that gives him time to find somebody else. Then, very quietly, he asks which controller Terry would like, and puts the kettle on. Terry pretends not to notice. It is the nicest argument of the week.",
+          "real": "VGC reported on 11 December that Hazelight announced It Takes Another Two, a follow-up to It Takes Two, at The Game Awards. It is expected in 2028 on PS5, Xbox Series X|S, Nintendo Switch 2 and PC, and will support split-screen.",
+          "source": {
+            "name": "VGC",
+            "url": "https://www.videogameschronicle.com/news/it-takes-another-two-announced-at-the-game-awards/"
+          }
+        },
+        {
+          "kicker": "Milestones",
+          "headline": "A Fighting Game Reaches Eight Million And Two Men Claim To Have Been Seven Of Them",
+          "satire": "Terry says he was among the first, on release day in 2023, wallet open, sleeves rolled. Reggie says he joined later at a more civilised figure, and therefore counts for more, being harder to get. Terry says every sale counts as one. Reggie says not mine, mine was on special. To settle it they square up in the front room, each doing a fireball with his hands. Terry's has lights and a catchphrase. Reggie's is economical. A passing cat watches the whole performance without moving an inch, which all present agree is the correct review, and nobody is awarded the round.",
+          "real": "EventHubs reported on 10 December that Capcom's update puts Street Fighter 6 at 8.0 million sales since its release on 2 June 2023, up from 7.5 million as of 30 September 2026.",
+          "source": {
+            "name": "EventHubs",
+            "url": "https://www.eventhubs.com/news/2026/dec/10/sf6-8-million-milestone-achieved/"
+          },
+          "link": {
+            "text": "Big games, pocket change: the arcade",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Rhythm",
+          "headline": "A Game Lets You Run A Record Shop In Time To The Music, And A DJ's Friends Grow Nervous",
+          "satire": "Terry says he was born to it. A customer comes in wanting something a bit moody, he swivels, he recommends, he adds a small anecdote about himself lasting some minutes. Reggie says you have lost the sale by the second chorus. Reggie's own method is to have one record and describe it differently to each person. Terry says that is not how shops work. Reggie says it is how nice little earners work. There is a free demo on Steam, so Terry is furious at being unable to pay, and Reggie has played it five times and regards the matter as closed. Reggie, by a length.",
+          "real": "Noisy Pixel reported on 9 December that rhythm adventure MR. RECORDS launches on 25 March 2027 for PS5, Xbox Series X|S, Switch 2 and PC, with record shop management and more than 40 levels. A free demo is available on Steam.",
+          "source": {
+            "name": "Noisy Pixel",
+            "url": "https://noisypixel.net/mr-records-march-25-2027-rhythm-adventure-record-store/"
+          }
+        },
+        {
+          "kicker": "Adventure",
+          "headline": "A Studio Unveils A Four-Season Adventure With No Date, Which Is Very Like The British Weather",
+          "satire": "Terry wants to buy it on release day and has asked which day that is. There is none. He has never been so lost. He is wandering the house holding his card out, offering it to the fridge. Reggie says now you know how it feels to wait, sunshine. Terry says waiting is for people with coupons. Reggie says waiting is an art, you start with a deep breath and a cheese sandwich. Terry lasts four minutes, eats the sandwich and wishlists the game twice. Reggie points out it only counts once. Terry says the master race counts differently. No it does not. Reggie takes the round.",
+          "real": "Power Up Gaming reported on 12 December that Sabotage Studio, maker of Sea of Stars, has announced Ovates of the Wheel, a low-poly 3D action adventure built around the four seasons. It is coming to PC on Steam, with no release date yet.",
+          "source": {
+            "name": "Power Up Gaming",
+            "url": "https://powerupgaming.co.uk/2026/12/12/ovates-of-the-wheel-sabotage-studio-reveal/"
+          }
+        },
+        {
+          "kicker": "Festive",
+          "headline": "A Delivery Bird Opens A Gift Swap And The Question Of Who Wraps What Gets Heated",
+          "satire": "Reggie says a swap is his sort of Christmas: you hand in one box and leave with something better, and no receipt is asked for. Terry says the spirit of the season is giving without counting. Reggie says he has counted, and there are two colours of box and two halves to the event, so he wants a schedule. Terry has already planned a party with a countdown firework, and invited himself as host, guest and entertainment. Reggie says he will attend if there is a cooked thing and a place to sit. Terry says there is a snowflake pot. Reggie, who has never turned down a pot, is there by five.",
+          "real": "Pokémon Blog reported on 11 December that Pokopia's Delibird's Gift Swap event runs in two parts, from 11 December to 10 January 2027. Players collect gift boxes and trade them with Delibird, and can host a party to earn a countdown fireworks launcher.",
+          "source": {
+            "name": "Pokémon Blog",
+            "url": "https://pokemonblog.com/2026/12/11/pokemon-pokopias-delibirds-gift-swap-event-brings-holiday-rewards/"
+          }
+        },
+        {
+          "kicker": "Announcements",
+          "headline": "A Robot Hero Has A Birthday And His Present Is Being Told When His Next Game Is",
+          "satire": "Terry says this is magnificent: a programme, about an announcement, of a date. He would have presented it himself over three hours with a house band. Reggie says it is a long way round to say a Tuesday, or whatever it turns out to be. Terry will stay up for it in Britain's late evening, in his slippers, with his card. Reggie will be in bed, and will hear the date in the morning, at no cost to his health or his electric. Terry says you miss the atmosphere. Reggie says the atmosphere in question is a man in a dressing gown shouting at a Steam Deck. He has seen it. He wants a refund.",
+          "real": "Nintendo Wire reported on 11 December that Capcom will mark Mega Man's 39th anniversary with a livestream on 16 December, which is expected to reveal the release date for Mega Man: Dual Override. The game has a tentative 2027 release.",
+          "source": {
+            "name": "Nintendo Wire",
+            "url": "https://nintendowire.com/news/2026/12/11/mega-man-39th-anniversary-special-to-include-release-date-for-mega-man-dual-override/"
+          }
+        }
+      ],
+      "terry": "And there we have it, my magnificent weekenders: a free ocean, an unspeakable matchstick, a stadium for 2028 and a birthday with a date for a present! Big type is invented, the boxes are real, and if anyone sees a release day going spare, do send it round. Back soon!",
+      "reggie": "Kosher boxes, dodgy patter, my old son. Check your drawer for vouchers, mind the sale prices because they will not hang about, and keep your puzzle answers to yourself. Somebody has to. Back soon."
+    },
+    {
       "date": "2026-12-11",
       "title": "A Big Game Cleans Up Overnight, A Mystery Turns Out To Be A Boat, Dogs Do Their Own Research And A Moomin Door Is Left Open",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced, from twelve different places.",
