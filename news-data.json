@@ -1,6 +1,139 @@
 {
  "editions": [
   {
+   "date": "2026-12-12",
+   "title": "A Freeze Put On Hold, A Sprout At Seven Pence, A Meddling Tree, A Bigger Darts And A Very Bright House",
+   "standfirst": "Twelve for your Saturday. The big print is pure invention; the boxes are where the facts live.",
+   "stories": [
+    {
+     "kicker": "Weather",
+     "headline": "'Big Freeze' Headlines Have Been Checked Against The Forecast, And The Sledge Has Been Asked To Take A Seat",
+     "satire": "Every December the same drama unfolds. A map turns purple, someone forwards it with seven exclamation marks, and an uncle buys enough grit to resurface Lincolnshire. Then along comes the actual outlook, carrying a large bucket of wind and rain and very little in the way of polar expedition. The nation had its bobble hat out. It had practised saying 'it's coming down thick now'. Instead it gets the usual British winter special: drizzle, served sideways, with a gust for afters. Reggie has three hundred snow shovels and a sudden keen interest in selling them as large spatulas.",
+     "real": "A Met Office blog published on 10 December reviewed online snow and freeze headlines and said changeable, wet and windy weather was more likely before Christmas than widespread snow or a prolonged freeze.",
+     "source": {
+      "name": "Met Office",
+      "url": "https://www.metoffice.gov.uk/blog/2026/snow-before-christmas-big-freeze-met-office-weather-headline-review"
+     },
+     "link": {
+      "text": "Peer at our own weather page",
+      "url": "weather.html"
+     }
+    },
+    {
+     "kicker": "Veg",
+     "headline": "Christmas Sprouts Are Going For Seven Pence, So The Only Thing Left Holding Them Back Is Being Sprouts",
+     "satire": "Seven pence! You could buy a bag with the fluff from your coat pocket. The price scrap has reached the root vegetables, and the parsnip, which has waited all year to be noticed, is frankly overwhelmed. Expect trolleys piled with carrots by people who have two guests coming and no plan. By January there will be fridge drawers across the land containing a single soft parsnip and a sense of having got a tremendous bargain. Nobody will eat it. Nobody will throw it away. It will simply live there now, like a lodger.",
+     "real": "Yahoo Life UK reported on 10 December that Asda announced a Christmas vegetable deal at 7p an item, including sprouts, carrots and parsnips, running in stores and online from 19 to 24 December or while stocks last.",
+     "source": {
+      "name": "Yahoo Life UK",
+      "url": "https://uk.style.yahoo.com/asda-announces-christmas-veg-deal-115857092.html"
+     }
+    },
+    {
+     "kicker": "Charts",
+     "headline": "'Last Christmas' Is Number One Again, Proving That 'Last' Was Never A Binding Commitment",
+     "satire": "It is back, it is on top and it has its feet on the coffee table. Every new song this month has turned up eager, with fresh sleigh bells and high hopes, only to find the chair already taken. There is no defeating it. You can hide in the garage, the dentist's or the frozen aisle and it will find you, gently, by the peas. Those playing the game of avoiding it until the big day are respectfully advised that the game is over. It was over in the petrol station. You hummed. We all saw you hum.",
+     "real": "Official Charts reported on 11 December that 'Last Christmas' had returned to Number 1 on the Official Singles Chart for its 13th non-consecutive week at the top, with 10.6 million UK streams.",
+     "source": {
+      "name": "Official Charts",
+      "url": "https://www.officialcharts.com/chart-news/wham-last-christmas-number-1-elton-john-cmat-new-peak-2026/"
+     }
+    },
+    {
+     "kicker": "Wi-Fi",
+     "headline": "The Christmas Tree Is Suspected Of Meddling With The Wi-Fi, And Is Standing There Looking Innocent",
+     "satire": "For weeks it has been the toast of the living room, all twinkle and no responsibility. Now it emerges that fairy lights and a router are not natural companions. So on the big day, as the video call freezes on Auntie's left nostril, the family will turn slowly towards the corner. The solution is to move the router, which lives behind the telly in a nest of cables last disturbed in the reign of the VHS. Whoever pulls one out owns every problem that follows until Easter. Terry is interviewing the tree. It is giving nothing away.",
+     "real": "ISPreview reported on 8 December that a Hyperoptic survey of 2,000 UK adults found 19% said Wi-Fi slowed or dropped on Christmas Day, and that the firm says fairy lights, metal and water can interfere with the signal.",
+     "source": {
+      "name": "ISPreview",
+      "url": "https://www.ispreview.co.uk/index.php/2026/12/broadband-isp-hyperoptic-warn-of-the-threat-to-wi-fi-from-christmas-trees.html"
+     }
+    },
+    {
+     "kicker": "Darts",
+     "headline": "The Darts Has Found Room For Two Thousand More People, Which Is A Lot Of Extra Bananas",
+     "satire": "Ally Pally has had a stretch. More seats means more noise, more singing and many more grown adults who left the house dressed as a condiment. Somewhere tonight an accountant is trying to get through a turnstile as a six-foot traffic cone. A man in a banana costume is discovering that bananas do not bend where chairs require. And in the middle of this carnival, two players must quietly aim a tiny pointed thing at a tiny red bit, as if they were threading a needle at a wedding disco. Magnificent sport. Terry wants a seat next to the ketchup.",
+     "real": "Yahoo Sports reported on 11 December that the capacity of the World Darts Championship at Alexandra Palace is set at 5,200, up from 3,200 in past seasons.",
+     "source": {
+      "name": "Yahoo Sports",
+      "url": "https://uk.sports.yahoo.com/news/first-look-ally-pally-great-115100801.html"
+     }
+    },
+    {
+     "kicker": "Post",
+     "headline": "Royal Mail Asks Senders To Keep Phone Numbers Off The Envelope, Disappointing Anyone Hoping The Postman Would Ring For A Chat",
+     "satire": "The outside of a Christmas card is for the name, the address and a stamp stuck on at an angle that suggests a struggle. It is not the place for your mobile number, your email or a small drawing of how to find the side gate. Put those inside, next to the round robin about the conservatory. Meanwhile the posting deadlines are marching up, and the household's annual card writer has reached the point of signing names for people who are in the next room, awake, and fully capable of holding a pen.",
+     "real": "PinkNews reported on 11 December that Royal Mail advises against putting phone numbers or email addresses on the outside of cards and parcels, with last posting dates of 18 December for 2nd Class and 21 December for 1st Class.",
+     "source": {
+      "name": "PinkNews",
+      "url": "https://www.thepinknews.com/2026/12/11/royal-mail-christmas-post-warning/"
+     }
+    },
+    {
+     "kicker": "Tech",
+     "headline": "Nearly Half Of Us Would Let A Computer Program Do The Shopping, Provided It Asks Before Buying Forty Gravy Boats",
+     "satire": "The dream is simple: a tireless digital helper that hunts down bargains while you lie on the settee. The reality is that it will want you to confirm each purchase, so you will be lying on the settee pressing 'yes' like a contestant on a very dull quiz. Still, it can compare prices all night without once saying 'we've got one of them at home', which puts it ahead of most spouses in the seasonal aisle. What it cannot do is stand in the kitchen at midnight holding a parcel and asking, in a quiet voice, what on earth this is.",
+     "real": "Retail Times reported on 11 December that Global Payments survey data showed 48% of Brits have used or would consider using an AI agent to shop for them, up from 31% last year, with a confirmation step before purchases the top trust factor.",
+     "source": {
+      "name": "Retail Times",
+      "url": "https://retailtimes.co.uk/brits-want-the-best-festive-deals-could-ai-help-find-them/"
+     }
+    },
+    {
+     "kicker": "Outdoors",
+     "headline": "The Ideal Christmas Day Walk Lasts 46 Minutes, And Grandad Will Be Timing It",
+     "satire": "Not forty-five. Forty-five is for amateurs. The perfect festive stroll has been measured, and it runs exactly long enough to find one muddy stile, admire a stranger's porch lights and have a full debate about whether this is the path you took last year. It isn't. Departure will be delayed by half an hour while someone looks for a second glove and someone else announces they are 'quite happy here', from under a blanket, holding the remote. Reggie is offering guided walks at a very reasonable rate per puddle, with wellies extra and returns not guaranteed to be clean.",
+     "real": "Brit Brief reported on 9 December that a Walker's Shortbread survey of 2,000 adults found the ideal Christmas Day walk lasts 46 minutes and covers three miles, with 58% preferring to walk after lunch.",
+     "source": {
+      "name": "Brit Brief",
+      "url": "https://britbrief.co.uk/business/consumers/ideal-christmas-day-walk-lasts-46-minutes-survey-finds.html"
+     }
+    },
+    {
+     "kicker": "Telly",
+     "headline": "Most Pay-TV Customers Do Not Use Everything In Their Package, And Channel 847 Is Taking It Personally",
+     "satire": "Somewhere up the far end of the guide is a channel devoted entirely to restoring narrowboats in a language nobody in the house speaks. You are paying for it. You have always been paying for it. Each evening the household scrolls past several hundred options, declares there is nothing on and settles on a repeat of something already seen twice. This is the British way and it should not be disturbed lightly. To cancel anything would require finding the bill, the password and forty minutes of hold music, and there's a programme starting in a minute.",
+     "real": "Brit Brief reported on 11 December that a Vodafone-commissioned survey of 2,000 Brits found pay-TV customers spend more than £700 a year on average, and that 83% do not use all the features in their package.",
+     "source": {
+      "name": "Brit Brief",
+      "url": "https://britbrief.co.uk/business/consumers/brits-waste-700-a-year-on-tv-packages-they-dont-use.html"
+     }
+    },
+    {
+     "kicker": "Travel",
+     "headline": "The Blackwall Tunnel Is Shut In One Direction This Weekend, So London Can Still Get Under The River But Must Think About How It Gets Back",
+     "satire": "A tunnel that goes one way is a very British puzzle: perfectly open and completely closed, depending on where you happen to be standing. Drivers heading south will follow yellow signs with the trusting expression of people who have followed yellow signs before. The satnav will recalculate, then recalculate its recalculation, then suggest a U-turn outside a tile warehouse. At some point a passenger will say 'I'd have gone the other way', without naming the other way, and will be travelling home by themselves.",
+     "real": "Time Out reported on 11 December that the southbound Blackwall Tunnel is closed from 10pm on 11 December until 5am on 15 December, with northbound lanes staying open and southbound drivers advised to use the Silvertown Tunnel.",
+     "source": {
+      "name": "Time Out",
+      "url": "https://www.timeout.com/london/news/blackwall-tunnel-closure-december-11-15-2026-dates-times-diversions-guide-121126"
+     }
+    },
+    {
+     "kicker": "Pubs",
+     "headline": "Twenty-Five Thousand Free Alcohol-Free Pints Are Up For Grabs, To Reunite Old School Friends Who Have Run Out Of Excuses",
+     "satire": "The festive reunion: that sacred moment when you meet someone you have not seen since double geography and both lie warmly about looking exactly the same. A free pint helps. It covers the first ten minutes, which are spent establishing who has moved where, and the next ten, spent trying to remember the surname of a boy who once ate a rubber. After that you are on your own. Somebody will suggest doing this more often. Everyone will agree with real feeling and see one another again in precisely twelve months, by accident, near the crisps.",
+     "real": "Beer Today reported on 11 December that Guinness 0.0 and Greene King are giving away 25,000 free Guinness 0.0 pints at participating Greene King pubs this Christmas, to drinkers aged 18 or over.",
+     "source": {
+      "name": "Beer Today",
+      "url": "https://beertoday.co.uk/2026/12/11/guinness-greene-king-christmas-1226/"
+     }
+    },
+    {
+     "kicker": "Lights",
+     "headline": "A Caerphilly House Now Has More Than 24,000 Festive Lights, And Can Probably Be Seen By The People Next Door With Their Eyes Shut",
+     "satire": "Last year, one glowing reindeer on the porch. This year, the full Blackpool. It is a heart-warming escalation and every street secretly wants one, provided it is opposite and not attached. Passers-by slow down, children press their noses to car windows, and a neighbour with a single battery candle stands in the dark reconsidering his whole approach. Pilots are not affected, we assume. The real test comes in January, when 691 metres of lighting must be coiled up and put back in a box by someone who swears it all came out of that box.",
+     "real": "Brit Brief reported on 10 December that a family in Caerphilly won a B&Q makeover competition and had their home decorated with 24,685 LED bulbs and 691 metres of lighting.",
+     "source": {
+      "name": "Brit Brief",
+      "url": "https://britbrief.co.uk/entertainment/festivals/nhs-workers-home-gets-24k-christmas-lights-after-sons-wish.html"
+     }
+    }
+   ],
+   "terry": "Saturday, you gorgeous creatures! What a line-up! A snowstorm that didn't get the memo, a sprout in the bargain bin, that song AGAIN, a tree on the run from broadband, a banana in seat fifty-three, a tunnel with opinions and a house you could toast crumpets by! I've got goosebumps, I've got tinsel in my ear and I've got to take a break. Don't touch that dial. Nobody has a dial. Don't touch it anyway!",
+   "reggie": "Lovely little Saturday, my old son. For services rendered: snow shovels reclassified as spatulas, one router rescue (no liability for cables), guided walk priced per puddle, neighbourhood light viewing from my own deckchair, and a sack of parsnips what fell into my possession. Call it thirty quid to you. I'm robbing meself, and you know how that upsets me."
+  },
+  {
    "date": "2026-12-11",
    "title": "A Frost With A Rinse, A Mint In Charge, A Dog Off The Hook, Horses In Two Halves And A Santa On Wheels",
    "standfirst": "Twelve more for your Friday. The big print is pure invention; the boxes are where the facts live.",
