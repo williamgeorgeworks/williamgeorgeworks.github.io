@@ -1,0 +1,40 @@
+@font-face{font-family:Station;src:url(games/dead-air-fm/fonts/anton.ttf)}
+.dj .fm{--ice:#65ffeb;--acid:#e3ff50;color:#edf5ff;font:17px/1.5 Arial,sans-serif;overflow-wrap:anywhere}
+#booth,.fm-section{padding:clamp(20px,4vw,64px) max(5vw, (100vw - 1300px)/2);background:radial-gradient(ellipse at top right,#291655,transparent 65%),#090b18;border-bottom:1px solid #463771}
+.studio{display:grid;grid-template-columns:30% 70%;align-items:center}
+.fm small,.console label{color:var(--ice);letter-spacing:.09em;font:bold 13px/1.6 monospace}
+.dj .fm h1,.dj .fm h2{font:normal clamp(54px,7.6vw,112px)/1 Station,sans-serif;margin:12px 0;color:white;text-transform:uppercase}
+.dj .fm h2{font-size:clamp(35px,5vw,70px)}
+.fm em{color:var(--acid);font-style:normal}
+.scene{position:relative;box-shadow:6px 6px #9d65ff}
+.scene img{width:100%;height:auto;display:block}
+.dj .fm a{color:var(--ice);text-decoration:underline}
+.fm button,.fm input,.fm select,.fm textarea,.dj .fm .rail a,.dj .fm .scene a{box-sizing:border-box;font:bold 15px/1.35 Arial,sans-serif;color:white;background:#171c36;padding:11px;border:1px solid #655993;border-radius:6px;cursor:pointer;max-width:100%;text-decoration:none;margin:3px 0}
+.dj .fm .scene :is(a,button){position:absolute;transform:translate(-50%,-50%);border-radius:50%;background:#090919;color:white;border:2px solid var(--acid);box-shadow:0 0 14px #000;width:39px;height:39px;display:grid;place-items:center;padding:0;margin:0}
+.dj .fm :is(button,a):hover,.fm #ident,.fm #run,.fm button[aria-pressed=true],.dj .fm .scene :is(a,button):hover{color:black;background:var(--acid)}
+.fm :focus-visible{outline:3px solid #ffac36;outline-offset:3px}
+.rail,.covers,#pads,.pair{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}
+.rail{display:flex;flex-wrap:wrap;gap:6px}
+.rail>*{flex:auto;text-align:center}
+#verdict:not(:empty),#secrets,.console{background:#101528;padding:18px;border:1px solid #7863b0}
+.covers button{display:block;width:100%;padding:0;aspect-ratio:1;overflow:hidden;color:#fff;background:#1d1740;font:16px/1.35 Arial}
+.covers img{display:block;width:100%;height:100%;object-fit:cover}
+.covers a{display:block;margin-top:8px}
+.console{max-width:910px;margin:22px auto 0;box-shadow:5px 5px #6949bb}
+.fm canvas,.fm textarea,.console select,.console input{display:block;width:100%;accent-color:var(--ice)}
+.fm textarea{min-height:100px}
+.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fm input[type=range]{padding:0;height:32px}
+#pads button{background:#392478;border:2px solid #aa82ff;min-height:60px;padding:4px}
+#pads button:nth-child(-n+4){background:#094449;border-color:var(--ice)}
+#pads button:active,#pads button:hover{background:var(--acid);color:black}
+.fm button:disabled{opacity:.6}
+.dj-gate{background:linear-gradient(#03052860,#070720ef),url(games/dead-air-fm/art/booth.webp) center/cover;overflow:auto}
+.dj-gate-box{margin:auto}
+@media(max-width:850px){.studio{display:block}.poster{margin-bottom:20px}.dj .fm h1{font-size:11vw}.poster h1 br{display:none}.covers{grid-template-columns:1fr 1fr}.covers button{font-size:14px}.dj .fm .scene :is(a,button){width:32px;height:32px;font-size:12px}.console{padding:10px}.fm #pads{gap:4px}.fm #pads button{font-size:13px}}
+@media(prefers-reduced-motion:no-preference){
+.scene:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 38%,#61ffff25 50%,transparent 62%);background-size:300% 100%;animation:sweep 9s ease-in-out 1}
+@keyframes sweep{from{background-position:100%}to{background-position:0%}}
+}
+.fm .covers button{transition:background-color .2s}
+.fm .covers button:has(img){border-radius:4px;box-shadow:4px 4px #7351c0}

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Music by DJ Incognito Science | William George Works</title>
+<title>Dead Air FM · DJ Incognito Science | William George Works</title>
 <meta name="description" content="Remixes and mashups by DJ Incognito Science, mixed by Ferret himself. Videos by Terrance Quill, words by Reginald Quill. Watch F*** The Holiday!, hear Loco meets Renegades!, Super Chop (the Superman theme, Prada and Gucci Gucci) and a live deck session">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="William George Works">
-<meta property="og:title" content="Music by DJ Incognito Science | William George Works">
+<meta property="og:title" content="Dead Air FM · DJ Incognito Science | William George Works">
 <meta property="og:description" content="Drum and bass remixes by DJ Incognito Science, mixed by Ferret himself. Videos by Terrance Quill, words by Reginald Quill.">
 <meta property="og:url" content="https://williamgeorgeworks.co.uk/music.html">
 <link rel="canonical" href="https://williamgeorgeworks.co.uk/music.html">
@@ -157,7 +157,7 @@ body.playing .eq li{animation:bounce var(--d) ease-in-out var(--delay) infinite 
 </style>
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-</head>
+<link rel="stylesheet" href="fm.css"></head>
 <body class="dj">
 <a class="skip" href="#main">Skip to the content</a>
 <header class="site"><div class="wrap">
@@ -173,21 +173,58 @@ body.playing .eq li{animation:bounce var(--d) ease-in-out var(--delay) infinite 
 </div></div>
 <script>
 (function(){var g=document.getElementById('dj-gate'),k='wgw-music-18';var ok=false;try{ok=localStorage.getItem(k)==='yes'}catch(e){}
-if(ok)return;g.hidden=false;document.documentElement.style.overflow='hidden';var y=document.getElementById('dj-gate-yes');y.focus();
+if(ok)return;window.addEventListener("focusin",function(e){if(!g.hidden&&!g.contains(e.target))y.focus()});g.hidden=false;document.documentElement.style.overflow='hidden';var y=document.getElementById('dj-gate-yes');y.focus();
 y.addEventListener('click',function(){try{localStorage.setItem(k,'yes')}catch(e){}g.hidden=true;document.documentElement.style.overflow=''});})();
 </script>
 
-<section class="dj-hero"><div class="wrap hero-grid">
-<h1>Incognito Science</h1>
-<div>
-<p class="lede">Remixes and mashups by Ferret, who DJs under this name. He mixes every track himself, by hand. Terry makes the videos and Reggie built this page.</p>
-<p class="btns"><a class="btn" href="#holiday">F*** The Holiday!</a><a class="btn alt" href="#loco-renegades">Loco meets Renegades!</a><a class="btn alt" href="#now-playing">Super Chop</a><a class="btn alt" href="#live-deck">Live session</a><a class="btn alt" href="#playback-2026">2026 Playback</a><a class="btn alt dj-sub" href="https://www.youtube.com/@Incognitoscience" target="_blank" rel="noopener"><img class="dj-badge" src="incognito-science-icon-112.png" alt="" width="30" height="30">Subscribe</a><a class="btn alt" href="#crew">Who does what</a></p>
+<section class="fm" id="booth">
+<div class="studio">
+<div class="poster">
+<small>INCOGNITO SCIENCE &nbsp; / &nbsp; 18+</small>
+<h1>DEAD <br>AIR <em>FM</em></h1>
+<p>Somewhere beneath St Annes Pier.<br>Hand-mixed by Ferret. On demand.</p>
+<button id="ident">▶ The Penny Drop · 18s</button>
+<audio id="sting" preload="none" src="penny.mp3"></audio>
 </div>
-<div class="platter" aria-hidden="true"><div class="record"><div class="label"><img src="thumb-loco-renegades.jpg" alt="" width="1280" height="720"></div></div></div>
-</div>
-<div class="wrap" style="display:block"><ul class="eq" id="eq" aria-hidden="true"></ul></div>
+<div class="scene">
+<img src="games/dead-air-fm/art/booth.webp" width="1100" height="524" alt="Arthur guards the mixer while the robot cues up a record beneath the moon.">
+<a href="#playback-2026" aria-label="Record crate" style="left:7%;top:25%">01</a>
+<a href="#mic" aria-label="Microphone" style="left:33%;top:26%">02</a>
+<button id="cat" aria-label="Ask Arthur for a review" style="left:18%;top:58%">03</button>
+<a href="#lab" aria-label="Mixer" style="left:22%;top:87%">04</a>
+<a href="#sessions" aria-label="Sessions" style="left:65%;top:84%">05</a>
+<button id="signal" aria-label="Secret signal" style="left:56%;top:18%">✧</button>
+</div></div>
+<div class="rail"><a href="#playback-2026">01 Crate</a><a href="#mic">02 Requests</a><button id="judge">03 Arthur</button><a href="#lab">04 Science Lab</a><a href="#sessions">05 Sessions</a><a href="#archive">Rave archive</a><a href="games/dead-air-fm/index.html">Pinball ↗</a></div>
+<div id="verdict" role="status"></div>
+<div id="secrets" hidden><label>Find the pirate signal · <output id="freq">88.0</output> MHz <input id="dial" type="range" min="880" max="1080" value="880"></label> Try nine times eleven. <button id="cup" disabled>Locked cupboard</button> <a id="pass" hidden download="backstage.svg">Download pass ↓</a></div>
 </section>
-
+<section class="fm fm-section" id="sessions"><small>THE CATALOGUE &nbsp; / &nbsp; MIXED BY HAND</small><h2>Incognito Sessions</h2>
+<p>Turn a sleeve over for the story. <a id="monthly"></a> · <a href="#holiday">Latest mix (explicit)</a> · <a href="#live-deck">Watch the decks</a></p>
+<div class="covers"></div></section>
+<section class="fm fm-section" id="lab"><small>DIY AUDIO &nbsp; / &nbsp; ORIGINAL SYNTHS</small><h2>The Science Lab</h2>
+<div class="console">
+<canvas id="scope" width="860" height="70" aria-label="Audio spectrum"></canvas>
+<div class="pair"><label>A · Break<select id="breaks"><option>Pier shuffle</option><option>Arcade stomp</option><option>Mute</option></select></label>
+<label>B · Bass<select id="bass"><option>Submarine</option><option>Neon buzz</option><option>Mute</option></select></label></div>
+<label>A ◀ &nbsp; Crossfader &nbsp; ▶ B<input type="range" id="fade" value="50"></label>
+<div class="pair"><label>Tempo · <output id="tempo">174</output> BPM<input type="range" id="speed" min="120" max="190" value="174"></label>
+<label>Low pass<input type="range" id="tone" value="90"></label>
+<label>Echo<input type="range" id="echo" value="12"></label><label>Reverb<input type="range" id="verb" value="8"></label></div>
+<div id="pads"></div>
+<button id="run">▶ Start decks</button> <button id="rec">● Record</button> <button id="resetLab">Reset</button>
+<p id="notice" role="status">Tap a pad or start both decks. Record up to 60 seconds of Lab audio on this device.</p>
+<a id="save" hidden download="dead-air.webm">Save recording ↓</a>
+</div></section>
+<section id="archive" class="fm fm-section"><small>RAVE ARCHIVE &nbsp; / &nbsp; TAPE 01</small><h2>Three stops on the dial</h2>
+<div class="rail"><button data-track="1">Jungle Fever · 2012</button><button data-track="37">Rave house · Wind It Up</button><button data-track="21">Bass Syndicate · B2B</button></div>
+<p id="liner">Pull a tape to read the listening notes and cue the matching SoundCloud pick.</p></section>
+<section class="fm fm-section" id="mic"><small>THE REQUEST LINE</small><h2>Who’s this one for?</h2>
+<p>Send a dedication, a memory of a night out or a link to your own guest set for consideration. Please leave out private details.</p>
+<select id="kind" aria-label="Message type"><option>Request or shout-out</option><option>Guest DJ submission</option><option>Rave archive memory</option></select>
+<textarea id="note" aria-label="Message" maxlength="700" placeholder="To the last two people on the dancefloor…"></textarea>
+<button id="draft">Open email draft</button> <button id="copy">Copy message</button>
+<p id="recipient" role="status">ferret@williamgeorgeworks.co.uk · You send it from your email app.</p></section>
 <section class="dj-adv" aria-label="Age advisory"><div class="wrap">
 <aside class="dj-advisory" role="note"><span class="dj-age" aria-hidden="true">18+</span><p><strong>Adults only.</strong> Some lyrics in these mixes are explicit and not suitable for anyone under 18. Headphones on, kids out of the room.</p></aside>
 </div></section>
@@ -196,7 +233,7 @@ y.addEventListener('click',function(){try{localStorage.setItem(k,'yes')}catch(e)
 <h2 id="playback-2026-title">2026 Playback</h2>
 <p>What Incognito Science actually had on repeat. Fifty tracks in SoundCloud&rsquo;s original order: jungle, drum &amp; bass, bootlegs and a disco detour.</p>
 <div class="dj-playback-card">
-<label for="dj-playback-track">Pick a track</label>
+<div class="fm"><button id="daily">Cue today’s pick</button> <input type="search" id="find" placeholder="Search all 50 picks" aria-label="Search crate"><span role="status" id="count"></span></div><label for="dj-playback-track">Pick a track</label>
 <select id="dj-playback-track" aria-describedby="dj-playback-credit">
 <option value="eaxsound/mickey-finn-jungle-fever-vs-amazon-jungle-gathering-2012">1. Mickey Finn &amp; MCs Shabba &amp; Spyda @ Jungle Fever vs Amazon Jungle Gathering (2012)</option>
 <option value="synapse-dnb/liquor-cigarettes-remix">2. Chase &amp; Status x Hedex – Liquor &amp; Cigarettes (SYNAPSE Bootleg)</option>
@@ -383,9 +420,9 @@ y.addEventListener('click',function(){try{localStorage.setItem(k,'yes')}catch(e)
 <section class="dj-section dj-crew" id="crew"><div class="wrap">
 <h2>Who does what</h2>
 <ul class="dj-crew-list">
-<li><span class="dj-role">Decks</span><span class="dj-name">Ferret</span><p>The music, all of it. He picks the tracks, makes the remixes and does the mixing. The Quills are not allowed near the decks and have not asked to be.</p></li>
-<li><span class="dj-role">Pictures</span><span class="dj-name">Terrance Quill</span><p>Makes the videos and artwork that go with each track. Does not make the noise.</p></li>
-<li><span class="dj-role">Words</span><span class="dj-name">Reginald Quill</span><p>Writes the descriptions, builds the page and offers moral support. Has raised an imaginary invoice for supervising.</p></li>
+<li><span class="dj-role">Decks</span><span class="dj-name">Ferret</span><p>The music, all of it. He picks the tracks, makes the remixes and does the mixing. The Quills have been given a separate simulator for insurance purposes.</p></li>
+<li><span class="dj-role">Pictures</span><span class="dj-name">Terrance Quill</span><p>Makes the videos and artwork that go with each track. Built the Science Lab and The Penny Drop station ident.</p></li>
+<li><span class="dj-role">Words</span><span class="dj-name">Reginald Quill</span><p>Writes the descriptions, helped build the original page and offers moral support. Has raised an imaginary invoice for supervising.</p></li>
 </ul>
 <p class="dj-more">The Incognito Science mixes also live on <a href="https://www.youtube.com/@Incognitoscience" target="_blank" rel="noopener">the Incognito Science YouTube channel</a>. More tracks will land here as they are finished, and not before. Looking for the books? They are on <a href="books.html">the books page</a>.</p>
 </div></section>
@@ -413,5 +450,5 @@ p.innerHTML='';p.appendChild(f);document.body.classList.add('playing');});});
 </script>
 <script src="xmas-banner.js" defer></script>
 <script src="hits.js?v=20261115a" defer></script>
-</body>
+<script src="fm.js"></script></body>
 </html>
