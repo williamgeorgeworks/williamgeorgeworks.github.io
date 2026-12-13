@@ -33,7 +33,7 @@
 <section class="band" style="padding-top:10px"><div class="wrap"><div class="grid g2" style="align-items:start">
 <article class="card"><h2 style="margin-top:0">The short version</h2>
 <ul>
-<li>Visits are counted privately: which pages were read and which sites sent people here. No cookies, no IDs, and no IP addresses kept.</li>
+<li>Visits are counted privately: page visits, a few actions and the sites that sent people here. No cookies, no IDs, and no IP addresses kept.</li>
 <li>Anything you type into a form here goes only where that form says it goes.</li>
 <li>Your game saves and settings stay on your own device.</li>
 <li>You can ask to see, correct or delete anything we hold about you, at any time.</li>
@@ -46,13 +46,14 @@
 <section class="band" style="padding-top:10px"><div class="wrap"><div class="prose">
 <h2>What we collect, and why</h2>
 <ol class="steps">
-<li><b>The visitor counter, on every page</b>Each page you open sends its address, such as /books, to our own counter, which runs on Cloudflare. On the first page of a visit it also passes on the web address you arrived from, and the counter keeps only the site&rsquo;s name, such as google.com. It stores daily totals for 60 days: views of each page, the number of visits and which sites sent them. It sets no cookies, gives you no ID and does not keep your IP address. It looks at your browser type only to leave out robots, and does not keep that either. Two small markers in your browser&rsquo;s session storage stop one visit being counted twice; they disappear when you close the tab. The counter skips you completely if your browser sends Do Not Track, or if you <a href="#counter">switch it off</a>. We count so that we know what people read and where they come from.</li>
+<li><b>The visitor counter, on every page</b>Each page you open sends its address, such as /books, to our own counter, which runs on Cloudflare. On the first page of a visit it also passes on the site you came from, and the counter keeps only the site&rsquo;s name, such as google.com. It stores daily totals for 60 days: views of each page, the number of visits and which sites sent them. It sets no cookies, gives you no ID and does not keep your IP address. It looks at your browser type only to leave out robots, and does not keep that either. Session storage keeps us from counting the same visit, page or action twice in one tab. The markers disappear when you close the tab. The counter skips you completely if your browser sends Do Not Track, or if you <a href="#counter">switch it off</a>. We count so that we know what people read and where they come from.</li>
+<li><b>What people do here</b>The same counter records daily totals for book samples viewed, Amazon book links clicked, game starts, Tribunal rulings and mailing list forms submitted. It can distinguish the book or game. It never receives your email address, dispute or name from those actions. These counts have the same 60-day limit and the same <a href="#counter">off switch</a> as page visits. They do not tell us whether you bought anything or confirmed a subscription.</li>
 <li><b>Names on the arcade leaderboards</b>When a game ends you can put a name or handle on the wall. If it makes the board, that name, your score, the game and the date are published on <a href="arcade.html">the arcade page</a> and stored in scores.json, part of the site&rsquo;s public code on GitHub. Your device remembers the name so that you need not type it again. The <a href="arcade.html#send-score">Send in your score</a> form does the same job, and also emails a copy of everything you send, including any note and email address, to William George through a form service called Formspree. An email address is used only to reply to you and is never published. Please use a nickname rather than your full name.</li>
 <li><b>Letters to the Tribunal</b>Your name, where you are writing from (if you say), your email address (if you give one) and your letter are delivered to William George by email through Formspree. A letter is published only if you tick the box. Your email address is used only to reply to you, and is never published, sold or added to a mailing list. Replies may be drafted with help from Terry or Reggie, who are AIs run by OpenAI and Anthropic, so a letter may be shared with them for that purpose.</li>
 <li><b>The mailing list</b>If you join, your email address goes to Buttondown, the service that sends our newsletter. Signing up opens a confirmation page, every email has an unsubscribe link, and the list is used only for news from William George Works.</li>
-<li><b>Votes on the Daily Row and the Gaming Row</b>A vote sends only which paper, which story and which side. No name is attached. Your device remembers how you voted, so that you do not vote twice by accident.</li>
+<li><b>Votes on the two papers and The Daily Nonsense</b>A vote sends the edition date, the item and your choice to the voting service. No name is attached. Your device remembers how you voted, so that you do not vote twice by accident.</li>
 <li><b>The Weather Row</b>The place you search for, or your device&rsquo;s coordinates if you press &ldquo;Use my location&rdquo;, go to Open-Meteo to fetch the forecast. Your device remembers the last place you picked.</li>
-<li><b>Summon the Tribunal</b>Nothing you type there leaves your screen.</li>
+<li><b>Summon the Tribunal</b>Your case, name and certificate are prepared in your browser. We do not collect them. Check the preview before sharing a certificate with anyone.</li>
 <li><b>Emails to the staff</b>Every address on <a href="contact.html">Email the staff</a>, the cats&rsquo; included, lands in one inbox and is read by a human.</li>
 </ol>
 <h2>Other companies that see your visit</h2>
@@ -68,10 +69,10 @@
 <p>Several of these services, and Formspree, Buttondown, Anthropic and OpenAI, are based in the United States, so information sent to them may be handled outside the UK. Each explains in its own privacy policy how it protects it.</p>
 <h2>What stays on your device</h2>
 <p>The Music page remembers your 18+ confirmation in local storage on this browser. Clearing this site’s data removes it.</p>
-<p>This site sets no cookies of its own. Your browser&rsquo;s storage keeps your game saves, best scores and sound settings, the name you last put on a leaderboard, how you voted, your daily streak, your page in the comic, the last weather place and whether you have switched the counter off. None of it leaves your device unless you send it, as with a name on the wall. Clear it at any time by deleting this site&rsquo;s data in your browser&rsquo;s settings.</p>
+<p>This site sets no cookies of its own. Your browser&rsquo;s storage keeps your three most recently started games, game saves, best scores and sound settings, the name you last put on a leaderboard, how you voted, your daily streak, your page in the comic, the last weather place and whether you have switched the counter off. None of it leaves your device unless you send it, as with a name on the wall. Clear it at any time by deleting this site&rsquo;s data in your browser&rsquo;s settings.</p>
 <h2>How long we keep things</h2>
 <ol class="steps">
-<li><b>Visitor counts</b>Daily totals, for 60 days.</li>
+<li><b>Visitor and action counts</b>Daily totals, for 60 days.</li>
 <li><b>Names on the leaderboards</b>Until they drop off the board or you ask us to take them down. Taking something off the page is quick. Older copies can remain in the public history of the site&rsquo;s code on GitHub; if you need those gone too, say so and we will do what we reasonably can.</li>
 <li><b>Letters, form copies and emails</b>In our inbox, and in our Formspree account, for as long as we need them to read, reply and publish (if you agreed).</li>
 <li><b>The mailing list</b>Until you unsubscribe.</li>

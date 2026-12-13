@@ -1,0 +1,23 @@
+header.site.press-menu{z-index:12}
+header.site.press-menu .wrap{max-width:1160px;gap:10px 18px}
+header.site.press-menu nav.main{align-items:center;gap:0 clamp(12px,1.65vw,23px)}
+header.site.press-menu nav.main a,header.site.press-menu .press-group button{font:400 17px/1.22 var(--display);text-decoration:none;text-transform:uppercase;letter-spacing:.55px;color:var(--ink);border:0;border-bottom:3px solid transparent;background:none;cursor:pointer;padding:11px 0 8px;display:block;text-align:left}
+header.site.press-menu nav.main :is(a,button):is(:hover,[aria-current],.section-current,[aria-expanded=true]){border-color:var(--red);color:#b41927}
+.press-group{position:relative}
+.press-group button::after{content:'';display:inline-block;width:7px;height:7px;margin:0 1px 4px 10px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.press-group button[aria-expanded=true]::after{transform:rotate(225deg);margin-bottom:0}
+.press-list[hidden]{display:none}
+.press-list{display:grid;position:absolute;right:0;top:calc(100% + 10px);width:405px;gap:0 16px;padding:10px 18px 15px;background:var(--card);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);grid-template-columns:1fr 1fr;max-height:65vh;overflow:auto}
+header.site.press-menu .press-group .press-list a{border-bottom:1px solid #14141430;font-size:16px;align-content:center;min-height:45px}
+.press-directory summary{font:22px var(--display);text-transform:uppercase;cursor:pointer;padding:8px 0}
+.press-directory[open] summary{margin-bottom:16px}
+.press-directory>.scrawl{display:none}
+@media(max-width:900px){
+  header.site.js-nav.press-menu .navbtn{display:block;font:17px var(--display);border:none;background:var(--ink);color:var(--paper);padding:10px 13px;text-transform:uppercase;box-shadow:4px 4px 0 var(--red)}
+  header.site.press-menu nav.main{display:none;width:100%;border-top:2px solid var(--ink);margin:5px 0 0;gap:0 20px}
+  header.site.press-menu.open nav.main{display:grid;grid-template-columns:1fr}
+  header.site.press-menu nav.main>a,header.site.press-menu .press-group button{width:100%;border-bottom:1px solid #14141433;padding:12px 0}
+  .press-group button:after{float:right;margin:6px 6px}
+  .press-list{position:static;box-shadow:none;width:100%;border:0;border-left:4px solid var(--red);padding:3px 12px;max-height:none;grid-template-columns:repeat(2,minmax(0,1fr))}
+  header.site.press-menu .wrap{column-gap:6px}
+}

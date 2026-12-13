@@ -54,3 +54,9 @@ A game in scores.json can carry `"alsoTo": "<main game slug>"`. A score posted t
 ## v7: private page counter
 
 `hits.js` (on every page) posts the page name, and the referring site once per visit, to `POST /hit`. The Worker keeps one KV key per day (`h:YYYY-MM-DD`, kept 60 days) holding view counts per page, visits and referrers. No cookies, no IDs, bots and Do Not Track skipped, counting pauses at 700 views a day to protect the free KV write allowance. `stats.html` (noindex, not linked) reads `GET /stats`. Optional: add a Worker secret `STATS_KEY` and the stats page will ask for it. Visit `stats.html?me` once on your own devices to stop counting yourself.
+
+## Visitor edition
+
+The homepage uses the existing vote endpoint. For plain UK dates the two `fave` fields at 13 and 14 are reserved for the two sides of the homepage poll. The gaming paper reads only `terry` and `reggie`. News editions have an `n-` prefix. Keep those namespaces separate when adding new votes.
+
+The counter accepts a fixed set of action names under `/actions/` in the page field. These share the daily recording limit with page views. The dashboard separates the counts. Amazon links measure interest, and newsletter form submissions may still need confirmation by the reader. A tab counts each action once per title or game. Run `node tools/check-visitor-edition.mjs` from the repository root to test the paths and voting rules in memory.

@@ -1,3 +1,4 @@
+@import url("../wayfinding.css?v=13a");
 /* Site chrome copied from style.css so the comic page shares the header, footer and fonts. */
 :root{--paper:#f6f2e7;--card:#fffdf7;--ink:#141414;--red:#d1202f;--blue:#22409a;--teal:#0f4a4a;--faint:#5f5a4e;--line:#14141422;
 --display:'Anton','Arial Narrow',Impact,sans-serif;--hand:'Permanent Marker','Segoe Print','Bradley Hand',cursive;--body:'Spectral',Georgia,'Times New Roman',serif;color-scheme:light}

@@ -149,7 +149,7 @@ async function save(env, v) {
 
 
 const SIDES = ["terry", "reggie", "fave"];
-const EDITION_RE = /^(n-)?\d{4}-\d{2}-\d{2}$/; /* n- marks a Daily Row edition; plain dates are the Gaming Row */
+const EDITION_RE = /^(n-)?\d{4}-\d{2}-\d{2}$/; /* n- marks Daily Row. For plain dates Gaming uses terry and reggie. The homepage poll uses fave at 13 and 14. */
 const MAX_STORY = 14;
 async function readTally(env) {
   const raw = await env.VOTES.get("tally");
@@ -286,4 +286,4 @@ export default {
     }
   }
 };
-export { cleanPage, cleanRef, recordHit, addHit, readStats, validate, applyScore, applyScoreEverywhere, cleanName, isRude, validateBoard, addToInbox };
+export { cleanPage, cleanRef, recordHit, addHit, readStats, validate, applyScore, applyScoreEverywhere, cleanName, isRude };
