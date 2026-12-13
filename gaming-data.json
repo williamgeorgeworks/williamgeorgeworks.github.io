@@ -1,6 +1,151 @@
 {
   "editions": [
     {
+      "date": "2026-12-13",
+      "title": "A Console Puts On A Cape, A Guitar Goes Plastic, A Corridor Gets Studied And A Fish Is Caught Indoors",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced.",
+      "stories": [
+        {
+          "kicker": "Prize draws",
+          "headline": "A Games Console Is Given A Mask And A Green Cape And Cannot Now Be Purchased By Anyone",
+          "satire": "Terry has his card out again. He wants the caped one, today, for full money, plus extra for the cape. He is told it is not for sale. He has never met this situation and asks whether it is a kind of crime. Reggie is transformed. A thing that costs nothing, my old son, and has its own wardrobe. He will be entering with dignity, and also with seventeen reasons why he deserves it. Terry says you do not even own that kind of console. Reggie says for a free one he will learn. Terry says the master race does not do prize draws. He is then seen asking how one follows an account. Reggie wins.",
+          "real": "Pure Xbox reported on 10 December that Xbox has made a one-off Xbox Series X called the Doombox, themed on Marvel's Avengers: Doomsday, with a silver mask, a green cape and buttons that spell DOOM. It is a prize in an Instagram sweepstakes ending 31 December, not a retail product.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-the-doombox-series-x-console-in-partnership-with-marvel-studios"
+          }
+        },
+        {
+          "kicker": "System updates",
+          "headline": "A Console Downloads Some General Adjustments And Declines To Say Which",
+          "satire": "Terry has pressed update with great ceremony and is now examining his furniture for improvements. The sofa, he reports, feels more responsive. He asks for the full notes and is given one sentence, which he reads twice and then a third time in a different voice. Reggie says it is the most honest thing he has heard all week. It is what he writes on his own receipts: general adjustments, thirty-five pounds. Terry says he likes to know what has been fixed. Reggie says you do not, you like to know there is something new, and here is a new number. Terry looks at the number. It is very handsome. Draw.",
+          "real": "Nintendo Life reported on 10 December that system update 23.6.0 is live on Switch 2 and Switch, and that the full patch notes say general adjustments and fixes were made to improve the user experience.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-2-system-update-23-6-0-is-now-live-here-are-the-full-patch-notes"
+          }
+        },
+        {
+          "kicker": "Out now",
+          "headline": "Plastic Guitars Return To The Nation's Living Rooms And The Neighbours Are Not Consulted",
+          "satire": "Terry has already bought the lot: game, guitar, drums, a microphone for each hand and a headband nobody sold him. He is standing on the coffee table. He says a man of his calibre was born to headline. Reggie has done the sum on the back of an envelope and needed to sit down. He proposes a cheaper arrangement in which he plays the existing gamepad and Terry pays him a small rider of biscuits. Terry says you cannot do a windmill with a gamepad. Reggie says you cannot do one with a drum kit at a hundred and seventy-nine ninety-nine either, not twice. Then Reggie asks, quietly, whether there is a karaoke mode. There is. Lord help us.",
+          "real": "Verge Magazine reported on 10 December that Stage Tour is out now on PS5, Xbox Series X|S, Switch 2 and PC, with 95 licensed songs. The digital standard edition is £34.99, the guitar controller £99.99 and the drum kit £179.99.",
+          "source": {
+            "name": "Verge Magazine",
+            "url": "https://vergemagazine.co.uk/stage-tour-is-out-now-bringing-rock-band-gaming-back-to-the-living-room-with-95-songs-and-over-180-guitars/"
+          },
+          "link": {
+            "text": "Cheap thrills: the arcade",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Open beta",
+          "headline": "Hunters Invited To Practise On An Elder Dragon For A Long Weekend, No Previous Experience Of Dragons Required",
+          "satire": "Terry has declared himself Chief Dragon Wrangler and spent the first hour choosing a hat. He says one does not rush a great beast. Reggie says one does when the thing shuts in the early hours of Tuesday. He has set an alarm, because a free go is a free go and he intends to use every minute of it, including the ones he should be asleep for. Terry says he will be buying the full thing on the day regardless. Reggie says then why are you practising, you have already agreed to like it. Terry is silent for some time, then says it is for the dragon's benefit. The dragon has not commented. Reggie on points.",
+          "real": "Gematsu reported on 10 December that the open beta test for the Monster Hunter Wilds expansion Ascendance is available on PS5, Xbox Series and PC, running until 9pm Pacific on 14 December. It features the elder dragon Teostra and the monster Araketa, with a Switch 2 beta to come later.",
+          "source": {
+            "name": "Gematsu",
+            "url": "https://gematsu.com/2026/12/monster-hunter-wilds-expansion-ascendance-open-beta-test-now-available-for-ps5-xbox-series-and-pc"
+          }
+        },
+        {
+          "kicker": "Today",
+          "headline": "Britain Asked To Go Outdoors In December To Catch A Small Fox With Excellent Hair",
+          "satire": "It is today, and Terry has dressed for an expedition: two coats, a flask, three battery packs and a map of the park he has lived beside for years. He says the elite do not hunt from the settee. Reggie says the elite can please themselves, the main hours are two till five and it will be dark by four. He will be conducting operations from a bus shelter, where the rent is very reasonable. Terry says you will miss the rare ones. Reggie says the rare ones can come to him, like everybody else who wants something. A very shiny one then appears beside the bus shelter. Terry, across the park, is up to his knees in a flower bed.",
+          "real": "PlayerOne reported on 9 December that Pokémon GO's final Community Day of 2026 runs on 12 and 13 December, with main hours from 2pm to 5pm local time. Sunday's featured Pokémon include Zorua, Pawniard, Sobble, Nickit and Frigibax.",
+          "source": {
+            "name": "PlayerOne",
+            "url": "https://www.player.one/pokemon-go-december-community-day-brings-back-14-pokemon-boosted-shiny-odds-double-rewards-164793"
+          }
+        },
+        {
+          "kicker": "Free upgrades",
+          "headline": "Three Old Games With Very Dramatic Scenery Get Smartened Up And Send Nobody A Bill",
+          "satire": "Terry is flat on the carpet with joy. The Deck, he announces, has been Verified, and he says it as though it has been knighted and he held the sword. He wishes to play all three on the lavatory, for prestige. Reggie says free is a lovely word and he would like to hear it again slowly. He owns these already, from a sale, at a price he still brings up at weddings. Terry says he paid full whack on release, so the upgrade is his reward for loyalty. Reggie says it is my reward for waiting and I got it for a third of your outlay. Terry consults a calculator, puts it face down and changes the subject.",
+          "real": "GamingOnLinux reported on 11 December that BioShock, BioShock 2 and BioShock Infinite Legacy Editions received free updates, are all now Steam Deck and Steam Machine Verified, and add new collectibles and three new achievements each, plus support for 60 frames per second and up to 4K.",
+          "source": {
+            "name": "GamingOnLinux",
+            "url": "https://www.gamingonlinux.com/2026/12/bioshock-bioshock-2-and-bioshock-infinite-get-upgraded-legacy-editions-and-all-steam-deck-verified/"
+          }
+        },
+        {
+          "kicker": "Retro",
+          "headline": "A Racing Game From The Days Of The Grey Telly Comes Back At The Price Of A Modest Sandwich Lunch",
+          "satire": "Reggie has come over all emotional. Motorbikes, jet skis and a price with a five at the front, my old son. He says this is what civilisation is for. He will not even wait for a sale, which has not happened since records began, and Terry asks him to sit down and take some water. Terry says he would pay more. He insists upon it. He asks if there is a gold edition with a commemorative jet ski. Reggie says there is now, and produces a bath toy and a marker pen. Terry buys it. Reggie has made his money back on the game before loading it, and calls it a nice little earner.",
+          "real": "Time Extension reported on 11 December that Gremlin's mid-1990s SNES motorbike and jet ski racer Full Throttle: All American Racing was being re-released that day on PS4, PS5, Nintendo Switch and Xbox, priced at £5.99, with 11 tracks and two-player local multiplayer.",
+          "source": {
+            "name": "Time Extension",
+            "url": "https://www.timeextension.com/news/2026/12/snes-racer-full-throttle-gremlins-answer-to-road-rash-arrives-on-consoles-today"
+          },
+          "link": {
+            "text": "Four paws on the throttle: Kitty Grand Prix",
+            "url": "kitty-grand-prix.html"
+          }
+        },
+        {
+          "kicker": "Milestones",
+          "headline": "A Secret Agent Passes Five Million And Promises Another Mission Once Winter Is Over",
+          "satire": "Terry claims personal responsibility for one of the five million and would like a small medal, presented in a tuxedo. He is already in the tuxedo. It is from a wedding and has opinions about his middle. Reggie says well done, somebody has to be first so the rest of us can be later and cheaper. Terry says a true agent never waits. Reggie says a true agent is the most patient man alive, he sits in a car for hours eating crisps, waiting for the price to fall. That is espionage. Terry asks what the mark-up is on a martini. Reggie says depends who is buying, and holds out his hand. Reggie by a nose.",
+          "real": "Gematsu reported on 10 December that 007 First Light has passed five million copies sold, and that a new mission, 00 Mission: Crown of Aleph, is due in February 2027. It gives the Switch 2 release date as 18 March 2027.",
+          "source": {
+            "name": "Gematsu",
+            "url": "https://www.gematsu.com/2026/12/007-first-light-00-mission-crown-of-aleph-announced"
+          }
+        },
+        {
+          "kicker": "Teasers",
+          "headline": "A Long Corridor, A Door And Possibly A Reflection Are Studied By Millions As If They Were The Crown Jewels",
+          "satire": "Terry has watched it forty times and drawn a diagram. He says the angle of the door means everything and the floor means more. Reggie watched it once and says he has seen a corridor, having been in several, two of them his own. Terry says you have no imagination. Reggie says he has tremendous imagination, he imagines there will be a release date one day and it will be at full price. Terry says he will pre-order the corridor. Reggie says you would, too, and you would want the deluxe one with extra skirting board. Terry does not deny it. He is off for viewing forty-one, taking the diagram. Nobody wins.",
+          "real": "Game Informer reported on 10 December that The Game Awards showed a brief Persona 6 clip in which the camera walks down a hallway to a door with a reflection, possibly the protagonist, though that is unconfirmed. No release date was given. It lists PS5, Xbox Series X|S and Switch 2.",
+          "source": {
+            "name": "Game Informer",
+            "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/we-got-another-quick-glimpse-of-persona-6-at-the-game-awards-2026"
+          }
+        },
+        {
+          "kicker": "Hardware",
+          "headline": "An Arcade Controller Turns Up With No Stick On It, Which Is Rather Like A Pub With No Beer Pumps",
+          "satire": "Terry has one on order and has been practising on the kitchen table, slapping imaginary buttons and shouting the names of moves he has made up. He says sticks are for the common people. Reggie says ninety-four pounds ninety-nine and they have left a bit off. He demands to know where the missing part has gone and whether there is a discount for its absence. Terry says it is called leverless and it is very advanced. Reggie says so is a sandwich with no filling, but you would not pay extra. Terry demonstrates a move of enormous skill on the table. The controller, being still in the post, does nothing. Reggie, comfortably.",
+          "real": "Nintendo Life's review, published 12 December, covers the 8BitDo Arcade Controller Pro for Switch 1 and 2, a £94.99 controller with a leverless layout, swappable switches and a small screen that shows inputs in real time.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/reviews/8bitdo-arcade-controller-pro-for-switch-1-and-2-a-near-perfect-option-for-most-people"
+          },
+          "link": {
+            "text": "Buttons you can bash for nothing: the arcade",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Achievements",
+          "headline": "Some Games To Be Worth Exactly Two Hundred And Fifty Points For Ever, No Haggling",
+          "satire": "Terry is scandalised. He likes a number that can get bigger, preferably while he watches. He says two hundred and fifty, for ever, is no way to treat a man of ambition. Reggie says it is the first thing in years with a fixed price that does not go up after you have committed, and he finds it restful. Terry asks what the points are worth. Reggie says nothing, which is why he has never been able to sell any, though not for want of trying. Terry says they are worth prestige. Reggie offers him five thousand points, handwritten on a beer mat, at a penny each. Terry counts out fifty pounds and asks if they stack.",
+          "real": "Pure Xbox reported on 9 December that Xbox now classes games as short-form or long-form for achievements. Short-form games launch with exactly 250 gamerscore and cannot add more, while long-form games launch with 1,000 and can grow to a total of 5,000.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/12/two-more-big-updates-are-coming-to-xbox-achievements"
+          }
+        },
+        {
+          "kicker": "Free weekend",
+          "headline": "Steam Throws Open The Doors For The Weekend, Including One Where You May Fish Without Getting Wet",
+          "satire": "Terry intends to play all of them at once and has arranged his screens in a horseshoe. He calls it a banquet. Reggie, who has no business on Steam at all, has turned up with a folding chair and a sandwich and asked if it is still free for visitors. He heads straight for the virtual fishing. No licence, no mud, no carp with an attitude. Terry says you do not even like the outdoors. Reggie says that is precisely the attraction. Three hours later Terry has tried nothing, having spent them downloading, and Reggie is in Terry's armchair, wearing Terry's headset, landing something enormous and refusing to give it back.",
+          "real": "Screen Rant reported on 12 December that Steam has a free weekend including Palworld, Wizard with a Gun and Descenders Next until 14 December and ARK: Survival Ascended until 17 December, with Real VR Fishing also among the free games.",
+          "source": {
+            "name": "Screen Rant",
+            "url": "https://screenrant.com/steam-7-premium-free-games-december-2026-limited-time/"
+          },
+          "link": {
+            "text": "Dry-land angling: Ferret's Ditch",
+            "url": "ferrets-ditch.html"
+          }
+        }
+      ],
+      "terry": "And that's your Sunday, my radiant companions: a console in a cape, a fox with hair, a door of enormous importance and fifty pounds gone on a beer mat! Big type is invented, the boxes are real, and I regret nothing except the flower bed. Back soon!",
+      "reggie": "Kosher boxes, creative patter, my old son. Catch your foxes before dark, ask the neighbours before you drum, and if anyone wants a bath toy jet ski, I know a man. Back soon."
+    },
+    {
       "date": "2026-12-12",
       "title": "A Sea Comes Free, A Puzzle Must Not Be Spoken Of, A Voucher Starts Ticking And A Record Shop Opens On The Beat",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced.",
