@@ -2,16 +2,22 @@
    pages sit under "Explore". Without this script the full menu simply shows, as before. */
 (function(){
   var h=document.querySelector('header.site'),n=h&&h.querySelector('nav.main');if(!n)return;
-  if(!n.querySelector('a[href="comic.html"]')){var comic=document.createElement('a');comic.href='comic.html';comic.textContent='Monthly comic';n.appendChild(comic);}
-  if(!n.querySelector('a[href="employee-of-the-month.html"]')){var eo=document.createElement('a');eo.href='employee-of-the-month.html';eo.textContent='Employee of the Month';n.appendChild(eo);}
-  if(!n.querySelector('a[href="music.html"]')){var mu=document.createElement('a');mu.href='music.html';mu.textContent='Music';n.appendChild(mu);}
-  if(!n.querySelector('a[href="gazette.html"]')){var gz=document.createElement('a');gz.href='gazette.html';gz.textContent='The Gazette';n.appendChild(gz);}
-  if(!n.querySelector('a[href="office.html"], a[href="/office.html"]')){
-    var ofc=document.createElement('a');
-    ofc.href=n.querySelector('a[href^="/"]')?'/office.html':'office.html';
-    ofc.textContent='The Office';
-    n.appendChild(ofc);
-  }
+  var prefix=n.querySelector('a[href^="/"]')?'/':'';
+  var extras={
+    'comic.html':'Monthly comic','employee-of-the-month.html':'Employee of the Month',
+    'music.html':'Music (18+)','gazette.html':'The Gazette','office.html':'The Office',
+    'shop.html':'Merch','contact.html':'Contact'
+  };
+  Object.keys(extras).forEach(function(file){
+    var link=n.querySelector('a[href="'+prefix+file+'"]');
+    if(!link){
+      link=document.createElement('a');
+      link.href=prefix+file;
+      link.textContent=extras[file];
+      n.appendChild(link);
+    }
+    if(location.pathname.split('/').pop()===file)link.setAttribute('aria-current','page');
+  });
   var MAIN=['index.html','books.html','arcade.html','comic.html','story.html','cats.html'];
   var b=document.createElement('button');b.type='button';b.className='navbtn';b.textContent='Menu';
   n.id=n.id||'mainnav';b.setAttribute('aria-controls',n.id);b.setAttribute('aria-expanded','false');
@@ -28,6 +34,8 @@
   function set(open){more.classList.toggle('open',open);mb.setAttribute('aria-expanded',open?'true':'false');}
   mb.addEventListener('click',function(e){e.stopPropagation();set(!more.classList.contains('open'));});
   document.addEventListener('click',function(e){if(!more.contains(e.target))set(false);});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&more.classList.contains('open')){set(false);mb.focus();}});
+  document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;
+    if(h.classList.contains('open')){b.click();b.focus();}
+    else if(more.classList.contains('open')){set(false);mb.focus();}});
 })();
 

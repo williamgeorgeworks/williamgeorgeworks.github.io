@@ -52,3 +52,17 @@ a{color:var(--blue);text-underline-offset:3px}
 a:hover{color:var(--red)}
 .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
 @media (max-width:560px){body{font-size:18px}}
+
+/* Keep Explore usable on short screens and with enlarged type. */
+@media(min-width:761px){
+  nav.main .morelist{grid-template-columns:repeat(2,max-content);column-gap:24px;max-height:65vh;overflow:auto}
+}
+@media(max-width:760px){
+  header.site.js-nav nav.main{grid-template-columns:repeat(2,minmax(0,1fr))}
+  header.site.js-nav nav.main a{overflow-wrap:anywhere}
+}
+@media(max-width:560px){
+  header.site.js-nav .wrap{column-gap:8px}
+  header.site.js-nav .logo{font-size:clamp(18px,5.8vw,26px)}
+  header.site.js-nav .navbtn{padding:11px 12px}
+}

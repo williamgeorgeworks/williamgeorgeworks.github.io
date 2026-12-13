@@ -4,17 +4,20 @@
   "use strict";
   var pick = document.getElementById("home-season");
   if (pick) {
-    var now = new Date();
-    var month;
-    try { month = Number(now.toLocaleDateString("en-GB", { month: "numeric", timeZone: "Europe/London" })); }
-    catch (e) { month = now.getMonth() + 1; }
-    if (month === 12) {
-      pick.querySelector("[data-pick-mark]").textContent = "24";
-      pick.querySelector("[data-pick-title]").textContent = "Arthur’s Advent Calendar";
-      pick.querySelector("[data-pick-copy]").textContent = "One door a day in December. The Chief Justice was not consulted about the workload.";
+    // The Christmas counter already offers the calendar and the comic.
+    if (document.querySelector('[data-wgw-xmas]:not([hidden])')) {
+      var art = pick.querySelector("[data-pick-mark]");
+      art.className = "home-pick-art home-pick-cover";
+      var portrait = new Image();
+      portrait.alt = "";
+      portrait.src = "portraits/arthur.jpg";
+      art.replaceChildren(portrait);
+      pick.querySelector(".scrawl").textContent = "In the dock";
+      pick.querySelector("[data-pick-title]").textContent = "Summon the Tribunal";
+      pick.querySelector("[data-pick-copy]").textContent = "Who gets the last roast potato? Put your row to a judge who sleeps through most of the evidence.";
       var link = pick.querySelector("[data-pick-link]");
-      link.href = "advent-calendar.html";
-      link.textContent = "Open the calendar";
+      link.href = "tribunal.html";
+      link.textContent = "Get a verdict";
     }
   }
   if (!window.fetch || !window.DOMParser) return;

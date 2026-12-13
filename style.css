@@ -435,3 +435,18 @@ blockquote.motto.small cite{color:var(--red);font-size:19px;margin-top:10px}
 article.card.book[id]{scroll-margin-top:16px}
 @media (max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.shelf{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.tile b{font-size:16px;padding:8px 9px 2px}.tile>span:last-child{font-size:14px;padding:0 9px 9px}.tile.more b{font-size:19px}.shelf b{font-size:13px}.shelf .cover{font-size:11px;padding:4px}}
 @media (prefers-reduced-motion:reduce){a.tile:hover,a.tile:focus-visible,.shelf a:hover .cover{transform:none}}
+
+/* Keep Explore usable on short screens and with enlarged type. */
+@media(min-width:761px){
+  nav.main .morelist{grid-template-columns:repeat(2,max-content);column-gap:24px;max-height:65vh;overflow:auto}
+}
+@media(max-width:760px){
+  header.site.js-nav nav.main{grid-template-columns:repeat(2,minmax(0,1fr))}
+  header.site.js-nav nav.main a{overflow-wrap:anywhere}
+}
+a[href^="mailto:"]{overflow-wrap:anywhere}
+@media(max-width:560px){
+  header.site.js-nav .wrap{column-gap:8px}
+  header.site.js-nav .logo{font-size:clamp(18px,5.8vw,26px)}
+  header.site.js-nav .navbtn{padding:11px 12px}
+}

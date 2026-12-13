@@ -139,3 +139,14 @@ a.tile:nth-child(even):hover,a.tile:nth-child(even):focus-visible{transform:rota
 .home-directory>summary:focus-visible{outline:3px solid var(--red);outline-offset:4px}
 .home-directory[open]>.grid{margin-top:12px}
 @media (max-width:560px){.home-doors .btn{min-height:44px;display:inline-flex;align-items:center}.home-pick-art,.home-pick-season{aspect-ratio:2.65/1}}
+
+.hero.fresh .lede{max-width:min(32em,70vw)}
+.hero.fresh h1{line-height:1.06}
+@media(max-width:1050px){
+  .hero.fresh .splat.r,.hero.fresh .splat.b{display:none}
+  .hero.fresh .lede{max-width:32em}
+  .hero.fresh .splat.k{width:220px;height:220px}
+}
+@media(max-width:620px){.hero.fresh .splat.k{display:none}}
+.home-pick>div:last-child{display:flex;flex-direction:column;flex:1}
+.home-pick .btns{margin-top:auto;padding-top:12px}
