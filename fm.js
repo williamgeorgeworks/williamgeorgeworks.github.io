@@ -178,5 +178,6 @@ $('rec').onclick=()=>{
   limit=setTimeout(()=>{if(record.state==='recording')record.stop()},60000);
  }catch{$('notice').textContent='This browser could not start recording.'}
 };
+document.querySelector('.tune').addEventListener('click',()=>solo(null));
 window.addEventListener('pagehide',()=>{solo(null);ctx?.suspend()});
 })();

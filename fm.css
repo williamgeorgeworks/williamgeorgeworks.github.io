@@ -38,3 +38,7 @@
 }
 .fm .covers button{transition:background-color .2s}
 .fm .covers button:has(img){border-radius:4px;box-shadow:4px 4px #7351c0}
+
+body.dj #booth .tune{display:inline-block;background:#e3ff50;color:#090b18;padding:13px 15px;font:bold 16px Arial;border-radius:6px;text-decoration:none;margin:0 0 7px}
+body.dj #booth .tune:hover{background:#65ffeb}
+body.dj #booth #ident{background:#171c36;color:white}

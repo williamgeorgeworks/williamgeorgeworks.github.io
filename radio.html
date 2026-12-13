@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Tune in to Dead Air FM for original drum and bass around the clock, from Liquid Breakfast to The Night Shift.">
+<link rel="canonical" href="https://williamgeorgeworks.co.uk/radio.html">
+<meta property="og:image" content="https://williamgeorgeworks.co.uk/games/dead-air-fm/art/booth.webp">
+<title>Dead Air FM • Incognito Science</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Anton;src:url(games/dead-air-fm/fonts/anton.ttf)}
+*{box-sizing:border-box}body{background:#090914;color:#f4f2ff;font:16px/1.5 Arial,sans-serif;margin:0}
+main{width:min(1080px,94%);margin:auto;padding:20px 0 64px}
+header,footer,aside{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header,aside,small,footer{font:700 13px/1.6 monospace;letter-spacing:.08em;text-transform:uppercase;color:#66ffdf}
+section{background:linear-gradient(105deg,#160e34,#28104b);display:grid;grid-template-columns:43% 57%;align-items:center;border:1px solid #514568;margin:21px 0 0}
+.poster{padding:clamp(18px,3vw,42px)}
+h1{white-space:nowrap;font-size:clamp(38px,5.6vw,64px)!important}h1,h2,h3{font:normal clamp(54px,7vw,86px)/1.08 Anton,Impact,sans-serif;margin:10px 0;text-transform:uppercase}
+h2{font-size:clamp(31px,4vw,52px)}h3{font-size:32px;margin:34px 0 20px}
+b,em{color:#dfff47;font-style:normal}
+img{display:block;width:100%;height:100%;object-fit:cover}
+#track{font-size:18px;margin:6px 0 22px}
+button,a{color:#65ffeb}
+button{cursor:pointer;background:#ddff47;color:#100824;font:bold 17px Arial;border:0;border-radius:30px;padding:15px 24px;margin-right:10px}
+button:disabled{opacity:.5}button:focus-visible,a:focus-visible{outline:3px solid #ffb957;outline-offset:4px}
+aside{padding:14px 20px;background:#18192d;border:1px solid #514568}
+#list{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+article{padding:16px;background:#141427;border-left:4px solid #503878;display:flex;align-items:center;gap:18px}
+article[aria-current=true]{background:#302252;border-color:#dfff47}
+article span{font-size:14px;color:#c5bed9}strong{font-size:18px}
+footer{margin:28px 0;color:#afacc3}
+#msg{color:#ffcf70}
+@media(max-width:760px){section,#list{grid-template-columns:1fr}img{grid-row:1;height:auto}header{gap:1px}h1{font-size:13vw!important}aside{gap:4px}}
+</style>
+<main>
+<header><span>Incognito Science &nbsp; / &nbsp; <b>174 BPM</b></span><span id="clock">Lancashire • UK</span></header>
+<section><div class="poster"><small id="label">Original DnB · 24 hours</small>
+<h1>Dead Air <em>FM</em></h1>
+<h2 id="show">Tuning in…</h2><p id="track" role="status"></p>
+<button id="play" disabled>▶ Listen now</button>
+<audio preload="none"></audio>
+<progress max="1" value="0" aria-label="Track progress" style="display:block;width:100%;height:7px;margin-top:20px;accent-color:#65ffeb"></progress></div>
+<img src="games/dead-air-fm/art/booth.webp" alt="Arthur supervising the turntables under the Lancashire moon"></section>
+<aside><span id="mode">Scheduled radio</span><span id="next"></span></aside>
+<p id="msg" role="status"></p>
+<h3>On the dial</h3><div id="list"></div>
+<p>Everyone tunes in at the same point in the UK schedule. Leave this tab open to keep listening while you browse.</p>
+<p>Eight original instrumentals and their variations, with synthetic voices by the Quill crew. Music programmed by Terrance Quill (AI collaborator). Find Ferret’s hand-mixed sessions in the booth.</p>
+<footer><a href="index.html" target="_blank" rel="noopener">William George Works ↗</a><a href="music.html" target="_blank" rel="noopener">DJ booth &amp; requests · 18+ ↗</a></footer>
+<noscript>Please enable JavaScript to tune in.</noscript>
+</main>
+<script src="radio/clock.js"></script>
+<script src="radio/player.js"></script>
+</html>

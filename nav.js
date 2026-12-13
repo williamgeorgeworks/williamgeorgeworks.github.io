@@ -9,7 +9,7 @@
   const groups = {
     Entertainment: [
       ['comic','Monthly comic'],['news','Daily Row'],['gaming','Gaming Row'],
-      ['haunted-map','Haunted Lancashire map'],['gazette','The Gazette'],['music','Music · 18+'],
+      ['haunted-map','Haunted Lancashire map'],['gazette','The Gazette'],['radio','Dead Air FM · Radio'],['music','Music · 18+'],
       ['taster','Short story'],['advent-calendar','Advent calendar'],['weather','Weather Row']
     ],
     'The Works': [
@@ -23,6 +23,11 @@
     const el = document.createElement('a');
     el.href = prefix + slug + '.html';
     el.textContent = title;
+    if (slug === 'radio') {
+      el.target = '_blank';
+      el.rel = 'noopener';
+      el.title = 'Listen in a new tab';
+    }
     if (slug + '.html' === here) el.setAttribute('aria-current','page');
     if (slug === 'books' && here.startsWith('book-')) el.className = 'section-current';
     return el;
