@@ -1,6 +1,147 @@
 {
   "editions": [
     {
+      "date": "2026-12-14",
+      "title": "A Knight Goes Angling, A Sale Gets A Countdown, A Lawyer Has A Drink And A Panda Brings His Teacher",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced.",
+      "stories": [
+        {
+          "kicker": "Gone fishing",
+          "headline": "A Very Small Knight Takes Up Angling After Knocking On A Great Many Doors To Get The Rod",
+          "satire": "Terry has spent the morning climbing a wall, bouncing off dangling objects and calling politely into the dark, all for a fishing rod. He says only the elite would go to such lengths. Reggie asks what is at the end of it. A lure and a net, says Terry, glowing. Reggie says he has a net, it is in the shed, and he got to it without bouncing off anything. Terry says yours has a hole in it. Reggie calls that the catch-and-release model and offers it at nine pounds. Terry is now whispering to a virtual fish. The fish, unaccountably, bites. He holds it up at Reggie for a full minute. Terry, by one fish.",
+          "real": "Game Rant's guide, published 12 December, says fishing in Hollow Knight: Silksong's Sea of Sorrow expansion is unlocked by finding a hidden character in Saltbreak Manor, Saltservant Scratch, who hands over the Linecaster tool along with a Lure and a Net.",
+          "source": {
+            "name": "Game Rant",
+            "url": "https://gamerant.com/hollow-knight-silksong-how-fish-unlocks-sea-of-sorrow/"
+          },
+          "link": {
+            "text": "Proper mud, no wall-climbing: Ferret's Ditch",
+            "url": "ferrets-ditch.html"
+          }
+        },
+        {
+          "kicker": "Sales",
+          "headline": "Britain Given Three Days' Warning That Steam Is About To Make Everything Look Affordable",
+          "satire": "Reggie has ironed a shirt. Six o'clock on Thursday, my old son, and he intends to be there with a flask. He does not own a gaming PC. He says a man need not own a boat to enjoy a sale on oars. Terry is appalled: he bought all of it on release day at full price and now it will sit there, reduced, looking at him. Reggie says think of it as your contribution to the arts. Terry says the master race pays early. Reggie says the master race is welcome to, somebody has to warm the price up. Terry then adds forty things to a wishlist and calls it research. Reggie, by a mile and a discount.",
+          "real": "Outsider Gaming reports that the Steam Winter Sale starts on Thursday 17 December at 6pm UK time and runs until 4 January 2027. Voting in the Steam Awards opens the same day and closes on 2 January.",
+          "source": {
+            "name": "Outsider Gaming",
+            "url": "https://outsidergaming.com/steam-winter-sale/"
+          },
+          "link": {
+            "text": "Discounted all the way to nothing: the arcade",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Maintenance",
+          "headline": "Online Play Books Itself In For A Lie-Down On Tuesday Night And Asks Not To Be Disturbed",
+          "satire": "Terry is taking it personally. Nine at night our time until eleven the next morning, he says, is precisely when a man of destiny races. Reggie says a man of destiny could try going to bed. Terry says Steam never sleeps. Reggie says Steam has never had to get up with your back. He sees an opening and launches a replacement service: for two pounds fifty an hour he will sit beside you, take the second controller and be annoying in a realistic online manner. Terry asks if he does voices. Reggie does one. It is the milkman. Terry books three hours and asks for the milkman to be more competitive.",
+          "real": "Nintendo Everything published a maintenance schedule on 13 December showing Switch 2 and Switch online play affected from 1pm Pacific on 15 December to 3am Pacific on 16 December for games including Mario Kart 8 Deluxe and Super Smash Bros. Ultimate.",
+          "source": {
+            "name": "Nintendo Everything",
+            "url": "https://nintendoeverything.com/nintendo-maintenance-schedule-december-13-2026/"
+          }
+        },
+        {
+          "kicker": "Holiday offers",
+          "headline": "Twenty Dollars Comes Off A Row Of Games And A Man In A Cardigan Starts Doing Currency Sums",
+          "satire": "Reggie has the back of a gas bill out and is converting dollars. He says twenty off is twenty off in any language, and he speaks fluent off. Terry points out that the shops named are American and Reggie is in a cardigan in Britain. Reggie says he has a cousin. Terry says you have never had a cousin abroad. Reggie says he is prepared to acquire one for a saving of this size. Terry says he bought several of these at full price years ago and enjoyed them for longer. Reggie says enjoyment per pound, that is the science, and Terry has enjoyed his at a ruinous rate. Terry produces a chart anyway. It has a line going up. Of what, nobody can say, and it carries the day.",
+          "real": "Nintendo Wire reported on 13 December that Nintendo's holiday sale takes $20 off selected Switch 2 and Switch games at Amazon and Walmart from 13 to 19 December, including Super Mario Odyssey and Kirby and the Forgotten Land.",
+          "source": {
+            "name": "Nintendo Wire",
+            "url": "https://nintendowire.com/news/2026/12/13/nintendo-holiday-sale-offers-20-off-select-switch-2-and-switch-games-from-december-13-to-19/"
+          }
+        },
+        {
+          "kicker": "Next week",
+          "headline": "Twenty-Three Games Arrive In One Week, Including The Chance To Run A Chemist's",
+          "satire": "Terry means to have all twenty-three and is sorting them by grandeur. He has put the safari vet at the top, being a natural with a giraffe. Reggie wants the pharmacy. A shop, shelves, a till, he says, at last a game with a plot. Terry says you could do that in real life. Reggie says in real life they ask for references. Terry offers to be his first customer and immediately requests something for an inflamed wishlist. Reggie charges him for the consultation, the bag and standing near the counter. Terry pays in full, naturally, and asks for the receipt framed. Reggie wins, and the giraffe is still waiting.",
+          "real": "Windows Report listed on 11 December 23 games coming to Xbox between 14 and 18 December, among them My Life: Safari Vet, Pharmacy Store Simulator, Haul Yeah!, PBA Pro Bowling 2027, Animal Shelter 2 and Fireworks Mania.",
+          "source": {
+            "name": "Windows Report",
+            "url": "https://windowsreport.com/23-games-are-coming-to-xbox-next-week-december-14-to-18/"
+          }
+        },
+        {
+          "kicker": "Announcements",
+          "headline": "A Spiky-Haired Lawyer Is Served A Drink And The Whole Internet Objects With Joy",
+          "satire": "Terry has put on a waistcoat and is pointing at things. Objection, he tells the kettle. Objection, he tells a biscuit. Reggie says he has always admired a profession where you may shout at people and send a bill afterwards, and presents Terry with an imaginary one for listening. Terry says the case is that I shall buy it on the first day. Reggie says there is no first day, there is no date. Terry says then I shall buy it on all of them. Reggie asks the court to note that the witness has lost the plot. Terry objects. The kettle, which has been boiling throughout, rules in favour of tea.",
+          "real": "Everything Edinburgh reported on 11 December that Capcom announced Ace Attorney: Next Chapter at The Game Awards 2026, for PS5, Xbox Series X|S, Switch 2 and PC. No release date or window has been given.",
+          "source": {
+            "name": "Everything Edinburgh",
+            "url": "https://everythingedinburgh.com/games/news/ace-attorney-next-chapter-announced/"
+          }
+        },
+        {
+          "kicker": "Release dates",
+          "headline": "A Purple Dragon Returns After Eighteen Years And Has The Cheek To Name The Day",
+          "satire": "Terry has gone misty. He was young when the last brand new one arrived, he says, and had a full head of optimism. Reggie says eighteen years is a very respectable wait, nearly as long as he has been waiting for a PS5 Pro to become reasonable. Terry says it is reasonable now, you simply do not buy it. Reggie says that is slander. Terry has pre-ordered for the extra costume. Reggie asks what a dragon wants with a costume when he has not been wearing trousers since the start. Terry cannot answer this and it troubles him deeply. April, he murmurs. Trousers, says Reggie. Draw.",
+          "real": "VGC reported on 11 December that Spyro: A Realm Beyond is due on 2 April 2027 on Xbox Series X|S, PS5, Switch 2 and PC, and on Game Pass from day one. It is described as the first entirely new Spyro game in 18 years.",
+          "source": {
+            "name": "VGC",
+            "url": "https://videogameschronicle.com/news/spyro-a-realm-beyond-gameplay-shown-for-the-first-time-as-release-date-also-confirmed"
+          }
+        },
+        {
+          "kicker": "Free for now",
+          "headline": "A Game About Fighting Other People Introduces A Way Of Not Doing That",
+          "satire": "Terry says he has no need of it, he thrives on competition, and then asks quietly where the button is. Reggie has spotted the words free until Tuesday and pulled up a chair. He says this is the finest mode ever devised, everyone on the same side, nobody showing him up, and nothing to pay. Terry says you will let the team down. Reggie says he will be in a supervisory role. Terry says there is no supervisory role. Reggie says there is now, and it involves standing at the back holding all the good stuff. Terry carries him through four rounds and thanks him afterwards. Nobody knows why. Reggie.",
+          "real": "Massively Overpowered reported on 10 December that Marathon's Symbiosis update adds Expedition, a roguelite mode played against the computer, and a Deathmatch beta, with a free-to-play promotion running until 15 December.",
+          "source": {
+            "name": "Massively Overpowered",
+            "url": "https://massivelyop.com/2026/12/10/marathon-introduces-its-roguelite-pve-mode-deathmatch-beta-and-progression-updates/"
+          }
+        },
+        {
+          "kicker": "Store deals",
+          "headline": "A Digital Shop Sale Enters Its Final Days And One Man Is Still Choosing",
+          "satire": "Reggie has been in the sale since Thursday and bought nothing. He is letting it sweat. He has a shortlist, a longlist and a list of lists, and he has worked out that the cheapest one on offer costs about the same as a sausage roll with ambitions. Terry says just buy it, you have until Tuesday. Reggie says that is exactly what they want him to think. Terry says who. Reggie says the sausage roll people. Terry then buys six of the games on the list to show how it is done, despite owning four. Reggie watches with the calm of a man whose money is still in his pocket, where it has been since spring.",
+          "real": "Push Square published a guide on 10 December to 20-plus picks in the PlayStation Store's Game Awards sale, which runs until 15 December, with UK sale prices from £5.24 to £43.39.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/features/20plus-ps5-games-to-buy-in-ps-stores-game-awards-sale"
+          },
+          "link": {
+            "text": "Cheaper still: the arcade",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Crossovers",
+          "headline": "A Panda Of Considerable Martial Skill Joins The Island And Brings His Teacher As A Plus One",
+          "satire": "Terry is now doing kung fu in the hallway, with noises. He has taken out a lampshade and his own left slipper. He says a warrior must have the whole set, teacher included. Reggie says you have never had a teacher you did not argue with. Terry says I am doing the Tiger style. Reggie says you are doing the Tired style, sit down. He then reveals that he also offers instruction: ten pounds a lesson, the ancient art of not spending money. Lesson one is shutting the shop. Terry asks if there is a cosmetic. Reggie offers him a tea towel for a headband. Terry buys it, fails lesson one and looks magnificent.",
+          "real": "Beebom reported on 10 December that Epic announced a Fortnite and Kung Fu Panda crossover arriving in the Item Shop from 12 December, with Po, Tigress and Tai Lung as skins and Master Shifu as a Sidekick.",
+          "source": {
+            "name": "Beebom",
+            "url": "https://beebom.com/fortnite-kung-fu-panda-collab-announced/"
+          }
+        },
+        {
+          "kicker": "Records",
+          "headline": "Six Hundred And Eighty-Two Thousand People Turn Up At Once And There Is Not A Chair To Be Had",
+          "satire": "Terry was one of them and wants it engraved. He says he could feel the others, a great warm crowd of the chosen, all clicking. Reggie says that is not destiny, that is a queue, and he has stood in better ones for half-price crackers. Terry says we made history. Reggie says you made the number go up by one. Terry says somebody had to be the last one. Reggie asks whether there was anyone on the door, because six hundred thousand at fifty pence a head is a very nice little earner. There was no door. Reggie takes this as hard as anything he has heard this year. Terry wins on headcount.",
+          "real": "The Circuitry reported on 13 December that Path of Exile 2 reached a peak of 682,105 concurrent players on Steam after version 1.0 launched on 11 December, according to SteamDB, above its early-access peak of about 580,000.",
+          "source": {
+            "name": "The Circuitry",
+            "url": "https://thecircuitry.to/brief/46d63a53-72eb-40fc-a895-70f07697bc32"
+          }
+        },
+        {
+          "kicker": "Puzzles",
+          "headline": "Studio Announces A City Where You Must Work Out What Everyone Is Saying, Which Is Just Christmas",
+          "satire": "Terry claims he is gifted at languages. He knows hello in several and has used all of them on one waiter. A city of strangers talking nonsense, he says, I shall be their king. Reggie says he has been decoding your messages for years. Four characters, too, so Terry wants to be all of them, and Reggie says you usually are. Terry asks when he can pay. There is no date. He offers to pay in an undated sort of way. Reggie translates this from the original Terry as please take my money, and obliges, issuing a receipt in symbols of his own devising. It says no refunds. Reggie wins in any language.",
+          "real": "Push Square reported on 11 December that Rundisc, maker of Chants of Sennaar, has announced The Fall of Sil Myrrha, set in the same world, where players follow four characters and decipher languages. It is listed for PS5 and Switch 2, with no release date yet.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/the-makers-of-the-brilliant-chants-of-sennaar-have-announced-their-next-game"
+          }
+        }
+      ],
+      "terry": "And there's your Monday, my dazzling darlings: a fish, a lawyer, a dragon without trousers and a lampshade that did not see it coming! Big type is invented, the boxes are real, and my wishlist is purely research. Back soon!",
+      "reggie": "Kosher boxes, fanciful patter, my old son. Sale's Thursday, so iron a shirt, sit on your hands and never pay the first price a man shows you. Lessons available. Back soon."
+    },
+    {
       "date": "2026-12-13",
       "title": "A Console Puts On A Cape, A Guitar Goes Plastic, A Corridor Gets Studied And A Fish Is Caught Indoors",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced.",
