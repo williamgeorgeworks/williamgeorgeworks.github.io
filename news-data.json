@@ -1,6 +1,139 @@
 {
  "editions": [
   {
+   "date": "2026-12-14",
+   "title": "A Lukewarm Downpour, A Penny Sprout War, A Forest In Sussex, A Backwards Reindeer And A Snail With Strong Views",
+   "standfirst": "Twelve for your Monday. The nonsense sits on top; the checked bit sits in the box.",
+   "stories": [
+    {
+     "kicker": "Weather",
+     "headline": "It Could Be 16 Degrees And Very Wet, So The Nation Is Dressing For A Tropical Car Wash",
+     "satire": "Put the shorts on. Put the wellies on. Put a woolly hat on top, out of habit. This is the week December turns up as a lukewarm shower that somebody has left running. Gutters are applying for overtime. A Christmas jumper, once soaked, now weighs as much as a small spaniel and smells faintly of one. Across the hills of North Wales, sheep are standing about looking like damp sofas. And somewhere a man is still insisting it's 'quite pleasant out', while his trousers slowly make a different case.",
+     "real": "yourweather.co.uk reported on 13 December that temperatures could reach 16C on Monday, against a mid-December average of about 7 to 8C, and that the Met Office says around 100mm of rain could fall over the week in parts of North Wales, north-west England and western Scotland.",
+     "source": {
+      "name": "yourweather.co.uk",
+      "url": "https://www.yourweather.co.uk/news/forecasts/uk-weather-met-office-forecasts-temperatures-of-16-c-and-up-to-100mm-of-rain-in-unseasonably-mild-december.html"
+     },
+     "link": {
+      "text": "Check our own weather page before you pick a coat",
+      "url": "weather.html"
+     }
+    },
+    {
+     "kicker": "Phones",
+     "headline": "About 800,000 Old-Style Phone Lines Have Yet To Go Digital, Including Presumably The One On That Little Table",
+     "satire": "You know the table. It has a lace mat, a biro that gave up in 1998 and a pad with one number on it, marked 'plumber (the good one)'. The telephone sits there like a retired colonel, heavy, beige and entirely sure of itself. It has never needed charging. It has never asked you to accept cookies. Now the clever new world is coming for it, and it intends to ring very loudly during tea, exactly as it always has, right up until somebody finds the box with the instructions. The box is in the loft. The loft has no signal.",
+     "real": "ISPreview reported on 11 December that Openreach says about 800,000 legacy phone lines still need to move to digital before the old network is switched off on 31 January 2027, down from 1 million at the end of October.",
+     "source": {
+      "name": "ISPreview",
+      "url": "https://www.ispreview.co.uk/index.php/2026/12/openreach-warn-800000-legacy-uk-phone-lines-yet-to-make-digital-switch.html"
+     }
+    },
+    {
+     "kicker": "Vegetables",
+     "headline": "Festive Veg Is 8p At One Supermarket And 7p At Another, And A Man Is Warming Up The Car Over The Difference",
+     "satire": "A penny! Think what that buys. Nothing, admittedly, but think of the principle. He has a spreadsheet. He has a route. He will drive across town, circle the car park twice and return in triumph with a bag of parsnips, having spent four pounds in fuel to save several coppers. He will mention it at dinner. He will mention it again over pudding. The sprouts, for their part, are thrilled to be fought over at any price, having spent the rest of the year being pushed to the edge of plates by people who said they'd 'try one'.",
+     "real": "Grocery Gazette reported on 11 December that Sainsbury's will sell seven seasonal vegetables, including carrots, sprouts, parsnips and potatoes, at 8p each to Nectar card holders from 18 to 24 December, and noted that Asda's festive vegetables are 7p a pack.",
+     "source": {
+      "name": "Grocery Gazette",
+      "url": "https://www.grocerygazette.co.uk/2026/12/11/sainsburys-enters-the-cheapest-christmas-dinner/"
+     }
+    },
+    {
+     "kicker": "At Home",
+     "headline": "A Sussex Home Has About 55 Christmas Trees, Making The Way To The Kettle A Forestry Expedition",
+     "satire": "Magnificent. Some of us wrestle one tree out of the loft and need a lie down. Here is a household that has looked at fifty-four and thought, 'bit bare in the corner'. Picture the morning routine: you part the branches, you duck under a glass bauble older than your parents, you follow the sound of the boiler. A visitor who asked for the loo on Tuesday was last seen heading north past a spruce. And come January every single one must go back in a box, and the box must go back where it came from, and nobody can remember how it ever fitted.",
+     "real": "SWNS reported on 10 December that a man in Seaford, East Sussex, decorates his home each Christmas with about 55 trees and a collection valued at roughly £15,000, including decorations dating back to the 1930s.",
+     "source": {
+      "name": "SWNS",
+      "url": "https://discover.swns.com/2026/12/britains-most-festive-man-fills-home-with-55-christmas-trees/"
+     }
+    },
+    {
+     "kicker": "Running",
+     "headline": "Fifteen Cornish Runners Set Out To Visit 31 Christmas Trees In One Day, A Mile At A Time",
+     "satire": "By the fourth tree you are admiring it warmly. By the twelfth you are being polite. Somewhere around the twenty-third a runner in tinsel stops, squints up at a perfectly nice fir and says 'yes, that's a tree', and the others have to take him gently by the elbow. Thirty-one of them. Thirty-one photographs of lights in the dark, to be shown in order, without mercy, to any relative who sits still. The only safe response is 'ooh, is that Bude?' It is not Bude. Bude was first. You weren't listening, were you?",
+     "real": "Cornish Stuff reported on 13 December that 15 members of Camelford Up and Running planned to run a mile in each of Cornwall's 31 towns that day, photographing each town's Christmas tree and finishing back in Camelford at about 10.30pm.",
+     "source": {
+      "name": "Cornish Stuff",
+      "url": "https://cornishstuff.com/camelford/15-runners-31-cornish-towns-one-day-the-christmas-tree-challenge/"
+     }
+    },
+    {
+     "kicker": "Birthdays",
+     "headline": "Most December Babies Have Had Their Birthday Overlooked, And They Have Kept A Detailed List",
+     "satire": "'It's for both,' says Auntie, handing over one pair of gloves with the air of a woman bestowing a yacht. Both! As if a birthday were a sort of rider to the turkey. The December-born learn young. They know the robin paper. They know the cake that is plainly a Yule log with a candle jabbed in it. They smile, they say 'lovely', and they file it away behind the eyes. In June they are perfectly free, and you can bet one of them is planning an enormous party then, with a gift list, two cakes and absolutely no tinsel.",
+     "real": "Brit Brief reported on 11 December that a Twix-commissioned survey of 2,000 adults found 65% of December-born people have had their birthday overlooked in the festive rush, and 45% have had a birthday present wrapped in Christmas paper.",
+     "source": {
+      "name": "Brit Brief",
+      "url": "https://britbrief.co.uk/business/consumers/two-thirds-of-december-babies-feel-birthdays-overshadowed.html"
+     }
+    },
+    {
+     "kicker": "Skating",
+     "headline": "A Cornish Roller Rink Is Offering Half Price To Christmas Jumpers, So Expect A Reindeer Travelling Backwards",
+     "satire": "There is no dignified way to fall over while your chest is playing a tune. You set off with confidence, a pom-pom nose swinging proudly from your sternum, and within six yards your legs have gone to separate appointments. Children glide past. A grandmother glides past, doing a little turn. You cling to the barrier with the expression of someone reconsidering the whole saving. Still, you got half off, and the jumper's padding is doing honest work. Antlers are apparently welcome too, which is good news for steering.",
+     "real": "Cornish Stuff reported on 12 December that skaters wearing a Christmas jumper get half price skating at the Heligan Roller Rink all through December, and that the rink is covered.",
+     "source": {
+      "name": "Cornish Stuff",
+      "url": "https://cornishstuff.com/the-lost-garden-of-heligan/wear-a-christmas-jumper-to-heligans-roller-rink-for-half-price-skating/"
+     }
+    },
+    {
+     "kicker": "Nature",
+     "headline": "Cornwall Is Asking For Views On Old Mines And Rare Bugs, And The Mud Snail Has Cleared Its Diary",
+     "satire": "At last, a consultation with proper characters in it. The green tiger beetle arrives first, shiny, impatient and convinced it should be chairing. A butterfly flits in late and says it's only here to listen. The pond mud snail set off for the meeting in August and expects to reach the door by spring, having prepared some strong remarks about mud. Five minutes is all the survey asks of a human being. That's less time than it takes to choose a biscuit, and you will feel far nobler afterwards, especially if you have the biscuit anyway.",
+     "real": "Cornish Stuff reported on 12 December that the charity Buglife is asking for views on Wheals of Life, a project linking Cornwall's mining heritage with nature recovery, which aims to help species including green tiger beetles and pond mud snails. The survey takes about five minutes.",
+     "source": {
+      "name": "Cornish Stuff",
+      "url": "https://cornishstuff.com/wildlife/wheals-of-life-your-views-wanted-on-old-mine-sites-and-rare-bugs/"
+     }
+    },
+    {
+     "kicker": "Buses",
+     "headline": "More Than 50 Areas Are Getting Extra Festive Buses, And People At Bus Stops Don't Know Where To Look",
+     "satire": "A bus. On Boxing Day. It is the sort of thing you tell your grandchildren about and they don't believe you. There you stand in your new slippers, clutching a foil parcel of cold sausages, fully prepared to walk, and round the corner it comes, lit up like a mobile conservatory. You are so startled you forget to put your arm out. Then you do put it out, far too vigorously, and drop the sausages. The driver has seen it all before. He waits. He has had a mince pie from every passenger since Tuesday and is in no condition to hurry.",
+     "real": "Your Harlow reported on 12 December that up to £5 million of government funding will let more than 50 local authorities run extra bus services over Christmas and New Year, including on Boxing Day and New Year's Day.",
+     "source": {
+      "name": "Your Harlow",
+      "url": "https://www.yourharlow.com/2026/12/12/all-aboard-for-the-holidays-extra-buses-to-help-people-get-out-and-about-this-christmas/"
+     }
+    },
+    {
+     "kicker": "Pasties",
+     "headline": "A Marazion Pasty Shop Is Moving Just Across The Road, And Regulars Are Being Retrained",
+     "satire": "Habit is a powerful thing. All week there will be customers marching with great purpose to the old door, on pure leg memory, and ordering a medium steak from a darkened window. Some will need leading across by the sleeve. One gentleman has already asked whether there's a shuttle. The new premises are a few strides away, which in village terms is emigration. People will stand in the middle of the road holding a pastry, comparing the two views, and conclude that it was never like this on the other side. Give them a fortnight and they'll deny it ever moved.",
+     "real": "Cornish Stuff reported on 13 December that Philp's Famous Pasties opens its new Marazion shop on 14 December, just across the road from the original, with a hot drink and a pastry for £4 to mark the opening.",
+     "source": {
+      "name": "Cornish Stuff",
+      "url": "https://cornishstuff.com/marazion/philps-new-marazion-shop-opens-on-monday-with-a-4-coffee-and-pastry/"
+     }
+    },
+    {
+     "kicker": "Telephone Manners",
+     "headline": "Six In Ten Say A Christmas Phone Call Can Mean As Much As A Present, Though It's Harder To Return",
+     "satire": "Lovely, and cheap on wrapping. Of course a proper British Christmas call has its own shape. Four minutes on whether you can hear each other. Six on the weather at both ends. A tour of the ceiling, because someone is holding the phone like a tea tray. Then the goodbye, which is the main event: 'right then', 'anyway', 'I'll let you go', 'love to the dog', repeated in rotation for a quarter of an hour until one party physically drops the handset. Only then, as the screen goes dark, does anyone remember what they rang to say.",
+     "real": "Brit Brief reported on 11 December that a Lebara survey found six in ten Brits say a phone call at Christmas can mean as much to them as a present.",
+     "source": {
+      "name": "Brit Brief",
+      "url": "https://britbrief.co.uk/business/consumers/six-in-ten-brits-value-christmas-phone-calls-as-much-as-presents.html"
+     }
+    },
+    {
+     "kicker": "Expectations",
+     "headline": "Six In Ten Reckon The Perfect Christmas Has Got Unrealistic, Having Seen The Adverts' Table",
+     "satire": "Nobody has that table. It is nine yards long, lit entirely by candle, and no one has put a bottle of brown sauce on it. Everyone's hair is behaving. The dog is asleep and not eating a shoe. Back in the real world you are seating Uncle on an upturned crate and serving gravy from the measuring jug, which is how it should be. One suggestion doing the rounds is four presents per child: something they want, need, wear and read. A splendid system, until the child points out that 'want' was never given an upper limit.",
+     "real": "Brit Brief reported on 13 December that a Yorkshire Building Society study found 60% of UK adults think expectations around Christmas presents, food and entertaining have become unrealistic. It also noted a suggested four-gift rule for children: something they want, need, wear and read.",
+     "source": {
+      "name": "Brit Brief",
+      "url": "https://britbrief.co.uk/business/consumers/six-in-10-britons-say-perfect-christmas-unrealistic.html"
+     }
+    }
+   ],
+   "terry": "Monday, you gorgeous people! What a line-up! A phone on a little table! Fifty-five trees and not one clear path to the kettle! Thirty-one more trees in Cornwall, because apparently we hadn't had enough! A bus on Boxing Day, I'm not making it up, well, the box isn't! A snail with a diary! And to all our December babies, happy birthday AND merry Christmas, it's for both, don't look at me like that. We'll be right back. We won't. Ta-ra!",
+   "reggie": "Monday's paperwork, my old son. One snorkel jumper, pre-soaked, very tropical. Parsnips at a penny saved, delivery fee nine pound fifty. Guided tour of fifty-five trees, compass extra. Retraining one regular to cross the road for a pasty, per crossing. Professional assistance in ending a phone call, I simply shout 'kettle!' from the hall. And a birthday present for a December baby, wrapped in plain brown paper, which I'll have you know costs more. No cheques."
+  },
+  {
    "date": "2026-12-13",
    "title": "A Seventeen-Degree December, A Spinning Floor, A Carrot In Lights, A Shushed Crisp And A Thirteen-Pound Santa",
    "standfirst": "Eleven for your Sunday. Everything above the box is nonsense; everything inside it has been checked.",
