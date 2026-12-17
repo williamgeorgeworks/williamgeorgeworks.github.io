@@ -1,6 +1,143 @@
 {
   "editions": [
     {
+      "date": "2026-12-17",
+      "title": "The Winter Sale Opens, A Racing Classic Gets A Living Room, A Roller Coaster Learns To Click And Everybody Checks Their Basket",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced.",
+      "stories": [
+        {
+          "kicker": "Sales",
+          "headline": "The Steam Winter Sale Opens For Eighteen Days And Terry Reveals His Training Programme",
+          "satire": "Terry says the Winter Sale starts today and he has been training for it for weeks, mostly by buying everything at full price as a sort of warm-up. Reggie says that is not training, my old son, that is a donation. Terry says it is called supporting the scene, and the Steam Deck has to eat. Reggie says eighteen days is a very long time for a man with a spreadsheet and a cup of tea, and he will strike on the last afternoon, when the prices will be so low they practically owe him a biscuit. Terry goes quiet and checks his basket. Reggie wins, on patience, and a nice little earner of a long wait.",
+          "real": "SteamDB reported on 15 December that the Steam Winter Sale starts on 17 December at 10:00 Pacific and runs for 18 days, ending on 4 January 2027.",
+          "source": {
+            "name": "SteamDB",
+            "url": "https://steamdb.com/en/steam/steam-winter-sale-2026"
+          },
+          "link": {
+            "text": "Big games, small prices: the arcade",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Awards",
+          "headline": "A New Hall Of Fame Will Make Ten Years Of Winners Fight It Out And Terry Clears His Diary",
+          "satire": "Terry says ten years of champions in one bracket is the greatest cage match in history, and he has cleared his diary and stocked up on snacks. Reggie asks what the prize is. Terry says glory. Reggie says glory does not cover a sandwich. Terry says the sandwich is a separate tournament. Reggie asks to see the bracket. Terry has a bracket. It is laminated. Reggie says the laminating alone is worth an invoice and writes one, for moral support, ten years' worth. Terry pays it in snacks. Terry wins, on a tie-break, by the laminator.",
+          "real": "The Loadout reported on 15 December that voting in the tenth Steam Awards opens with the Winter Sale and closes on 2 January 2027, and that a new Hall of Fame category will have earlier Game of the Year winners compete to find the best game of the past ten years.",
+          "source": {
+            "name": "The Loadout",
+            "url": "https://theloadout.com/steam-winter-sale-2026-dates-hall-of-fame"
+          }
+        },
+        {
+          "kicker": "Events",
+          "headline": "Fortnite Books Twenty-Two Days Of Winterfest And Reggie Asks Father Christmas About A Pro",
+          "satire": "Reggie says twenty-two days of festival is a long time to be in a party hat, but he has written to Father Christmas about a PS5 Pro anyway, in pencil, to save on ink. Terry says Father Christmas runs a PC, obviously, and has a master-race sleigh with very tidy cabling. Reggie says Father Christmas knows a careful man when he sees one and will leave a satsuma. Terry says a satsuma is a perfectly good graphics upgrade if you believe in yourself. Reggie, wounded, eats the satsuma. Terry wins, by a segment.",
+          "real": "GGRecon reported on 13 December that Fortnite's Winterfest 2026 runs from 17 December to 8 January 2027, a 22-day event, and that a two-minute cinematic made with Sony Pictures Animation had been posted to Fortnite's YouTube channel.",
+          "source": {
+            "name": "GGRecon",
+            "url": "https://www.ggrecon.com/articles/fortnite-winterfest-2026-december-17/"
+          }
+        },
+        {
+          "kicker": "Records",
+          "headline": "A Free Loot Game Fills Up With Nearly A Million Players And Nobody Can Find A Parking Space",
+          "satire": "Terry says the Steam crowd alone was a sea of the finest gamers in history, all in one place, all in good order, all with excellent cable management. Reggie says the rest of that crowd is people like him, on the sofa, with a cuppa and no intention of paying for anything yet. Terry says that is the nicest way anyone has described a freeloader. Reggie says free is free and a man of principle takes the free. They agree it is a very big room and neither of them has found the toilets. Reggie wins, on the strength of free.",
+          "real": "Massively Overpowered reported on 14 December that Path of Exile 2 reached 958,000 concurrent players across all platforms, according to its developer, with 682,105 on Steam per SteamDB, over the weekend of its 1.0 release.",
+          "source": {
+            "name": "Massively Overpowered",
+            "url": "https://massivelyop.com/2026/12/14/path-of-exile-2-celebrates-nearly-one-million-concurrent-players-and-details-hotfixes-applied-since-1-0/"
+          }
+        },
+        {
+          "kicker": "Retro",
+          "headline": "A Racing Arcade Classic Finally Gets A Living Room And Reggie Is Thrilled Something Waited Longer Than He Did",
+          "satire": "Reggie says a game that has waited all those years for a home release is the only thing in the building more patient than him, and he wants it framed. Terry says the new version has variable refresh rate, which he has enjoyed for years, thank you, at home, with a very good monitor. Reggie, wounded, asks him to stop saying refresh rate at a man's table. Terry says it is also on a lot of things Reggie owns. Reggie says in that case he will wait for it to be cheaper. Terry says it is an arcade game, it only costs tuppence. Reggie says he knows, and he is still waiting. Reggie wins, on a sulk.",
+          "real": "Video Games Chronicle reported on 16 December that Namco's 1994 arcade game Ridge Racer 2 gets its first home console release on 17 December in Hamster's Arcade Archives series, and that the Arcade Archives 2 version on PS5, Switch 2 and Xbox Series X/S adds Time Attack, VRR support and 1-4 player multiplayer.",
+          "source": {
+            "name": "Video Games Chronicle",
+            "url": "https://www.videogameschronicle.com/news/namcos-arcade-classic-ridge-racer-2-gets-its-first-ever-home-console-release-this-week/"
+          },
+          "link": {
+            "text": "More racing: Kitty Grand Prix.",
+            "url": "kitty-grand-prix.html"
+          }
+        },
+        {
+          "kicker": "Upgrades",
+          "headline": "A Roller Coaster Builder Gets A Mouse Mode On Switch 2 And Terry Asks What Took It So Long",
+          "satire": "Terry says Mouse Mode on a console is a revolution, and has been available on his machine since the invention of the mouse. Reggie says it costs less than a bus fare and he has already worked out the price per loop. Terry says nobody does that. Reggie shows him the spreadsheet. It has a column for loops. Terry asks if it has a column for joy. Reggie says it does and it is blank, but it is a very small price to pay. Reggie wins, by nine pence a loop.",
+          "real": "Nintendo Life reported on 16 December that Atari released a Switch 2 upgrade for RollerCoaster Tycoon 3: Complete Edition adding 4K visuals and Mouse Mode, costing existing owners \u00a33.43, with the full game on Switch 2 priced at \u00a323.99.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/rollercoaster-tycoon-3-complete-edition-gets-surprise-switch-2-upgrade"
+          }
+        },
+        {
+          "kicker": "Updates",
+          "headline": "A Game About Standing Still While Things Swarm You Maps Out Its Final Updates And Reggie Takes Notes",
+          "satire": "Reggie says a game where you stand still and let everything come to you is the best business model he has ever seen, and it is exactly how he attends a sale. Terry says the new update lets him mod in a character of himself, from the Steam Workshop, with perfect hair. Reggie asks if the character gets a discount. Terry says no, but it does get a trophy. Reggie says cross-save is coming to his PS5 so his hard-won progress follows him round the house. Terry says it is a lot of progress for someone who has not moved. Reggie wins, on stillness.",
+          "real": "Gematsu reported on 15 December that poncle announced a Final Roadmap of updates for Vampire Survivors, including a Terraria collaboration in version 1.18 in February 2027, that version 1.17 added official mod support starting with PC custom characters, and that cross-save is coming to the PS5 and PS4 versions.",
+          "source": {
+            "name": "Gematsu",
+            "url": "https://www.gematsu.com/2026/12/vampire-survivors-final-updates-roadmap-announced-including-terraria-collaboration"
+          }
+        },
+        {
+          "kicker": "Hardware",
+          "headline": "Valve Sharpens Up Where A Headset Thinks You Are Looking And Reggie Is Worried About The Shop Window",
+          "satire": "Terry says the beta makes the headset track his eyes more accurately, so at last something in the room is looking at him properly. Reggie says he has two eyes and both are on the price tag. Terry says the headset would notice exactly where Reggie looks. Reggie says it would notice him looking at a PS5 Pro in the shop window every Saturday for months, and it would not say a word, which is more than Terry manages. Terry says the headset would judge him silently, and he is now very nervous of it. Terry wins, because he is the one with a headset.",
+          "real": "GamingOnLinux reported on 16 December that Valve released SteamOS 0.5.12 Beta for the Steam Frame, with improved eye tracking accuracy, noise and latency, SteamVR updated to version 2.19.7, and better noise suppression with external microphones or speakers.",
+          "source": {
+            "name": "GamingOnLinux",
+            "url": "https://gamingonlinux.com/2026/12/steamos-0-5-12-beta-for-steam-frame-brings-improved-eye-tracking-accuracy-noise-and-latency"
+          }
+        },
+        {
+          "kicker": "Subscriptions",
+          "headline": "Sony Adds Up A Year Of Subscription Playtime And Reggie Insists A Good Few Hours Were His",
+          "satire": "Reggie says billions of hours is a very impressive number and he would like it noted that a healthy share of them are his, and an invoice for services rendered will follow. Terry says he plays more in a long weekend, with the Steam Deck in bed. Reggie says that is bad for the back and good for the figures. Terry says a PC hour is worth three console hours. Reggie asks who set that exchange rate. Terry says he did, this morning. Reggie says it is a nice little earner of a rate and he will be taking his hours elsewhere. Reggie wins, on a technicality.",
+          "real": "Push Square reported on 15 December that Sony said players logged more than 2.5 billion hours in PS Plus Extra games this year, and that Big Walk was its most successful day-one PS Plus addition in over four years, with more than two million subscribers playing it in its launch month.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/we-cant-wait-to-show-you-whats-coming-to-ps-plus-in-2027-sony-hypes-big-year-for-ps5-subscribers"
+          }
+        },
+        {
+          "kicker": "Subscriptions",
+          "headline": "Game Pass Announces Its Final Three Games Of The Year And Terry Starts Refreshing The Page For A Surprise",
+          "satire": "Terry says there is still a chance of a surprise drop before the end of the year, so he has been refreshing the page since breakfast and has not seen the sun. Reggie says surprises are for people who pay the full price, and a surprise that is also free is the finest kind. Terry says he has already bought everything he wanted elsewhere. Reggie says that is the sound of someone holding a very expensive pillow. Terry looks at the pillow. Terry wins, by refreshing one more time, and it turns out to be nothing.",
+          "real": "Pure Xbox reported on 14 December that three games were named as the final Xbox Game Pass additions for 2026, arriving on 15 and 17 December, and that a shadow drop before 31 December remained possible.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/12/here-are-the-final-three-xbox-game-pass-additions-for-2026"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "A Phone Game Plans A Raid Day Full Of Clones And Reggie Asks If One Of Them Can Queue For Him",
+          "satire": "Reggie says a clone of himself would be the most useful thing in the house: one to wait in the sale queue, one to sit on the sofa, and one to hold the receipts. Terry says a clone of himself would double the day-one purchases and the glory. Reggie says two Terrys would double the volume, too, and nobody has asked for that. Terry says it is on his phone, which is the only device he owns that is not a PC, and he would like that kept quiet. Reggie says it is very safe with him, for a small fee. Draw, on a fee.",
+          "real": "AppGamer reported on 14 December that Pokemon GO has a Clone Special Raid Day on 19 December in which Clone Pikachu, Clone Venusaur, Clone Charizard and Clone Blastoise appear in raids.",
+          "source": {
+            "name": "AppGamer",
+            "url": "https://www.appgamer.com/mobile-games-weekly-update-roundup-dec-14-20-2026"
+          }
+        },
+        {
+          "kicker": "Patches",
+          "headline": "A Space Adventure Gets A Faster Switch 2 Patch And Reggie Is Warned Not To Say Frame Rate",
+          "satire": "Terry says the patch improves the frame rate, loading times and mirrors, and he is delighted for everyone, especially the mirrors. Reggie says he can say frame rate in front of a console now, thank you, and does so twice, quietly, to see what happens. Nothing happens. Terry says the loading times were never his problem, because his machine loads in under a blink. Reggie says it sounds lonely. Terry says it is, a bit. Reggie, kindly, offers him a biscuit and a go on the sofa. Reggie wins, on kindness, and Terry takes the biscuit.",
+          "real": "Nintendo Life reported on 16 December that Eidos Montreal released version 1.3 of Marvel's Guardians of the Galaxy: Encore Edition on Switch 2, with improved frame rate in all modes, faster loading times, better level-of-detail rendering and improved mirrors.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/guardians-of-the-galaxy-update-improves-switch-2-performance-here-are-the-patch-notes"
+          }
+        }
+      ],
+      "terry": "And that is your Thursday, my dazzling darlings: a sale, a roller coaster and a very tidy headset! Big type is invented, the boxes are real, and my basket is full to the brim. Back soon!",
+      "reggie": "There you are, my old son: eighteen days of sale, a mouse for a coaster and one satsuma. I shall wait until the last afternoon, and so should you. Back soon."
+    },
+    {
       "date": "2026-12-16",
       "title": "A Robot Passes Three Million, A Road Plays A Tune, A Kernel Goes Up A Number And Boston Clears Its Diary",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Ten stories today, every one dated and sourced.",
@@ -19,7 +156,7 @@
           "kicker": "Racing",
           "headline": "A Racing Game Expansion Is Shown Off For Fifteen Minutes And A Road Plays A Tune Back",
           "satire": "Terry says the road is a musical instrument, and his rig has played it on day one, at full price, in a rain of tiny gold coins. Reggie says the expansion comes with the premium edition, and the premium edition comes with a number that made his tea go cold. Terry says that is what it costs to be this good. Reggie says that is what it costs to have a road with opinions, and sends an invoice for his own tea. Terry hums the road tune back, slightly off key, and asks whether this counts as a duet. It does not, says Reggie, who is not paying for the second verse. Reggie, by a bar and a half.",
-          "real": "Push Square reported on 15 December that a 15-minute gameplay demo showed the Forza Horizon 6 Okinawa expansion, which is available on PS5 from day one and comes with the Premium Edition, priced at £109.99, with roads that play a jingle when driven at the right speed.",
+          "real": "Push Square reported on 15 December that a 15-minute gameplay demo showed the Forza Horizon 6 Okinawa expansion, which is available on PS5 from day one and comes with the Premium Edition, priced at \u00a3109.99, with roads that play a jingle when driven at the right speed.",
           "source": {
             "name": "Push Square",
             "url": "https://www.pushsquare.com/news/2026/12/forza-horizon-6s-okinawa-expansion-available-day-one-on-ps5-looks-stunning"
@@ -170,7 +307,7 @@
         },
         {
           "kicker": "Crossovers",
-          "headline": "Two Games Hold A Party On The 23rd And A Small Tower Defence Breaks Out Among The Canapés",
+          "headline": "Two Games Hold A Party On The 23rd And A Small Tower Defence Breaks Out Among The Canap\u00e9s",
           "satire": "Terry will be at his desk at one minute past midnight on the 23rd, with a flask of his own. Reggie says nobody has said midnight. Terry says a man of destiny does not need a time. Reggie says the update is just on the 23rd, my old son, no clock given, and you will be sitting there at breakfast looking like a lighthouse. A character is free for everyone, adds Reggie, which is his favourite price. Terry says he will not be needing the free one, then asks quietly how free. Reggie says free, and sits down. The tower defence arrives in the afternoon. Terry has been waiting since midnight. Terry, by stamina alone.",
           "real": "Push Square reported on 14 December that Honkai: Star Rail version 4.8 arrives on 23 December with a Zenless Zone Zero crossover, including a free character, Astra Yao, and a tower defence event based on Bangboo.",
           "source": {
@@ -313,7 +450,7 @@
           "kicker": "Store deals",
           "headline": "A Digital Shop Sale Enters Its Final Days And One Man Is Still Choosing",
           "satire": "Reggie has been in the sale since Thursday and bought nothing. He is letting it sweat. He has a shortlist, a longlist and a list of lists, and he has worked out that the cheapest one on offer costs about the same as a sausage roll with ambitions. Terry says just buy it, you have until Tuesday. Reggie says that is exactly what they want him to think. Terry says who. Reggie says the sausage roll people. Terry then buys six of the games on the list to show how it is done, despite owning four. Reggie watches with the calm of a man whose money is still in his pocket, where it has been since spring.",
-          "real": "Push Square published a guide on 10 December to 20-plus picks in the PlayStation Store's Game Awards sale, which runs until 15 December, with UK sale prices from £5.24 to £43.39.",
+          "real": "Push Square published a guide on 10 December to 20-plus picks in the PlayStation Store's Game Awards sale, which runs until 15 December, with UK sale prices from \u00a35.24 to \u00a343.39.",
           "source": {
             "name": "Push Square",
             "url": "https://www.pushsquare.com/features/20plus-ps5-games-to-buy-in-ps-stores-game-awards-sale"
@@ -386,7 +523,7 @@
           "kicker": "Out now",
           "headline": "Plastic Guitars Return To The Nation's Living Rooms And The Neighbours Are Not Consulted",
           "satire": "Terry has already bought the lot: game, guitar, drums, a microphone for each hand and a headband nobody sold him. He is standing on the coffee table. He says a man of his calibre was born to headline. Reggie has done the sum on the back of an envelope and needed to sit down. He proposes a cheaper arrangement in which he plays the existing gamepad and Terry pays him a small rider of biscuits. Terry says you cannot do a windmill with a gamepad. Reggie says you cannot do one with a drum kit at a hundred and seventy-nine ninety-nine either, not twice. Then Reggie asks, quietly, whether there is a karaoke mode. There is. Lord help us.",
-          "real": "Verge Magazine reported on 10 December that Stage Tour is out now on PS5, Xbox Series X|S, Switch 2 and PC, with 95 licensed songs. The digital standard edition is £34.99, the guitar controller £99.99 and the drum kit £179.99.",
+          "real": "Verge Magazine reported on 10 December that Stage Tour is out now on PS5, Xbox Series X|S, Switch 2 and PC, with 95 licensed songs. The digital standard edition is \u00a334.99, the guitar controller \u00a399.99 and the drum kit \u00a3179.99.",
           "source": {
             "name": "Verge Magazine",
             "url": "https://vergemagazine.co.uk/stage-tour-is-out-now-bringing-rock-band-gaming-back-to-the-living-room-with-95-songs-and-over-180-guitars/"
@@ -410,7 +547,7 @@
           "kicker": "Today",
           "headline": "Britain Asked To Go Outdoors In December To Catch A Small Fox With Excellent Hair",
           "satire": "It is today, and Terry has dressed for an expedition: two coats, a flask, three battery packs and a map of the park he has lived beside for years. He says the elite do not hunt from the settee. Reggie says the elite can please themselves, the main hours are two till five and it will be dark by four. He will be conducting operations from a bus shelter, where the rent is very reasonable. Terry says you will miss the rare ones. Reggie says the rare ones can come to him, like everybody else who wants something. A very shiny one then appears beside the bus shelter. Terry, across the park, is up to his knees in a flower bed.",
-          "real": "PlayerOne reported on 9 December that Pokémon GO's final Community Day of 2026 runs on 12 and 13 December, with main hours from 2pm to 5pm local time. Sunday's featured Pokémon include Zorua, Pawniard, Sobble, Nickit and Frigibax.",
+          "real": "PlayerOne reported on 9 December that Pok\u00e9mon GO's final Community Day of 2026 runs on 12 and 13 December, with main hours from 2pm to 5pm local time. Sunday's featured Pok\u00e9mon include Zorua, Pawniard, Sobble, Nickit and Frigibax.",
           "source": {
             "name": "PlayerOne",
             "url": "https://www.player.one/pokemon-go-december-community-day-brings-back-14-pokemon-boosted-shiny-odds-double-rewards-164793"
@@ -430,7 +567,7 @@
           "kicker": "Retro",
           "headline": "A Racing Game From The Days Of The Grey Telly Comes Back At The Price Of A Modest Sandwich Lunch",
           "satire": "Reggie has come over all emotional. Motorbikes, jet skis and a price with a five at the front, my old son. He says this is what civilisation is for. He will not even wait for a sale, which has not happened since records began, and Terry asks him to sit down and take some water. Terry says he would pay more. He insists upon it. He asks if there is a gold edition with a commemorative jet ski. Reggie says there is now, and produces a bath toy and a marker pen. Terry buys it. Reggie has made his money back on the game before loading it, and calls it a nice little earner.",
-          "real": "Time Extension reported on 11 December that Gremlin's mid-1990s SNES motorbike and jet ski racer Full Throttle: All American Racing was being re-released that day on PS4, PS5, Nintendo Switch and Xbox, priced at £5.99, with 11 tracks and two-player local multiplayer.",
+          "real": "Time Extension reported on 11 December that Gremlin's mid-1990s SNES motorbike and jet ski racer Full Throttle: All American Racing was being re-released that day on PS4, PS5, Nintendo Switch and Xbox, priced at \u00a35.99, with 11 tracks and two-player local multiplayer.",
           "source": {
             "name": "Time Extension",
             "url": "https://www.timeextension.com/news/2026/12/snes-racer-full-throttle-gremlins-answer-to-road-rash-arrives-on-consoles-today"
@@ -464,7 +601,7 @@
           "kicker": "Hardware",
           "headline": "An Arcade Controller Turns Up With No Stick On It, Which Is Rather Like A Pub With No Beer Pumps",
           "satire": "Terry has one on order and has been practising on the kitchen table, slapping imaginary buttons and shouting the names of moves he has made up. He says sticks are for the common people. Reggie says ninety-four pounds ninety-nine and they have left a bit off. He demands to know where the missing part has gone and whether there is a discount for its absence. Terry says it is called leverless and it is very advanced. Reggie says so is a sandwich with no filling, but you would not pay extra. Terry demonstrates a move of enormous skill on the table. The controller, being still in the post, does nothing. Reggie, comfortably.",
-          "real": "Nintendo Life's review, published 12 December, covers the 8BitDo Arcade Controller Pro for Switch 1 and 2, a £94.99 controller with a leverless layout, swappable switches and a small screen that shows inputs in real time.",
+          "real": "Nintendo Life's review, published 12 December, covers the 8BitDo Arcade Controller Pro for Switch 1 and 2, a \u00a394.99 controller with a leverless layout, swappable switches and a small screen that shows inputs in real time.",
           "source": {
             "name": "Nintendo Life",
             "url": "https://www.nintendolife.com/reviews/8bitdo-arcade-controller-pro-for-switch-1-and-2-a-near-perfect-option-for-most-people"
@@ -619,9 +756,9 @@
           "kicker": "Festive",
           "headline": "A Delivery Bird Opens A Gift Swap And The Question Of Who Wraps What Gets Heated",
           "satire": "Reggie says a swap is his sort of Christmas: you hand in one box and leave with something better, and no receipt is asked for. Terry says the spirit of the season is giving without counting. Reggie says he has counted, and there are two colours of box and two halves to the event, so he wants a schedule. Terry has already planned a party with a countdown firework, and invited himself as host, guest and entertainment. Reggie says he will attend if there is a cooked thing and a place to sit. Terry says there is a snowflake pot. Reggie, who has never turned down a pot, is there by five.",
-          "real": "Pokémon Blog reported on 11 December that Pokopia's Delibird's Gift Swap event runs in two parts, from 11 December to 10 January 2027. Players collect gift boxes and trade them with Delibird, and can host a party to earn a countdown fireworks launcher.",
+          "real": "Pok\u00e9mon Blog reported on 11 December that Pokopia's Delibird's Gift Swap event runs in two parts, from 11 December to 10 January 2027. Players collect gift boxes and trade them with Delibird, and can host a party to earn a countdown fireworks launcher.",
           "source": {
-            "name": "Pokémon Blog",
+            "name": "Pok\u00e9mon Blog",
             "url": "https://pokemonblog.com/2026/12/11/pokemon-pokopias-delibirds-gift-swap-event-brings-holiday-rewards/"
           }
         },
@@ -819,7 +956,7 @@
           "kicker": "Switch",
           "headline": "A Cosy Creature Game Hands Out A Drone Camera And Room For Two Hundred Holiday Snaps",
           "satire": "Reggie says two hundred photos is a dangerous number to give a man, and he can see Terry taking a hundred and ninety of the same bench. Terry says it is a very good bench and the drone will do it justice from above. Reggie says in that case he will be setting up as a wedding photographer to the creatures, packages from three berries, drone shots extra. Terry says the master race would have modded in a thousand slots. Reggie says the master race cannot find the one picture it wants out of the three on its desktop. Reggie has the better album, which is to say fewer benches.",
-          "real": "GAMINGbible reported on 9 December that the free Pokémon Pokopia version 3.0.0 update raises the photo album limit from 80 to 200, adds a drone camera and photo decorating, allows up to three Cloud Islands per user and increases the number of Pokémon that can appear in a single town.",
+          "real": "GAMINGbible reported on 9 December that the free Pok\u00e9mon Pokopia version 3.0.0 update raises the photo album limit from 80 to 200, adds a drone camera and photo decorating, allows up to three Cloud Islands per user and increases the number of Pok\u00e9mon that can appear in a single town.",
           "source": {
             "name": "GAMINGbible",
             "url": "https://www.gamingbible.com/news/platform/nintendo/pokemon-pokopia-adds-feature-free-3-0-update-003553-20261209"
@@ -877,7 +1014,7 @@
           "kicker": "Hardware",
           "headline": "A Chunky Retro Handheld Arrives In British Shops With A Trackball On It, Because Of Course It Has",
           "satire": "Reggie says a trackball on a handheld is the most civilised thing since the heated towel rail, and over two hundred games is under seventy-five pence apiece, which he worked out on the bus. Terry says the master race has ten thousand games and a Steam Deck with two trackpads. Reggie says two flat squares are not a ball, and you cannot give a square a good spin. Terry has a go at spinning a trackpad and is still there. The ball wins. Reggie will now wait for it to come down in price, ideally to a figure he can find down the sofa.",
-          "real": "Time Extension reported on 8 December that My Arcade's Atari Gamestation Go is now shipping in the UK and Europe, priced at £149.99 at Argos and Menkind. It has a 7-inch screen, a paddle, a trackball and a keypad, with more than 200 built-in games.",
+          "real": "Time Extension reported on 8 December that My Arcade's Atari Gamestation Go is now shipping in the UK and Europe, priced at \u00a3149.99 at Argos and Menkind. It has a 7-inch screen, a paddle, a trackball and a keypad, with more than 200 built-in games.",
           "source": {
             "name": "Time Extension",
             "url": "https://www.timeextension.com/news/2026/12/the-atari-gamestation-go-handheld-console-is-now-shipping-in-uk-and-eu"
@@ -1037,7 +1174,7 @@
           "kicker": "Nintendo",
           "headline": "A Shop Wants Proof You Have Played Ten Hours Before It Will Sell You A Wooden Flute",
           "satire": "Terry says a till that checks your homework before it sells you a flute is the most honest shop in Europe, and the master race would have cleared the ten hours in an afternoon if it owned the console, which it does not, because Steam does not do ocarinas. Reggie says he loves a queue where the haggling is done in advance by email, and he has been practising four notes on a tin whistle from the pound shop. Terry says that is cheating. Reggie says it is called preparation, my old son. Reggie wins: Terry was heard humming the tune in the bath and denying it.",
-          "real": "Nintendo Life reported (updated 7 December) that invites to buy Nintendo's playable Ocarina of Time ocarina (£29.99) and HORI's electric ocarina (£41.99) go out in Europe on 8 December. Buyers had to register in advance and have at least 10 hours in the Switch 2 Ocarina of Time game. Each customer can buy one of each, and stock is limited.",
+          "real": "Nintendo Life reported (updated 7 December) that invites to buy Nintendo's playable Ocarina of Time ocarina (\u00a329.99) and HORI's electric ocarina (\u00a341.99) go out in Europe on 8 December. Buyers had to register in advance and have at least 10 hours in the Switch 2 Ocarina of Time game. Each customer can buy one of each, and stock is limited.",
           "source": {
             "name": "Nintendo Life",
             "url": "https://www.nintendolife.com/news/2026/12/order-invites-for-zelda-playable-and-electric-ocarinas-will-be-going-out-tomorrow-europe"
@@ -1217,7 +1354,7 @@
           "kicker": "UK",
           "headline": "A UK Shop Puts A PS5 Pro Bundle Back On The Shelf And The Price Has A Postcode Of Its Own",
           "satire": "Reggie says one thousand and eighty-seven pounds is not a price, it is a postcode, and he has been walking round it all morning in his good coat. Terry says the master race treats a four-figure basket as a Tuesday. Reggie says he has already invoiced the bundle for one wistful look through a shop window, a nice little earner. Terry says it was a website. Reggie says dignity makes no distinction. Terry wins: a website has no window to fog up.",
-          "real": "GamesRadar's live restock tracker, published on 3 December and updated on 4 December, reported that the PS5 Pro returned to UK shelves at Very on 3 December in a bundle costing £1,087, which includes GTA 6, a Call of Duty title, Ace Combat 8, an extra DualSense controller and a disc drive. It said the price was still within RRP.",
+          "real": "GamesRadar's live restock tracker, published on 3 December and updated on 4 December, reported that the PS5 Pro returned to UK shelves at Very on 3 December in a bundle costing \u00a31,087, which includes GTA 6, a Call of Duty title, Ace Combat 8, an extra DualSense controller and a disc drive. It said the price was still within RRP.",
           "source": {
             "name": "GamesRadar",
             "url": "https://www.gamesradar.com/live/news/ps5-ps5-pro-restocks-live-tracker-dec-week-1/"
@@ -1373,7 +1510,7 @@
           "kicker": "Hardware",
           "headline": "A UK Shop Restocks A PS5 Pro Bundle And Reggie's Shopping Basket Develops A Slight Tremor",
           "satire": "Reggie says he has been saving for the Pro since before the Pro existed, and a bundle with a spare controller and a disc drive is practically a gift, if only the gift came with a four-figure discount. Terry says the master race has never needed a restock alert, because a PC turns up whenever it likes and then keeps arriving, one component at a time. Reggie says he will wait for the sale. Terry says nobody has ever had a sale on a bundle that has just left the search page. Terry wins: Reggie bookmarked it, and then bookmarked the bookmark.",
-          "real": "GamesRadar's live tracker reported on 3 December that Very restocked a PS5 Pro bundle in the UK that morning, priced at £1,087 and including GTA 6, Modern Warfare 4, Ace Combat 8, an extra DualSense controller and a disc drive. It says the bundle was later removed from Very's search page but could still be bought through a direct link.",
+          "real": "GamesRadar's live tracker reported on 3 December that Very restocked a PS5 Pro bundle in the UK that morning, priced at \u00a31,087 and including GTA 6, Modern Warfare 4, Ace Combat 8, an extra DualSense controller and a disc drive. It says the bundle was later removed from Very's search page but could still be bought through a direct link.",
           "source": {
             "name": "GamesRadar",
             "url": "https://www.gamesradar.com/live/news/ps5-ps5-pro-restocks-live-tracker-dec-week-1/"
@@ -1455,7 +1592,7 @@
           "kicker": "Mobile",
           "headline": "A Pocket Monster Game Opens A Tropical Paradise In December And A Shiny Sea Cucumber Turns Up On Day One",
           "satire": "Reggie says a tropical paradise in Lancashire in December is an optimistic name for a bus shelter. Terry says even the master race will stand in a car park in the drizzle for a shiny, and it is the only game he plays away from his desk, under a false name. Reggie says the free pass is the only pass for him, because the deluxe one would take a bite out of the Pro fund. Terry says the paradise lasts a week. Reggie says so does his patience. Draw: both agree the sea cucumber has had the easiest week of anybody.",
-          "real": "Gaming Route reported on 2 December that Pokémon GO's Tropical Paradise event runs from 1 to 7 December, with Pyukumuku debuting in three-star raids and Shiny from its debut. It says Mega Slowbro can reach Super Max Level for the first time, and the GO Pass is free, with Deluxe passes at US$4.99 and US$6.99.",
+          "real": "Gaming Route reported on 2 December that Pok\u00e9mon GO's Tropical Paradise event runs from 1 to 7 December, with Pyukumuku debuting in three-star raids and Shiny from its debut. It says Mega Slowbro can reach Super Max Level for the first time, and the GO Pass is free, with Deluxe passes at US$4.99 and US$6.99.",
           "source": {
             "name": "Gaming Route",
             "url": "https://gamingroute.com/pokemon-go-tropical-paradise/"
@@ -1558,7 +1695,7 @@
           "kicker": "Nintendo",
           "headline": "A Handheld Soundtrack Of A Hundred And Twenty-Three Tracks Arrives And Somebody's Commute Gets Much Longer",
           "satire": "Terry says five hours of music is a good start, but the master race has a playlist that runs from breakfast until the next breakfast. Reggie says five hours of music is five hours in which nobody is asking him to buy anything. Terry says the tracks can be stretched to an hour each. Reggie says that is the best value he has heard all week, and he will play one on loop until the neighbours complain. Reggie wins: an hour of one tune for the price of a membership he already has.",
-          "real": "Nintendo Life reported on 2 December that the Pokémon Pokopia soundtrack, 123 in-game tracks totalling about 5 hours 13 minutes, is now streamable on Nintendo Music. It says 114 tracks support Extended-Playback, which can stretch them to an hour, and an active Nintendo Switch Online membership is needed.",
+          "real": "Nintendo Life reported on 2 December that the Pok\u00e9mon Pokopia soundtrack, 123 in-game tracks totalling about 5 hours 13 minutes, is now streamable on Nintendo Music. It says 114 tracks support Extended-Playback, which can stretch them to an hour, and an active Nintendo Switch Online membership is needed.",
           "source": {
             "name": "Nintendo Life",
             "url": "https://www.nintendolife.com/news/2026/12/the-best-switch-2-soundtrack-has-finally-been-added-to-nintendo-music"
@@ -1578,7 +1715,7 @@
           "kicker": "Nintendo",
           "headline": "A Monster-Hunting Game Moves To Switch 2 And The UK Price Is Thirty-Four Pounds And Ninety-Nine Pence",
           "satire": "Terry says the master race has been hunting these monsters for ages and was front of the queue on day one, at full price, with snacks. Reggie says thirty-four ninety-nine is a price he can respect, and that he plans to hunt the monsters at precisely the moment it drops to twenty. Terry says the reviews are already in. Reggie says he will read all six and then wait anyway. Reggie wins: patience is a bargain, and so far it is the only thing he has ever bought in bulk.",
-          "real": "Nintendo Life reported on 3 December that Monster Hunter Wilds comes to Switch 2 on 4 December at £34.99 in the UK. It says its round-up gathers reviews from six outlets, with scores from 7.5/10 to 9/10.",
+          "real": "Nintendo Life reported on 3 December that Monster Hunter Wilds comes to Switch 2 on 4 December at \u00a334.99 in the UK. It says its round-up gathers reviews from six outlets, with scores from 7.5/10 to 9/10.",
           "source": {
             "name": "Nintendo Life",
             "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-monster-hunter-wilds-switch-2-port"
@@ -1640,7 +1777,7 @@
         }
       ],
       "terry": "And that, ladies and gentlemen, is Thursday: a ballot box, a wasteland of pets, a five-hour playlist and a showcase at ten o'clock at night! Everything in the big type is made up, the boxes are real, and I would like it noted that my Steam Deck is charged, my teapot is in position and my credit limit is still looking for its coat. Back soon!",
-      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. Twelve stories, all of them checked, and not one of them bought at full price. The Pro stays in the basket, the canapés stay in my pockets and the fiver stays where it is. Back soon."
+      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. Twelve stories, all of them checked, and not one of them bought at full price. The Pro stays in the basket, the canap\u00e9s stay in my pockets and the fiver stays where it is. Back soon."
     },
     {
       "date": "2026-12-02",
@@ -1651,7 +1788,7 @@
           "kicker": "Updates",
           "headline": "A Battle Game Rounds Several Moves Up To A Perfect Hundred Per Cent And Nobody Misses A Thing",
           "satire": "Terry says 100 per cent accuracy is the natural state of the master race, and that his Steam Deck has never missed a day-one purchase. Reggie says his own accuracy is also perfect, but only when counting change, and he notes that the two of them have just spent a whole minute agreeing on a number. Terry asks what Reggie's accuracy is when buying a game at full price. Reggie says he has no data, because it has never happened. Reggie wins on points, rounded generously upward, just like the moves.",
-          "real": "Nintendo Life reported on 2 December that Pokémon Champions has been updated to version 1.3.0 on Switch systems. It says the update adds 24 Pokémon in Regulation Set M-D and 8 items, and changes some move accuracy, including Screech going from 85% to 100%.",
+          "real": "Nintendo Life reported on 2 December that Pok\u00e9mon Champions has been updated to version 1.3.0 on Switch systems. It says the update adds 24 Pok\u00e9mon in Regulation Set M-D and 8 items, and changes some move accuracy, including Screech going from 85% to 100%.",
           "source": {
             "name": "Nintendo Life",
             "url": "https://www.nintendolife.com/news/2026/12/pokemon-champions-version-1-3-0-update-now-live-heres-every-pokemon-included"
@@ -1683,8 +1820,8 @@
         },
         {
           "kicker": "Awards",
-          "headline": "A London Awards Evening Books A Cinema, Twenty-Two Categories And Some Canapés",
-          "satire": "Terry has prepared an acceptance speech for a category he has not checked exists, and will wear a lanyard, because a lanyard is practically a peripheral. Reggie asks about the canapés, and whether a plus-one gets one too. Terry says the master race eats canapés strictly in order of release date. Reggie says he will eat whatever is left at the end of the night, for free, which is the only price he respects. Reggie wins, with a sausage roll in each pocket and a clear conscience.",
+          "headline": "A London Awards Evening Books A Cinema, Twenty-Two Categories And Some Canap\u00e9s",
+          "satire": "Terry has prepared an acceptance speech for a category he has not checked exists, and will wear a lanyard, because a lanyard is practically a peripheral. Reggie asks about the canap\u00e9s, and whether a plus-one gets one too. Terry says the master race eats canap\u00e9s strictly in order of release date. Reggie says he will eat whatever is left at the end of the night, for free, which is the only price he respects. Reggie wins, with a sausage roll in each pocket and a clear conscience.",
           "real": "PocketGamer.biz reported on 30 November that the Pocket Gamer Awards 2027 will be held on 19 January 2027 at Barbican Cinema 1 in London, straight after day two of PG Connects London. It says it is the 13th annual awards, with 22 categories, and that gamers choose the winners, with public voting open when it was published.",
           "source": {
             "name": "PocketGamer.biz",
@@ -1713,7 +1850,7 @@
         }
       ],
       "terry": "And that, ladies and gentlemen, is Wednesday: a hundred per cent accuracy, a Kirby with a date, twenty million dollars and a showcase on its way! Everything in the big type is made up, the boxes are real, and I would like it noted that my diary is clear, my sofa is ready and my credit limit has left the building. Back soon!",
-      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. A short edition today, but every story checked and dated, and not a penny wasted. The Pro stays in the basket, the canapés stay in my pockets and the fiver stays where it is. Back soon."
+      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. A short edition today, but every story checked and dated, and not a penny wasted. The Pro stays in the basket, the canap\u00e9s stay in my pockets and the fiver stays where it is. Back soon."
     },
     {
       "date": "2026-12-01",
@@ -1773,7 +1910,7 @@
           "kicker": "PlayStation",
           "headline": "Spend Fifty Pounds In The PS Store Sale And Five Come Back, And A Calculator Is Called For",
           "satire": "Reggie has already worked out the perfect basket and is reciting the sum aloud like a man defusing a very small bomb. Fifty in, five back, a nice little earner, and he would like it noted that the earner was his idea. Terry says he would never chase a fiver, then asks, very quietly, whether it works on a Steam wallet. It does not. Reggie sends Terry an invoice for the arithmetic. Terry says he will pay it at full price, on the day. Reggie wins on points, and on principle.",
-          "real": "Push Square reported on 28 November that in the UK, spending £50 on games in the PS Store Black Friday sale earns £5 in PS Store credit. The article says the offer ends on 1 December and that US availability was still being confirmed.",
+          "real": "Push Square reported on 28 November that in the UK, spending \u00a350 on games in the PS Store Black Friday sale earns \u00a35 in PS Store credit. The article says the offer ends on 1 December and that US availability was still being confirmed.",
           "source": {
             "name": "Push Square",
             "url": "https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale"
@@ -1797,7 +1934,7 @@
           "kicker": "Charts",
           "headline": "A Role-Playing Sequel Opens Its Pre-Orders And The Upgrade Pack Strolls Into The Top Five",
           "satire": "Terry has pre-ordered it, naturally, along with several things that have not been announced yet, on principle, at full price. Reggie asks what an upgrade pack is. Terry explains it is a small extra payment that makes a game you already own look nicer. Reggie says that is exactly what the Pro is, and he thinks about it in the bath. Terry asks when he will buy it. Reggie says when it is in a sale, my old son, and the game does not mind waiting, because it has patience built in. Reggie wins, mostly because nobody wanted to argue about the bath.",
-          "real": "Nintendo Everything reported on 29 November that pre-orders are live for Xenoblade Chronicles 3 – Nintendo Switch 2 Edition, and that its upgrade pack sits at number five on the Switch 2 eShop chart. Zelda: Ocarina of Time is at number one.",
+          "real": "Nintendo Everything reported on 29 November that pre-orders are live for Xenoblade Chronicles 3 \u2013 Nintendo Switch 2 Edition, and that its upgrade pack sits at number five on the Switch 2 eShop chart. Zelda: Ocarina of Time is at number one.",
           "source": {
             "name": "Nintendo Everything",
             "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-november-29-2026/"
@@ -1870,7 +2007,7 @@
           "kicker": "Nintendo",
           "headline": "A Monster Hunting Game Starts Pre-Loading On Switch 2 And The Download Bar Is Told To Hurry Up",
           "satire": "Terry says pre-loading is a thing he did on Steam weeks ago, in his dressing gown, while the rest of the world was still sleeping. Reggie says he has been pre-loading for years: a flask, a sandwich and a plan, all ready by half past five. Terry says that is not the same thing at all. Reggie says the sandwich has never once crashed. Terry says that is a fair point and he would like to borrow the sandwich. Reggie wins, because the sandwich is in a better place than the download.",
-          "real": "Nintendo Everything's Switch 2 eShop chart post for 29 November says Monster Hunter Wilds is in the top three, with pre-loads started and launch a few more days away. It also says pre-orders are live for Xenoblade Chronicles 3 – Nintendo Switch 2 Edition, which sits at number 5 with its upgrade pack.",
+          "real": "Nintendo Everything's Switch 2 eShop chart post for 29 November says Monster Hunter Wilds is in the top three, with pre-loads started and launch a few more days away. It also says pre-orders are live for Xenoblade Chronicles 3 \u2013 Nintendo Switch 2 Edition, which sits at number 5 with its upgrade pack.",
           "source": {
             "name": "Nintendo Everything",
             "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-november-29-2026/"
@@ -1909,7 +2046,7 @@
           "kicker": "Consoles",
           "headline": "Britain Spends A Hundred And Forty-Two Million Pounds On Games In One Weekend And Nobody Can Find The Receipt",
           "satire": "Reggie says that sort of money is a nice little earner and he would like it noted that he supplied the moral support, which comes to a modest fee. Terry says the whole country has finally matched his spending habits for one weekend, and he feels less alone. Reggie asks how much of the figure was his own. Terry says he is a PC man and the big game is on consoles, so, with some pride, none. Reggie says he is waiting for the sale, so that makes two of them. Terry wins, because he is at least proud of his zero.",
-          "real": "Gamerpapers reported on 28 November, citing NielsenIQ figures, that UK games retail revenue rose 99% week on week to £142 million over GTA 6's launch period of 19 to 21 November 2026. GTA 6 made £32 million in physical sales during that time.",
+          "real": "Gamerpapers reported on 28 November, citing NielsenIQ figures, that UK games retail revenue rose 99% week on week to \u00a3142 million over GTA 6's launch period of 19 to 21 November 2026. GTA 6 made \u00a332 million in physical sales during that time.",
           "source": {
             "name": "Gamerpapers",
             "url": "https://en.gamerpapers.com/gta-6-uk-sales-nielseniq-142-million-pounds/"
@@ -2284,7 +2421,7 @@
           "kicker": "Xbox",
           "headline": "Xbox's Black Friday Sale Offers Over Two Thousand Games; Reggie Needs A Bigger Notebook",
           "satire": "Reggie has ruled a fresh page into columns headed Wait, Wait Longer and Surely Cheaper Tomorrow. Terry says a sale is merely a day-one price that has lost its nerve, and he will not be buying a thing, at least not until the third pop-up. Reggie points out the notebook is already full. Terry offers him a spare one, priced at full whack, naturally. Reggie accepts it with great dignity, and Terry has to ask where his own wallet went. Draw.",
-          "real": "Pure Xbox reported on 19 November that the Xbox Black Friday Sale 2026 discounts over 2,000 titles and runs until 2 December. It lists Dead Space at £6.99 (90% off) and Cyberpunk 2077 Ultimate Edition at £25.99 (60% off).",
+          "real": "Pure Xbox reported on 19 November that the Xbox Black Friday Sale 2026 discounts over 2,000 titles and runs until 2 December. It lists Dead Space at \u00a36.99 (90% off) and Cyberpunk 2077 Ultimate Edition at \u00a325.99 (60% off).",
           "source": {
             "name": "Pure Xbox",
             "url": "https://www.purexbox.com/news/2026/11/deals-xbox-black-friday-sale-2026-now-live-2000plus-games-discounted"
@@ -2512,7 +2649,7 @@
           "kicker": "PS5",
           "headline": "Four Free Hours Of A Big Game Offered; Reggie Declares It The Perfect Length",
           "satire": "Reggie says four hours is an excellent amount, because it costs nothing and ends before the guilt begins. Terry says four hours is barely enough to open the settings menu and set his frame counter to a size he can show people. They argued over whether a trial is a taste or a tease. Reggie wins, since he is still playing the free bit and Terry has already bought two copies, just in case.",
-          "real": "Push Square reports that Remedy has made the first four hours of Control Resonant playable through PS Plus Premium as a Game Trial, and that the game is part of the PS Store Black Friday sale until 30 November, at 20% off, which is £39.99.",
+          "real": "Push Square reports that Remedy has made the first four hours of Control Resonant playable through PS Plus Premium as a Game Trial, and that the game is part of the PS Store Black Friday sale until 30 November, at 20% off, which is \u00a339.99.",
           "source": {
             "name": "Push Square",
             "url": "https://www.pushsquare.com/news/2026/11/play-4-hours-of-the-fantastic-control-resonant-on-ps-plus-premium"
@@ -2562,7 +2699,7 @@
           "kicker": "Shops",
           "headline": "Retro Controllers Get A Black Friday Discount; Nostalgia Now Available In Double Packs",
           "satire": "Reggie says a double controller pack is two chances to look generous while paying once, and that it is pound-for-pound the best bit of sales patter he has ever heard. Terry says he used a keyboard before it was cool, and that he will accept no controllers, then looks at the picture for some time. They argued over whether a thirty-five pound deal is cheap or just a smaller scare. Terry loses, on account of the picture.",
-          "real": "Nintendo Life reports that the full range of classic Nintendo Switch Online controllers is discounted on the European Nintendo Store for Black Friday, with the double NES controller pack listed at £34.99.",
+          "real": "Nintendo Life reports that the full range of classic Nintendo Switch Online controllers is discounted on the European Nintendo Store for Black Friday, with the double NES controller pack listed at \u00a334.99.",
           "source": {
             "name": "Nintendo Life",
             "url": "https://www.nintendolife.com/news/2026/11/act-quick-nintendos-discounted-its-retro-nso-controllers-for-black-friday-europe"
@@ -2586,7 +2723,7 @@
           "kicker": "Switch",
           "headline": "Free Monster-Battling Game Gets A Balance Patch Next Month; Terry Prepares A Spreadsheet",
           "satire": "Terry announces that he has already modelled every possible tweak, and the results fit on a single very smug slide. Reggie says a free game that gets patched for free is the only kind of subscription he can stomach. They argued over whether balance means fairness or a very small seesaw. Nobody wins, but the seesaw gets a good workout and Terry ends up sitting on the low end.",
-          "real": "Nintendo Life reports that Pokémon Champions, a free-to-play game on Switch and mobile, is getting a balance update on 2 December 2026, including move updates and adjustments to certain Pokémon.",
+          "real": "Nintendo Life reports that Pok\u00e9mon Champions, a free-to-play game on Switch and mobile, is getting a balance update on 2 December 2026, including move updates and adjustments to certain Pok\u00e9mon.",
           "source": {
             "name": "Nintendo Life",
             "url": "https://www.nintendolife.com/news/2026/11/pokemon-champions-is-getting-a-balance-patch-next-month"
@@ -2940,133 +3077,6 @@
       ],
       "terry": "And that, ladies and gentlemen, is Tuesday! Every word made up apart from the boxes, which are real, and arrived on release day at full price. Back tomorrow, and bring a bigger calendar!",
       "reggie": "Mind the boxes, my old son, that is where the facts live. Everything else is a nice little earner, and a bargain only counts if you wait for it. Back tomorrow, and keep the receipt."
-    },
-    {
-      "date": "2026-11-16",
-      "title": "Doom Gets A Horde Mode; Reggie Gets A Sale Notice",
-      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "Doom",
-          "headline": "Free Horde Mode Arrives With Nineteen Arenas; Sofa Counted As A Twentieth",
-          "satire": "Reggie wants to know whether a mode counts as free if you have to own an expansion first. Terry says it absolutely does, because he has owned the expansion since the day it came out, at full price, and would like that noted in the minutes. Reggie says he will join the horde as soon as the expansion drops in a sale, and has promised to count the arenas twice to be sure. Terry wins this one, by the narrowest of margins and the widest of smiles.",
-          "real": "id Software's free horde mode for DOOM: The Dark Ages is due on 16 November for players who own the Revelations expansion, and its trailer shows 19 arenas.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/news/2026/11/doom-the-dark-ages-and-horde-mode-is-a-match-made-in-heaven"
-          }
-        },
-        {
-          "kicker": "Fortnite",
-          "headline": "Masked Mystery Character To Be Unmasked On 5 December; Nation Given Three Weeks To Guess Wrong",
-          "satire": "Terry has guessed already, at full price, with total confidence, and is certain the answer is somebody who owns a Steam Deck. Reggie has placed a bet too: nothing, on nobody, which he calls the only safe wager in gaming. They argued about whether guessing wrongly early is better than not guessing at all. Reggie wins, since he cannot possibly be wrong about a bet he has not made, and has asked for that to be written down.",
-          "real": "Epic says the identity of Fortnite's masked Captain X will be revealed at a live event on 5 December, which also closes the Treasure Hunters season. Epic has not confirmed any of the fan theories.",
-          "source": {
-            "name": "Instant Gaming",
-            "url": "https://news.instant-gaming.com/en/articles/23013-epic-will-reveal-who-fortnite-s-captain-x-is-on-december-5"
-          }
-        },
-        {
-          "kicker": "Card Game",
-          "headline": "Deckbuilder Adds A New Character And Two Modes; The Cards Were Not Consulted",
-          "satire": "Terry says a card game is the natural habitat of the master race, because shuffling is basically overclocking. Reggie says he has played cards for years using a pack from a pub, which was free and has all fifty-two cards, give or take the three of clubs. They argued over whether a new character is a new friend or a new rival. Neither of them has a deck. Terry has a spreadsheet of one. Nobody wins, and the three of clubs is still missing.",
-          "real": "Slay the Spire 2's biggest update so far, version 0.113.0, reached the beta branch and adds a new playable character, two new game modes and many bug fixes, according to Instant Gaming.",
-          "source": {
-            "name": "Instant Gaming",
-            "url": "https://news.instant-gaming.com/en/articles/23008-slay-the-spire-2-gets-its-biggest-update-yet"
-          }
-        },
-        {
-          "kicker": "Racing",
-          "headline": "Open-World Racer Heads For PS5 In January; Reggie Starts Practising Parking",
-          "satire": "Reggie is thrilled, and has reserved a space on the sofa for the occasion. Terry has been driving it since day one, at full price, and says he has seen everything in it twice. Reggie says that is perfect, because by the time the game reaches him in a sale it will be fully patched, fully explored and fully spoiled, which he calls a premium experience. Reggie wins. Terry has gone to look for a shortcut.",
-          "real": "A roadmap for Forza Horizon 6 says the game comes to PS5 in January 2027, with Series 8 and Series 9 content arriving before the end of 2026.",
-          "source": {
-            "name": "Instant Gaming",
-            "url": "https://news.instant-gaming.com/en/articles/23024-forza-horizon-6-presents-the-roadmap-for-late-2026-and-2027"
-          }
-        },
-        {
-          "kicker": "Tomb Raider",
-          "headline": "Adventurer Gets A Second Batch Of Boxes; Shelf Declared Limited, Like The Edition",
-          "satire": "Terry does not buy boxes. The master race keeps its shelves empty and its library enormous, and he finds a shelf full of cases rather quaint. Reggie loves a box, and likes the word limited even more, until he remembers that limited means paying promptly. They argued over who owns the console it fits. Neither of them does. Terry wins on shelf space, Reggie wins on dust, and the adventurer is still hanging off a ledge somewhere, waiting for a verdict.",
-          "real": "Limited Run Games announced a new batch of physical Switch 2 copies of Tomb Raider: Definitive Edition to mark the series' 30th anniversary, after the first batch sold out quickly.",
-          "source": {
-            "name": "Instant Gaming",
-            "url": "https://news.instant-gaming.com/en/articles/23026-tomb-raider-definitive-edition-is-getting-a-restock-on-switch-2"
-          }
-        },
-        {
-          "kicker": "Big Game",
-          "headline": "Launch Day To Get A Twenty-Four-Hour Stream; Kettle Asked To Brace Itself",
-          "satire": "Terry will watch every minute on a second monitor and calls it multitasking. Reggie will watch the first ten minutes, a bit of the middle and the end, then catch up on the highlights, all for free, and wants it known that this is a very respectable way to buy a game. Terry says it is not buying anything. Reggie says exactly. Reggie wins on price, Terry wins on stamina, and the kettle has handed in its notice.",
-          "real": "YouTube's official channel will carry a 24-hour GTA VI stream starting at midnight on 19 November, with a pre-show from 11pm, according to Instant Gaming.",
-          "source": {
-            "name": "Instant Gaming",
-            "url": "https://news.instant-gaming.com/en/articles/23001-youtube-x-gta-vi-a-collaboration-of-titans-live-on-november-19-at-12-a-m"
-          },
-          "link": {
-            "text": "Fancy a big game that downloads in seconds? Try the arcade.",
-            "url": "arcade.html"
-          }
-        },
-        {
-          "kicker": "Awards",
-          "headline": "London Hands Out Twenty-Five Golden Joysticks; Nation's Mantelpiece Measured",
-          "satire": "Terry voted in every category and says the trophies ought to be handed straight to the PC. Reggie voted once, on the grounds that he is a man of principle and the voting was free, and has awarded himself a gold joystick for services to bargain hunting. He has raised an invoice for the engraving. Terry points out that a trophy in a Steam library cannot be dusted. Reggie says that is a selling point. Reggie wins, with a trophy that does not exist.",
-          "real": "The 44th Golden Joystick Awards took place in London with 25 awards in total, most chosen by fan vote and three by a panel of judges, according to Instant Gaming.",
-          "source": {
-            "name": "Instant Gaming",
-            "url": "https://news.instant-gaming.com/en/articles/22990-these-are-the-winners-of-the-golden-joystick-awards"
-          }
-        },
-        {
-          "kicker": "Apps",
-          "headline": "Game-Tracking Site Gets A Phone App; Backlog Now Available In Pocket Size",
-          "satire": "Terry's backlog lives on Steam, grows on release day and is, he says, an investment. Reggie's backlog is made entirely of sale bargains he has not yet opened, and he is quietly proud that every single one cost less than a sandwich. They argued about whose pile is bigger. A phone app can now settle it, which neither of them wants. Reggie wins, because his pile was cheaper, and Terry's has a lot more digits.",
-          "real": "Backloggd's mobile app entered closed beta on 13 November for Patreon members, Android first, with a public beta planned for spring 2027, according to Instant Gaming.",
-          "source": {
-            "name": "Instant Gaming",
-            "url": "https://news.instant-gaming.com/en/articles/23020-the-video-game-catalogue-platform-backloggd-is-getting-beta-on-mobile"
-          }
-        },
-        {
-          "kicker": "PlayStation",
-          "headline": "PS5 Gets A Smarter Picture Booster; Pro Wish-List Suddenly Feels Awkward",
-          "satire": "Reggie is delighted, since a free boost for his ordinary PS5 means one fewer reason to buy the Pro, and every reason he does not have is worth a pound. He has moved the Pro to the pending tray. Terry says the master race had sharp pixels years ago, from a box with a fan like a jet engine. Reggie says the sofa is quieter. Reggie wins, with wounded dignity intact, and Terry has gone quiet about frame rates.",
-          "real": "Sony's QSSR graphics enhancer is live in Marvel's Spider-Man 2 on the base PS5, and Push Square reports it is due to reach more games in the coming weeks.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/news/2026/11/base-ps5s-qssr-enhancer-coming-to-6-more-games-in-spider-man-2-now"
-          }
-        },
-        {
-          "kicker": "Subscriptions",
-          "headline": "Subscription Sale Starts Today For Two Weeks; Reggie Studies The Small Print Like A Treaty",
-          "satire": "Reggie signed up ages ago, which means the discount is not for him, and he has taken it very personally. He is considering leaving and rejoining as a brand new customer in a different hat. Terry says Steam has no subscription, so no catch, no small print and no hat. Reggie says Steam has sales too, and Terry has never once waited for one. A draw: the hat stays in the cupboard, and Reggie's dignity has been put on hold.",
-          "real": "Sony's PS Plus memberships go on sale from 16 November for two weeks, but the discounted prices apply only to new sign-ups, according to Push Square.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/news/2026/11/ps-plus-subscriptions-on-sale-from-tomorrow-but-theres-a-big-catch"
-          },
-          "link": {
-            "text": "Want to see what a price looks like when it is free? Try the arcade.",
-            "url": "arcade.html"
-          }
-        },
-        {
-          "kicker": "Arcade Racer",
-          "headline": "Taxi Game Announces Fifth And Final Stop; Meter Left Running",
-          "satire": "Terry wants the final stop to be wherever his rig is, and expects a tip. Reggie has already sent the fare for all five stops in a single invoice, plus a small charge for the journey that has not happened yet, and calls it a nice little earner. Terry says nobody is paying, since the game is not due until next year. Reggie says that is why he is billing early. Reggie wins, on a technicality he has not explained.",
-          "real": "SEGA confirmed India as the fifth and final destination of Crazy Taxi: World Tour, joining the West Coast, Germany, Japan and Brazil, and Push Square says the game is due in 2027.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/news/2026/11/crazy-taxi-makes-a-stop-in-india-for-the-final-leg-of-its-world-tour"
-          }
-        }
-      ],
-      "terry": "And that, ladies and gentlemen, is Monday! Every word made up apart from the boxes, which are real, and arrived on release day at full price. Back tomorrow, and bring a spare monitor!",
-      "reggie": "Check the boxes, my old son, that's where the truth lives. Everything else is a bargain, and a bargain is only a bargain if you wait for it. Back tomorrow, and mind the kettle."
     }
   ]
 }
