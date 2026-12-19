@@ -1,6 +1,139 @@
 {
   "editions": [
     {
+      "date": "2026-12-19",
+      "title": "A Security Update Nobody Can See, A Free Weekend, A Flat Fridge Choir And A Very Long Wait For Mega Man",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced.",
+      "stories": [
+        {
+          "kicker": "PC",
+          "headline": "Steam Teaches Offline Mode To Pack Its Own Avatars And Terry Books A Hilltop With No Signal",
+          "satire": "Terry reads that Steam's offline mode now keeps achievement icons and friend avatars on the drive, and announces he will take his Steam Deck up a remote hill, where every tiny gold trophy will still shine without a connection. Reggie asks which hill has a plug socket. Terry says the master race does not need a plug, then asks quietly whether anyone has seen his charger. Reggie says he will lend his, for a small administration fee payable in Wotsits. Reggie wins, on crisps.",
+          "real": "GamingOnLinux reported on 17 December that Valve has released a new stable Steam Client update that fixes many bugs and expands Offline Mode, including saving achievement icons and friend avatars to disk. It also revamps Steam Input controller detection, adds post-quantum key exchange for client connections and includes Linux fixes.",
+          "source": {
+            "name": "GamingOnLinux",
+            "url": "https://gamingonlinux.com/2026/12/steam-client-update-improves-offline-mode-steam-input-big-picture-mode-and-lots-of-bug-fixes"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "Until Dawn 2 Is Finished, Boxed In Spirit And Locked To The Number Thirty",
+          "satire": "Reggie hears that Until Dawn 2 has gone gold and runs at thirty frames even on a Pro, and says with great dignity that thirty is a very respectable number and he has set a pound aside towards the Pro to admire it. Terry says his rig could do sixty with one hand and a biscuit in the other. Reggie says a biscuit is not a benchmark. Terry says it is the only one that counts. They agree the game will not mind either way, and share the biscuit. Nobody wins, except the biscuit.",
+          "real": "Push Square reported on 17 December that Firesprite has announced Until Dawn 2 has gone gold, with the game launching on 28 January 2027 and pre-orders open in physical and digital formats. The article also notes that the game was recently confirmed to run at 30 frames per second, even on PS5 Pro.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "Sony Sends A PS5 Update You Cannot See And Terry Asks Where The Fun Went",
+          "satire": "Reggie reads that the latest PS5 update is all security fixes with nothing to look at, and calls it the perfect present: free, invisible and no wrapping to recycle. Terry says a proper update should arrive with fireworks, a changelog the length of a novel and at least one new menu to get lost in. Reggie says his console just got safer without being asked, which is more than can be said for Terry's driver folder. Terry goes very quiet and checks his drivers. Terry wins, on a technicality he found in a folder.",
+          "real": "Comicbook reported on 15 December that Sony has released PS5 and PS5 Pro system update 26.08-14.42.00, which includes only security fixes and no changes to the interface, settings or stability. The article suggests it may be the last update of 2026, though more security patches are possible.",
+          "source": {
+            "name": "Comicbook",
+            "url": "https://comicbook.com/gaming/news/ps5-console-update-december-15-patch-notes/"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "Xbox Opens A Free Weekend And Reggie Arrives With A Carrier Bag Before The Doors Are Open",
+          "satire": "Reggie hears that a pile of games, sports titles and a creature-catching survival game are free to try until late tonight, and appears at the virtual front door with a carrier bag before anybody has said the word free. Terry says he owns everything on the list at full price and will watch from the sofa out of respect. Reggie asks which of them looks happier. Terry says it is complicated and asks if any of it runs on a Steam Deck. Terry wins, by asking a very good question.",
+          "real": "Pure Xbox reported on 17 December that Xbox's Free Play Days event runs until late on 20 December, with a lineup including Ark: Survival Ascended, Call of Duty: Modern Warfare 4, Palworld, NBA 2K27, WWE 2K26 and Stellaris: Console Edition. Some titles require Xbox Game Pass and the rest are available to everyone for the event.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/12/free-play-days-try-these-xbox-games-for-free-december-17-20"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "Nintendo Promises A Year In Review For January And Both Start Drafting Their Excuses Now",
+          "satire": "Terry says a yearly report on his hours is a diploma in dedication and has already cleared a shelf for the frame. Reggie says his own review will be very short, since he waits for the sale and does most of his playing in the following February. Terry says it will simply read patience. Reggie says patience is a hobby and he is very good at it, and that it is the only hobby with no running costs. Terry concedes the hobby, but keeps the shelf. A draw, with one empty shelf.",
+          "real": "Nintendo Life reported on 17 December that Nintendo has confirmed the 2026 Switch Year in Review, covering personalised stats for the full 12 months on Switch 1 and 2, will begin rolling out in January 2027, matching the timing of the 2025 review.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/your-switch-year-in-review-for-2026-will-arrive-next-month"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "Two Puzzle Soundtracks Arrive From 1995 And Terry Hears A Tune In The Fridge",
+          "satire": "Terry says the new Picross albums are exactly what the playlist for his next day-one purchase needs, and that he has already hummed one while loading a sandwich. Reggie says he pays for a music subscription only when the fridge stops humming in a perfectly good key. Terry says the fridge is flat. Reggie says a flat fridge is a bargain, since it comes with the house. They both listen, and agree it sounds like a very small, very cold choir. Terry wins, the fridge being flat.",
+          "real": "Nintendo Life reported on 18 December that the latest Nintendo Music update adds the soundtracks for Mario's Super Picross on SNES and Mario's Picross on Game Boy, both from 1995. Listening requires an active Nintendo Music subscription, and the games can also be played through Nintendo Classics on Switch Online.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "Three Games Land On The Switch Shop With Very Silly Names And Reggie Starts Calling Out The Prices",
+          "satire": "Reggie reads the shop list aloud like a market trader, twenty-four ninety-nine here, nineteen ninety-nine there, and wonders loudly which one will fall off the back of a sale first. Terry asks whether any of them has a Steam page, then buys the Steam page just in case it turns out to matter. Reggie says you cannot buy a page. Terry says you can if you are committed. Terry wins, and gets a very nice page.",
+          "real": "Nintendo Everything reported on 17 December that the Nintendo Download roundup lists Demon Turf for Switch 2 arriving on 22 December at $24.99 and Sombras: Negative Frame arriving on 21 December at $19.99. Smaller titles, including Legend of Hand and Microvania, arrive on Switch on 18 December.",
+          "source": {
+            "name": "Nintendo Everything",
+            "url": "https://nintendoeverything.com/nintendo-download-december-17-2026-north-america-demon-turf-for-switch-2-sombras-negative-frame-more/"
+          }
+        },
+        {
+          "kicker": "Multiplatform",
+          "headline": "Mega Man Books An April Date And Terry Pre-Purchases The Calendar",
+          "satire": "Terry says April is a long way off, so he will pre-purchase today at full price to secure his place in a digital queue that does not exist. Reggie says by April the price will have fallen down the stairs, and he intends to be at the bottom with a bucket. Terry says the master race does not use stairs. Reggie says that explains the lift. Terry says it is a very good lift. Reggie wins, on the stairs.",
+          "real": "Game Informer reported on 16 December that Capcom announced Mega Man: Dual Override will launch on 23 April 2027 on PlayStation, Xbox, Switch and PC during a Mega Man 40th anniversary broadcast. A new trailer previews the playable Mega Man and Proto Man, two new Robot Masters and the game's Override mode.",
+          "source": {
+            "name": "Game Informer",
+            "url": "https://gameinformer.com/2026/12/16/mega-man-dual-override-gets-an-april-launch-date-two-more-robot-masters-revealed"
+          }
+        },
+        {
+          "kicker": "Demo",
+          "headline": "A Free Prologue Hands Out A Wooden Sword And Reggie Plans To Play It Twice To Be Sure",
+          "satire": "Reggie hears that a free Stranger Than Heaven demo carries your progress into the full game and unlocks a bonus weapon, and says a free bit with a free extra is the only sort of bit he trusts, so he will play it twice to get his money's worth. Terry says you cannot get your money's worth from free. Reggie says watch him. Terry then learns the PC demo waits until launch day and goes very quiet. Reggie wins, on a technicality he is not going to explain.",
+          "real": "Gematsu reported on 17 December that a prologue demo of Stranger Than Heaven is out now on PS5 and Xbox Series, with a PC version due on 15 January 2027, the same day the full game launches on PS5, Xbox Series and PC. Demo save data carries over to the full game and unlocks the Bamboo Bokuto weapon.",
+          "source": {
+            "name": "Gematsu",
+            "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available"
+          }
+        },
+        {
+          "kicker": "Hardware",
+          "headline": "A Controller Maker Teases A Glowing Successor And Terry Needs It To Match His Lamp",
+          "satire": "Terry reads that a new GameSir controller will keep its uneven sticks, add lights on the grips and a dial for stick tension, and says it will go beautifully with his Steam Deck, his tasteful lamp and his shelf. Reggie asks what colour the lights go. Terry says the colour of victory. Reggie asks if it comes in the sale. Terry says it is not even out yet, and Reggie says that is the best time to start waiting. Terry wins, glowing.",
+          "real": "Notebookcheck reported on 16 December that GameSir plans to unveil the Cyclone 3, a successor to the Cyclone 2, at CES 2027, based on a teaser video. The teaser suggests asymmetrical thumbsticks, RGB grip lighting, adjustable stick tension and a redesigned shell, though its price and full specifications are not yet known.",
+          "source": {
+            "name": "Notebookcheck",
+            "url": "https://www.notebookcheck.net/GameSir-s-most-anticipated-controller-confirmed-to-launch-at-CES-2027.1479889.0.html"
+          }
+        },
+        {
+          "kicker": "Industry",
+          "headline": "US Games Spending Has A Record November And Reggie Claims A Pound Of It",
+          "satire": "Terry says a share of that record belongs to him, since every day-one purchase at full price is a tiny act of patriotism, and he would like the plaque. Reggie says his own contribution was a single pound in a jar marked Pro, the only jar in the country that rattles with hope. He has sent the whole market an invoice for inspiring thrift. Terry says that jar will never fill. Reggie says it is a long-term investment. Reggie wins, with a rattle.",
+          "real": "Video Games Chronicle reported on 17 December that US video game spending hit a November record of $7.14 billion, up 31% on the year before and above the previous November high of $6.97 billion in 2020. The report also says hardware sales rose 56% to $1.1 billion.",
+          "source": {
+            "name": "Video Games Chronicle",
+            "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/"
+          },
+          "link": {
+            "text": "Big games, big numbers: the arcade",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "RPG",
+          "headline": "Two Old Adventures Get Remakes With No Dates And Reggie Calls It The Best Kind Of Announcement",
+          "satire": "Reggie reads that two old Trails games are being rebuilt in 3D, with no dates, no platforms and no prices, and says that is the dream: nothing to buy, nothing to regret and a perfect excuse to wait. He has raised a small deposit invoice for patience. Terry says he has already pre-purchased a date, any date, in case one turns up. Reggie says you cannot buy a date. Terry says he is very confident. Terry wins, by confidence alone.",
+          "real": "Game Informer reported on 17 December that Nihon Falcom announced 3D remakes of Trails in the Sky the 3rd and Trails from Zero, with no release dates or platforms given. It also revealed Trails Beyond the Horizon II, slated for a Japanese launch next year on PS5, Switch 2 and PC.",
+          "source": {
+            "name": "Game Informer",
+            "url": "https://gameinformer.com/2026/12/17/two-more-trails-remakes-including-3rd-chapter-are-on-the-way-alongside-trails-beyond-the"
+          }
+        }
+      ],
+      "terry": "And that is your Saturday, my dazzling darlings: a security update with nothing to see, a weekend of free games and a Mega Man in April! Big type is invented, the boxes are real, and I am off to find my charger. Back soon!",
+      "reggie": "There you are, my old son: thirty frames, a pound in a jar and two remakes with no price on them. Keep your biscuits dry and your receipts in a tin. Back soon."
+    },
+    {
       "date": "2026-12-18",
       "title": "A Quarter-Hour Metroid Show, A Console Meets A Bag Of Flour, Cryptids Inherit A Farm And Steam Counts Everybody's Sofa Hours",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced.",
@@ -2970,157 +3103,6 @@
       ],
       "terry": "And that, ladies and gentlemen, is Thursday, and what a Thursday! Every word is made up apart from the boxes, which are real, and I have cleared a shelf for the lot. Back tomorrow, and do wear something shiny!",
       "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is a nice little earner. The Pro is still on the wish-list, and the sale is still only a few weeks off. Back tomorrow, and bring a bag."
-    },
-    {
-      "date": "2026-11-18",
-      "title": "Gongs For Everyone; Reggie Brings A Bag For Life",
-      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "Switch 2",
-          "headline": "Hyrule Remake Sells A Million Boxes In A Week; Shelves Asked To Budge Up",
-          "satire": "Reggie is delighted that so many people still like a box, and says he has always said physical was the future, having never once said so. Terry points out that a master-race PC has no box to put on a shelf, only a folder and a feeling. Reggie says folders do not gather dust, and that is exactly what is wrong with them. They argued over whether a million boxes would fit in the Steam Deck case. Terry wins, because nobody has ever tried.",
-          "real": "VGC reports Circana data showing the Switch 2 remake of Zelda: Ocarina of Time sold more than 1 million physical copies in its first week in the US, the first game to do that in a US launch week since Tears of the Kingdom in 2023.",
-          "source": {
-            "name": "VGC",
-            "url": "https://www.videogameschronicle.com/news/zelda-ocarina-of-time-remake-is-the-best-selling-physical-game-in-the-us-in-2026-so-far-passing-1-million-in-its-first-week/"
-          }
-        },
-        {
-          "kicker": "Awards",
-          "headline": "Award Nominations Land; One Game Gets Eight, Everyone Else Gets Out The Good Suit",
-          "satire": "Terry has already written his acceptance speech for a game he has not been nominated for, on the grounds that he bought it on day one and that surely counts. Reggie says nominations are lovely but a trophy cannot be redeemed against a discount. Terry says the trophy is the discount. They argued over whether six Game of the Year contenders is a short list or a very polite queue. Reggie wins, having brought a flask.",
-          "real": "VGC reports that Grand Theft Auto VI leads The Game Awards 2026 with 8 nominations, Nintendo is the most-nominated publisher with 12, there are 27 categories with six Game of the Year nominees, and public voting runs until 9 December.",
-          "source": {
-            "name": "VGC",
-            "url": "https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/"
-          },
-          "link": {
-            "text": "Prefer a caper with fewer nominations and more cats? Try Grand Theft Kitty.",
-            "url": "grand-theft-kitty.html"
-          }
-        },
-        {
-          "kicker": "Racing",
-          "headline": "Galactic Racers Told To Share The Sofa; Split-Screen Booked For Early Next Year",
-          "satire": "Reggie says split-screen is the finest idea in gaming, because it gets two players for the price of one console and he can see his opponent's screen. Terry says a master-race rig has several monitors and so has no use for squinting at half of one. Reggie replies that squinting builds character. They argued about who gets the top half. Reggie wins, since the top half is nearer the biscuits.",
-          "real": "VGC reports that Star Wars Galactic Racer is getting local split-screen multiplayer in early 2027, according to the game's official X account, plus a Free Play mode where players pick vehicle, character, planet and track and race with up to 3 others.",
-          "source": {
-            "name": "VGC",
-            "url": "https://www.videogameschronicle.com/news/star-wars-galactic-racer-is-getting-split-screen-multiplayer-and-a-new-free-play-mode/"
-          }
-        },
-        {
-          "kicker": "Mobile",
-          "headline": "Phone Games Collect Their Gongs; Nobody Asked To Hold A Trophy While Walking",
-          "satire": "Terry congratulates the winners warmly, then says a phone is just a very small PC that has not yet realised its potential. Reggie says a game you can play on the bus, free, with a little jingle, is the most honest bargain in the industry. Terry wonders what the bus has done to deserve it. They argued over which one wins Best Pick Up and Play, then dropped it. Reggie takes this one, on a technicality involving the bus.",
-          "real": "PocketGamer.biz reports the Google Play Best of Play 2026 winners, with Arknights: Endfield named Best Game, Sea of Stars Best Story, Subway Surfers City Best Pick Up & Play, Warframe Best Multiplayer and Zenless Zone Zero Best Ongoing.",
-          "source": {
-            "name": "PocketGamer.biz",
-            "url": "https://www.pocketgamer.biz/google-plays-best-of-play-2026-winners/"
-          }
-        },
-        {
-          "kicker": "Music",
-          "headline": "Garden Walking Game Gets Its Tunes Online; Phones Finally Allowed A Playlist",
-          "satire": "Reggie hums along happily, says a soundtrack you can listen to on a service you already pay for is a nice little earner, and sends himself a small invoice for the humming. Terry says a master-race PC has had a music folder since the dawn of time and has never once needed a category called Smart Device. Reggie says that is exactly the sort of thing a person says before losing the remote. They argued over the tempo. Terry wins by being slower.",
-          "real": "PocketGamer.biz reports that Nintendo Music added 27 Pikmin Bloom tracks, more than 40 minutes in total, making it the first mobile game on the service and the only title in a new Smart Device category.",
-          "source": {
-            "name": "PocketGamer.biz",
-            "url": "https://www.pocketgamer.biz/pikmin-bloom-soundtrack-waltzes-onto-nintendo-music-as-first-mobile-game-featured/"
-          }
-        },
-        {
-          "kicker": "Handheld",
-          "headline": "Block Game Learns To Use A Mouse On A Handheld; Desk Declared Optional",
-          "satire": "Terry says a mouse is the sacred tool of his people and is slightly moved to see consoles borrowing it, like a stranger wearing his coat. Reggie says that for once he is with the handheld, because a mouse on your knee is the most comfortable way to build a house nobody asked for. Terry says it is only a matter of time before consoles ask for a keyboard. Reggie says he has already looked at one. They agreed to meet at a table. Nobody wins, but the table does well.",
-          "real": "Nintendo Life reports that Joy-Con 2 mouse controls are coming to the Switch 2 version of Minecraft in a future update and can already be tried in the closed beta, with no release date given.",
-          "source": {
-            "name": "Nintendo Life",
-            "url": "https://www.nintendolife.com/news/2026/11/minecraft-is-getting-joy-con-mouse-controls-on-switch-2-in-a-future-update"
-          }
-        },
-        {
-          "kicker": "Expansions",
-          "headline": "Dungeon Crawler Books Its First Add-On For December; Calendars Quietly Rearranged",
-          "satire": "Terry will be waiting at the door on release day with his wallet out and a face like a man who has been told he is first in the queue, which he is. Reggie says an add-on is a lovely thing, once it has been in the sale for a good long while and a second one has been announced to take its place. Terry says that is how the master race gets ahead. Reggie says that is how the sale gets ahead. Reggie wins, and has cleared a space for Spring.",
-          "real": "Nintendo Life reports that Minecraft Dungeons II's first paid DLC, The Humblers Awaken, launches on 1 December 2026 alongside a bonus free update, and that a second DLC, Illusions of Grandeur, is slated for Spring 2027.",
-          "source": {
-            "name": "Nintendo Life",
-            "url": "https://www.nintendolife.com/news/2026/11/minecraft-dungeons-ii-first-dlc-the-humblers-awaken-arrives-next-month"
-          }
-        },
-        {
-          "kicker": "Free Stuff",
-          "headline": "Inky Shooter Puts A Demo On The Shelf; Reggie Arrives Before It Has Finished Downloading",
-          "satire": "Reggie calls a free demo the finest product ever invented, being the only item he can pick up with no need to haggle. Terry says he does not do demos, as a person of taste buys the whole thing and then explains why to anyone nearby. Reggie says the demo has three stages and three loadouts, so he has already got more than Terry has said all week. They argued over the loadouts. Reggie wins, with a receipt for nothing.",
-          "real": "Nintendo Life reports that a Splatoon Raiders demo is on the Switch 2 eShop, offering three stages in the Spirhalite Islands and three preset loadouts.",
-          "source": {
-            "name": "Nintendo Life",
-            "url": "https://www.nintendolife.com/news/2026/11/psa-splatoon-raiders-demo-splashes-onto-the-switch-2-eshop-today"
-          },
-          "link": {
-            "text": "Love a freebie? The arcade has plenty, and no one asks for a card.",
-            "url": "arcade.html"
-          }
-        },
-        {
-          "kicker": "Events",
-          "headline": "Holiday Pop-Up Tours Ten Malls; Terry Wonders If The Atlantic Counts As A Queue",
-          "satire": "Terry has priced a flight, then a boat, then a very long walk, because a pop-up with free demos is a thing a man of his standing would simply have to attend. Reggie says the whole thing is in America, and he is not paying for a plane to get a gift tag. Terry says the gift tag is not the point. Reggie says it is a hundred points, which is a hundred more than he has. They agreed to ask for a Lancashire date. Terry wins on ambition, Reggie on mileage.",
-          "real": "Nintendo Life reports that Nintendo's Switch 2 Holiday Experience pop-up runs from 25 November to 23 December 2026 at ten US malls, with demos of Pokopia, Mario Kart World, Ocarina of Time and Splatoon Raiders, and a My Nintendo check-in that gives a gift tag set and 100 Platinum Points.",
-          "source": {
-            "name": "Nintendo Life",
-            "url": "https://www.nintendolife.com/news/2026/11/nintendos-switch-2-holiday-experience-might-be-coming-to-a-city-near-you-next-month-us"
-          }
-        },
-        {
-          "kicker": "PlayStation",
-          "headline": "Store Sale Puts A Famous Remake At Eighty Per Cent Off; Reggie Seen Running",
-          "satire": "Reggie has not run since 1994, but he ran to the shop for this one, which he describes as the happiest day of his life since a cashback offer. Terry says he paid full price on day one and would do it again, ideally on a bigger screen. Reggie says that is the sound of a man missing the point by about sixty per cent. They argued about whether Gears of War: Reloaded at under ten dollars is a bargain or a miracle. Reggie wins, and has brought a bag for life.",
-          "real": "PlayStation LifeStyle reports that Final Fantasy VII Remake Digital Deluxe is 80% off at $11.99 on PS5 and Gears of War: Reloaded is $9.99, 75% off, in a PlayStation Black Friday promotion that the articles say runs until 1 December 2026.",
-          "source": {
-            "name": "PlayStation LifeStyle",
-            "url": "https://www.playstationlifestyle.net/2026/11/17/gears-of-war-reloaded-ps-store-deal-november-2026"
-          }
-        },
-        {
-          "kicker": "Xbox",
-          "headline": "Eight Old Favourites Move Into A Cheaper Tier; Nobody Dusts The Bear",
-          "satire": "Terry says every one of these is on his PC already, which he mentions loudly, and also that he has played the bear game three times, in three different resolutions. Reggie says a bear and a bird in a backpack are a national treasure and a nice little earner for anyone who waits. Terry says waiting is the enemy of the master race. Reggie says it is the enemy of the till. They argued over which game had the better hat. Nobody wins, and the bird keeps both.",
-          "real": "Pure Xbox reports that eight classic games, including Banjo-Kazooie, Perfect Dark and Viva Pinata, joined Xbox Game Pass Essential on 15 November for the Xbox 25th anniversary, and that this is the first time they have been available to Essential members.",
-          "source": {
-            "name": "Pure Xbox",
-            "url": "https://www.purexbox.com/news/2026/11/eight-classic-games-are-available-today-with-xbox-game-pass-essential-november-15"
-          }
-        },
-        {
-          "kicker": "Driving",
-          "headline": "Taxi Reboot Adds A Fifth Country; Reggie Offers To Take The Meter",
-          "satire": "Reggie is thrilled, because a cab with a meter is the closest thing gaming has to his own side of the business, and he is willing to run the meter for a modest fee. Terry says the game will look terrific at a frame rate that will make the console blush. Reggie says nobody blushes at a taxi, they pay it and look out of the window. They argued over whether a game can have a fare. Terry wins on style, Reggie on change.",
-          "real": "PlayStation LifeStyle reports that SEGA revealed an India map for Crazy Taxi: World Tour, the fifth location after West Coast, Germany, Brazil and Japan, for a 2027 release on PS5, Xbox Series X|S, Switch 2 and PC.",
-          "source": {
-            "name": "PlayStation LifeStyle",
-            "url": "https://www.playstationlifestyle.net/2026/11/16/crazy-taxi-world-tour-india-map-reveal"
-          }
-        },
-        {
-          "kicker": "Adventure",
-          "headline": "Dog Adventure Gets A Year For Its Release; Whole Nation Offers To Hold The Lead",
-          "satire": "Terry has pre-ordered it on the strength of one picture of a dog, at full price, a year early, which he says is the finest form of loyalty. Reggie says a dog is the finest character in gaming because it asks for nothing but biscuits, and that is the only budget he can get behind. Terry says it will look glorious at a very high frame rate. Reggie says the dog will not mind. They agreed to share a biscuit. Reggie wins, and has already named the dog.",
-          "real": "PlayStation LifeStyle reports that Hounded, an adventure game told through the eyes of a loyal dog, is coming to PS5 and PC in 2027, with no exact release date announced.",
-          "source": {
-            "name": "PlayStation LifeStyle",
-            "url": "https://www.playstationlifestyle.net/2026/11/17/hounded-ps5-adventure-game-release-window-2027"
-          },
-          "link": {
-            "text": "Cat person? Grand Theft Kitty has you covered.",
-            "url": "grand-theft-kitty.html"
-          }
-        }
-      ],
-      "terry": "And that, ladies and gentlemen, is Wednesday! Every word made up apart from the boxes, which are real, and I have already ordered the dog. Back tomorrow, and do wear something shiny!",
-      "reggie": "Mind the boxes, my old son, that is where the facts live. Everything else is a nice little earner, and the sale is only ever a few weeks away. Back tomorrow, and keep the receipt."
     }
   ]
 }
