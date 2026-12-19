@@ -1,6 +1,119 @@
 {
   "editions": [
     {
+      "date": "2026-12-19",
+      "title": "Nineteen Million Pints, A Breathing Break Between The Gravy Granules, Sprouts For 5p, A Christmas Song Fifty-Three Years Late And A Forecast Dressed As April",
+      "standfirst": "Ten for your Saturday. The nonsense sits on top; the checked bit sits in the box.",
+      "stories": [
+        {
+          "kicker": "Pubs",
+          "headline": "Nineteen Million Pints Are Pencilled In For Christmas Eve, So The Whole Nation Has Treated 24 December Like A Group Project",
+          "satire": "Britain's pubs are preparing for the busiest day of their year, which is a bit like a lighthouse preparing for the busiest night of being a lighthouse. Nineteen million pints works out at roughly one for every person who said 'just the one' at half past four. Somewhere a landlord is practising the expression you make when a stranger asks whether you do cocktails, and a bar stool is mentally preparing to be hugged by someone it has never met.",
+          "real": "Brit Brief reported on 16 December that the British Beer and Pub Association expects Christmas Eve to be the busiest day of the year for pubs, with almost £100 million spent on beer and about 19 million pints poured, and more than 16 million pints possible on Friday 18 December.",
+          "source": {
+            "name": "Brit Brief",
+            "url": "https://britbrief.co.uk/business/tourism/pubs-brace-for-busiest-day-as-100m-expected-on-christmas-eve.html"
+          }
+        },
+        {
+          "kicker": "Gifts",
+          "headline": "More Than Half Of Us Run Out Of Wrapping Paper, So Christmas Eve Is Being Quietly Held Together By Gift Bags And Optimism",
+          "satire": "Every household owns one roll of wrapping paper that was measured with great confidence in October and has since been used on a school project, a shelf lining and an increasingly ambitious cat toy. By Christmas Eve it has shrunk to a strip the width of a bus ticket, and a snooker cue is being wrapped like a state secret. The gift bag, once sneered at, rides in as the hero of the hour: a bag that says 'I couldn't be bothered' and 'I love you' in roughly equal measure, depending on the tissue paper.",
+          "real": "Brit Brief reported on 17 December on a McDonald's UK&I survey finding that 54% of Brits ran short of wrapping paper before Christmas, 37% stay up late on Christmas Eve to finish wrapping, and 66% use a gift bag when the paper runs out.",
+          "source": {
+            "name": "Brit Brief",
+            "url": "https://britbrief.co.uk/business/consumers/most-brits-run-out-of-wrapping-paper-before-christmas.html"
+          }
+        },
+        {
+          "kicker": "Holidays",
+          "headline": "Sixty-Three Per Cent Have Dreamed Of Escaping The Christmas Preparations, So The Departure Lounge Is Basically A Queue Of People Who Have Left The Hoover Behind",
+          "satire": "Nearly two-thirds of us have gazed out of the window mid-bauble and pictured a sun lounger, which explains the sudden national fascination with the words 'all-inclusive'. The busiest escape day is 23 December, the day when the sprouts are still in the shop and the nerves are already in the car. Cleaning before the guests arrive tops the list of chores people would happily skip, a plan the guests, who will absolutely notice the skirting boards, have not been consulted on.",
+          "real": "Brit Brief reported on 17 December on a loveholidays-commissioned survey of 2,000 adults finding that 63% have fantasised about escaping during Christmas preparations, 54% think Christmas abroad would be more relaxing, and 23 December is the most popular departure date for its customers spending Christmas Day overseas.",
+          "source": {
+            "name": "Brit Brief",
+            "url": "https://britbrief.co.uk/business/tourism/christmas-chores-and-small-talk-drive-brits-to-dream-of-getaways.html"
+          }
+        },
+        {
+          "kicker": "Food",
+          "headline": "Aldi Is Selling Sprouts For 5p And Asking What Goes In A Sandwich, So Boxing Day Has Become A Bread-Based Event",
+          "satire": "The Brussels sprout, long the guest nobody invites back, is being offered a second chance between two slices of bread, where it can hide behind cranberry and a generous slap of mayonnaise. Nearly a quarter of us expect sprouts to be the thing that ends up in the bin, which makes them the festive equivalent of the cardigan from an aunt. Crisps in the sandwich, meanwhile, is simply a crunch decision, and the nation will be sorting it out in the kitchen at half past ten at night, in its socks.",
+          "real": "Grocery Gazette reported on 18 December that Aldi is selling Brussels sprouts for 5p from 19 to 24 December, and that its survey of 2,000 UK adults found 23% named sprouts as the festive food most likely to go to waste, while 22% have added crisps to a Christmas sandwich.",
+          "source": {
+            "name": "Grocery Gazette",
+            "url": "https://www.grocerygazette.co.uk/2026/12/18/aldi-sandwich-king-leftovers/"
+          }
+        },
+        {
+          "kicker": "Shops",
+          "headline": "A Convenience Chain Is Playing A Breathing Exercise At 2pm Every Day, So The Biscuit Aisle Has Become A Small Retreat",
+          "satire": "At two o'clock, somewhere between the crisps and the gravy granules, a calm voice invites you to drop your shoulders, and a man holding six cartons of eggs discovers he has been clenching since Tuesday. Behind the till a member of staff takes one slow breath and is immediately asked where the cranberry sauce is, which is exactly where it was at one o'clock. For three minutes the pre-Christmas shop has a soundtrack with no sleigh bells in it, and the trolley, for once, is not the loudest thing in the building.",
+          "real": "Grocery Gazette reported on 15 December that Spar is playing a short guided breathing exercise at 2pm daily in its UK stores, from 14 December until Christmas Eve, for shoppers in the aisles and staff at the tills.",
+          "source": {
+            "name": "Grocery Gazette",
+            "url": "https://www.grocerygazette.co.uk/2026/12/15/spar-gives-shoppers-and-staff-a-2pm-breathing-break-in-christmas-rush/"
+          }
+        },
+        {
+          "kicker": "Bargains",
+          "headline": "The Christmas Eve Yellow-Sticker Hunt Is Getting Harder, So Bargain Hunters Are Loitering Like Very Polite Wildlife Photographers",
+          "satire": "The yellow-sticker hunt has become less of a lucky dip and more of a stakeout, with people in sensible coats hovering by the chilled aisle holding a basket and an air of innocence. Supermarkets have got cleverer at guessing what we will buy, which is bad news for anyone whose entire festive plan is a turkey crown at the price of a coffee and a dream. The member of staff with the sticker gun is the most powerful person in the building, and knows it, and is walking very slowly on purpose.",
+          "real": "Retail Times reported on 16 December that Hotukdeals says Christmas Eve yellow-sticker hunting is getting harder as supermarkets forecast stock better and cut prices earlier, citing past finds such as pigs in blankets for 50p, with Sainsbury's announcing veg at 8p a bag from 18 December.",
+          "source": {
+            "name": "Retail Times",
+            "url": "https://retailtimes.co.uk/christmas-eve-yellow-sticker-hunt-getting-harder-as-supermarkets-improve-forecasting-says-hotukdeals/"
+          }
+        },
+        {
+          "kicker": "Wish Lists",
+          "headline": "Searches For Christmas Jumpers Are Up About Eighteen Times, So Somewhere A Reindeer Is Being Knitted Onto A Chest In A Panic",
+          "satire": "The nation has looked at the calendar, looked at the wardrobe and realised its only festive item is one sock with a robin on it. Smart speaker searches are up about nine times, so on Christmas morning several living rooms will hear a small cylinder being asked to play something jolly while three generations disagree on what jolly means. Karaoke machine searches are up more than six times, which the neighbours should treat as formal notice.",
+          "real": "Retail Times reported on 15 December, citing Hotukdeals data, that searches for Christmas jumpers were up about 18 times on October, smart speakers about nine times and karaoke machines more than six times, with building sets and toys the gifts members mention most.",
+          "source": {
+            "name": "Retail Times",
+            "url": "https://retailtimes.co.uk/the-top-10-gifts-brits-are-buying-for-christmas-2026"
+          }
+        },
+        {
+          "kicker": "Weather",
+          "headline": "Christmas Day Is Forecast At Ten Degrees In Most Places, So The Big Day Will Feel Like A Slightly Disappointing April",
+          "satire": "At ten degrees, the new scarf is a decoration rather than a necessity, and Exeter, at twelve, is practically sunbathing in a cardigan. Widespread snow on the day has turned up just four times since 1960, which is about as often as anyone has built a flat-pack wardrobe without a spare screw. Meanwhile every sledge in every shed is quietly drafting a letter of complaint, and the cat has decided the whole thing is a draught from the wrong direction.",
+          "real": "Time Out reported on 16 December that forecast Christmas Day temperatures are 10C in Edinburgh, Inverness, Leeds, Manchester, Belfast and London, 11C in Cardiff and 12C in Exeter, and that widespread snow on the day has happened only four times since 1960.",
+          "source": {
+            "name": "Time Out",
+            "url": "https://www.timeout.com/uk/news/white-christmas-uk-forecast-2026-121626"
+          },
+          "link": {
+            "text": "Our own weather page has views on all this",
+            "url": "weather.html"
+          }
+        },
+        {
+          "kicker": "Music",
+          "headline": "A Christmas Song Takes Fifty-Three Years To Reach Number One, So Nobody Should Ever Apologise For Being A Bit Late",
+          "satire": "It first came out in 1973, peaked at 24 and has spent the decades since in the loft with the tinsel, waiting for its moment, which is the most patient thing to happen in British music since a man queued for a wristband in a coat that was too warm. Twenty-eight of the top forty are now festive, so the chart has effectively become one very long advent calendar in which every door contains a sleigh bell. Somewhere a CD from 1999 is feeling extremely encouraged.",
+          "real": "Official Charts reported on 18 December that 'Step Into Christmas', first released in 1973 when it peaked at No. 24, has reached No. 1 on the Official Singles Chart, a 53-year journey it called the longest ever to the top, with seasonal songs in 28 of the Top 40.",
+          "source": {
+            "name": "Official Charts",
+            "url": "https://www.officialcharts.com/chart-news/elton-john-cmat-step-into-christmas-number-1/"
+          }
+        },
+        {
+          "kicker": "Tech",
+          "headline": "One In Five Of Us Has Already Asked A Chatbot For Help With Christmas, So Santa's List Now Comes With A Second Opinion",
+          "satire": "A fifth of the country has quietly handed a small piece of Christmas to a computer, which is still fewer than the number who have handed the sprouts to somebody else's oven. A third think it takes away some of the magic, while a quarter say it is fine for the logistics but not for the feelings, so the great British compromise is that the machine may plan the dinner but must on no account write the card. The most trusted festive adviser remains whoever knows what Nan likes, whose job is safe for now.",
+          "real": "YouGov reported on 16 December that 20% of Britons who celebrate Christmas have used AI for at least one of 17 festive tasks, while 32% say it takes something away from the magic of Christmas and 25% find practical use acceptable but not for emotional tasks.",
+          "source": {
+            "name": "YouGov",
+            "url": "https://yougov.com/en-gb/articles/56181-santa-claude-are-britons-using-ai-for-their-christmas-shopping-in-2026"
+          }
+        }
+      ],
+      "terry": "Saturday, you magnificent lot! Nineteen MILLION pints pencilled in for Christmas Eve, and I'm told the bar stools are already practising their hugs! A shop playing a breathing exercise at two o'clock, so in through the nose, out through the mouth, and for heaven's sake put the eggs down! Sprouts for five pence, in a sandwich, and I want your views, lovingly, by post! A Christmas song fifty-three years late and still fashionably punctual! Ten degrees on the big day, so put the sledge back in the shed! Stay right there, we've got a lot of wrapping paper to run out of. Ta-ra!",
+      "reggie": "Saturday's paperwork, my old son. One pub, nineteen million pints, a nice little earner for the whole country, and I'll throw in the bar stool for a tenner. One breathing exercise, two o'clock, aisle five, I'll invoice for the oxygen. One sprout, five pence, as new, never been to Boxing Day. One Christmas hit, fifty-three years in storage, I call that vintage and vintage commands a premium. One mild Christmas, ten degrees, jumper optional, no refunds on sledges. Wrapping paper: sold out, but I can do you a very reasonable gift bag. No cheques."
+    },
+    {
       "date": "2026-12-18",
       "title": "A Railway Rearranging Itself, 24.9 Million Cars Going Nowhere Fast, A Turkey For Under Seven Quid, One Lonely Snowflake And A Darts Board Asking About Overtime",
       "standfirst": "Nine for your Friday. The nonsense sits on top; the checked bit sits in the box.",
@@ -2712,115 +2825,6 @@
       ],
       "terry": "And that's the news, ladies and gentlemen, eight stories today and every one of them rooted in something real! The big print is all ours, the boxes underneath are the truth. Mind the crumpets, mind the kiosks, and join us tomorrow for more!",
       "reggie": "Eight stories, my old son, and I've sent you the invoice for none of them. The big type is invention, the boxes are gospel, and my fee is a fiver payable on delivery, a nice little earner. Mind how you go."
-    },
-    {
-      "date": "2026-11-17",
-      "title": "Snow Books A Morning Slot; Moomins Move Into A Windmill",
-      "standfirst": "A bigger edition from Terry and Reggie: ten stories, all drawn from real news of the last few days. Everything in big type is made up. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "Weather",
-          "headline": "Snow Gets A Midnight-To-Eleven Slot; Britain Rehearses Its Surprised Face",
-          "satire": "The Met Office has put out a yellow warning for snow overnight until eleven on Tuesday morning, which gives the white stuff a firm start time and, for once, a firm finish. A centimetre or so may settle on higher ground and rather more on the hills, and the rest of us will peer out of the window and announce it is only sleet with ambition. Terry has booked a snowman for the studio and is auditioning carrots. Reggie has put up a sign saying SHOVELS, ONE CAREFUL OWNER, NEVER USED, a nice little earner.",
-          "real": "The Met Office issued a yellow warning for snow covering parts of southern Scotland and northern and central England, in force from 00:00 to 11:00 on Tuesday 17 November. It says 1 to 5 cm could settle above 200 metres and 5 to 15 cm above 300 to 400 metres.",
-          "source": {
-            "name": "Met Office",
-            "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/snow-warning-in-force-as-unsettled-weather-continues-"
-          }
-        },
-        {
-          "kicker": "Prices",
-          "headline": "Petrol Slips To 165.2p; Drivers Loosen Their Grip On The Wheel, Slightly",
-          "satire": "The average litre of petrol has drifted down to 165.2p, nearly ten pence under its October high, and a nation of drivers is cautiously unclenching its shoulders. A further dip is tipped to knock about five pounds fifty off a full tank, which is roughly one sausage roll and a small sense of triumph. Terry plans to celebrate by driving to the end of the road and back, just to feel it. Reggie has offered to locate the missing five pounds fifty down the back of your sofa for a modest finder's fee, my old son.",
-          "real": "The AA's figures published on 16 November put the average price of petrol at 165.2p a litre at the start of the week, down 9.5p from a high of 174.7p in the first week of October. The article says a further fall would save about £5.50 on a typical 55-litre tank.",
-          "source": {
-            "name": "Fleet World",
-            "url": "https://fleetworld.co.uk/petrol-prices-set-for-10p-drop-this-week-but-campaigners-warn-diesel-is-barely-budging/"
-          }
-        },
-        {
-          "kicker": "Culture",
-          "headline": "Moomins Move Into A Windmill; Windmill Not Consulted",
-          "satire": "A Moomin pop-up shop opens on Friday in a roundhouse at the foot of London's oldest surviving windmill, so the sails will spend the winter looking down on pancakes shaped like a house. The windmill has seen three centuries of the capital go by and has never before been asked to stand next to a bubble tea. Terry has applied to become a Moomin and is waiting to hear. Reggie has secured a limited run of woolly Moomin-style hats, all one size, all, he swears, your size.",
-          "real": "Retail Times reports that the Quentin Blake Centre for Illustration is hosting a Moomin pop-up from Friday 20 November to 20 December in a 1709 roundhouse at the base of London's oldest surviving windmill in Clerkenwell. It is open Fridays to Sundays, 11am to 4pm, and its cafe has a Moomin-themed winter menu including Moominhouse pancakes.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/new-pop-up-moomin-shop-in-londons-oldest-windmill/"
-          }
-        },
-        {
-          "kicker": "Adverts",
-          "headline": "Christmas Advert Season Gains A Thirty-Second Contender; Nation Checks The Calendar",
-          "satire": "Another Christmas advert has landed, this one a brisk half minute, which in this year's festive scramble is the equivalent of nipping in for milk and leaving. Shorter cuts of fifteen and six seconds follow on social media in December, so by Boxing Day the whole story will have been trimmed to a raised eyebrow. Terry is filming a one-second Christmas advert in his dressing room and weeping on cue. Reggie sells one-second Christmas cards: front, back, and gone before you've read the front.",
-          "real": "Retail Times reports that Samsung UK launched its Christmas campaign 'It starts with a gift' on 16 November, led by a 30-second film called 'The Surprise'. It says 15-second and 6-second edits arrive on social media on 2 December.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/samsung-uk-has-launched-it-starts-with-a-gift-a-new-christmas-campaign/"
-          }
-        },
-        {
-          "kicker": "Work",
-          "headline": "Half Of Shop Workers Have Tried A Robot Helper; Slightly Fewer Say It Saved A Minute",
-          "satire": "Half of retail workers have tried an AI helper at work, and just under half of those say it saves them time, which leaves the rest spending their saved time wondering where it went. Fewer than a quarter have had formal training, so most are learning on the job, as people have done since the invention of the job. Terry asked a chatbot for a joke and was handed a spreadsheet. Reggie has billed the staff canteen for time saved, retroactively, and invoice number one is already in the post.",
-          "real": "A Deloitte UK survey of 25,000 UK workers, reported on 16 November, found that 50% of retail workers had used generative AI at work, against 63% of the wider UK workforce. It says 48% of the retail workers who had used it agreed it saves them time, and 23% said they had formal training from their employer.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/retail-workers-lag-behind-rest-of-uk-workforce-in-ai-productivity-gains/"
-          }
-        },
-        {
-          "kicker": "Shops",
-          "headline": "Black Friday Arrives In Its Shoes Early; Oxfords Drop To £83.30",
-          "satire": "Black Friday has not officially started, but one shoe retailer has put its offers out already, so the shoes have finally got somewhere before the rest of us. A lace-up Oxford slides from £119 to £83.30, and the nation now faces several days of wondering whether a bargain today still counts as a bargain on the day itself. Terry is holding out until the last possible moment to buy shoes he does not need. Reggie has priced his own Oxfords for Black Friday, Black Saturday and Black Wednesday: three reductions, one shoe, no returns.",
-          "real": "Retail Times reports that Dune London confirmed its Black Friday 2026 offers on 16 November, with up to 30% off men's footwear sitewide, boots under £100 and shoes under £80. It gives the example of Stanlakes Lace Up Oxford Shoes, marked 30% off, reduced from £119 to £83.30.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/luxury-footwear-brand-dune-london-has-confirmed-its-black-friday-2026-offers/"
-          }
-        },
-        {
-          "kicker": "Transport",
-          "headline": "Britain's Low Bridges Log A Caller Every Five Hours; Not One Has Been Offered A Tea",
-          "satire": "Network Rail has counted 1,706 bridge strikes in a year, which works out at one every five hours, so a typical low bridge now gets visitors more regularly than a rural bus. The bridges, being stationary by nature, have taken it on the chin, or rather on the underside, and have asked only for a sign and a bit of height awareness. Terry has measured himself against every doorframe in the studio and declares himself safe. Reggie is selling pocket tape measures, accurate to within one lorry.",
-          "real": "Network Rail reported on 15 November that there were 1,706 bridge strikes between 1 April 2025 and 31 March 2026, about one every five hours, causing 185,319 minutes of passenger delay and costing about £13.25m. It released the figures for Road Safety Week as part of its 'Wise Up, Size Up' campaign.",
-          "source": {
-            "name": "Network Rail",
-            "url": "https://www.networkrailmediacentre.co.uk/news/mind-the-height-network-rail-reveals-britains-ten-most-bashed-bridges"
-          }
-        },
-        {
-          "kicker": "Pubs",
-          "headline": "Brewery Opens Pub Upstairs; Beer's Commute Shortened To One Staircase",
-          "satire": "A Walthamstow brewery is opening a pub above itself, which cuts the beer's journey from tank to glass to roughly one flight of stairs. The pint will arrive so fresh it has barely finished being told what it is. With eighty seats inside and eighty outside, the outdoor ones in late November will go to the truly committed and anyone who left a coat on one. Terry will pull the first pint and is practising his cheers face in the cellar mirror. Reggie is offering Stairway Season Tickets, every step individually priced.",
-          "real": "Restaurant Online's weekly round-up of 13 November says East London Brewing Co. is opening The Black Horse Tap above its Walthamstow brewery later this month, with 80 covers inside and 80 outside.",
-          "source": {
-            "name": "Restaurant Online",
-            "url": "https://www.restaurantonline.co.uk/Article/2026/11/13/friday-five-the-weeks-top-stories/"
-          }
-        },
-        {
-          "kicker": "Motoring",
-          "headline": "Charging Network Scores 4.2 Out Of 5; Nation Wonders What The Other 0.8 Is Doing",
-          "satire": "A network of rapid chargers has scored 4.2 out of 5 from the people who use it and taken second place, which in motoring terms is a respectable silver and a firm handshake. The missing 0.8 is thought to be spent deciding what to do with twenty minutes and a vending machine. Terry will rate everything 4.2 out of 5 from now on, including breakfast and the weather. Reggie rates his own services a full five out of five, based on a survey of one, carried out by himself, in the mirror.",
-          "real": "Retail Times reported on 16 November that MFG EV Power came second in the large rapid and ultra-rapid category of Zapmap's 2026/27 EV Driver Recommended awards, with an overall satisfaction rating of 4.2 out of 5. The awards draw on 5,346 EV driver responses collected in September and October.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/drivers-rank-mfg-ev-power-second-among-uks-large-rapid-networks/"
-          }
-        },
-        {
-          "kicker": "Weather",
-          "headline": "Thursday Pops Up To Twelve Degrees; Friday Sends It Straight Back Outside",
-          "satire": "After a few brisk days, Thursday is lined up to reach about twelve degrees in the south-west, which the south-west will treat as a heatwave and the north will treat as a rumour. Friday night then brings a hard frost, so the mild spell is essentially a long lunch break. Terry has packed a sun hat and a scarf in the same bag and refuses to choose between them. Reggie has reversible coats on special offer, and the price reverses too, my old son.",
-          "real": "The Met Office's week-ahead blog, published on 16 November, says Thursday could reach about 12°C in the south-west and 7 or 8°C in northern areas. It says a widespread frost is expected on Friday night, with some sheltered spots possibly reaching -8°C.",
-          "source": {
-            "name": "Met Office",
-            "url": "https://www.metoffice.gov.uk/blog/2026/week-ahead-a-wintry-start-before-colder-brighter-weather-arrives"
-          }
-        }
-      ],
-      "terry": "And that's the news, ladies and gentlemen, ten stories and not a single one of them was fully made up! Well, the big print was, but check the boxes underneath, that's where the truth lives. Wrap up warm, mind the bridges, and join us tomorrow for more of the same, only different!",
-      "reggie": "Ten stories, my old son, and every one of them on the house. The big type is invention, the boxes are gospel, and my fee for the edition is a fiver, payable on delivery, a nice little earner. Mind how you go, and mind the bridges."
     }
   ]
 }
