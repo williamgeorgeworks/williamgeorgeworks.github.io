@@ -208,6 +208,7 @@ dialog::backdrop{background:#040a19d9;backdrop-filter:blur(7px)}
 .card .choice{border-width:1px;border-radius:10px;min-height:44px}
 .card .foot{justify-content:flex-end}
 .card .foot .btn{border-width:1px;border-radius:30px;min-height:44px}
+.card a,.card a:hover{color:#722e44}.card .ending a,.card .ending a:hover{color:#ffe0a8}
 .card :is(a,button):focus-visible{outline-color:#264666}
 .preview{margin:0 0 18px;text-align:left;border-radius:12px;font:500 13px/1.5 var(--ui);color:#ffe0a8}
 @media(max-width:930px){.advent-hero{min-height:365px}.doors{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -805,8 +806,8 @@ function dayWord(n){ return n === 1 ? "1 day" : n + " days"; }
     $("card").scrollTop = 0;
   }
   function closeDoor(){
-    if(typeof dlg.close === "function" && dlg.open){ dlg.close(); } else { dlg.removeAttribute("open"); }
-    if(lastDoor){ try{ lastDoor.focus(); }catch(e){} }
+    if(typeof dlg.close === "function" && dlg.open){ dlg.close(); }
+    else { dlg.removeAttribute("open"); if(lastDoor){ lastDoor.focus(); } }
   }
   list.addEventListener("click", function(ev){
     var b = ev.target.closest ? ev.target.closest(".door") : null;
@@ -824,9 +825,10 @@ function dayWord(n){ return n === 1 ? "1 day" : n + " days"; }
   $("ddone").addEventListener("click", closeDoor);
   dlg.addEventListener("click", function(ev){ if(ev.target === dlg){ closeDoor(); } });
   dlg.addEventListener("close", function(){
+    if(dlg.open) return;
     if(lastDoor){
       if(freshDoor){ lastDoor.classList.add("revealed"); }
-      try{ lastDoor.focus(); }catch(e){}
+      if(document.activeElement === document.body || dlg.contains(document.activeElement)){ lastDoor.focus(); }
     }
     freshDoor = false;
   });
