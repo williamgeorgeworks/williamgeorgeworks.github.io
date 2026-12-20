@@ -1,6 +1,139 @@
 {
   "editions": [
     {
+      "date": "2026-12-20",
+      "title": "A Pre-Order Guessing Game, A Ninety-Five Percent Sale, A Free Couch Party And A Film With Its Own Direct",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced.",
+      "stories": [
+        {
+          "kicker": "PlayStation",
+          "headline": "A Research Firm Counts PS5 Pre-Orders Without Peeking And Terry Insists His Basket Was Missed",
+          "satire": "Terry says the estimate for next year's most pre-ordered PS5 game leaves out the pre-orders that matter, his, placed on a PC launcher in a plain brown wrapper. Reggie says an algorithm guessing at the figures is the only kind of sum he trusts, because it costs nothing and nobody can hold him to it. He has pre-ordered nothing, intends to pre-order nothing and will buy it in a sale in about three years, which he calls the quiet majority. Terry says the quiet majority has no baskets. Reggie says exactly, that is the beauty of it.",
+          "real": "Push Square reported on 19 December that research firm Alinea Analytics estimates God of War Laufey has the most PS5 pre-orders of any 2027 game, at around $20M, ahead of a May 2027 launch. The article stresses the figures are the firm's own algorithm-based estimates, not official Sony data.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top"
+          }
+        },
+        {
+          "kicker": "Demo",
+          "headline": "A Forty-Gigabyte Flight Demo Lands For Free And Terry Goes Looking For Spare Room On His Drive",
+          "satire": "Reggie reads that the Ace Combat 8 demo is free, carries your progress into the full game and asks for only a modest corner of the hard drive, and calls it the finest kind of present: no wrapping, no receipt, no regrets. Terry says forty gigabytes is a snack he eats before breakfast. He then checks his drive, goes quiet and deletes a game he paid full price for on day one. Reggie lends him a carrier bag for the pieces. Terry says it was a very good game. Reggie says it was, and so is the demo, and it is free.",
+          "real": "Push Square reported on 18 December that a playable demo of Ace Combat 8: Wings of Theve is out now on the PS Store. It is a download of around 40 GB with the first four single-player missions and no online multiplayer, and progress carries over if you buy the full game.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/ace-combat-8-ps5-demo-lets-you-sample-one-of-2026s-best-games-for-free"
+          }
+        },
+        {
+          "kicker": "Multiplatform",
+          "headline": "A Whole Team Is Put On Side Quests And Terry Vows To Walk Everywhere On Principle",
+          "satire": "Terry hears that a studio has a team dedicated to nothing but optional side content, and announces that on day one, at full price, he will refuse to fast travel, refuse every marker and walk everywhere with his Steam Deck held out in front like a lantern. Reggie says he will explore too, specifically the sale page, where he once found a bargain behind a cupboard. They agree to meet at the first fork in the road. Terry takes the left path. Reggie waits at the fork until the price drops.",
+          "real": "Push Square reported on 18 December, citing interview comments, that CD Projekt Red has a team dedicated to side content in The Witcher 4 and wants it to feel discovered naturally. The article suggests side quests may not always be signposted, though it notes that is not confirmed.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "Nintendo Posts A Five-Minute Year In Switch 2 And Terry Times His Own On A Stopwatch",
+          "satire": "Terry says five minutes is brisk, and that his own year in review would run to a feature film with a director's cut, an interval and a bit where the Steam Deck gets a standing ovation. Reggie says his would be four minutes of him waiting and one minute of him whispering ninety percent off to a basket. Terry says that is the most honest trailer he has ever heard of. They agree both films would be better with snacks. Terry will bring the popcorn. Reggie will bring a flask.",
+          "real": "Nintendo Life reported on 18 December that Nintendo released a five-minute video looking back, month by month, at the year's major Switch 2 and Switch releases, and teasing 2027 with a 15-minute Nintendo Direct early in January.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "A Free Four-Player Party Game Lands On Steam And Terry Counts His Chairs",
+          "satire": "Terry is overjoyed that a couch party game has arrived on PC, free until today, and says it proves the master race can do sofas too. Reggie says free until today and under two dollars after is the only price structure he has ever loved, and he is installing it between sips of tea. Terry then realises his rig has one gaming chair and no sofa within sight of the monitor. Reggie says his PS5 has a sofa, three cushions and a very good view. Terry asks if he can bring a flask. Reggie wins, on cushions.",
+          "real": "Nintendo Life reported on 19 December that Poncle, the studio behind Vampire Survivors, has released Vampire Party, a four-player couch party game for PC only. It is free on Steam until 20 December, then costs $1.99, and no console release has been announced.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "More Than Two Hundred Xbox Games Drop By Up To Ninety-Five Percent And Reggie Needs A Sit Down",
+          "satire": "Reggie reads about the Xbox Countdown Sale and goes weak at the knees, then insists a bargain is a bargain on any shelf and he is spiritually in every sale in the land. Terry says he paid full price for one of those on day one and is now holding a very small funeral. Reggie sends him an invoice for emotional support, payable in Wotsits. Terry says the game was lovely at full price. Reggie says it is lovely at a few pence too, and that is the whole point. Nobody wins, but Reggie is thrilled.",
+          "real": "Pure Xbox reported on 18 December that more than 200 Xbox games are discounted by 90 to 95 percent in the Xbox Countdown Sale 2026, with more picks at 80 to 85 percent off. The page lists UK and US prices and does not state when the sale ends.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/12/200plus-xbox-games-are-reduced-by-90-95percent-in-the-xbox-countdown-sale-2026"
+          },
+          "link": {
+            "text": "Prices and big games: the arcade",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "Nine New Games Arrive For Christmas Week With No Game Pass Parcels And Terry Opens Every Door",
+          "satire": "Terry reads that nine games land on Xbox between the 21st and the 25th and treats it as an advent calendar, with a game behind every door and a receipt behind every game. He will buy them all on day one, at full price, on principle. Reggie says a week with no Game Pass additions is the quietest week to own a PS5, because there is nothing to feel left out of. Terry says nine is not enough for the master race. Reggie offers to find a tenth in a bargain bin for a small administration fee. Terry accepts. Terry wins, with a tenth door.",
+          "real": "Pure Xbox reported on 19 December that nine new games are due on Xbox between 21 and 25 December, including Cast n Chill, Gold Mining Simulator - Definitive Edition and Die in the Dungeon. The article says no Xbox Game Pass titles are scheduled for Christmas week.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/12/these-nine-games-are-coming-to-xbox-next-week-december-21-25"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "A Film About A Hero Gets Its Own Direct On A Tuesday And Reggie Packs A Sandwich",
+          "satire": "Reggie hears that the Legend of Zelda film will have a Direct on the 22nd, free on YouTube, and says it is the only trip to the pictures he has ever been able to afford, with a sandwich smuggled in a handbag. Terry says he will watch it on a monitor the size of a garage door and then inspect whether any of it can run on a Steam Deck. Reggie says it is a trailer, not a game. Terry says that has never stopped him before. They agree the sandwich will be egg. Reggie wins, on the smell alone.",
+          "real": "Gematsu reported on 18 December that a Legend of Zelda (Movie) Direct is set for 22 December at 6:00 a.m. PT, 9:00 a.m. ET, on YouTube and Nintendo.com.",
+          "source": {
+            "name": "Gematsu",
+            "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "A Fighting Game Gets A New Name For A New World And Terry Checks Whether A Phone Counts",
+          "satire": "Terry says a master-race gamer plays on a phone only in lifts, queues and tunnels, and has never once admitted it, least of all to his Steam Deck. Reggie says he plays one in the queue at the shop, waiting for the sale sticker to be put on the thing he wants. They decide to settle it with a duel in a lift. The lift has no signal. Both lose to a very patient lift button. They wait for the doors to open, and nobody, for once, mentions frame rates.",
+          "real": "Gematsu reported on 18 December that Bandai Namco says the global version of the fighting game Naruto Mobile will launch on iOS and Android in 2027 as Naruto: Ninja Duel. The original version first launched in China on 19 May 2016.",
+          "source": {
+            "name": "Gematsu",
+            "url": "https://www.gematsu.com/2026/12/naruto-ninja-duel-launches-in-2027-worldwide"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "A New 3D Metroidvania Is Declared Steam Deck Verified Before Anyone Has Played It",
+          "satire": "Terry is beside himself that a game announced for 2027 is already Steam Deck Verified, and says it is the first time in history that a certificate has arrived before the thing it certifies. Reggie says the first certificate he ever got was for a prize marrow, and nobody checked that either. Terry says verification is a serious matter and has framed three. Reggie asks where he hung them. Terry says the master race hangs them in the downstairs loo. Terry wins, with a very well-decorated loo.",
+          "real": "Gematsu reported on 18 December that Moonblade: The Goddess of the Abyss, a 3D Metroidvania from the studio alchymic, has been announced for PC, Mac and Linux via Steam in 2027, and is Steam Deck Verified.",
+          "source": {
+            "name": "Gematsu",
+            "url": "https://www.gematsu.com/2026/12/3d-metroidvania-moonblade-the-goddess-of-the-abyss-announced-for-pc"
+          }
+        },
+        {
+          "kicker": "RPG",
+          "headline": "Persona 3 Reload Tops Four Million And Terry And Reggie Argue About Whose Copy Counted Most",
+          "satire": "Terry says his copy was bought on day one at full price and therefore counts for slightly more than the others, like a gold star on a sticker chart. Reggie says his came from a sale and counts exactly the same, because the spreadsheet does not read receipts. Terry says the master race paid more per copy. Reggie says the spreadsheet is not impressed by either of them. They stare at one another, then at the number, which is very large and does not blink. Four million is four million, and both of them are in it somewhere.",
+          "real": "Gematsu reported on 18 December that Persona 3 Reload shipments and digital sales have topped four million.",
+          "source": {
+            "name": "Gematsu",
+            "url": "https://www.gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million"
+          }
+        },
+        {
+          "kicker": "Multiplatform",
+          "headline": "A Spy Game Gets A Sequel Before Anyone Has Finished Saying Goodbye And Terry Pre-Orders Twice",
+          "satire": "Terry hears a sequel to 007 First Light is in development, and pre-orders it on the spot, even though there is nothing to order, no date, no price and no page. Reggie says that is the best news of the week, since whenever a sequel is near, the first game gets cheaper, and he has a spreadsheet of one cell to prove it. Terry says the spreadsheet has no formula. Reggie says it has a lovely cell. They shake on it, quietly, in different shops.",
+          "real": "Nintendo Life reported on 18 December that a sequel to 007 First Light is now in development at IO Interactive.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/007-first-light-sequel-is-now-in-development-at-io-interactive"
+          }
+        }
+      ],
+      "terry": "And that is your Sunday, my dazzling darlings: a forty-gigabyte demo, a sale that fell off a cliff and a film with its own Direct! Big type is invented, the boxes are real, and I am off to delete something to make room. Back soon!",
+      "reggie": "There you are, my old son: ninety-five percent off, a free couch party and a tenth door with my name on it. Keep your drives roomy and your receipts in a tin. Back soon."
+    },
+    {
       "date": "2026-12-19",
       "title": "A Security Update Nobody Can See, A Free Weekend, A Flat Fridge Choir And A Very Long Wait For Mega Man",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced.",
@@ -3002,107 +3135,6 @@
       ],
       "terry": "And that, ladies and gentlemen, is Friday, and what a Friday! Everything in the big type is made up, the boxes are real, and I am off to check my router has had some water. Back tomorrow, and do wear something shiny!",
       "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. The Pro is still on the wish-list and the sale is still a week away. Back tomorrow, and bring a bag."
-    },
-    {
-      "date": "2026-11-19",
-      "title": "Everyone Updates Their Console; Terry Updates His Smugness",
-      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "PS5",
-          "headline": "Console Asks For A Quick Update Before The Big Night; Reggie Already In His Coat",
-          "satire": "Reggie says he has been refreshing the update screen since breakfast and sends Terry an imaginary invoice for waiting up. Terry says his PC updated itself at three in the morning without a fuss, then admits he was awake at three in the morning refreshing it. They argued over whether a 1.3 gigabyte download counts as a quick one or a long one with a short bag. Reggie wins, on account of having his slippers on already.",
-          "real": "Push Square reports that Sony has confirmed PS5 system update v14.23.00, a download of about 1.3GB, is required to play GTA 6, and that players should install it before midnight on 19 November.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/news/2026/11/gta-6-requires-new-ps5-firmware-update-to-play"
-          }
-        },
-        {
-          "kicker": "Xbox & PS5",
-          "headline": "Pirate Game Packs Lighter For The Voyage; Hard Drives Offered A Few Gigabytes Back",
-          "satire": "Terry announces that his enormous drive was never short of room, and then lists everything he has uninstalled this week. Reggie says he is delighted to get his spare gigabytes back and will be selling them on, roughly nine of them, no questions asked. Terry points out that gigabytes cannot be resold. Reggie says that is what they said about the second-hand Pro. Terry wins this one, since the ship is lighter and Reggie's pitch is not.",
-          "real": "Push Square reports that a Sea of Thieves update due on 19 November makes the install up to 50% smaller on all platforms, cutting PS5 from about 102.7GB to 57.4GB, and that it forces a full reinstall. Pure Xbox reports Series X dropping from over 100GB to 56.4GB.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/news/2026/11/sea-of-thieves-nearly-halves-install-size-in-latest-update-on-ps5"
-          },
-          "link": {
-            "text": "Short of hard drive? The Arcade fits in a browser tab.",
-            "url": "arcade.html"
-          }
-        },
-        {
-          "kicker": "PC",
-          "headline": "Publisher Offers A Free Game To Anyone Who Films An Onion; Kitchens Brace For Auditions",
-          "satire": "Reggie has already found the onion, rehearsed his face, and is calling it a nice little earner for the price of one root vegetable. Terry says a true master-race gamer pays full price on release day and would never stoop to biting produce for a freebie. Reggie asks if that includes the Steam copy on offer. Terry goes quiet and checks the fridge. They argued about which of them would cry first. Reggie wins, on account of years of practice with the electric bill.",
-          "real": "VGC reports that Devolver Digital is giving away a Steam copy of Volvy's Adventure: Reslimed, which releases on the same day as GTA 6, to people who post a video of themselves deleting their GTA 6 pre-load, or biting an onion if they did not pre-order.",
-          "source": {
-            "name": "VGC",
-            "url": "https://www.videogameschronicle.com/news/you-can-win-a-free-devolver-digital-game-if-you-delete-gta-6/"
-          }
-        },
-        {
-          "kicker": "Spotted",
-          "headline": "Fans Match A Fictional House To An Old Picture; Estate Agent Asked To Hold Please",
-          "satire": "Terry says he noticed the house years ago, which is a lie he tells with great confidence and a tea towel on his head. Reggie says he has been looking at that very house on his phone for weeks, and can offer a viewing at a generous rate. They argued over how many plants a house needs before it is definitely the same house. Terry wins, by naming every plant, then admitting he looked them up.",
-          "real": "VGC reports that players found a house in GTA 6 that closely matches an image in the 2021 Definitive Edition of GTA: San Andreas, which had been suspected to be an early look at the new game, and that the match was found by a fan mapping project.",
-          "source": {
-            "name": "VGC",
-            "url": "https://www.videogameschronicle.com/news/gta-6-players-discover-our-real-first-look-at-the-game-was-likely-hidden-in-a-2021-remaster/"
-          },
-          "link": {
-            "text": "Prefer your crimes cat-sized? Try Grand Theft Kitty.",
-            "url": "grand-theft-kitty.html"
-          }
-        },
-        {
-          "kicker": "Scores",
-          "headline": "Two Famous Games Share The Same Number; Calculators Asked To Stay Calm",
-          "satire": "Terry says a tie is a draw, a draw is a handshake, and a handshake is best done on a PC with the settings turned up. Reggie says a score of 99 will be a lot cheaper once it has been in the sale for a year. They argued over whether 134 and 22 are friends or just share a door number. Reggie wins, because Terry tried to explain the sums and his own fan started.",
-          "real": "Nintendo Life reports that GTA 6 had a Metacritic score of 99 from 134 reviews at the time of writing, matching the 99 held by Zelda: Ocarina of Time, which is based on 22 critic reviews.",
-          "source": {
-            "name": "Nintendo Life",
-            "url": "https://www.nintendolife.com/news/2026/11/gta-6-ties-with-zelda-ocarina-of-time-as-the-highest-rated-game-ever"
-          }
-        },
-        {
-          "kicker": "Xbox",
-          "headline": "Pixel Adventure Arrives Early On Two Stores; Other Doors Told To Wait",
-          "satire": "Terry is thrilled to learn the game is on a PC store, then sulks that it is the wrong one, having a Steam shelf of a size that needs planning permission. Reggie says his PS5 is happy to wait its turn, mostly because waiting costs nothing. They argued over whether being late is the same as being exclusive. Neither wins. Both spent the evening refreshing the same page and agreeing that it is a very small dungeon.",
-          "real": "Pure Xbox reports that Vice: Magic City Mayhem, an 8-bit top-down action adventure with a Vice City theme and Zelda-style play, is out on Xbox and the Epic Games Store, with the Steam, PS5 and Switch versions delayed.",
-          "source": {
-            "name": "Pure Xbox",
-            "url": "https://www.purexbox.com/news/2026/11/multiple-games-are-available-today-on-xbox-including-one-with-gta-and-zelda-inspirations-november-18"
-          }
-        },
-        {
-          "kicker": "Outdoors",
-          "headline": "National Park Simulator Reaches Consoles; Real Parks Nervously Check Their Opening Hours",
-          "satire": "Terry says his PC has had the park since March and he has seen every tree, though he has not played it since March. Reggie says he has booked a day out at no cost, packed a flask, and refuses to be responsible for the squirrels. They argued over whether a virtual picnic needs virtual sandwiches. Terry wins, because the sandwiches are very high resolution and Reggie's are in a tin.",
-          "real": "Pure Xbox reports that Ranger's Path: National Park Simulator launched on Xbox Series X|S, having been on PC since March, and that it is an Xbox Play Anywhere title.",
-          "source": {
-            "name": "Pure Xbox",
-            "url": "https://www.purexbox.com/news/2026/11/two-games-release-today-on-xbox-including-a-national-park-simulator-november-17"
-          },
-          "link": {
-            "text": "Fancy a quieter patch of nature? Ferret's Ditch is open.",
-            "url": "ferrets-ditch.html"
-          }
-        },
-        {
-          "kicker": "Switch",
-          "headline": "Blue Bomber Contest Crowns A Cleaning-Themed Boss; Mop Industry Delighted",
-          "satire": "Reggie sends Terry an invoice for professional consultancy on mops, bleach and the tidying of the whole boss arena. Terry says he cannot help noticing that the game is for the Switch and Switch 2, and asks where the PC version has got to. Reggie says Terry has a great many desktops and not one duster. They argued over whether a boss can be beaten with a very firm wipe. Terry wins, having already ordered the tea towel.",
-          "real": "Nintendo Life reports that Capcom named Cleanser Man the winner of the Robot Master design contest for Mega Man: Dual Override, which is due in spring 2027 on Switch and Switch 2, with the winning design to appear as a boss.",
-          "source": {
-            "name": "Nintendo Life",
-            "url": "https://www.nintendolife.com/news/2026/11/mega-man-dual-override-reveals-robot-master-design-contest-winner"
-          }
-        }
-      ],
-      "terry": "And that, ladies and gentlemen, is Thursday, and what a Thursday! Every word is made up apart from the boxes, which are real, and I have cleared a shelf for the lot. Back tomorrow, and do wear something shiny!",
-      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is a nice little earner. The Pro is still on the wish-list, and the sale is still only a few weeks off. Back tomorrow, and bring a bag."
     }
   ]
 }
