@@ -1,6 +1,95 @@
 {
   "editions": [
     {
+      "date": "2026-12-20",
+      "title": "A Sale Open Since 2 December, A Penny Swede, Three Dancers On 118, A Party Popper Ban And A Shop Famous For Shampoo Pausing Its SIMs",
+      "standfirst": "Eight for your Sunday. Fewer than usual, because the nonsense has to be recent and the grim bits stay out. The nonsense sits on top; the checked bit sits in the box.",
+      "stories": [
+        {
+          "kicker": "Shops",
+          "headline": "A Boxing Day Sale Has Been Open Since 2 December, So It Is Now Less A Sale Than A Lifestyle",
+          "satire": "One website has been holding its Boxing Day sale for weeks, which is roughly like serving the Christmas pudding in the first week of November and asking everyone to be patient about the custard. Somewhere a shopper is patiently waiting for 26 December so they can feel they got a bargain on something they bought on 3 December. Meanwhile a handful of famous names will be shut on the day itself, which gives the nation a rare chance to stand outside a locked shop and reflect on its choices.",
+          "real": "Yahoo Life UK reported on 17 December that a Boxing Day sales tracker shows some retailers' sales already live, including Google's from 2 December and Ralph Lauren's from 13 December, while Aldi, Home Bargains, Marks & Spencer (excluding outlets and some convenience stores) and Next will be closed on Boxing Day.",
+          "source": {
+            "name": "Yahoo Life UK",
+            "url": "https://uk.style.yahoo.com/boxing-day-sales-2026-date-111625114.html"
+          }
+        },
+        {
+          "kicker": "Food",
+          "headline": "Four Vegetables For A Penny Each, With A Limit Of Six, Because Nobody Can Be Trusted Around A Swede",
+          "satire": "A penny buys a carrot, a parsnip, a handful of sprouts or a whole swede, which makes a single copper coin the most powerful currency in the land until Boxing Day. The limit of six of each is a quietly dramatic detail: somewhere a household is doing the maths on how many swedes constitute a plan. The swede, long the shy cousin at the veg table, is finally being fought over like the last spot in the car park.",
+          "real": "Grocery Gazette reported on 17 December that Morrisons is selling British carrots (1kg), parsnips (500g), Brussels sprouts (500g) and whole swedes for 1p each to More Card customers from Friday 18 to Sunday 27 December, with a limit of six of each item per customer.",
+          "source": {
+            "name": "Grocery Gazette",
+            "url": "https://www.grocerygazette.co.uk/2026/12/17/morrisons-offering-1p-carrots-parsnips-brussels-sprouts-and-whole-swedes/"
+          }
+        },
+        {
+          "kicker": "Telly",
+          "headline": "Three Dance Couples Score Exactly The Same, So The Result Has Been Left To The Nation, Who Are Also Busy",
+          "satire": "Three couples tie on 118 out of 120, the judges throw their paddles in the air, and the decision lands on a sofa in Stockport where somebody is also trying to find the remote, the cat and the last Quality Street. It is the dance-floor equivalent of three people reaching for the final roast potato at the same moment, only with sequins and a better sense of rhythm. Nobody could have guessed that a fox trot, a showdance and a nationwide shrug would end up in the same sentence.",
+          "real": "PinkNews reported on 19 December that the judges could not separate the three Strictly Come Dancing finalists, who each finished on 118 out of 120 points, so the result came down to the public vote.",
+          "source": {
+            "name": "PinkNews",
+            "url": "https://www.thepinknews.com/2026/12/19/tabby-stoecker-strictly-2026/"
+          }
+        },
+        {
+          "kicker": "Travel",
+          "headline": "Over 440,000 People Expected To Fly Today, Each Carrying A Party Popper They Are Not Allowed To Bring",
+          "satire": "Britain's skies are about to hold the biggest queue of people in jumpers since records began, all of them looking at a bag of cheese and saying 'I'm sure that's within the limit'. Party poppers are not welcome on aircraft, so a nation of enthusiastic celebrators must wait until it lands to go bang. Somewhere a security tray is quietly filling with festive cheer and a single mince pie that was clearly never going to make it.",
+          "real": "Deep Arrival reported on 19 December, citing the UK Civil Aviation Authority, that Sunday 20 December is expected to be the busiest day for flying with more than 440,000 people, and that party poppers are not allowed on UK aircraft.",
+          "source": {
+            "name": "Deep Arrival",
+            "url": "https://deeparrival.com/news/uk-caa-440000-fliers-sunday-december-20-2026/"
+          }
+        },
+        {
+          "kicker": "Weather",
+          "headline": "A Forecast With No Warnings, A Wednesday Described As Bright, And A Sunday With Snow Only On The Tops",
+          "satire": "The nation's weather has gone into an unfamiliar phase of being calm and sensible, and nobody knows where to put their coat. Saturday offers sunshine and showers in the same afternoon, which is the weather's way of saying it could not decide and went for both. By Wednesday the outlook is dry and bright, a phrase that sounds like a spa brochure and will be met with deep suspicion by anyone with a washing line.",
+          "real": "Nacionale reported on 18 December that the Met Office had no UK weather warnings for the weekend, with sunshine and showers on Saturday, snow developing on Scottish mountains on Sunday, and Wednesday looking largely dry and bright.",
+          "source": {
+            "name": "Nacionale",
+            "url": "https://www.nacionale.com/en/articles/is-there-a-weather-warning-ireland-this-weekend-yellow-wind-six-counties-saturday-cork"
+          }
+        },
+        {
+          "kicker": "Gifts",
+          "headline": "More Than One In Four Plan To Buy Themselves A Present, Which Is Technically Just A Very Early Boxing Day",
+          "satire": "A gift from yourself has the major advantage of being exactly what you wanted, wrapped in the exact paper you chose, with a card you will not need to pretend to like. It also arrives with no awkward 'oh, you shouldn't have' because you absolutely should and you did. Somewhere a person is signing a gift tag 'to me, from me' with the confidence of a man who has finally found a trustworthy supplier.",
+          "real": "YouGov reported on 17 December that 28% of Britons celebrating Christmas plan to buy themselves a gift, and that 40% of those self-gifters plan to buy clothing, footwear or accessories.",
+          "source": {
+            "name": "YouGov",
+            "url": "https://yougov.com/en-gb/articles/56187-christmas-self-gifting-what-britons-plan-to-buy-for-themselves-this-festive-season"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "A Shop Famous For Shampoo Pauses Its SIM Cards, Leaving A Few Strips Of Plastic Waiting By The Till",
+          "satire": "Somewhere in a branch there is a rack of SIM cards, a bit like a row of retired bus tickets, politely waiting for someone to ask what they are for. Existing customers keep chatting, texting and scrolling as if nothing has happened, which is, to be fair, the whole point of having a phone. The rest of us are left wondering whether to buy a lip balm instead as a gesture of support.",
+          "real": "ISPreview reported on 17 December that Superdrug Mobile has suspended new SIM purchases and activations, with refunds available for unactivated SIMs and existing customers able to carry on using their service as normal.",
+          "source": {
+            "name": "ISPreview",
+            "url": "https://www.ispreview.co.uk/index.php/2026/12/superdrug-mobile-suspends-new-uk-sim-purchases-and-activations.html"
+          }
+        },
+        {
+          "kicker": "Tech",
+          "headline": "A Quarter Of Us Would Let A Computer Pick Granny's Present, Provided It Doesn't Choose A Bath Set",
+          "satire": "The chatbot has been asked to choose Auntie's gift and is already composing a considered shortlist, which will definitely include a scented candle because every list does. A small group of people would be disappointed to receive a present picked by a machine, which seems a little harsh on a machine that has never once forgotten a birthday. Nobody has yet asked the machine what it would like for Christmas, but we suspect it would say 'a slightly bigger spreadsheet'.",
+          "real": "Retail Times reported on 16 December on a Mastercard Shopper Snapshot of over 3,000 UK adults finding that 25% would trust AI to choose Christmas gifts for loved ones more than themselves, rising to 42% among Gen Z, while 17% would be disappointed to receive an AI-chosen gift.",
+          "source": {
+            "name": "Retail Times",
+            "url": "https://retailtimes.co.uk/quarter-of-brits-trust-ai-more-than-themselves-to-choose-christmas-gifts-for-loved-ones/"
+          }
+        }
+      ],
+      "terry": "Sunday, you glorious lot! A Boxing Day sale that opened before Advent had finished its first biscuit, and I want your thoughts, lovingly, by post! Four vegetables for a penny with a limit of six, so please do not bring a wheelbarrow! Three dance couples all on one hundred and eighteen, and the nation is the judge, so do put the kettle down first! Over four hundred and forty thousand of us in the sky today, and not a single party popper allowed, which is a crying shame and also entirely fair! Stay right there, we've got a swede to find. Ta-ra!",
+      "reggie": "Sunday's paperwork, my old son. One Boxing Day sale, open since the second of December, a nice little earner for anyone with a calendar and no shame. One swede, one penny, limit six, and I'll throw in the wheelbarrow for a tenner. One tie on the dance floor, one hundred and eighteen each, I'll invoice for the sequins. One party popper, confiscated, never to be seen again, consider it a donation to the bag-check fund. One SIM card, paused, no refunds on the plastic. A forecast with no warnings at all, a very reasonable thing, though I do not trust it for a minute. No cheques."
+    },
+    {
       "date": "2026-12-19",
       "title": "Nineteen Million Pints, A Breathing Break Between The Gravy Granules, Sprouts For 5p, A Christmas Song Fifty-Three Years Late And A Forecast Dressed As April",
       "standfirst": "Ten for your Saturday. The nonsense sits on top; the checked bit sits in the box.",
@@ -2736,95 +2825,6 @@
       ],
       "terry": "And that’s the news, ladies and gentlemen, eleven stories today and every one of them rooted in something real! Pastry, potatoes, snow and a station, and not a dull moment between them. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
       "reggie": "Eleven stories, my old son, and I have sent you an invoice for the lot of them, payable at your convenience, which is to say never. Big type is invention, the boxes are gospel, and my fee is a mince pie, a nice little earner. Mind how you go."
-    },
-    {
-      "date": "2026-11-18",
-      "title": "Crumpets Take Over The Burger; Phones 4u Rings Back After Twelve Years",
-      "standfirst": "A shorter edition from Terry and Reggie: eight stories, all drawn from real news of the last few days. Everything in big type is made up. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "Food",
-          "headline": "The Crumpet Gets Promoted To Burger Bun; Butter Not Consulted",
-          "satire": "A fried chicken burger is about to be served between two toasted crumpets, which means the humble crumpet, famed for sitting politely under a pat of butter, has been dragged into the night shift. Britain will now eat a hot, holey sandwich at an hour when it also considers a kebab a good idea. Terry has stuck a crumpet to his head and is calling it a hat with ambitions. Reggie has a crate of crumpets, slightly used, going at a very reasonable burger-bun rate, my old son.",
-          "real": "Retail Times reports that Warburtons and Morley's have launched a limited-edition CruMMMpet Burger, with two toasted crumpets in place of a bun. It goes on sale on 19 November in 50 Morley's stores until 31 December at £4.20, with 300 free burgers handed out at one London branch that evening.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/warburtons-x-morleys-target-gen-z-late-night-culture-with-unexpected-collab/"
-          }
-        },
-        {
-          "kicker": "Shops",
-          "headline": "Department Store Invents The Queue, Then Invents A Reason To Join It",
-          "satire": "John Lewis has announced six drops in eleven days, one every other day, none of them ever coming back, which is a tidy way of turning a shopping trip into a small game show. Somewhere a person will set an alarm for a Sunday, just for a speaker. Terry is rehearsing his best gasp for the reveal of each drop. Reggie says he has his own limited edition, one only, no restocks, and it is a biscuit tin full of buttons, a snip at a tenner.",
-          "real": "Retail Times reports that John Lewis is running a Drop Shop from 3 to 13 December with six exclusive product drops, one every other day, and zero restocks. Drops are in store at Oxford Street, Edinburgh and Liverpool first, and online the following day.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/john-lewis-launches-the-drop-shop-six-iconic-brands-six-exclusive-product-drops-and-zero-restocks/"
-          }
-        },
-        {
-          "kicker": "Delivery",
-          "headline": "Parcel Firm Plans For Christmas Rush By Adding Rather Large Sheds",
-          "satire": "DPD is gearing up for a record peak with seven new depots and a fresh fleet of electric vans, which is the logistics equivalent of tidying the house before the relatives arrive and hoping nobody looks in the cupboard. The nation's reply is to order a set of tiny spoons at eleven at night and ask where it is by noon. Terry has offered to hold the door open for any van that fancies a sit-down. Reggie is selling hi-vis waistcoats, fits all sizes, none of them yours.",
-          "real": "Retail Times reports that DPD expects a record peak this Christmas and has opened seven new parcel depots, in Croydon, Derby, Doncaster, Eastleigh, Norwich, Stockport and Worcester. It is also adding over 720 new electric vans, and says next-day service will run as normal up to and including Christmas Eve.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/dpd-ready-for-record-peak-with-more-evs-and-greater-depot-capacity/"
-          }
-        },
-        {
-          "kicker": "Pets",
-          "headline": "Dogs Offered Full Christmas Dinner; Sprouts Still Not Invited To Dinner",
-          "satire": "A pet food company has bottled the whole Christmas dinner for dogs, with turkey, cranberry, carrot and broccoli, which means the dog will now have a more balanced festive plate than most of us manage by Boxing Day. The cranberry is the only item at the table that has not been argued about. Terry has put a paper hat on the studio spaniel, who is declining to comment. Reggie is selling gravy by the thimble, my old son, on the strict understanding that it is a nice little earner.",
-          "real": "Retail Times reports that Naturediet has launched a limited-edition Feel Good Christmas Dinner wet food for dogs, made with 64% turkey and chicken plus cranberry, carrot and broccoli. It comes in 390g cartons, with a limited-time offer of two 12-packs for £30.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/naturediet-launches-limited-edition-christmas-dinner-wet-food-for-dogs/"
-          }
-        },
-        {
-          "kicker": "Groceries",
-          "headline": "Waitrose Eyes The Biscuit Aisle With A Clipboard And A Slight Frown",
-          "satire": "A big supermarket is said to be thinking about trimming thousands of lines from its shelves, which will come as news to the one jar of something unusual that has been lovingly dusted since March. Every shopper has a product they alone buy and they are about to find out how alone. Terry is holding a vigil for the pickled walnut. Reggie says he can get you any discontinued item you like, my old son, as long as you like the colour of the box.",
-          "real": "The Retail Slop roundup of 16 November reports, citing Grocery Gazette, that Waitrose is reportedly considering cutting thousands of product lines, with about a quarter of its products making under 3% of sales. It adds that Waitrose sales rose 2.2% in the 12 weeks to 1 November.",
-          "source": {
-            "name": "Retail Slop",
-            "url": "https://retailslop.substack.com/p/retail-around-the-world-16-november"
-          }
-        },
-        {
-          "kicker": "Tech",
-          "headline": "A Phone Shop Rings Back After Twelve Years, Hoping Nobody Has Changed Their Number",
-          "satire": "Phones 4u is back, this time with no high street to speak of, which is like a pub reopening as a very good rumour. Anyone who ever stood in the old shop being offered a case, a screen guard and a deep sense of obligation will feel a small warm jolt. The shop window is now a web page, which is cheaper to dress at Christmas. Terry is trying to remember his old contract end date and failing. Reggie has a drawer of chargers from three phones ago, going at a nostalgic rate, my old son.",
-          "real": "Retail Times reports that AO has relaunched the Phones 4u name as an online-only mobile retailer, twelve years after it left the high street.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/phones-4u-is-back-ao-revives-the-mobile-disruptor-12-years-after-it-left-the-high-street/"
-          }
-        },
-        {
-          "kicker": "Post",
-          "headline": "Post Office Counter Gets A Machine; Machine Already Has A Queue",
-          "satire": "Royal Mail is trying out self-service kiosks in selected shops so that customers can send parcels faster, which promises a bright future in which you wait in a line to wait for a machine. The kiosk will weigh your parcel with a quiet, searching look and ask, with great courtesy, whether the item is a gift. Terry has already stuck a label on his own forehead and is awaiting collection. Reggie will sell you a roll of brown tape with the end already found, a miracle, a tenner.",
-          "real": "Retail Times reports that Royal Mail is trialling self-service kiosks in selected Royal Mail Shops to help customers send parcels faster.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/royal-mail-trials-self-service-kiosks-to-help-customers-send-parcels-faster/"
-          }
-        },
-        {
-          "kicker": "Travel",
-          "headline": "A Coach Shaves Half An Hour Off Wales; Wales Does Not Appear To Mind",
-          "satire": "A new coach service between Holyhead and Carmarthen is said to take about half an hour off the journey, so passengers will arrive with thirty spare minutes and nothing planned, which is the most dangerous kind of free time. Some of it will be spent looking out of the window, which the route is apparently very good for. Terry is booking a window seat for the sheer drama of it. Reggie is offering to sell you the thirty minutes back, in a lovely little bag.",
-          "real": "The Guardian reported on 17 November on a new coach service between Holyhead and Carmarthen in Wales, which it says cuts about half an hour off the journey.",
-          "source": {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/travel/2026/nov/17/britain-most-beautiful-bus-journey-wales-beats-train"
-          }
-        }
-      ],
-      "terry": "And that's the news, ladies and gentlemen, eight stories today and every one of them rooted in something real! The big print is all ours, the boxes underneath are the truth. Mind the crumpets, mind the kiosks, and join us tomorrow for more!",
-      "reggie": "Eight stories, my old son, and I've sent you the invoice for none of them. The big type is invention, the boxes are gospel, and my fee is a fiver payable on delivery, a nice little earner. Mind how you go."
     }
   ]
 }
