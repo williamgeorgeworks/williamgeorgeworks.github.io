@@ -1,6 +1,139 @@
 {
   "editions": [
     {
+      "date": "2026-12-21",
+      "title": "A Thirty-Pound Monster Hunt, A Limited-Edition Console, A Dozen Games In Two Minutes And A Controller With Spare D-Pads",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced.",
+      "stories": [
+        {
+          "kicker": "Nintendo",
+          "headline": "Monster Hunter Stories 3 Drops To Thirty Pounds And Twenty-Four Pence And Reggie Asks About The Pence",
+          "satire": "Reggie reads the price to the penny and says a bargain with pence in it is a bargain somebody has worked out properly. Terry says he bought it on day one at the full fifty-four ninety-nine and does not regret a penny of it. Reggie says there are twenty-four pounds seventy-five of pennies he does regret, on Terry's behalf, and that he is keeping a list. Terry says the extra was the cost of being first. Reggie says first is a lovely place to stand and a dreadful place to shop. Reggie wins, with a calculator.",
+          "real": "Nintendo Life reported on 21 December that Capcom has discounted Monster Hunter Stories 3: Twisted Reflection by 45 percent, from £54.99 to £30.24, as the Monster Hunter Stories series passes five million copies sold combined. The page does not give an end date for the discount.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "A Famous Fighting Series Turns Thirty With A Logo And Terry Prepares A Cake The Size Of A Monitor",
+          "satire": "Terry says thirty years is a milestone only a true gamer can appreciate, and that he has been present for most of them, at full price, with a very good chair. Reggie says all he has been given so far is a logo and a video, which is exactly the right size of present, since it cannot be returned and costs nothing. He sends Terry an invoice for services as official anniversary adviser. Terry says the adviser has never been to a party. Reggie says he has been to several, always by the buffet. Terry wins, because the cake has no buffet.",
+          "real": "Nintendo Life reported on 21 December that Bandai Namco has begun the 30th anniversary celebrations for the Soulcalibur series with an official logo and a commemorative video. The article says no further anniversary plans have been announced.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "A Limited Edition Switch 2 Is Dressed For A Launch Day And Reggie Admires It From Across The Road",
+          "satire": "Reggie says a console that comes dressed for the occasion, with matching dock, special controllers and a grip, is a console that has plans for the evening, and he has never once been invited. Terry says limited editions are for people with taste and a shelf, and that his rig has limited-edition lighting, which changes colour when he is winning. Reggie asks what colour it goes when he is losing. Terry says it goes a sort of tasteful beige. Both agree a limited edition is lovely until you remember what unlimited costs. Reggie wins, on beige.",
+          "real": "Nintendo Life reported on 20 December that a limited edition Switch 2 will launch alongside The Duskbloods on 18 March 2027, priced at $519.99, with pre-orders open in select locations. The bundle has a themed console and dock, special Joy-Con 2 controllers and a grip; the game itself is not included.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "Nine Games Are Due On PS5 Before Boxing Day And Terry Is Fixing And Flipping A Dream House",
+          "satire": "Terry reads out the week's list, which includes a kitchen for creatures, a box with a dungeon in it and a march that merges matches, and says he will buy every one at full price before he has finished the sentence. Reggie says a game about buying a house cheap, doing it up and selling it for more is the only one on the list he has been playing his whole life. Terry says that is a spreadsheet, not a game. Reggie says it is a game with a very nice ending. Terry orders the lot. Reggie waits for the sale. Both are, for once, entirely happy.",
+          "real": "Push Square reported on 19 December that nine titles are listed for 21 to 27 December. The PS5 releases include Creature Kitchen, DungeonBox, Merge Match March and Fix & Flip Dream House, and LEGO Party, Marvel Cosmic Invasion and Tales of Shire: A Lord of the Rings Game join PS Plus Extra on 22 December.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-next-week-21st-27th-december"
+          }
+        },
+        {
+          "kicker": "Sales",
+          "headline": "A Big Crime Game Tops The US Chart And Terry Checks Whether His Door Was Counted",
+          "satire": "Terry reads that the biggest game of the year topped the American chart and was the best seller on PS5, and says that a chart which only counts what leaves a shop cannot see the quiet army of the master race, installing at midnight in their pyjamas. Reggie says his copy is in a basket, waiting for the price to drop, and is therefore the most patient entry on any chart. Terry asks if that is a sale. Reggie says it is a sale in spirit. Neither of them is on the chart. Both are very proud of this.",
+          "real": "Push Square reported on 17 December, citing Circana data, that Grand Theft Auto 6 became the best-selling PS5 game in the US within two weeks of launch as of 28 November, and is the year's best seller so far. It also reported US video game spending of $7.1bn in November, up 31 percent on a year earlier.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa"
+          },
+          "link": {
+            "text": "Grand Theft Kitty: the crime caper with cats",
+            "url": "grand-theft-kitty.html"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "A Toxic Beat-'Em-Up Picks April Fools' Day For Its Launch And Reggie Checks The Calendar Twice",
+          "satire": "Reggie sees the date is the first of April and says he will believe it when he has it in his hand, having been caught before by a good-looking bargain. Terry says a four-player game on the sofa is a lovely idea, but that his master race has one chair, one desk and one very important Steam Deck. Reggie says his PS5 has a sofa, two spare controllers and a biscuit tin, and will send Terry an invoice for sofa hire, payable in biscuits. Terry accepts. Reggie wins, on cushions.",
+          "real": "Push Square reported on 18 December that Toxic Crusaders, a beat-'em-up based on a 1991 animated TV show, launches on 1 April for PS5 and PS4 at $24.99 digital. It has four-player local multiplayer and a choice of heroes, and physical pre-orders will come later from Limited Run Games.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/calling-all-beat-em-up-fans-toxic-crusaders-looks-like-a-fun-time-on-ps5"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "A Controller Arrives With Swappable D-Pads And Terry Cannot Decide Which To Be Seen With",
+          "satire": "Terry is thrilled that a controller works on a Windows PC, comes with a magnetic faceplate and two spare D-pads, and says he will buy it the day it ships, in the green. Reggie says his own controller has one D-pad and he has never felt the lack. Terry says choice is the whole point of being a master race. Reggie says choice is how a man ends up with a drawer full of spares. Terry opens the drawer. It is full of spares. Reggie wins, and asks if there is a spare faceplate going spare.",
+          "real": "Pure Xbox reported on 18 December that Retro Fighters has unveiled the S4 Pro wired controller for Xbox One, Xbox Series and Windows PC at $49.99, with pre-orders open. It has two offset TMR sticks, a magnetic faceplate system, two swappable D-pads and a 1000Hz polling rate, and the green model is expected to ship on 28 February 2027.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://purexbox.com/news/2026/12/retro-fighters-unveils-s4-pro-controller-inc-tmr-sticks-and-ultra-low-latency-connection"
+          }
+        },
+        {
+          "kicker": "RPG",
+          "headline": "A Monster Game Promises A Free Update And Reggie Tries To Find The Catch In The Word Free",
+          "satire": "Reggie reads that a free update is coming in January, with a dungeon that changes shape every time you enter it, and says free is the only price he has ever trusted completely. Terry says a dungeon that rearranges itself is exactly what his Steam library does when he goes looking for something to play. Reggie says he will install it on day one for the first time in his life, because there is no price to wait for. Terry says that is the first thing they have agreed on all week. Reggie asks if day two is cheaper. Terry wins, on principle.",
+          "real": "Gematsu reported on 17 December that Square Enix will release a free update for Dragon Quest Monsters: The Withered World in early January 2027. It adds new Battle Arena features, a dungeon with an ever-changing layout, the Wrangler's Cauldron and three new high-rank monsters. The game is out now on PS5, Xbox Series, Switch 2, Switch and PC.",
+          "source": {
+            "name": "Gematsu",
+            "url": "https://gematsu.com/2026/12/dragon-quest-monsters-the-withered-world-free-update-announced-for-early-january-2027"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "A Streaming Giant Tests Games That Start Instantly And Terry Waits For The Loading Screen Out Of Habit",
+          "satire": "Terry reads that some mini-games on a film service now start straight away on an Android phone and says a game that does not make you wait is a game that has not learned to build character. Reggie says it is his favourite kind, because he can play one while the kettle boils, and the kettle is the only thing in his life that still takes a proper amount of time. They agree to a duel in the gap between two adverts. Terry loses before his first sip. Reggie wins, with tea.",
+          "real": "PocketGamer.biz reported on 18 December that Netflix is testing instantly playable mini-games on Android for select US members, with a handful of titles. It notes that at least five share names with free Poki browser games and that the test does not guarantee a wider rollout.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/netflix-tests-instantly-playable-mini-games-on-android/"
+          }
+        },
+        {
+          "kicker": "RPG",
+          "headline": "A Retro Fantasy Game Passes Half A Million Copies And Reggie Declares Himself The Rounding Error",
+          "satire": "Terry says half a million copies is a crowd, and that he was in it from the first week, at full price, with a very good chair. Reggie says he is the rounding error who has the game in his basket, waiting for the price to drop, and that a rounding error is simply a bargain not yet realised. Terry says rounding errors do not count towards milestones. Reggie says they count towards the next one, which is the sale. Terry goes quiet. Reggie wins, and sends a polite reminder that the sale will be along.",
+          "real": "RPG Site reported on 17 December that Queen's Domain, a retro-fantasy RPG released on 30 October 2026 for PS5, Xbox Series X|S, Switch 2 and PC, has sold 500,000 copies worldwide. The previous milestone, 300,000 copies, was reported the month before.",
+          "source": {
+            "name": "RPG Site",
+            "url": "https://www.rpgsite.net/news/21980-queens-domain-has-sold-500k-copies-worldwide-sales-numbers-new"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "A Hero's Box Gets A Red Banner For Its New Console And Reggie Wants One On His Fridge",
+          "satire": "Reggie sees a banner added to the cover and says it is the neatest piece of marketing since someone put a sale sticker on a loaf. Terry says the box is irrelevant, because the master race keeps its games in a folder and its folder on a drive and its drive in a drawer. Reggie says a man with no box has nothing to put a banner on. Terry says he has a lovely banner in his heart. Reggie says that is not on the shelf. Reggie wins, and offers to sell Terry a banner for the heart at a very fair price.",
+          "real": "Nintendo Life reported on 21 December that Hyrule Warriors: Age of Calamity - Definitive Edition launches on Switch 2 on 27 February 2027 as a Game-Key Card release. The box art keeps the original cover, adding an updated title, a red Switch 2 banner and a notice at the bottom.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "Sony Squeezes A Dozen 2027 Games Into Two Minutes And Terry Pre-Orders At Double Speed",
+          "satire": "Reggie says two minutes for a dozen games is ten seconds each, which is about what he spends deciding whether to buy anything, and is therefore a fair way to be shown things. Terry says he pre-ordered all twelve by the end of the trailer, and the last two before the logo. Reggie says he watched it twice on his PS5, in his head on a Pro, and the Pro looked marvellous. Terry says the Pro is imaginary. Reggie says so is the price he is willing to pay. Terry wins, on speed, and has to lie down.",
+          "real": "Push Square reported on 18 December that Sony has released a two-minute trailer for upcoming PS5 games, spotlighting about a dozen titles including Until Dawn 2, God of War Laufey, Final Fantasy VII Revelation, The Free Shepherd and The Lost Wild.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/ps5s-massive-2027-hyped-in-2-minute-montage-trailer"
+          }
+        }
+      ],
+      "terry": "And that is your Monday, my dazzling darlings: a thirty-pound hunt, a dozen games in two minutes and a controller with a drawer of spare D-pads! Big type is invented, the boxes are real, and I am off to tidy a drawer. Back soon!",
+      "reggie": "There you are, my old son: a bargain with pence in it, a free update and a sofa for hire, strictly biscuits. Keep your baskets full and your receipts in a tin. Back soon."
+    },
+    {
       "date": "2026-12-20",
       "title": "A Pre-Order Guessing Game, A Ninety-Five Percent Sale, A Free Couch Party And A Film With Its Own Direct",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced.",
@@ -2998,143 +3131,6 @@
       ],
       "terry": "And that, ladies and gentlemen, is Saturday, a short one but a sparkling one! Everything in the big type is made up, the boxes are real, and I am off to find which of my three voting devices I used. Back tomorrow, and do wear a bow tie!",
       "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. The Pro is still on the wish-list and the sale is still just round the corner. Back tomorrow, and bring a pencil."
-    },
-    {
-      "date": "2026-11-20",
-      "title": "Friday Brings Sales, Free Hours And A Router Under Pressure",
-      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "Xbox",
-          "headline": "Console Tidies Your Desktop Without Asking; Settings Menu Becomes Hero Of The Day",
-          "satire": "Terry says his desktop is a curated gallery and would never accept a background it did not choose, then admits he has changed his wallpaper four times since breakfast. Reggie says he has a free one, uninvited, and is treating it like a gift from a distant uncle. They argued over whether a background you did not pick still counts as yours. Reggie wins, on account of not having paid for it.",
-          "real": "Pure Xbox reports that some Xbox users were shown a default GTA 6 event background without choosing it, and that it can be switched off in Settings by unticking the option for event-themed backgrounds. A Halo: Campaign Evolved background was added the same day.",
-          "source": {
-            "name": "Pure Xbox",
-            "url": "https://www.purexbox.com/news/2026/11/xbox-unveils-new-halo-background-and-default-event-background-for-gta-6"
-          }
-        },
-        {
-          "kicker": "Game Pass",
-          "headline": "Eight Games Wave Goodbye At The End Of The Month; Discount Stickers Brought To The Platform",
-          "satire": "Reggie is at the door with a clipboard, announcing the sale price before the games have even left the building, and sends Terry an imaginary invoice for waiting. Terry says a true master of the PC would have bought them all on day one and given them a farewell party. Reggie asks how many parties Terry has had. Terry counts on his fingers and runs out of fingers, then of confidence. Reggie wins on points and patience.",
-          "real": "Pure Xbox reports that eight games leave Xbox Game Pass on 30 November, including Aliens: Dark Descent, Banishers: Ghosts of New Eden, Moving Out 2 and Totally Reliable Delivery Service, and that most should be discounted by at least 20% over the next few weeks.",
-          "source": {
-            "name": "Pure Xbox",
-            "url": "https://www.purexbox.com/news/2026/11/eight-games-are-leaving-xbox-game-pass-in-late-november-2026"
-          }
-        },
-        {
-          "kicker": "Xbox",
-          "headline": "Retro Game Arrives With A Vice City Theme; Everyone Checks Their Pastel Shirt Collection",
-          "satire": "Terry is delighted that it is top-down and eight-bit, and says he already owns the pixel suit for it, bought at full price in a shop that no longer exists. Reggie asks why a game that looks like it runs on a toaster needs a rig the size of a wardrobe. They argued over whether eight bits is a lot or not very many. Nobody wins, but the argument got a lot of exercise before lunch.",
-          "real": "Pure Xbox reports that Vice: Magic City Mayhem, a top-down eight-bit retro action game with a Vice City theme, is out on Xbox One and Series X|S. It is an Xbox and Epic Games Store exclusive for now, with the Steam, PS5 and Switch versions delayed.",
-          "source": {
-            "name": "Pure Xbox",
-            "url": "https://www.purexbox.com/news/2026/11/multiple-games-are-available-today-on-xbox-including-one-with-gta-and-zelda-inspirations-november-18"
-          },
-          "link": {
-            "text": "Prefer your capers cat-sized? Try Grand Theft Kitty.",
-            "url": "grand-theft-kitty.html"
-          }
-        },
-        {
-          "kicker": "Music",
-          "headline": "Video Game Scores Up For Grammys; Both Hosts Hum Different Tunes At The Same Time",
-          "satire": "Terry says his PC speakers are tuned to the finest pitch and will be hearing all five nominees tonight in full surround. Reggie says he hums the main theme while waiting for his updates, and that counts as being a fan. They argued over whether the hum is better with or without a download bar. Terry wins by humming louder, which is not how any of it works.",
-          "real": "Push Square reports that the nominees for the 2027 Grammy for Best Score Soundtrack For Video Games are Avatar: Frontiers of Pandora - From the Ashes, 007 First Light, Ghost of Yotei, Marvel's Wolverine and Star Wars Zero Company, and that it is only the fifth year the category has existed.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/news/2026/11/grammy-awards-reveal-this-years-nominees-for-best-video-game-soundtrack"
-          }
-        },
-        {
-          "kicker": "PS5",
-          "headline": "Four Free Hours Of A Big Game Offered; Reggie Declares It The Perfect Length",
-          "satire": "Reggie says four hours is an excellent amount, because it costs nothing and ends before the guilt begins. Terry says four hours is barely enough to open the settings menu and set his frame counter to a size he can show people. They argued over whether a trial is a taste or a tease. Reggie wins, since he is still playing the free bit and Terry has already bought two copies, just in case.",
-          "real": "Push Square reports that Remedy has made the first four hours of Control Resonant playable through PS Plus Premium as a Game Trial, and that the game is part of the PS Store Black Friday sale until 30 November, at 20% off, which is £39.99.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/news/2026/11/play-4-hours-of-the-fantastic-control-resonant-on-ps-plus-premium"
-          }
-        },
-        {
-          "kicker": "Switch",
-          "headline": "Fans Vote On A Robot Master Design; Cleanser Man Wins, Cupboards Under The Sink Rejoice",
-          "satire": "Terry says he voted the moment polls opened, on a PC with a very fast mouse, and is sure his entry was the best. Reggie says a robot called Cleanser Man is a bargain, because he can finally get a tidy kitchen without leaving the sofa. They argued over whether a boss with a mop is a boss or a cleaning contract. Terry loses, because his entry was a toaster with a laser.",
-          "real": "Push Square reports that Capcom picked Cleanser Man from six finalist designs in the Mega Man: Dual Override boss design contest, and that it becomes one of the game's eight boss characters, the fifth robot master announced with three still to come.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/news/2026/11/mega-man-dual-overrides-boss-design-contest-winner-has-been-decided"
-          }
-        },
-        {
-          "kicker": "UK",
-          "headline": "UK Download Records Broken Twice; Broadband Asked To Sit Down With A Cup Of Tea",
-          "satire": "Terry says he preloaded a week early, as is the custom of his people, and that his connection never even blinked, though his router was seen sweating. Reggie says he waited for the patches and then read a book, and that nobody counts a book as a download. They argued over what a record is when it is broken twice. Reggie wins, by pointing out that the router was working a lot harder than Terry was.",
-          "real": "Engadget's launch-day live blog reports that GTA 6 broke download records on the UK ISP Virgin Media twice, tied to the 12 November preload and the launch-night download of a 212 GB file plus patches.",
-          "source": {
-            "name": "Engadget",
-            "url": "https://www.engadget.com/2320788/gta-vi-launch-day-live-blog/"
-          }
-        },
-        {
-          "kicker": "Merch",
-          "headline": "Basketball Team's Game-Themed Merch Sells Out; Reggie Wonders If Doormats Are Next",
-          "satire": "Reggie spots a gap in the market for a tasteful tea towel and offers Terry a share, subject to an imaginary invoice for the idea. Terry says that real fans of the master race do not queue for jerseys, then asks, quietly, whether there is a size small. They argued over whether a jersey counts as a collector's edition. Terry wins, because it is the only argument he can have while holding a jersey.",
-          "real": "Kotaku's launch-day live blog reports that GTA-branded Miami Heat merchandise sold out in under 90 minutes, with Black Friday-style crowds trying to buy it.",
-          "source": {
-            "name": "Kotaku",
-            "url": "https://kotaku.com/live-updates-on-gta-6-the-biggest-launch-in-gaming-history-2000758030"
-          }
-        },
-        {
-          "kicker": "Awards",
-          "headline": "Nominees Revealed For The Big Gaming Awards; Terry Clears A Space On The Mantelpiece",
-          "satire": "Terry says he has already prepared a speech and a mantelpiece, and neither belongs to him. Reggie says the best thing about an award show is that every nominated game goes on sale afterwards, and he has a calendar for it. They argued over whether being nominated counts as winning, or just as a very nice envelope. Reggie wins, since a calendar is hard to argue with.",
-          "real": "Nintendo Life reports that nominees were announced for The Game Awards, which take place on 10 December, with Ocarina of Time, Pokopia and Fire Emblem among Nintendo's nominations.",
-          "source": {
-            "name": "Nintendo Life",
-            "url": "https://www.nintendolife.com/news/2026/11/ocarina-of-time-pokopia-fire-emblem-and-more-pick-up-the-game-awards-2026-nominations"
-          }
-        },
-        {
-          "kicker": "Shops",
-          "headline": "Retro Controllers Get A Black Friday Discount; Nostalgia Now Available In Double Packs",
-          "satire": "Reggie says a double controller pack is two chances to look generous while paying once, and that it is pound-for-pound the best bit of sales patter he has ever heard. Terry says he used a keyboard before it was cool, and that he will accept no controllers, then looks at the picture for some time. They argued over whether a thirty-five pound deal is cheap or just a smaller scare. Terry loses, on account of the picture.",
-          "real": "Nintendo Life reports that the full range of classic Nintendo Switch Online controllers is discounted on the European Nintendo Store for Black Friday, with the double NES controller pack listed at £34.99.",
-          "source": {
-            "name": "Nintendo Life",
-            "url": "https://www.nintendolife.com/news/2026/11/act-quick-nintendos-discounted-its-retro-nso-controllers-for-black-friday-europe"
-          }
-        },
-        {
-          "kicker": "PS5",
-          "headline": "Cosy Tanuki Game Offers Fishing, Bug Catching And Pint Pouring; Weekend Plans Sorted",
-          "satire": "Terry says he would have the tanuki's whole day off him in nine hours, with a cheeky half-hour left over for fishing. Reggie says it is a nice little earner for a hat and a bicycle, and wonders if the pints come with a loyalty card. They argued over whether fishing in a game counts as a hobby or a rehearsal. Reggie wins, because Terry actually has a rod in the hall and has never caught anything.",
-          "real": "Push Square's mini review reports that Tanuki: Pon's Summer, released on PS5 on 10 November, has minigames including fishing, bug catching, pint pouring and sushi stacking, with the main story taking the reviewer about nine hours across 20 in-game days.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/reviews/ps5/tanuki-pons-summer"
-          },
-          "link": {
-            "text": "Fancy real-life fishing? Ferret's Ditch has the details.",
-            "url": "ferrets-ditch.html"
-          }
-        },
-        {
-          "kicker": "Switch",
-          "headline": "Free Monster-Battling Game Gets A Balance Patch Next Month; Terry Prepares A Spreadsheet",
-          "satire": "Terry announces that he has already modelled every possible tweak, and the results fit on a single very smug slide. Reggie says a free game that gets patched for free is the only kind of subscription he can stomach. They argued over whether balance means fairness or a very small seesaw. Nobody wins, but the seesaw gets a good workout and Terry ends up sitting on the low end.",
-          "real": "Nintendo Life reports that Pokémon Champions, a free-to-play game on Switch and mobile, is getting a balance update on 2 December 2026, including move updates and adjustments to certain Pokémon.",
-          "source": {
-            "name": "Nintendo Life",
-            "url": "https://www.nintendolife.com/news/2026/11/pokemon-champions-is-getting-a-balance-patch-next-month"
-          }
-        }
-      ],
-      "terry": "And that, ladies and gentlemen, is Friday, and what a Friday! Everything in the big type is made up, the boxes are real, and I am off to check my router has had some water. Back tomorrow, and do wear something shiny!",
-      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. The Pro is still on the wish-list and the sale is still a week away. Back tomorrow, and bring a bag."
     }
   ]
 }
