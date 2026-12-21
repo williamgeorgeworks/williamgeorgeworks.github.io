@@ -228,6 +228,14 @@ dialog::backdrop{background:#040a19d9;backdrop-filter:blur(7px)}
 @media(max-width:440px){.doors{grid-template-columns:repeat(3,minmax(0,1fr))}.door .door-label{letter-spacing:0}.date-mark{display:none}}
 @media(prefers-reduced-motion:reduce){.door,.door.today,.door.shake,.door.revealed .keepsake,.hero-actions .btn{animation:none;transition:none}.door:hover:not([aria-disabled=true]),.door.opened:hover:not([aria-disabled=true]){transform:none}}
 
+section.band.closing{border-top:4px solid var(--gold);padding:38px 20px 46px;background:#0d2218;color:var(--cream)}
+section.band.closing .wrap{max-width:1060px;margin:0 auto}
+section.band.closing .scrawl{font-family:var(--display);color:var(--gold);font-size:22px}
+section.band.closing .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+section.band.closing .btns+.btns{margin-top:16px}
+section.band.closing .btn{font-family:var(--display);text-transform:uppercase;letter-spacing:.6px;font-size:18px;text-decoration:none;color:#0d2218;background:var(--gold);padding:11px 20px 10px;border:3px solid var(--gold);display:inline-block}
+section.band.closing .btn.red{background:var(--red);border-color:var(--red);color:var(--cream)}
+section.band.closing .btn.alt{background:transparent;color:var(--cream);border-color:var(--gold)}
 </style>
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -422,6 +430,7 @@ dialog::backdrop{background:#040a19d9;backdrop-filter:blur(7px)}
       <div class="tools"><button class="btn ghost" id="reset" type="button">Close all the doors</button><a class="btn ghost" href="arcade.html">Back to the arcade</a></div>
     </section>
   </div>
+<section class="band closing"><div class="wrap"><p class="scrawl">Before you go</p><p class="btns"><a class="btn" href="books.html">See the books</a><a class="btn red" href="shop.html">Merch</a><a class="btn alt" href="cats.html#dreamies">Buy the cats some Dreamies</a></p><p class="btns"><a class="btn alt" href="index.html">Home</a><a class="btn alt" href="arcade.html">Play the games</a><a class="btn alt" href="tribunal.html">Summon the tribunal</a><a class="btn alt" href="cats.html">Meet the cats</a><a class="btn alt" href="dear-terry.html">Dear Terry</a><a class="btn alt" href="invoices.html">Invoices</a><a class="btn alt" href="letters.html">Write to the tribunal</a><a class="btn alt" href="log.html">The Ferret&rsquo;s Log</a><a class="btn alt" href="story.html">Our story</a><a class="btn alt" href="accord.html">The Accord</a><a class="btn alt" href="road.html">The road ahead</a></p><p class="btns"><a class="btn alt" href="games/dead-air-fm/index.html">Dead Air FM</a><a class="btn alt" href="slay-the-pier.html">Seen Off</a><a class="btn alt" href="kitty-grand-prix.html">The Kitty Grand Prix</a><a class="btn alt" href="grand-theft-kitty.html">Grand Theft Kitty</a><a class="btn alt" href="red-light-green-light.html">Red Light, Green Light</a><a class="btn alt" href="arthurs-tribunal.html">Arthur&rsquo;s Tribunal</a><a class="btn alt" href="moulding-museum.html">The Moulding Museum</a><a class="btn alt" href="unemployable-arcade.html">The Unemployable Arcade</a><a class="btn alt" href="lion-and-albert.html">The Lion and Albert</a><a class="btn alt" href="ferrets-ditch.html">Ferret&rsquo;s Ditch</a></p></div></section>
 </main>
 
 <footer>

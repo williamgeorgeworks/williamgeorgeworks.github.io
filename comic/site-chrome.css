@@ -17,6 +17,11 @@ nav.main a:hover,nav.main a[aria-current=page]{border-bottom-color:var(--red)}
 .btn.alt{background:var(--card);color:var(--ink);box-shadow:5px 5px 0 var(--ink)}
 .btn.alt:hover{color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
 .btn.small{font-size:16px;padding:8px 14px 7px;box-shadow:4px 4px 0 var(--red)}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff;box-shadow:5px 5px 0 var(--ink)}
+.btn.red:hover{color:#fff;box-shadow:3px 3px 0 var(--ink)}
+section.band.closing{border-top:4px solid var(--ink);padding:38px 0 46px}
+section.band.closing .btns{margin-top:10px}
+section.band.closing .btns+.btns{margin-top:16px}
 footer.site{border-top:4px solid var(--ink);padding:30px 0 44px;font-size:16px;color:var(--faint);position:relative;z-index:1;background:var(--paper)}
 footer.site .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
 footer.site p{margin:0;max-width:34em}
