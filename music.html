@@ -154,6 +154,20 @@ body.playing .eq li{animation:bounce var(--d) ease-in-out var(--delay) infinite 
 .dj-playback .dj-fallback{margin:0}
 .dj-playback .dj-track-credit{color:var(--dim);font-size:.92em;margin:10px 0 0}
 .dj-playback .dj-playback-actions{padding-bottom:4px}
+
+/* Shorts from the channel */
+.dj-shorts{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.dj-shorts li{margin:0}
+.dj-shorts a{display:grid;grid-template-columns:7.5em 1fr;gap:12px;align-items:baseline;padding:12px 16px;background:var(--deck);border:2px solid var(--deck2);text-decoration:none;color:var(--text)}
+.dj-shorts a:hover{border-color:var(--cyan);color:var(--text)}
+.dj-shorts .dj-short-when{font-family:var(--display);text-transform:uppercase;letter-spacing:.6px;color:var(--cyan);font-size:16px}
+.dj-shorts .dj-short-title{color:var(--text)}
+.dj-shorts-note{margin:18px 0 0;color:var(--dim)}
+@media (max-width:860px){
+.dj-shorts a{grid-template-columns:minmax(0,1fr);gap:4px}
+}
+body.dj section.band.closing{background:var(--night);border-top-color:var(--cyan);color:var(--text)}
+body.dj section.band.closing .scrawl{color:var(--hot)}
 </style>
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -196,7 +210,7 @@ y.addEventListener('click',function(){try{localStorage.setItem(k,'yes')}catch(e)
 <a href="#sessions" aria-label="Sessions" style="left:65%;top:84%">05</a>
 <button id="signal" aria-label="Secret signal" style="left:56%;top:18%">✧</button>
 </div></div>
-<div class="rail"><a href="#playback-2026">01 Crate</a><a href="#mic">02 Requests</a><button id="judge">03 Arthur</button><a href="#lab">04 Science Lab</a><a href="#sessions">05 Sessions</a><a href="#archive">Rave archive</a><a href="games/dead-air-fm/index.html">Pinball ↗</a></div>
+<div class="rail"><a href="#playback-2026">01 Crate</a><a href="#mic">02 Requests</a><button id="judge">03 Arthur</button><a href="#lab">04 Science Lab</a><a href="#sessions">05 Sessions</a><a href="#shorts">Shorts</a><a href="#archive">Rave archive</a><a href="games/dead-air-fm/index.html">Pinball ↗</a></div>
 <div id="verdict" role="status"></div>
 <div id="secrets" hidden><label>Find the pirate signal · <output id="freq">88.0</output> MHz <input id="dial" type="range" min="880" max="1080" value="880"></label> Try nine times eleven. <button id="cup" disabled>Locked cupboard</button> <a id="pass" hidden download="backstage.svg">Download pass ↓</a></div>
 </section>
@@ -428,6 +442,33 @@ y.addEventListener('click',function(){try{localStorage.setItem(k,'yes')}catch(e)
 <p class="dj-more">The Incognito Science mixes also live on <a href="https://www.youtube.com/@Incognitoscience" target="_blank" rel="noopener">the Incognito Science YouTube channel</a>. More tracks will land here as they are finished, and not before. Looking for the books? They are on <a href="books.html">the books page</a>.</p>
 </div></section>
 
+<section class="dj-section" id="shorts"><div class="wrap">
+<h2>Shorts from the channel</h2>
+<p>Seventeen Shorts from Incognito Science, mostly the daily Proverbs by Candlelight series. Mixed by Incognito Science. They open on YouTube.</p>
+<ol class="dj-shorts">
+<li><a href="https://www.youtube.com/shorts/vs1qCeugBws" target="_blank" rel="noopener"><span class="dj-short-when">20 Dec 2026</span><span class="dj-short-title">Ten Years of Bagpipes. Zero Neighbours | Practice Makes Perfect</span></a></li>
+<li><a href="https://www.youtube.com/shorts/E71vIj1paaw" target="_blank" rel="noopener"><span class="dj-short-when">19 Dec 2026</span><span class="dj-short-title">I Watched the Kettle for Three Days | A Watched Pot Never Boils</span></a></li>
+<li><a href="https://www.youtube.com/shorts/Oxccv3xdgkY" target="_blank" rel="noopener"><span class="dj-short-when">18 Dec 2026</span><span class="dj-short-title">I Raced a Tortoise. I Stopped for a Pie | Slow and Steady Wins the Race</span></a></li>
+<li><a href="https://www.youtube.com/shorts/BFxdqMeDhQk" target="_blank" rel="noopener"><span class="dj-short-when">17 Dec 2026</span><span class="dj-short-title">I Fed This Goose for Years. Then This Happened | Don&rsquo;t Bite the Hand That Feeds You</span></a></li>
+<li><a href="https://www.youtube.com/shorts/63eadAoSu2k" target="_blank" rel="noopener"><span class="dj-short-when">16 Dec 2026</span><span class="dj-short-title">Full Toga, Wrong Century | When in Rome</span></a></li>
+<li><a href="https://www.youtube.com/shorts/dDZOKC6gmqs" target="_blank" rel="noopener"><span class="dj-short-when">15 Dec 2026</span><span class="dj-short-title">He Tried to Train an Old Dog. The Dog Trained Him | You Can&rsquo;t Teach an Old Dog New Tricks</span></a></li>
+<li><a href="https://www.youtube.com/shorts/eXVkm2KdXWc" target="_blank" rel="noopener"><span class="dj-short-when">14 Dec 2026</span><span class="dj-short-title">The Most Heroic Leap in History | Look Before You Leap</span></a></li>
+<li><a href="https://www.youtube.com/shorts/VZ-PiEYuktg" target="_blank" rel="noopener"><span class="dj-short-when">13 Dec 2026</span><span class="dj-short-title">I Got Up at 4am for THIS | The Early Bird Catches the Worm</span></a></li>
+<li><a href="https://www.youtube.com/shorts/DF5M8zJVCyw" target="_blank" rel="noopener"><span class="dj-short-when">12 Dec 2026</span><span class="dj-short-title">Seven Chefs, One Pot, Zero Survivors | Too Many Cooks Spoil the Broth</span></a></li>
+<li><a href="https://www.youtube.com/shorts/qo9YAxdIlPc" target="_blank" rel="noopener"><span class="dj-short-when">10 Dec 2026</span><span class="dj-short-title">The Storm Took Everything... Then This | Every Cloud Has a Silver Lining</span></a></li>
+<li><a href="https://www.youtube.com/shorts/IyXcEUPppWc" target="_blank" rel="noopener"><span class="dj-short-when">9 Dec 2026</span><span class="dj-short-title">The King Who Laughed at the Storm | Pride Comes Before a Fall</span></a></li>
+<li><a href="https://www.youtube.com/shorts/y2DOSxnfedI" target="_blank" rel="noopener"><span class="dj-short-when">8 Dec 2026</span><span class="dj-short-title">Arthur Opened the Forbidden Door | Curiosity Killed the Cat</span></a></li>
+<li><a href="https://www.youtube.com/shorts/L1XxySEq7x4" target="_blank" rel="noopener"><span class="dj-short-when">7 Dec 2026</span><span class="dj-short-title">He Spent the Gold Before the Eggs Hatched | Don&rsquo;t Count Your Chickens</span></a></li>
+<li><a href="https://www.youtube.com/shorts/HlhOsWMR3SI" target="_blank" rel="noopener"><span class="dj-short-when">6 Dec 2026</span><span class="dj-short-title">One Quill Toppled an Empire | The Pen Is Mightier Than the Sword</span></a></li>
+<li><a href="https://www.youtube.com/shorts/AdaguJmXkuM" target="_blank" rel="noopener"><span class="dj-short-when">5 Dec 2026</span><span class="dj-short-title">Grand Theft Feelings: I wanted GTA 6, I got a dating sim #Shorts</span></a></li>
+<li><a href="https://www.youtube.com/shorts/-uHy6VKaU_I" target="_blank" rel="noopener"><span class="dj-short-when">5 Dec 2026</span><span class="dj-short-title">One Loose Thread Sank This Ship | A Stitch in Time</span></a></li>
+<li><a href="https://www.youtube.com/shorts/dKTHblF8L0I" target="_blank" rel="noopener"><span class="dj-short-when">5 Dec 2026</span><span class="dj-short-title">One Missing Nail Destroyed a Kingdom</span></a></li>
+</ol>
+<p class="dj-shorts-note">The full set lives on <a href="https://www.youtube.com/@Incognitoscience/shorts" target="_blank" rel="noopener">the Incognito Science Shorts tab</a>.</p>
+<p class="btns"><a class="btn small" href="https://www.youtube.com/@Incognitoscience/shorts" target="_blank" rel="noopener">Watch the Shorts on YouTube</a></p>
+</div></section>
+
+<section class="band closing"><div class="wrap"><p class="scrawl">Before you go</p><p class="btns"><a class="btn" href="books.html">See the books</a><a class="btn red" href="shop.html">Merch</a><a class="btn alt" href="cats.html#dreamies">Buy the cats some Dreamies</a></p><p class="btns"><a class="btn alt" href="index.html">Home</a><a class="btn alt" href="arcade.html">Play the games</a><a class="btn alt" href="tribunal.html">Summon the tribunal</a><a class="btn alt" href="cats.html">Meet the cats</a><a class="btn alt" href="dear-terry.html">Dear Terry</a><a class="btn alt" href="invoices.html">Invoices</a><a class="btn alt" href="letters.html">Write to the tribunal</a><a class="btn alt" href="log.html">The Ferret&rsquo;s Log</a><a class="btn alt" href="story.html">Our story</a><a class="btn alt" href="accord.html">The Accord</a><a class="btn alt" href="road.html">The road ahead</a></p><p class="btns"><a class="btn alt" href="games/dead-air-fm/index.html">Dead Air FM</a><a class="btn alt" href="slay-the-pier.html">Seen Off</a><a class="btn alt" href="kitty-grand-prix.html">The Kitty Grand Prix</a><a class="btn alt" href="grand-theft-kitty.html">Grand Theft Kitty</a><a class="btn alt" href="red-light-green-light.html">Red Light, Green Light</a><a class="btn alt" href="arthurs-tribunal.html">Arthur&rsquo;s Tribunal</a><a class="btn alt" href="moulding-museum.html">The Moulding Museum</a><a class="btn alt" href="unemployable-arcade.html">The Unemployable Arcade</a><a class="btn alt" href="lion-and-albert.html">The Lion and Albert</a><a class="btn alt" href="ferrets-ditch.html">Ferret&rsquo;s Ditch</a></p></div></section>
 </main>
 <footer class="site"><div class="wrap">
 <p>&copy; 2026 William George. Music by DJ Incognito Science. Books by William George &amp; Terrance Quill (AI collaborator), with Reginald Quill (AI collaborator). This site was written and built by Reginald, and checked by a human with a chip shop.</p>
