@@ -1,6 +1,85 @@
 {
   "editions": [
     {
+      "date": "2026-12-22",
+      "title": "Free Data For The Hangover, A Race To Number One, Shops Short Of Shoppers, A Gusty Wednesday, Supermarkets Keep Their Hours And A Very Short Day",
+      "standfirst": "Seven for your Tuesday. Fewer than the twelve we aim for, because the checked, recent, harmless nonsense of the last four days ran thin in Christmas week and nothing grim or shaky gets in to make up the numbers. The nonsense sits on top; the checked bit sits in the box.",
+      "stories": [
+        {
+          "kicker": "Mobile",
+          "headline": "A Rumoured 24 Hours Of Free Data Means New Year's Eve Photos Will Be Uploaded In Full, Unflinching Detail",
+          "satire": "Word is that one mobile network may let customers use as much data as they like for a whole day around New Year, which is the digital equivalent of leaving the biscuit tin open in a staff room. Expect a nation of people filming fireworks at a resolution normally reserved for space telescopes. Somewhere a phone is already warming up its thumbs, and an unlimited video of a sparkler will be sent to a group chat that did not ask for it.",
+          "real": "ISPreview reported on 22 December that EE is reportedly planning 24 hours of free UK mobile data from 6pm on 31 December 2026 to 6pm on 1 January 2027 for Pay Monthly consumer customers, and noted that the official announcement had not yet been made.",
+          "source": {
+            "name": "ISPreview",
+            "url": "https://www.ispreview.co.uk/index.php/2026/12/ee-preps-free-uk-mobile-broadband-data-for-new-year-2027-celebrations.html"
+          }
+        },
+        {
+          "kicker": "Music",
+          "headline": "The Christmas Number One Race Has Seven Days Of Sales In It, Which Is Nearly As Long As The Leftovers",
+          "satire": "The hunt for the 75th Christmas Number One is on, with the result due on Christmas Day itself, which means the nation can find out who won at roughly the same time as it finds out who has nodded off in the armchair. Every household now contains at least one person saying 'it's not even a proper Christmas song' while humming it. Please keep clear of the speaker during the countdown, as the volume dial has been working overtime since October.",
+          "real": "The Official Charts Company said on 21 December that the race for the 75th Official Christmas Number 1 was underway, that the contest closes at 11:59pm GMT on Christmas Eve, and that the winner will be revealed on Christmas Day on BBC Radio 1.",
+          "source": {
+            "name": "Official Charts",
+            "url": "https://www.officialcharts.com/chart-news/christmas-number-1-2026-contenders/"
+          }
+        },
+        {
+          "kicker": "Shops",
+          "headline": "Super Saturday Turned Out To Be Quite Good, Said Nobody Who Was Holding Seventeen Carrier Bags In The Rain",
+          "satire": "The busiest shopping Saturday of the year saw fewer shoppers than last year, which suggests that either everyone had already finished or everyone was hiding behind a very large tree. High streets saw the biggest drop, possibly because a wet day makes a retail park with a car park roof look like the Ritz. Retailers are now pinning their hopes on Boxing Day, which is the shopping equivalent of 'one more chapter' at midnight.",
+          "real": "Retail Times reported on 21 December, citing Sensormatic Solutions, that shopper counts on Super Saturday (19 December) were down 6.5% year on year but up 3.5% week on week, with high streets down 8.9% and the article attributing part of the fall to wet weather.",
+          "source": {
+            "name": "Retail Times",
+            "url": "https://retailtimes.co.uk/super-saturday-fails-to-supercharge-retail-footfall-shopper-counts-decline-6-5-year-on-year-as-retailers-hold-out-hope-for-a-final-festive-rush-reports-sensormatic-solutions/"
+          }
+        },
+        {
+          "kicker": "Weather",
+          "headline": "Wednesday Brings Gusts Of Up To 60mph, So Hold Onto Your Hat, Your Sprouts And Your Dignity",
+          "satire": "The forecast for Wednesday includes gusts strong enough to rearrange a hairstyle, a bin lid and the entire Christmas Eve travel plan. Pennine hillsides and exposed western coasts will be getting the full breeze, which is nature's way of saying 'I did warn you about that hat'. Meanwhile the south is expected to be so mild on Christmas Day that a short-sleeved shirt may appear at the table, to the visible alarm of the person who put the heating on.",
+          "real": "Nacionale reported on 20 December that, according to the Met Office, Wednesday 23 December would bring gusts of 50 to 60mph over the Pennines and exposed western coasts of Scotland and Northern Ireland, with the south very mild on Christmas Day.",
+          "source": {
+            "name": "Nacionale",
+            "url": "https://www.nacionale.com/en/articles/uk-weather-this-week-christmas-eve-forecast-ice-monday-windy-wednesday-mild-travel"
+          }
+        },
+        {
+          "kicker": "Sales",
+          "headline": "Boxing Day Sales Are Predicted To Start Before Boxing Day, Like A Surprise Party That Sent Itself An Invitation",
+          "satire": "Early online discounts are tipped to appear on the 23rd or 24th, so the sales will begin while the turkey is still thawing and the wrapping paper is still on the roll. Shoppers who swore they would not look at a screen until the 27th are already holding their phones at an angle that says 'I am only checking the time'. By the time the proper day arrives, the sale will have been going so long it will need a long-service badge.",
+          "real": "Brit Brief reported on 21 December that early online Boots deals could start on 23 or 24 December, that Next's winter sale was expected to start at 6am on 27 December in Scottish stores with cuts of roughly 50% to 70%, and that John Lewis's sale was set to run until 31 January.",
+          "source": {
+            "name": "Brit Brief",
+            "url": "https://britbrief.co.uk/business/retail/boxing-day-2026-sales-predictions-for-next-boots-and-more.html"
+          }
+        },
+        {
+          "kicker": "Food",
+          "headline": "Supermarkets Publish Opening Hours For Christmas Eve, A Document More Thrilling Than It Has Any Right To Be",
+          "satire": "One superstore opens at 6am on Christmas Eve, which is a time previously reserved for fishermen, bakers and people who forgot the cranberry sauce. A chain of shops inside the M25 will open at 7am, and the rest of the country has been asked to remain calm and to bring a trolley with decent wheels. The shopping list has been a sacred text since November, and there is still a good chance somebody comes home with only sprouts and a feeling of triumph.",
+          "real": "Brit Brief reported on 21 December that a Tesco superstore in South Shields would open 6am to 7pm on Christmas Eve, Morrisons stores would open 6am to 6pm, Lidl stores inside the M25 would open 7am to 7pm, and Lidl would open 10am to 6pm on Boxing Day.",
+          "source": {
+            "name": "Brit Brief",
+            "url": "https://britbrief.co.uk/business/retail/supermarket-christmas-opening-times-confirmed-for-2026.html"
+          }
+        },
+        {
+          "kicker": "Daylight",
+          "headline": "The Shortest Day Has Come And Gone, So The Sun Can Officially Start Taking Its Time In The Opposite Direction",
+          "satire": "The winter solstice has passed, and the days are now gently getting longer, at a pace that will not be noticeable until roughly the first week of March. Sunset in London was at 3:53pm, which is the time most people are still wondering where lunch went. The sun has done its annual bit of turning up late and leaving early, and it deserves a medal, or at least a sandwich.",
+          "real": "Time Out reported on 21 December that the UK's shortest day gave about 7 hours 50 minutes of daylight on average, with sunset at 3:40pm in Edinburgh, 3:53pm in London and 4:10pm in Exeter, and that daylight would start to increase from 22 December.",
+          "source": {
+            "name": "Time Out",
+            "url": "https://www.timeout.com/uk/news/shortest-day-of-the-year-today-2026-winter-solstice-date-122126"
+          }
+        }
+      ],
+      "terry": "Tuesday, you gorgeous, gusty lot! A rumoured day of free data for New Year, so your fireworks can be filmed in the full glory of a thousand pixels, and I am DELIGHTED! The Christmas Number One is still up for grabs, and the result will be announced on the day itself, which is more than I can say for my dinner! Super Saturday was a bit quieter than last year, but I'll have you know I bought four hats! Wednesday has a gale in it, the supermarkets have opening hours, the sales have started early, and the sun is finally on its way back! Stay right there, I've got a gust to ride. Ta-ra!",
+      "reggie": "Tuesday's paperwork, my old son. One day of free data, rumoured, and I'll invoice for the rumour. One Christmas Number One, still in play, and a nice little earner if I get my bets on before Christmas Eve. One Super Saturday, slightly under target, I'll take that up with the weather. One gale, 60 miles an hour, and I'll sell you a hat with a string for a small fee. One early sale, one early supermarket, and the shortest day of the year, which I'm invoicing the sun for. No cheques."
+    },
+    {
       "date": "2026-12-21",
       "title": "One Snowflake Is Enough, A 53-Year Wait For Number One, Discounted Discount Cards, A Very Quiet Pilot And A 5G Upgrade For The Departure Queue",
       "standfirst": "Six for your Monday. Fewer than usual, because the checked, recent, harmless nonsense ran thin over the weekend and nothing grim gets in to make up the numbers. The nonsense sits on top; the checked bit sits in the box.",
@@ -2646,135 +2725,6 @@
       ],
       "terry": "And that’s the news, ladies and gentlemen, six stories today and every one rooted in something real! A weekend of two weathers, a train that leaves after the party has, and a robot with a credit limit. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
       "reggie": "Six stories, my old son, and I have invoiced you for each of them, payable whenever the 00:07 to Edinburgh turns up. Big type is invention, the boxes are gospel, and my fee is one coat that is half waterproof, a nice little earner. Mind how you go."
-    },
-    {
-      "date": "2026-11-20",
-      "title": "Whisky Goes Gingerbread; A Hundred Million Visit One Station, Ninety-Four Visit Another",
-      "standfirst": "Twelve stories from Terry and Reggie, all drawn from real news of the last few days. Everything in big type is made up. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "Drinks",
-          "headline": "Whisky Goes Gingerbread, Mint Choc And Peanut Butter; Bottle Now Doubles As Pudding",
-          "satire": "Master of Malt has released three flavoured whiskies, so the Christmas drinks cabinet now contains something that could pass for a dessert menu. Somewhere a person is pouring a Peanut Butter one over ice and asking whether it counts as a snack. Terry has tried all three in one sitting and says the room is now very warm and slightly sticky. Reggie has a bottle of Gingerbread-and-Mint-Choc, blended on the premises of his garage, going for a very reasonable price, my old son.",
-          "real": "Retail Times reports that Master of Malt has launched a 2026 Christmas range led by Gingerbread, Mint Choc and Peanut Butter flavoured whiskies at an RRP of £29.95. It also says its Drinks by the Dram tasting sets are up 40% year on year.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/master-of-malt-launches-christmas-range-as-demand-for-smaller-formats-grows/"
-          }
-        },
-        {
-          "kicker": "Restaurants",
-          "headline": "Café Serves Christmas Dinner From The Thirtieth; Gravy Told To Warm Up Early",
-          "satire": "Morrisons cafés will serve a full Christmas dinner from the end of the month, which means the turkey has been given a start date and nobody asked the sprouts. It is a dinner you can eat at a café table, with no washing up, and the only argument left is who sits nearest the cranberry. Terry has pre-booked a chair and is rehearsing a happy-to-be-here face. Reggie is offering a rival dinner served in his van, same menu, slightly more mud.",
-          "real": "Retail Times reports that the Morrisons Christmas menu launches in its cafés nationwide from Monday 30th November. It says adult Christmas dinners are £10 and kids’ one-course meals are £6.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/back-by-popular-demand-the-morrisons-christmas-menu-launches-nationwide-from-30th-november/"
-          }
-        },
-        {
-          "kicker": "Shops",
-          "headline": "Socks Given Away With Whisky; Nation Finally Gets Something For Its Feet And Its Spirits",
-          "satire": "A pair of festive socks now comes free with a bottle of whisky, which solves two Christmas presents in one trip and leaves one very confusing gift tag. There is a design with a bottle on it, so the socks are, in effect, wearing the thing they came with. Terry says it is the first time footwear has ever turned up with a chaperone. Reggie is bundling socks with absolutely anything, my old son, including a very small lamp.",
-          "real": "Retail Times reports that The Famous Grouse and Happy Socks have launched a limited-edition Christmas sock collection with three designs. It says the socks are free with selected 70cl bottles of The Famous Grouse at Tesco, in-store only, while stocks last.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/happy-socks-x-the-famous-grouse-launch-a-limited-edition-christmas-collection/"
-          }
-        },
-        {
-          "kicker": "Money",
-          "headline": "Four Per Cent Think Black Friday Is Always A Bargain; The Other Ninety-Six Are Checking Twice",
-          "satire": "A survey has found a small but loyal band of people who believe Black Friday deals are always good value, and they are now the most optimistic people in the country by some distance. Everyone else is looking at the price tag from three different angles, in case it moves. Terry wants to meet the four per cent and shake each of their hands. Reggie says he has been offering permanent half-price deals for years, my old son, on items that were already half the price.",
-          "real": "Retail Times reports Hall & Partners research finding that nearly one in three British shoppers (31%) plan to cut back on spending this year. It also says 4% of shoppers believe Black Friday deals always offer good value.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/brits-are-cutting-back-this-christmas-and-black-friday-will-struggle-to-change-their-minds-2/"
-          }
-        },
-        {
-          "kicker": "Tech",
-          "headline": "London Gets Beauty Delivered In An Hour; Nation Wonders What An Hour Used To Be For",
-          "satire": "A new app promises to bring beauty products to a London door within sixty minutes, which is faster than most people can find the lipstick they swore was in this bag. Somewhere a person is already planning a spontaneous glow-up between two episodes of something. Terry has pre-ordered a mirror, to be delivered to a mirror. Reggie is launching a ten-minute service, my old son, provided you live next door and the item is a comb.",
-          "real": "Retail Times reports that Nuvy will launch in London on Monday 30 November, combining local beauty shopping, home visits and salon appointments in one app. It says customers can order from participating London retailers for delivery within 60 minutes in eligible areas.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/nuvy-to-launch-60-minute-beauty-delivery-and-at-home-bookings-in-london-on-cyber-monday/"
-          }
-        },
-        {
-          "kicker": "Transport",
-          "headline": "Milford Haven Gets A Direct Train To Bristol; Seat Backs Brace For Unprecedented Opportunities",
-          "satire": "Transport for Wales is running a direct train from the far west of Wales to Bristol, which means a passenger can finally sit down in one town and stand up in another without a single change in between. Nobody will need to ask which platform it is any more, except in the usual way. Terry plans to ride it end to end, narrating the view to nobody. Reggie is selling pre-loved window seats for the journey, my old son, view not guaranteed.",
-          "real": "Railway Business Daily reports that Transport for Wales will start a direct West Wales to Bristol service on December 13, running broadly every two hours Monday to Saturday from Milford Haven and Fishguard. It says the service uses new Class 197 trains.",
-          "source": {
-            "name": "Rail Business Daily",
-            "url": "https://news.railbusinessdaily.com/transport-for-wales-launches-new-direct-rail-service-between-west-wales-and-bristol/"
-          }
-        },
-        {
-          "kicker": "Transport",
-          "headline": "Colours Now Show How Busy Your Train Is; Britain Learns To Read A Rainbow Of Regret",
-          "satire": "East Midlands Railway has made a heatmap so you can see how busy a weekend train will be, which turns the whole journey into a weather forecast for your elbows. Green means room to breathe, and the other colours mean you are about to meet a stranger's rucksack. Terry has seen a red one and fainted gently onto a seat that was not there. Reggie is offering a quiet-carriage guarantee, my old son, ten pounds, non-refundable, strictly no talking.",
-          "real": "Railway Business Daily reports that East Midlands Railway has launched a heatmap tool on its website for Intercity and Connect customers to plan weekend travel to London. It says the tool shows how busy trains are likely to be when they leave the chosen station and that the colours are a guide, not a guarantee.",
-          "source": {
-            "name": "Rail Business Daily",
-            "url": "https://news.railbusinessdaily.com/emr-unveils-new-heatmap-tool-to-help-customers-plan-quieter-journeys/"
-          }
-        },
-        {
-          "kicker": "Transport",
-          "headline": "One Station Passes A Hundred Million Visits; Another Welcomes Ninety-Four, Plus The Pigeon",
-          "satire": "London Liverpool Street has become the first station in Great Britain to pass a hundred million entries and exits in a year, while Reddish South in Greater Manchester had ninety-four, and a very peaceful time of it. That is a lot of platform to be somebody's favourite. Terry has already booked a nap at Reddish South, with room to stretch. Reggie says he has been trying to sell the quiet one a tea trolley for years, my old son, but nobody turns up to say no.",
-          "real": "Railway Business Daily reports that, according to Office of Rail and Road figures, London Liverpool Street became the first station in Great Britain to pass 100 million entries and exits in a year, with an estimated 102.7 million between April 2025 and March 2026. It says Reddish South in Greater Manchester was the least used station, with 94 entries and exits.",
-          "source": {
-            "name": "Rail Business Daily",
-            "url": "https://news.railbusinessdaily.com/london-liverpool-street-becomes-first-british-railway-station-to-surpass-100-million-entries-and-exits-in-a-year/"
-          }
-        },
-        {
-          "kicker": "Transport",
-          "headline": "Engineers Book Christmas Day Off The Trains, For Themselves; Tinsel Left In The Siding",
-          "satire": "Network Rail will be working on the tracks over Christmas Day and Boxing Day, which means the most festive thing on the line will be a hi-vis jacket. There is something very British about the railway taking a long look at itself exactly when nobody is going anywhere. Terry is out in a woolly hat reporting live from a signal box with a mince pie. Reggie has a rail pass for Christmas Day, my old son, valid on a very specific stretch of carpet.",
-          "real": "Railway UK reports that Network Rail is investing over £4 million in the North West, with most of the work on Christmas Day and Boxing Day. It says the works include £1 million for platforms at Crewe station and £1.7 million of track upgrades at Longsight.",
-          "source": {
-            "name": "Rail UK",
-            "url": "https://railuk.com/rail-news/north-west-rail-routes-open-this-christmas-but-upgrades-further-afield"
-          }
-        },
-        {
-          "kicker": "Groceries",
-          "headline": "Aldi Delivers By Deliveroo To Forty-Six More Stores; Rider Now Knows Exactly Where The Middle Aisle Is",
-          "satire": "Aldi has added forty-six more stores to its Deliveroo service, which means the famous middle aisle is now available in the comfort of your own front room. Someone is about to order a kayak and a tin of beans in a single click and be delighted with both. Terry has ordered one of everything and is waiting at the door in a dressing gown. Reggie is offering a delivery service for the middle aisle itself, my old son, minus the middle.",
-          "real": "Retail Gazette reports that Aldi is expanding its Deliveroo service to 46 more UK stores, bringing it to 54 locations. It says customers can order around 2,000 Aldi products through the Deliveroo app, with plans to go nationwide in early 2027.",
-          "source": {
-            "name": "Retail Gazette",
-            "url": "https://www.retailgazette.co.uk/blog/2026/11/aldi-ramps-up-deliveroo-comeback-with-46-more-stores/"
-          }
-        },
-        {
-          "kicker": "Money",
-          "headline": "Which? Finds Bills Could Fall By Up To £429; Nation Hovers Near The Switch Button, Not Quite Pressing",
-          "satire": "A survey says switching or haggling could cut broadband, TV and mobile bills by up to four hundred and twenty-nine pounds a year, and the nation has agreed to think about it after the next episode. Everyone has the best intentions and a contract renewal email they swear they will open soon. Terry has rung his provider and is currently on hold with a tune he now loves. Reggie offers a full haggling service, my old son, with a small fee for every pound I save you.",
-          "real": "ISPreview reports that Which? surveyed 5,014 adult consumers who had haggled or switched in the past year. It says customers who switched broadband, TV and mobile together could make combined savings of up to £429 a year.",
-          "source": {
-            "name": "ISPreview",
-            "url": "https://www.ispreview.co.uk/index.php/2026/11/broadband-tv-and-uk-mobile-bills-could-fall-by-up-to-429-via-switching-or-haggling.html"
-          }
-        },
-        {
-          "kicker": "Weather",
-          "headline": "Cornwall Gets Frost, Sun, Then A Wet Weekend; Nation Declares It Typical",
-          "satire": "The south west is looking at frost and fog patches overnight, a cold dry start on Saturday, and then rain and gusty wind rolling in, so the weekend has booked a sunny spell as a warm-up act. Anyone planning a walk has been given about four hours of fair warning and the lonely hope of a good coat. Terry is out in wellies, forecasting from a very big puddle. Reggie has a brolly, one careful owner, slightly inside out, going cheap, my old son.",
-          "real": "CornishStuff reports that the Met Office forecast for the South West has frost and fog patches overnight, with a Saturday (21 November) high of 8°C and heavy rain and gusty winds pushing in later in the day. It says Sunday (22 November) is the wet day.",
-          "source": {
-            "name": "CornishStuff",
-            "url": "https://cornishstuff.com/weather/cornwall-weather-friday-20-november-frost-before-a-wet-weekend/"
-          }
-        }
-      ],
-      "terry": "And that’s the news, ladies and gentlemen, twelve stories today and every one rooted in something real! Whisky in flavours, trains in colours and one station with a lot of room to stretch out. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
-      "reggie": "Twelve stories, my old son, and I have sent you an invoice for the lot of them, payable at your convenience, which is to say never. Big type is invention, the boxes are gospel, and my fee is a gingerbread whisky, a nice little earner. Mind how you go."
     }
   ]
 }
