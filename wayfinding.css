@@ -21,3 +21,13 @@ header.site.press-menu .press-group .press-list a{border-bottom:1px solid #14141
   .press-list{position:static;box-shadow:none;width:100%;border:0;border-left:4px solid var(--red);padding:3px 12px;max-height:none;grid-template-columns:repeat(2,minmax(0,1fr))}
   header.site.press-menu .wrap{column-gap:6px}
 }
+
+/* One accent colour per section. News keeps the house red. */
+body.library-page,body.bookpage{--red:#0f6e6a}
+body:has(nav.main a[href="gaming.html"][aria-current=page]),body:has(nav.main a[href="arcade.html"][aria-current=page]),body.playroom{--red:#8a5800}
+body:has(nav.main a[href="office.html"][aria-current=page]){--red:#22409a}
+body:is(.library-page,.bookpage,.playroom) header.site.press-menu nav.main :is(a,button):is(:hover,[aria-current],.section-current,[aria-expanded=true]),
+body:has(nav.main a:is([href="gaming.html"],[href="office.html"])[aria-current=page]) header.site.press-menu nav.main :is(a,button):is(:hover,[aria-current],.section-current,[aria-expanded=true]){color:var(--red)}
+/* Tap sounds switch */
+.wgw-sound{margin-left:auto;min-width:42px;min-height:40px;font:18px/1 system-ui,sans-serif;background:var(--card);border:2px solid var(--ink);cursor:pointer;padding:0 8px}
+.wgw-sound[aria-pressed=true]{background:#ffd54a}

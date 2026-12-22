@@ -105,3 +105,59 @@
     box.append(details);
   });
 })();
+
+/* Short tap sounds, made in the browser. Off until the visitor turns them on. */
+(function () {
+  'use strict';
+  const here = location.pathname.split('/').pop() || 'index.html';
+  const AC = window.AudioContext || window.webkitAudioContext;
+  if (!AC || ['music.html','radio.html'].includes(here)) return;
+  let on = false, ctx;
+  try { on = localStorage.getItem('wgw-sound') === 'on'; } catch (e) {}
+  const kind = /tribunal/.test(here) ? 'gavel' : /cats/.test(here) ? 'chirrup' : /invoices/.test(here) ? 'till' : 'tap';
+  function tone(type, from, to, at, length, loud) {
+    const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime + at;
+    o.type = type;
+    o.frequency.setValueAtTime(from, t);
+    o.frequency.exponentialRampToValueAtTime(to, t + length);
+    g.gain.setValueAtTime(loud, t);
+    g.gain.exponentialRampToValueAtTime(0.001, t + length);
+    o.connect(g).connect(ctx.destination);
+    o.start(t); o.stop(t + length);
+  }
+  const sounds = {
+    tap: () => tone('triangle', 620, 420, 0, 0.07, 0.12),
+    gavel: () => { tone('square', 180, 60, 0, 0.12, 0.2); tone('square', 160, 55, 0.16, 0.14, 0.2); },
+    chirrup: () => { tone('sine', 520, 900, 0, 0.11, 0.14); tone('sine', 700, 1100, 0.12, 0.12, 0.12); },
+    till: () => { tone('sine', 1320, 1300, 0, 0.25, 0.12); tone('sine', 1760, 1740, 0.09, 0.45, 0.12); }
+  };
+  function play() {
+    ctx = ctx || new AC();
+    if (ctx.state === 'suspended') ctx.resume();
+    sounds[kind]();
+  }
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'wgw-sound';
+  function label() {
+    button.textContent = on ? '\u{1F50A}' : '\u{1F507}';
+    button.title = on ? 'Turn tap sounds off' : 'Turn tap sounds on';
+    button.setAttribute('aria-label', 'Tap sounds');
+    button.setAttribute('aria-pressed', String(on));
+  }
+  button.addEventListener('click', () => {
+    on = !on;
+    try { localStorage.setItem('wgw-sound', on ? 'on' : 'off'); } catch (e) {}
+    label();
+    if (on) play();
+  });
+  label();
+  const menu = document.querySelector('header.site .navbtn');
+  if (!menu) return;
+  menu.before(button);
+  // Links leave the page before a sound can finish, so only things that stay put make one.
+  document.addEventListener('click', e => {
+    if (!on || e.target.closest('a, .wgw-sound, input, select, textarea')) return;
+    if (e.target.closest('button, summary, img')) play();
+  }, true);
+})();
