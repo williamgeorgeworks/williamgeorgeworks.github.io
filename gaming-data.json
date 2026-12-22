@@ -1,6 +1,99 @@
 {
   "editions": [
     {
+      "date": "2026-12-22",
+      "title": "A Crackling PS5 Fireplace, Fifty-Four Games For Next Year, A Medieval Shop And A Frame Rate Lock",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Eight stories today, every one dated and sourced; a shorter edition, because we only print the ones we could check.",
+      "stories": [
+        {
+          "kicker": "PlayStation",
+          "headline": "The PS5 Gets A Crackling Fireplace With A Rolling Bauble And Reggie Switches Off The Heating",
+          "satire": "Reggie says a fire with no logs, no coal and no chimney sweep is the finest heating system he has ever been offered, and he is now sitting in front of it in his coat to give the radiators a rest. Terry says his graphics card has been warming the spare room since October and gives off a far more convincing glow, with the fans doing the crackling. Reggie says a real fire is only free if somebody else pays for the electric. Terry goes very quiet and goes to look at his meter. Reggie wins, by a bauble.",
+          "real": "Push Square reported on 20 December that the PS5 has a new animated Welcome Hub wallpaper showing a fireplace with crackling sound effects. Compared with last year's winter wallpaper, it adds a rolling bauble, flashing fairy lights and a DualSense controller.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr-sounds"
+          }
+        },
+        {
+          "kicker": "Sales",
+          "headline": "Sony's January Sale Opens With Seventy-Five Percent Off And Reggie Is Already Queuing In The Hall",
+          "satire": "Reggie says seventy-five percent off is the most beautiful phrase in the English language, after 'and the change is yours', and he has been standing in the hall with his basket since breakfast. Terry says he owns every game on the list already, bought on the morning of release, and has the receipts framed. Reggie says that is a lovely collection of receipts and he will gladly take them off him for the cost of the frames. Terry says Reggie cannot afford a Pro. Reggie says he can, in March, in a sale. Reggie wins, with a tin of change.",
+          "real": "Push Square reported on 18 December that PS Plus members get early access to discounts in the January PS Store sale, which opens to everyone on 21 December. The article lists more than 20 PS5 deals, including Battlefield 6 and Gears of War: Reloaded at 75 percent off and Assassin's Creed Shadows at 60 percent off.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/features/ps-plus-members-should-consider-these-20plus-ps5-deals-before-ps-stores-january-sale"
+          },
+          "link": {
+            "text": "Prices and big games: the arcade",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "Fifty-Four Games Are Already Lined Up For Game Pass In 2027 And Terry Books A Very Long Year Off",
+          "satire": "Terry says fifty-four games is a magnificent year, and that he will buy every one of them on the morning it arrives, at full price, in his dressing gown, on Steam. Reggie says a subscription is a nice little earner for the person subscribing, because the fifty-fourth game costs exactly what the first one did. Terry asks whether anybody will actually play fifty-four games. Reggie says nobody ever has, and that is what makes it a bargain. Terry wins, because he has already started a spreadsheet and Reggie has only started a sulk.",
+          "real": "Pure Xbox published a guide on 19 December listing 54 games announced for Xbox Game Pass in 2027 so far, and says it will be updated as more are announced. Early entries include Armatus on 7 January, Fable on 23 February and Wo Long 2: Wings of Ember on 4 March.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/guides/xbox-game-pass-in-2027-the-full-list-of-everything-announced-so-far"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "A Shop Game Lets You Buy, Sell And Craft For Customers And Reggie Reopens The Market Stall",
+          "satire": "Reggie says buy, sell and craft is the whole of business, and he has been doing it at car boot sales since before Terry had a graphics card. He sends Terry an invoice for managerial advice, medieval. Terry says he picked the game up on the morning it came out, at full price, on the PC, which is the only place a merchant of his standing could trade. Reggie says a merchant of his standing has never knowingly sold anything. Terry says the customers are patient. Reggie says that is not how he remembers customers. Terry wins, with a very small till.",
+          "real": "Pure Xbox reported on 18 December that seven Xbox games launched that day, including Village Merchant, a shop simulation for Xbox Series X|S and PC in which you buy, sell and craft goods for customers. The list also includes E.S.D.E., Dimensionals, Legend of Hand, Outbreak Vengeance, Planet Harvester and Polly the Warrior.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://purexbox.com/news/2026/12/seven-xbox-games-are-releasing-today-including-a-ye-olde-supermarket-simulator-december-18"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "Phone Players Win Twelve Point Eight Billion Levels And Terry And Reggie Lose Count Of The Zeros",
+          "satire": "Terry says a true gamer plays one magnificent game for a thousand hours, not twelve billion tiny ones on a bus. Reggie says twelve billion tiny ones add up to the same thing, only in a queue, for nothing, and he has played exactly one level this year, on the way back from the post office. Terry says that is his whole point. Reggie says no, that is his. They both stop to count the zeros, get different answers and agree to ask each other nothing further. Nobody wins, and nobody is sure who started it.",
+          "real": "PocketGamer.biz reported on 21 December that Zynga's Year in Play 2026 statistics cover 17 of its games. Toon Blast players won more than 12.8bn levels, Color Block Jam players cleared 2.55bn, and 13bn words were played in Words With Friends.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/zynga-reveals-2026-player-stats-across-its-games/"
+          }
+        },
+        {
+          "kicker": "Films",
+          "headline": "Xbox Lines Up A Halo Film And A Warcraft Series And Terry Books A Cinema Seat For Each",
+          "satire": "Terry says he will see the Halo film on the opening night, at the full cinema price, in a seat he has chosen by measuring, and the series afterwards on a screen of at least thirty-two inches. Reggie says the telly will be showing both for nothing some Christmas around 2029, and he has already put his name down for the settee. Terry says a film is just a game you cannot be rubbish at. Reggie says that is the best sort of product there is, because nobody ever asks for the money back. Reggie wins, and gets the settee.",
+          "real": "PocketGamer.biz reported on 21 December that Xbox is expanding its partnership with Skydance to adapt Halo as a feature film and Warcraft as a television series. The article says the deal builds on existing Minecraft and Call of Duty film projects, and that the financial terms were not disclosed.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series/"
+          }
+        },
+        {
+          "kicker": "Merch",
+          "headline": "A Final Fantasy T-Shirt Range Is Coming For The Fortieth Anniversary And Reggie Wears His Games To The Shops",
+          "satire": "Reggie says a T-shirt with a picture on is the cheapest way there is to be a collector, since you can wear the whole shelf and it never needs dusting. Terry says his shelf is a lit display cabinet, and that he will buy the entire range the moment the page changes, so he is refreshing it now. Reggie says the page has no date on it yet. Terry says that is why he is refreshing. Reggie says it will be a fiver by March. Terry wins, by one very loyal pixel.",
+          "real": "GamingHQ reported on 20 December that an upcoming Uniqlo collection will celebrate Final Fantasy's 40th anniversary, with franchise-wide artwork, designs from Final Fantasy VII Remake and Final Fantasy XIV, and a mix of classic pixel art and modern character designs. The article gives no release date or availability details.",
+          "source": {
+            "name": "GamingHQ",
+            "url": "https://gaminghq.eu/2026/12/20/final-fantasy-40th-anniversary-uniqlo-collection/"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "A Climbing Game Adds A Frame Rate Lock On Switch 2 And Terry Locks Onto The Subject",
+          "satire": "Terry says frame rate is his favourite subject in the world, and that a setting called lock is the nicest thing to happen to a menu all year. Reggie says he has never looked at a frame in his life, only at the game, and that the one frame he trusts is a picture frame, bought in a sale. Terry says Reggie's wounded dignity has a very low refresh rate. Reggie says it has a lock on it, same as his wallet. Terry cannot think of a reply. Reggie wins, on a technical.",
+          "real": "Nintendo Everything reported on 18 December that Peak version 3.2.0 is out on Nintendo Switch 2. The update is mostly bug fixes, and its main Switch 2 addition is a frame rate lock in the settings, meant to make gameplay smoother.",
+          "source": {
+            "name": "Nintendo Everything",
+            "url": "https://nintendoeverything.com/peak-3-2-0-update-out-now-patch-notes-fps-lock-on-nintendo-switch-2-and-more/"
+          }
+        }
+      ],
+      "terry": "And that is your Tuesday, my dazzling darlings: a fireplace with a bauble, fifty-four games for next year, a shop with a very small till and a lock for the frame rate! Big type is invented, the boxes are real, and I am off to refresh a page. Back soon!",
+      "reggie": "There you are, my old son: a free fire, a sale with a seventy-five on it and a T-shirt for a rainy day. Keep your coat on and your receipts in a tin. Back soon."
+    },
+    {
       "date": "2026-12-21",
       "title": "A Thirty-Pound Monster Hunt, A Limited-Edition Console, A Dozen Games In Two Minutes And A Controller With Spare D-Pads",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Twelve stories today, every one dated and sourced.",
@@ -3077,59 +3170,6 @@
         }
       ],
       "terry": "And that, ladies and gentlemen, is Sunday, big numbers, bigger maps and a wasteland with cats in it! Everything in the big type is made up, the boxes are real, and I am off to check my place in a queue. Back tomorrow, and do bring a spare chair!",
-      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. The Pro is still on the wish-list and the sale is still just round the corner. Back tomorrow, and bring a pencil."
-    },
-    {
-      "date": "2026-11-21",
-      "title": "Saturday Brings Sale Stickers, Big Numbers And An Awards Night In The Diary",
-      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. A quiet news day, so a short edition.",
-      "stories": [
-        {
-          "kicker": "Switch",
-          "headline": "Black Friday Stickers Arrive On The eShop; Every Wallet In The Land Looks At The Ceiling",
-          "satire": "Reggie has been refreshing the page since breakfast with a notebook and a very small pencil, and says a sale is just a present that arrives wearing a price tag. Terry says he bought both games on the day they came out and now considers the difference a donation to the arts. Reggie asks which arts. Terry names a wall, then a sofa, then goes quiet. Reggie wins, mainly because he is still smiling and Terry is checking his receipts.",
-          "real": "Nintendo Everything's report of 19 November says the Nintendo eShop Black Friday sale is live with discounts on Switch 2 and Switch games. It lists Kirby and the Forgotten Land - Nintendo Switch 2 Edition + Star-Crossed World at $55.99 (was $79.99) and Mario + Rabbids Sparks of Hope on Switch at $14.99 (was $59.99).",
-          "source": {
-            "name": "Nintendo Everything",
-            "url": "https://nintendoeverything.com/nintendo-launches-2026-black-friday-eshop-sale-full-list-of-switch-2-and-switch-deals/"
-          },
-          "link": {
-            "text": "Prefer your bargains free? Have a go on the Arcade.",
-            "url": "arcade.html"
-          }
-        },
-        {
-          "kicker": "Sales",
-          "headline": "Japan's Weekly Numbers Land; Terry Reads Them Out Like Lottery Balls",
-          "satire": "Terry announces the Switch 2 figure as though it were the jackpot, with a drum roll he provides himself, then asks whether his Steam Deck can be counted in the next one for being very special. Reggie says Japan keeps its own list and nobody has asked for his sofa's opinion either. They argued over whether a number is more exciting read aloud. Nobody wins, but the drum roll got a standing ovation from the cat.",
-          "real": "Nintendo Everything reports Famitsu's figures for 9 to 15 November in Japan: Switch 2 hardware sold 42,402 units, against 53,104 the week before, and Zelda: Ocarina of Time was number one in software with 86,097 units.",
-          "source": {
-            "name": "Nintendo Everything",
-            "url": "https://nintendoeverything.com/famitsu-sales-11-9-26-11-15-26-zelda-ocarina-of-times-second-week-of-sales-are-in/"
-          }
-        },
-        {
-          "kicker": "Charts",
-          "headline": "A Whole Top 30 Gets Published; Reggie Prints It Out To Read In The Bath",
-          "satire": "Reggie says a list of thirty games is thirty chances to wait for a price drop, and has pencilled a bargain next to every line. He sends Terry an imaginary invoice for the reading. Terry says he owns nine of them already, three twice, and has not yet found time to open any. They argued over whether owning counts as playing. Reggie wins, because his bath is still warm and Terry's Steam library has started sending him sympathy cards.",
-          "real": "Nintendo Everything's Famitsu top 30 for 9 to 15 November in Japan lists Metaphor: ReFantazio debuting at number 2 on Switch 2 with 11,167 units, Mario Kart World at number 13 on Switch 2 with 2,238 units, and Pokemon Pokopia at number 19 with 1,587 units.",
-          "source": {
-            "name": "Nintendo Everything",
-            "url": "https://nintendoeverything.com/famitsu-software-sales-11-9-26-11-15-26-top-30/"
-          }
-        },
-        {
-          "kicker": "Awards",
-          "headline": "Awards Night Gets A Date; Both Hosts Start Choosing Outfits Weeks Early",
-          "satire": "Terry has already voted, on three devices, to be sure, and has booked the good chair with the lumbar support for the live show. Reggie says he will watch from the sofa with a free cup of tea and wait for the winners to turn up in a sale. They argued over what to wear to a living room. Terry wins by arriving in a bow tie, and Reggie concedes after a short, wounded silence and a tea towel worn as a cravat.",
-          "real": "Gematsu reports that voting for The Game Awards 2026 closes on 9 December at 6:00 p.m. PT, and that the show airs live on 10 December from the Peacock Theater in Los Angeles.",
-          "source": {
-            "name": "Gematsu",
-            "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced"
-          }
-        }
-      ],
-      "terry": "And that, ladies and gentlemen, is Saturday, a short one but a sparkling one! Everything in the big type is made up, the boxes are real, and I am off to find which of my three voting devices I used. Back tomorrow, and do wear a bow tie!",
       "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. The Pro is still on the wish-list and the sale is still just round the corner. Back tomorrow, and bring a pencil."
     }
   ]
