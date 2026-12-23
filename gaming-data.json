@@ -1,6 +1,89 @@
 {
   "editions": [
     {
+      "date": "2026-12-23",
+      "title": "Zelda's Hundred And Sixty-Three Million, A Stubborn Hat, A Noodle Outfit, Three Hobbit-Sized Games, A Steam Deck Chart, Five Free Demos And Some Very Large Phone Sums",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Seven stories today, every one dated and sourced; a shorter edition, because we only print the ones we could check.",
+      "stories": [
+        {
+          "kicker": "Nintendo",
+          "headline": "The Zelda Series Passes One Hundred And Sixty-Three Million Copies And Terry Looks Under The Sofa For His",
+          "satire": "Terry says a hundred and sixty-three million is the loveliest number he has ever heard, and that he bought at least one of them on the morning it came out, at full price, and it is definitely somewhere. Reggie says his was bought in a sale, lent to a neighbour and not seen since, which makes him the only man in Britain with a copy still in circulation. Terry asks how that counts as owning it. Reggie says it counts as a loan with interest. They both search the sofa and find one remote and a biscuit. Reggie wins, on the biscuit.",
+          "real": "Nintendo Life reported on 23 December that the Legend of Zelda series has sold over 163 million copies worldwide, a figure taken from the synopsis on the live-action film's official site. The article adds that the Switch 2 remake of Ocarina of Time sold over 5 million copies in four days, and that the film is due in theatres on 30 April 2027.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "Pokopia Gets A Patch For A Stubborn Headpiece And Terry Checks That His Own Hat Still Comes Off",
+          "satire": "Terry says a professor who cannot take his hat off is a matter for the highest authority, and that he would have fitted the fix before the professor noticed. Reggie says the cure is pressing one button, which makes it the only bargain in the whole game. Terry says on a PC somebody would have made a mod by teatime. Reggie says a hat is not a mod, it is a hat, and he has worn the same one to every sale since spring. They both try theirs. Both come off. Reggie wins, with a tug and a lovely bit of hair.",
+          "real": "Nintendo Life reported on 23 December that Pokémon Pokopia has a version 3.0.1 patch, released on 22 December. It fixes three issues, including a headpiece that could become impossible to remove from Professor Tangrowth; players who already gave it away can approach him and press the Y Button to take it off.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-1-here-are-the-full-patch-notes"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "Pragmata On PS5 Gets Free Cup Noodle Outfits And Reggie Checks The Cupboard For A Matching Lunch",
+          "satire": "Reggie says a free outfit with an emergency noodle attached is the finest offer of the year, and that he claimed it before the kettle had boiled. Terry says he bought the game on release morning, at full price, and would like to know if his noodles come with it. Reggie says the outfit is free and the noodles are a nice little earner, and that he will let him have a pot at cost. Terry says a master race does not pay cost. Reggie says a master race can eat its own lunch, then. Terry wins, because his kettle was already on.",
+          "real": "Push Square reported on 22 December that a free Pragmata DLC for PS5 dresses one of the game's lead characters in two Nissin Cup Noodle outfits, and that a second lead character gets an emergency Cup Noodle attached to his suit. Players can claim it from the PS Store.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/pragmatas-diana-becomes-a-cup-noodle-in-ps5s-best-free-dlc-of-2026"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "Three Games Join PS Plus Extra In The Last Update Of 2026 And Reggie Counts Every One As Free",
+          "satire": "Reggie says three games arriving for no extra money is the nicest sentence in the English language, and that he has cleared a shelf for them, a shelf he does not own. Terry says one of them is a hobbit's quiet life, and that he will play it on release day at full price on principle, in a very comfortable chair. Reggie says a hobbit's quiet life is his own life exactly and he has the slippers. Terry says six games leave in January, so Reggie has under a month and a lot of hobbit. Terry wins, with a calendar.",
+          "real": "Push Square reported on 22 December that LEGO Party, Marvel Cosmic Invasion and Tales of the Shire: A Lord of the Rings Game are available in PS Plus Extra in the final update of 2026, for subscribers in the UK, USA and Japan. The article says other regions had their update the previous week, and that six games, including Resident Evil Village, leave on 19 January 2027.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/3-new-ps-plus-extra-games-available-now-in-final-update-of-2026"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "Slay The Spire 2 Tops The Steam Deck Chart For The Week And Terry Takes The Credit",
+          "satire": "Terry says the chart is his chart, since he owns all five games in the top five and has played one of them for most of December. Reggie says a handheld that plays a card game has found its calling, and asks whether the cards come in a sale. Terry says the cards are the sale. Reggie sends Terry an invoice for services as chart consultant, backdated, payable in Steam credit. Terry says he spent all of that in the autumn. Reggie wins, with a receipt for nothing at all.",
+          "real": "Digital Citizen reported that Slay the Spire 2 was the most played Steam Deck game for 14 to 20 December, followed by Path of Exile 2, Hollow Knight: Silksong, The Binding of Isaac: Rebirth and Stardew Valley. Drunken Goddess Reflux debuted in sixth place, ahead of Cyberpunk 2077 and Red Dead Redemption 2.",
+          "source": {
+            "name": "Digital Citizen",
+            "url": "https://www.digitalcitizen.life/slay-the-spire-2-leads-the-most-played-steam-deck-games-for-december-14-to-december-20/"
+          },
+          "link": {
+            "text": "Seen Off: our own card game on the pier",
+            "url": "slay-the-pier.html"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "Five Big Free Demos Arrive On Xbox Series X|S And Terry Samples Every One Out Of Order",
+          "satire": "Reggie says a free demo is the only honest shop in the business: you try it, go home and have lost nothing but an afternoon. He has no Xbox, but he knows a man with one and a spare Tuesday. Terry says he does not do demos, he buys on release day, unseen, as a matter of honour. Reggie says honour is a lovely thing to have on a receipt. Terry says he has just played all five on his PC in the wrong order, to be safe. Nobody wins, but the kettle does get put on.",
+          "real": "Pure Xbox reported on 21 December that five major free demos are available on Xbox Series X|S: Stranger Than Heaven, Exodus, Ace Combat 8: Wings of Theve, Inazuma Eleven: Victory Road and Panzer Dragoon Zwei: Remake. It also lists six other new demos on the Xbox Store.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/12/five-major-free-demos-are-now-available-to-download-on-xbox-series-xs"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "The Top New Mobile Games Of 2026 Add Up To A Very Large Number And Reggie Asks Where The Point Nine Went",
+          "satire": "Reggie says the first-placed game made ninety-four point nine million dollars and he would like to know where the point nine went, because he would start there. Terry says a phone is a fine place for a game and a dreadful place for a master race. Reggie says his own phone earnings this year are nil and he is thrilled with the discipline. Terry says nil is also what his bank says after release day. They compare totals, agree to compare nothing further, and Terry's phone buzzes. Nobody wins.",
+          "real": "PocketGamer.biz reported on 21 December that the top 15 new mobile games of 2026 earned $867.6m between 1 January and 15 December, according to AppMagic data. Last Asylum: Plague came first with $94.9m, and four of the 15 came from outside Asia, including two from Türkiye.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/asia-dominates-as-trkiye-breaks-into-mobiles-most-lucrative-new-games-in-2026/"
+          }
+        }
+      ],
+      "terry": "And that is your Wednesday, my dazzling darlings: a hundred and sixty-three million Zeldas, a hat that will not budge, a noodle outfit and five demos in the wrong order! Big type is invented, the boxes are real, and I am off to check the sofa again. Back soon!",
+      "reggie": "There you are, my old son: a free noodle, three games for nothing and a pot of phone money with a point nine missing. Keep your slippers on and your receipts in a tin. Back soon."
+    },
+    {
       "date": "2026-12-22",
       "title": "A Crackling PS5 Fireplace, Fifty-Four Games For Next Year, A Medieval Shop And A Frame Rate Lock",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Eight stories today, every one dated and sourced; a shorter edition, because we only print the ones we could check.",
@@ -3040,137 +3123,6 @@
       ],
       "terry": "And that, ladies and gentlemen, is Monday: bargains, a chart, a long evening and seven brave launches! Everything in the big type is made up, the boxes are real, and I have a day-one queue to join. Back tomorrow, and do bring a spare chair!",
       "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. The Pro stays on the wish-list and the sale stays just round the corner. A short one today, but quality over quantity, and no extra charge. Back tomorrow."
-    },
-    {
-      "date": "2026-11-22",
-      "title": "Sunday Brings Giant Numbers, Free Maps, A Wasteland Full Of Cats And A Queue For A Machine",
-      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "Xbox",
-          "headline": "Xbox's Black Friday Sale Offers Over Two Thousand Games; Reggie Needs A Bigger Notebook",
-          "satire": "Reggie has ruled a fresh page into columns headed Wait, Wait Longer and Surely Cheaper Tomorrow. Terry says a sale is merely a day-one price that has lost its nerve, and he will not be buying a thing, at least not until the third pop-up. Reggie points out the notebook is already full. Terry offers him a spare one, priced at full whack, naturally. Reggie accepts it with great dignity, and Terry has to ask where his own wallet went. Draw.",
-          "real": "Pure Xbox reported on 19 November that the Xbox Black Friday Sale 2026 discounts over 2,000 titles and runs until 2 December. It lists Dead Space at £6.99 (90% off) and Cyberpunk 2077 Ultimate Edition at £25.99 (60% off).",
-          "source": {
-            "name": "Pure Xbox",
-            "url": "https://www.purexbox.com/news/2026/11/deals-xbox-black-friday-sale-2026-now-live-2000plus-games-discounted"
-          },
-          "link": {
-            "text": "Prefer your bargains free? Have a go on the Arcade.",
-            "url": "arcade.html"
-          }
-        },
-        {
-          "kicker": "Sales",
-          "headline": "A Single Day's Sales Figure Arrives With So Many Noughts It Needs A Second Line",
-          "satire": "Terry reads the number out slowly, in the voice of a man announcing a lottery, and loses count after the word billion. Reggie says that for that kind of money he would at least expect the game to come with a free sausage roll, and sends Terry a small imaginary invoice for the arithmetic. Terry insists he personally contributed at full price, on day one, and deserves a plaque. Reggie wins, because the plaque turns out to cost extra.",
-          "real": "Pure Xbox reported on 20 November that Take-Two's company estimates put GTA 6 day-one retail sales at $3.79 billion, and that Take-Two says 32.5 million units were sold before release.",
-          "source": {
-            "name": "Pure Xbox",
-            "url": "https://www.purexbox.com/news/2026/11/gta-6-smashes-multiple-sales-records-and-earns-xbox-series-s-praise-in-first-24-hours"
-          }
-        },
-        {
-          "kicker": "PlayStation",
-          "headline": "Launch Day Playtime Gets Counted In Minutes, And Several Sofas File A Complaint",
-          "satire": "Reggie announces the PS5 figure with a hand on his heart and says his own sofa now has a permanent dent in the shape of a nice little earner. Terry says on his Steam Deck the clock simply stops being interesting. They compare minutes. Terry loses count, Reggie loses feeling in his left leg, and a cat sits on the calculator. Nobody wins, apart from the sofa, which has requested a day off.",
-          "real": "Push Square quoted Circana data that 61% of US PS5 players active on 19 November engaged with GTA VI. It says PS5 players averaged 513 minutes that day, and Xbox players 494.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/news/2026/11/61percent-of-all-us-ps5-owners-played-gta-6-on-launch-day-averaging-8-hours"
-          }
-        },
-        {
-          "kicker": "GTA 6",
-          "headline": "The Official Map Goes Free And Printable; A Great Many Hallways Brace For Wallpaper",
-          "satire": "Terry has already printed it at poster size and pinned it above his rig, next to a smaller map of where he keeps his other maps. Reggie says free is the finest price there is and takes six copies, one for the bath. They argue about whether a map you cannot fold back properly counts as a map. Reggie wins on a technicality: it was free, and Terry's printer has now run out of ink out of sheer excitement.",
-          "real": "Pure Xbox reported on 19 November that the official GTA 6 map is free to download from Rockstar's GTA 6 website, with a printable option. It says the physical edition does not include a map, and that Rockstar says a physical map will be available at the Rockstar Store shortly after launch.",
-          "source": {
-            "name": "Pure Xbox",
-            "url": "https://www.purexbox.com/news/2026/11/the-official-gta-6-map-is-now-available-to-download-for-free"
-          },
-          "link": {
-            "text": "A caper of our own: Grand Theft Kitty.",
-            "url": "grand-theft-kitty.html"
-          }
-        },
-        {
-          "kicker": "PlayStation",
-          "headline": "Next Week's PS5 Releases Include Cricket In November, Because Why Not",
-          "satire": "Reggie points out that cricket in late November is the sort of thing only a very confident game would try, and adds both Plus games to his list of things to wait for. Terry says the season is a state of mind and he will play it on a drizzly Tuesday in his dressing gown at full price. They argue about whether it counts as sport indoors. Terry wins, after Reggie realises he has not seen the grass in weeks.",
-          "real": "Push Square's guide of 21 November lists seven new PS5 games releasing between 23 and 27 November. It also lists four PS Plus Extra games arriving on 24 November: Cricket 26, Like a Dragon: Pirate Yakuza in Hawaii, MotoGP 26 and Trepang2.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/guides/these-11plus-ps5-and-ps-plus-games-are-coming-out-next-week-23rd-29th-november"
-          }
-        },
-        {
-          "kicker": "Cats",
-          "headline": "A Wasteland Full Of Cats Announced; The Entire Internet Reaches For A Magnifying Glass",
-          "satire": "Terry says it is plainly the greatest hidden-object game of all time and he will find every cat on launch day. Reggie says he has been finding cats in his airing cupboard for years and nobody ever paid him. They search the room together. Reggie finds two, Terry finds one under his own chair, and the cats find the biscuit tin. Reggie wins, mainly because he is still counting and Terry has gone to look under the sofa.",
-          "real": "Pure Xbox reported on 20 November that Bethesda and Xbox announced A Wasteland Full of Cats, a Fallout-inspired game made with the developers of A Building Full of Cats. It says Bethesda's post mentions a partnership with a pet-rescue campaign supporting pets in need.",
-          "source": {
-            "name": "Pure Xbox",
-            "url": "https://www.purexbox.com/news/2026/11/new-official-fallout-inspired-game-announced-and-its-unlike-anything-wed-ever-expected"
-          },
-          "link": {
-            "text": "More cat capers: Grand Theft Kitty.",
-            "url": "grand-theft-kitty.html"
-          }
-        },
-        {
-          "kicker": "Switch",
-          "headline": "Smash, Tomodachi Life And Mario Kart Share The Podium; Minecraft Brings A Spade",
-          "satire": "Terry reads the top four out like a medal ceremony, bowing to each one in turn, and says the rest of the world is basically spectators. Reggie says every one of those games has been in a sale at some point and he has the receipts, all pencilled. Terry says Smash being number one on a Saturday is a sign of the times. Reggie asks which times. Terry has no answer, and hands over the tea instead.",
-          "real": "Nintendo Everything's Switch eShop charts for 21 November list Super Smash Bros. Ultimate at number 1 on the All Games chart, then Tomodachi Life: Living the Dream, Mario Kart 8 Deluxe and Minecraft. Pokemon FireRed leads the Download-Only chart.",
-          "source": {
-            "name": "Nintendo Everything",
-            "url": "https://nintendoeverything.com/nintendo-switch-eshop-charts-november-21-2026/"
-          }
-        },
-        {
-          "kicker": "PC",
-          "headline": "The Steam Machine Waiting List Closes For One Model; Terry Checks His Place In The Queue",
-          "satire": "Terry has been refreshing the page since breakfast and is not at all worried, he says, because he has the best seat in the queue, probably. Reggie says a waiting list is the finest tradition in the land and nobody gets stuff cheaper by standing still. Terry says some of us are happy to wait for the very best. Reggie asks how long. Terry says forever, and starts pricing a stool. Draw, and Reggie's offered him a flask.",
-          "real": "PC Gamer reported on 19 November that Valve has closed the waitlist for the 2TB Steam Machine. It says reservations for the 512GB model are fulfilled with stock remaining, and that Valve says prices could rise.",
-          "source": {
-            "name": "PC Gamer",
-            "url": "https://pcgamer.com/hardware/steam-machines/valve-may-raise-steam-machine-prices-yet-again-memory-and-storage-costs-continue-to-increase-at-unprecedented-levels"
-          }
-        },
-        {
-          "kicker": "Mobile",
-          "headline": "Pokemon TCG Pocket Adds Limited Battle Events; Terry Is Told To Pack Lighter",
-          "satire": "Terry says restrictions on deck-building are an insult to a man of his collection, and builds a deck containing every card he owns plus a spare. Reggie says rules are a nice little earner for anyone who can follow them, and builds one from three cards in his dressing gown pocket. The events begin. Terry is disqualified for bringing a suitcase. Reggie wins on the rules, and Terry challenges him to a rematch that has no rules.",
-          "real": "The Pokemon Blog reported on 19 November that Pokemon TCG Pocket is adding Limited Battle Events with the Dual Fusion release. It says the events restrict which cards players can use, and that players can earn promo packs and Mega Mewtwo X accessories.",
-          "source": {
-            "name": "The Pokemon Blog",
-            "url": "https://pokemonblog.com/2026/11/19/pokemon-tcg-pocket-introduces-limited-battle-events-with-dual-fusion"
-          }
-        },
-        {
-          "kicker": "Mobile",
-          "headline": "Community Day Brings A Pawn To Pokemon GO; Every Chess Pun In Britain Gets Dusted Off",
-          "satire": "Terry has been out since two with a bag of snacks, announcing he is the king of this particular board. Reggie says he stayed in, and a pawn is only valuable once it has reached the other side, preferably by bus. Terry says that is chess, not Pokemon. Reggie says he knows, and takes the last snack anyway. Reggie wins, on a technicality, mostly because he is not out in the rain.",
-          "real": "Nintendo Wire's guide of 20 November says the November Pokemon GO Community Day was on Saturday 21 November from 2 p.m. to 5 p.m. local time, featuring Pawniard. It lists 2x Candy for catching Pokemon and a paid Special Research called Once a Pawn a Time at about $2.",
-          "source": {
-            "name": "Nintendo Wire",
-            "url": "https://nintendowire.com/guides/pokemon-go/community-day-for-november-21st-2026"
-          }
-        },
-        {
-          "kicker": "Reviews",
-          "headline": "Four Magazine Reviewers Agree So Neatly That Eight Appears Four Times In A Row",
-          "satire": "Terry says four eights in a row is the sort of unanimity you only get from a very gifted panel, and he is going to mention it at dinner. Reggie says four reviewers agreeing is the nearest thing to a miracle since the last time the bus was on time. Terry asks for a recount. Reggie sends in an imaginary invoice for the arithmetic. They add it up anyway. Terry wins, his sums being the only ones that came out even.",
-          "real": "Nintendo Everything's Famitsu review scores of 21 November list Mix Dunk: King of Basketball at 8, 8, 8 and 8 and Taxi Chaos 2 at 7, 7, 6 and 7. It says each game is scored by four reviewers.",
-          "source": {
-            "name": "Nintendo Everything",
-            "url": "https://nintendoeverything.com/famitsu-review-scores-november-21-2026/"
-          }
-        }
-      ],
-      "terry": "And that, ladies and gentlemen, is Sunday, big numbers, bigger maps and a wasteland with cats in it! Everything in the big type is made up, the boxes are real, and I am off to check my place in a queue. Back tomorrow, and do bring a spare chair!",
-      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. The Pro is still on the wish-list and the sale is still just round the corner. Back tomorrow, and bring a pencil."
     }
   ]
 }
