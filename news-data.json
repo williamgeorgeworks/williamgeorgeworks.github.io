@@ -1,6 +1,125 @@
 {
   "editions": [
     {
+      "date": "2026-12-24",
+      "title": "Maxxed-Out Trees, A £2.9 Million Minute, Presents Returned Before Lunch, 8p Veg, A Boxing Day Chill, Free New Year Data, A Very Long Walk Round London And 800,000 Pie Sniffers",
+      "standfirst": "Eleven for your Christmas Eve. One short of the twelve we aim for, because the checked, recent, harmless nonsense of the last four days thinned out as the news took its coat off for the holidays, and nothing grim or shaky gets in to make up the numbers. The nonsense sits on top; the checked bit sits in the box.",
+      "stories": [
+        {
+          "kicker": "Telly",
+          "headline": "Fifteen Christmas TV Specials Have Been Listed, Which Is Roughly Fourteen More Than Anyone Can Fit In Around The Napping",
+          "satire": "A list of fifteen festive specials has appeared, and the arithmetic is unforgiving: the average household has one free evening, a sofa with a dent in it, and a firm commitment to falling asleep during the good bit. Families will now negotiate the viewing schedule with the gravity of a trade treaty, and the remote control will be treated as a sceptre. Somewhere a tin of biscuits is quietly the real star of the night.",
+          "real": "PinkNews published a list on 20 December of 15 Christmas TV specials across the BBC, ITV and Channel 4, including Carols from King's on BBC Two at 5:45pm on Christmas Eve and a hand-drawn animation on Channel 4 at 7:40pm on Christmas Day.",
+          "source": {
+            "name": "PinkNews",
+            "url": "https://www.thepinknews.com/2026/12/20/christmas-tv-specials-2026-uk/"
+          }
+        },
+        {
+          "kicker": "Culture",
+          "headline": "One In Three Britons Has Embraced 'Christmas Maxxing', And Somewhere A Second Tree Is Being Carried Up The Stairs With Great Dignity",
+          "satire": "A poll suggests a third of the country has gone bigger, bolder and earlier with the decorating, and more than a quarter plan at least two trees. The nation has divided into Team Bold and Team Beige, and the great baubles-per-branch debate is expected to be settled by Boxing Day, or by whoever is holding the extension lead. Somewhere a loft ladder has been asked to do far more than it signed up for.",
+          "real": "AFP reported on 22 December that a survey of 2,000 British adults, commissioned by confectionery brand Celebrations, found a third had embraced the 'Christmas maxxing' trend of earlier, bigger, bolder decorating, and 27% planned at least two trees.",
+          "source": {
+            "name": "Malay Mail (AFP)",
+            "url": "https://www.malaymail.com/news/life/2026/12/22/five-trees-or-tasteful-beige-britons-split-over-christmas-maxxing-as-tree-style-wars-heat-up/247975"
+          }
+        },
+        {
+          "kicker": "Shops",
+          "headline": "Christmas Eve Shoppers Are Forecast To Spend £2.9 Million A Minute, Faster Than Anyone Can Find The Sellotape",
+          "satire": "A forecast says the nation will hand over about £2.9 million every minute today, a rate at which the tills will need a lie-down before the carols have finished. Most of it will be spent by people who swore in November that this year they were definitely going to be organised. Somewhere a shop assistant is rehearsing a gentle smile and the words 'that was the last one'.",
+          "real": "Retail Times reported on 22 December, citing VoucherCodes.co.uk's 2026 Shopping for Christmas report, that Christmas Eve spending is forecast at £1.52bn, up 8%, or about £2.9m a minute, with 13.4m shoppers in store and 2.3m online.",
+          "source": {
+            "name": "Retail Times (VoucherCodes.co.uk report)",
+            "url": "https://retailtimes.co.uk/christmas-eve-sales-to-jump-8-to-1-52bn-vouchercodes-co-uk-reports/"
+          }
+        },
+        {
+          "kicker": "Gifts",
+          "headline": "Christmas Day Parcels Heading Back Through The Returns Network Rose 60% Last Year, So Some Presents Never Reached The Pudding",
+          "satire": "Last Christmas a growing number of presents were on their way back before the pudding had been served, which is either remarkably efficient or a very firm review of a jumper. The unwrap-and-return pipeline now moves at relay-race speed, with a novelty slipper as the baton. Somewhere a gift receipt is being tucked into a card with the confidence of a parachute.",
+          "real": "Retail Times reported on 23 December, citing ReBound Returns data, that 3,274 parcels were scanned into its returns network on Christmas Day 2025, up 60% on 2024, and 35,111 returns were registered that day, up 21%.",
+          "source": {
+            "name": "Retail Times (ReBound Returns data)",
+            "url": "https://retailtimes.co.uk/christmas-day-parcel-returns-surge-60-as-consumers-unwrap-and-return/"
+          }
+        },
+        {
+          "kicker": "Family",
+          "headline": "Christmas Eve Boxes Could Be A £208 Million Business, A Lot For A Container Whose Contents Are Mostly Pyjamas And Hope",
+          "satire": "A commercial waste firm's sums suggest Britain could be spending up to £208 million a year on the box that turns up the night before the big day. Cardboard has rarely been so handsomely rewarded for doing absolutely nothing but sit there looking festive. Somewhere a parent is pricing up a second, smaller box to go inside the first, purely for symmetry.",
+          "real": "Retail Times reported on 22 December that research from Divert.co.uk estimates up to £208m could be spent on Christmas Eve boxes each year, based on about 5 million UK families and an average of £41.56 per box from a 2024 study.",
+          "source": {
+            "name": "Retail Times (Divert.co.uk research)",
+            "url": "https://retailtimes.co.uk/brits-could-spend-208-million-on-christmas-eve-boxes-this-year/"
+          }
+        },
+        {
+          "kicker": "Food",
+          "headline": "Seven Christmas Vegetables Cost 8p In One Supermarket Promotion, A Price So Low The Swede Feels Undersold",
+          "satire": "Seven kinds of vegetable can be had for 8p at one big supermarket until Christmas Day, which is the sort of number that makes a swede wonder where it all went wrong. The parsnip, meanwhile, has had a tricky year after the hot, dry summer and is understood to be hoping for a quiet Christmas, preferably roasted with a bit of honey. The sprout has, as ever, been asked to say nothing.",
+          "real": "Grocery Gazette reported on 22 December that Tesco's Festive 7 promotion, running until 25 December, cuts seven types of British-grown Christmas veg to 8p, after a hot, dry summer with five heatwaves cut parsnip yields by as much as 70%.",
+          "source": {
+            "name": "Grocery Gazette",
+            "url": "https://www.grocerygazette.co.uk/2026/12/22/tesco-backs-uk-farmers-after-difficult-growing-season/"
+          }
+        },
+        {
+          "kicker": "Weather",
+          "headline": "After A Mild Christmas, Boxing Day Arrives In A Coat At About 9C, With Showers And A Sniff Of Hail Up North",
+          "satire": "The weather has planned a neat three-act structure for the holiday: a mild Christmas Eve, a mild Christmas Day, then a Boxing Day that turns up in a scarf and demands to know who left the window open. Anyone who has gone out in short sleeves to scrape the roasting tin will find the temperature has changed its mind by the first leftover sandwich. A hail cameo in the north completes the cast.",
+          "real": "Heart reported on 23 December, citing the Met Office, that London can expect about 13C on Christmas Eve and 14C on Christmas Day, dropping to highs of about 9C on Boxing Day, with showers that may be heavy and some hail or snow over northern high ground.",
+          "source": {
+            "name": "Heart (Met Office forecast)",
+            "url": "https://www.heart.co.uk/news/weather/christmas-eve-day-forecast-unusual-conditions/"
+          }
+        },
+        {
+          "kicker": "London",
+          "headline": "London Is Switching Off The Whole Transport Network On Christmas Day, And The Elizabeth Line Takes Boxing Day Off Too, So Everyone Gets A Long Walk",
+          "satire": "For one glorious stretch of the festive calendar the capital's transport system will be taking a break, and so, in a sense, will the capital. Londoners will get the rare chance to find out how far anywhere really is when it is measured in streets rather than stops. The Elizabeth line, meanwhile, is having a day off, which is a treat for the trains and an opportunity for sensible shoes.",
+          "real": "Time Out reported on 22 December that the whole TfL network is shut on Christmas Day, the entire Elizabeth line is closed on Boxing Day, almost all mainline stations are shut that day, and St Pancras stays open only for Eurostar.",
+          "source": {
+            "name": "Time Out London",
+            "url": "https://www.timeout.com/london/news/tube-train-tfl-closures-christmas-new-year-2026-elizabeth-line-paddington-122226"
+          }
+        },
+        {
+          "kicker": "Tech",
+          "headline": "EE Is Reportedly Preparing 24 Hours Of Free Mobile Data For New Year, So The Midnight Video Might Finally Send Before Midnight Is Over",
+          "satire": "Reports suggest a full day of free data is heading to a phone near you, which means the fireworks clip might upload before the fireworks have finished. Expect a nationwide outbreak of people holding their phones aloft at midnight, filming the sky in glorious, wobbling, slightly sideways detail. Somewhere a perfectly good memory is about to be replaced by forty-one near-identical videos of a sparkler.",
+          "real": "ISPreview reported on 22 December, citing sources and ahead of any official announcement, that EE is preparing 24 hours of free mobile data, from 6pm on 31 December to 6pm on 1 January, for Pay Monthly consumer customers.",
+          "source": {
+            "name": "ISPreview UK",
+            "url": "https://www.ispreview.co.uk/index.php/2026/12/ee-preps-free-uk-mobile-broadband-data-for-new-year-2027-celebrations.html"
+          }
+        },
+        {
+          "kicker": "Football",
+          "headline": "About 800,000 People Are Expected At English Grounds On Boxing Day, All Of Them Convinced They Can Smell A Pie",
+          "satire": "An estimate puts Saturday's crowd at around 800,000, which is roughly the population of a very large city that has agreed to stand outside in the cold and shout. The pie industry has been informed and is understood to be sitting very still. Somewhere a scarf last seen in February is being aired on a radiator like a small, woolly dignitary.",
+          "real": "Football Ground Guide estimated on 20 December that about 804,240 fans will attend 55 league matches in England on Boxing Day, using each club's average home attendance, with official figures due on 27 December.",
+          "source": {
+            "name": "Football Ground Guide",
+            "url": "https://footballgroundguide.com/news/boxing-day-crowds-2026-around-800000-fans-set-for-english-grounds.html"
+          }
+        },
+        {
+          "kicker": "Running",
+          "headline": "The Last Finisher At A Christmas Day parkrun Took 69 Minutes Last Year, About As Long As A Sprout Takes To Go Cold",
+          "satire": "The trend is clear: the Christmas Day 5k is increasingly a scenic route, a social route and, in some cases, a route that passes the person with the flask. Nobody is racing anyone except possibly a chipolata. Somewhere a person in tinsel has decided that 69 minutes is simply a long, brisk chat with excellent views and a very festive hat.",
+          "real": "LBC published a piece on 21 December by parkrun's chief executive saying nearly 200,000 people took part on Christmas Day last year and more than 400 events are planned this year, and that the last finisher at Bushy Park's Christmas Day event took about 31 minutes in 2004 and 69 minutes last Christmas.",
+          "source": {
+            "name": "LBC (parkrun chief executive's article)",
+            "url": "https://www.lbc.co.uk/article/boss-of-parkrun-love-christmas-day-finishers-getting-slower-opinion-5Hjdpjp_2/"
+          }
+        }
+      ],
+      "terry": "Christmas Eve, you magnificent, tinsel-tangled lot! A third of you have gone full Christmas maxxing and you'll be spending two point nine MILLION pounds every single minute, which is faster than I can say it, and I get paid by the syllable! Boxing Day is coming in a coat, London is switching the whole network off, eight hundred thousand of you are heading to the football for a pie, and there are fifteen telly specials and only one sofa! I am absolutely THRILLED! Stay right there, I've got a second tree to carry up the stairs. Ta-ra!",
+      "reggie": "Christmas Eve paperwork, my old son. One tree, and a second one at a very reasonable trade price. One £2.9 million a minute, and I'll take the minute. One Christmas Eve box, £208 million nationwide, and I only want the cardboard, a nice little earner if ever there was one. Seven vegetables at 8p, and I'll invoice the parsnip for its difficult year. One free day of data, one very long walk across London, and eight hundred thousand pies I never got a cut of. Terry's got the telly. I've got the receipt. No cheques."
+    },
+    {
       "date": "2026-12-23",
       "title": "A Possibly Record-Breaking Warm Christmas, Pre-Loved Presents, Long Closure Lists, Cheaper Fuel, A Darts Break, Office Party No-Shows, Fancy-Dress Swims, Sofa Sport And A Hill That Shuts",
       "standfirst": "Nine for your Wednesday. Fewer than the twelve we aim for, because the checked, recent, harmless nonsense of the last four days ran thin on Christmas Eve Eve, and nothing grim or shaky gets in to make up the numbers. The nonsense sits on top; the checked bit sits in the box.",
@@ -2696,65 +2815,6 @@
       ],
       "terry": "And that's the news, ladies and gentlemen, four stories today, every one rooted in something real! Tins and cartons by the trolley-load, a robot with a gift list, a bear that is just right and paint at your door before you have found the lid-opener. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
       "reggie": "Four stories, my old son, and I have invoiced you for each of them, payable in one medium bear and a tin of something that keeps. Big type is invention, the boxes are gospel, and my fee is thirty minutes' notice, a nice little earner. Mind how you go."
-    },
-    {
-      "date": "2026-11-22",
-      "title": "A Maybe-Freeze, Breakfast In A Bag And A Gingerbread Latte With A Waiting List Of Zero",
-      "standfirst": "Five stories from Terry and Reggie, all drawn from real news of the last few days. Everything in big type is made up. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "Weather",
-          "headline": "Forecasters Mention A Possible Cold Spell, Nation Takes Out A Second Hat Just In Case",
-          "satire": "The Met Office has said another cold spell is possible in a few days, but not certain, and the country has taken this as a binding contract. Somewhere a person has already moved the good gloves from the drawer to the pocket, ahead of schedule and ahead of the weather. Terry has put a scarf on the dog, the cat and a lamp. Reggie is selling shares in a cold snap, my old son, with a full refund if it turns out to be Thursday.",
-          "real": "The Met Office's 10-day trend, published on 19 November, said Friday night into Saturday could bring some of the lowest temperatures of the season so far, with potentially severe frost in parts of Scotland. It added that some model members suggest another colder spell around 24 to 25 November, but said that was far from guaranteed.",
-          "source": {
-            "name": "Met Office",
-            "url": "https://www.metoffice.gov.uk/blog/2026/10-day-trend-cold-and-frosty-before-an-atlantic-battle-develops"
-          }
-        },
-        {
-          "kicker": "Food",
-          "headline": "Breakfast Cereal Now Comes In Grab Bags; Mornings Officially Expected To Be Done At Speed",
-          "satire": "A chocolate chip cereal now comes in little bags you can hold while running for the door, which means breakfast has finally learned to wait on the doorstep with its coat on. Somewhere a person will eat a whole bowl of crunch between the hallway and the bus stop and call it a sit-down meal. Terry has had his in the shower, on purpose. Reggie has a van full of tiny bags, my old son, and a very long, very empty breakfast table to sell alongside them.",
-          "real": "Retail Times reports that Weetabix is launching Crispy Minis Chocolate Chip Grab Bags, in a multipack of four with a 40g portion in each bag. It says they are on shelf at Tesco from November 2026, followed by Asda from December.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/breakfast-is-in-the-bag-with-weetabix-crispy-minis-grab-bags/"
-          }
-        },
-        {
-          "kicker": "Christmas",
-          "headline": "Tesco Lists Three Limited Edition Festive Treats; Shoppers Prepare To Treat Them Like Rare Birds",
-          "satire": "Three limited edition Christmas sweets will appear in 141 Tesco stores, which is a small enough number that someone, somewhere, will call it a heist-level opportunity. The aisle will fall quiet, the trolleys will slow down and a person in a bobble hat will pretend not to be looking at the box. Terry has drawn up a map and a backup map. Reggie has already printed a certificate of authenticity for an empty wrapper, my old son, a nice little earner.",
-          "real": "Retail Times reports that Tesco has secured an exclusive Christmas listing for Polish confectionery brand E.Wedel, with three limited edition products in 141 stores from 24 November. It says each product is priced at £6, or £5 with a Clubcard price during the launch period.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/tesco-secures-an-exclusive-christmas-listing-for-polish-confectionery-brand-e-wedel/"
-          }
-        },
-        {
-          "kicker": "Eating Out",
-          "headline": "Ten Pound Christmas Dinner Returns To Cafe; Gravy Reportedly Delighted To Be Asked Back",
-          "satire": "A supermarket cafe is bringing back a ten pound Christmas dinner, so the full roast-and-trimmings experience can now be had before lunchtime shopping resumes. Somewhere a person will eat a festive meal on a tray, in a coat, beside a pushchair and a bag of satsumas, and feel fully celebrated. Terry will be having two courses and a long think. Reggie offers a premium dinner in his van, my old son, same price, minus the cafe and the dinner.",
-          "real": "Grocery Gazette reports that Morrisons Cafe is launching Christmas dinners from 30 November, with one course costing £10 and two courses with dessert costing £12. It says children's meals cost £6 and £8, and that this is the offer's first return since 2024.",
-          "source": {
-            "name": "Grocery Gazette",
-            "url": "https://www.grocerygazette.co.uk/2026/11/20/morrisons-cafe-launches-10-christmas-dinners/"
-          }
-        },
-        {
-          "kicker": "Culture",
-          "headline": "London Pop-Up Offers Gingerbread Houses And A Free Latte; Visitors Advised To Resist Eating The Architecture",
-          "satire": "A pop-up in London is showing gingerbread houses while handing out a gingerbread flavoured coffee, which creates an awkward moment for anyone who looks at a roof and sees a snack. Somewhere a person will stand reverently before a tiny gingerbread cottage and quietly measure its chimney against their appetite. Terry has promised to look but not touch, and has already touched. Reggie has begun selling planning permission for gingerbread, my old son, with a sticky invoice attached.",
-          "real": "Grocery Gazette reports that Nescafe has opened a London pop-up called Crumbs, Coffee & Co, showing artisan gingerbread houses by a baker. It says visitors get a free Nescafe Gingerbread Flavour Latte, which returns after a ten-year pause.",
-          "source": {
-            "name": "Grocery Gazette",
-            "url": "https://www.grocerygazette.co.uk/2026/11/19/nescafe-opens-london-gingerbread-pop-up/"
-          }
-        }
-      ],
-      "terry": "And that’s the news, ladies and gentlemen, five stories today, every one rooted in something real! A cold snap that may or may not turn up, breakfast on the run, three sweets in 141 shops and a latte that has been away for ten years. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
-      "reggie": "Five stories, my old son, and I have invoiced you for each of them, payable in one very small gingerbread house. Big type is invention, the boxes are gospel, and my fee is a scarf for a lamp, a nice little earner. Mind how you go."
     }
   ]
 }
