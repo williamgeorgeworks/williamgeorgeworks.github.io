@@ -1,6 +1,55 @@
 {
   "editions": [
     {
+      "date": "2026-12-25",
+      "title": "A Capital With No Trains, A Station With No Trains, A £1 Dinner And A Boxing Day Sale On Every Day But Boxing Day",
+      "standfirst": "Four for Christmas Day itself, well short of the twelve we aim for. The news put its feet up for the holiday, much of what was left had already been joked about this week, and anything grim or shaky stays out rather than filling the numbers. The nonsense sits on top; the checked bit sits in the box.",
+      "stories": [
+        {
+          "kicker": "London",
+          "headline": "London Switches Off Every Train, Bus And Tram For Christmas Day, Leaving The Pavement As The Only Line With A Full Service",
+          "satire": "The capital's entire public transport network has taken the day off, which makes the humble pavement the busiest route in London and the only one with no replacement bus. The congestion charge has also gone on holiday, so the roads are blissfully free, though nobody quite knows how to drive on them without a queue to follow. Black cabs have added a festive fee, which is the only thing in London running on time.",
+          "real": "London Travel News reported on 24 December that, according to Transport for London, all 11 Underground lines, the Elizabeth line, Overground, DLR, buses and trams do not run on Christmas Day, the Congestion Charge and ULEZ are suspended on 25 December, and black cabs add a £4 flat festive fee from 8pm on 24 December to 6am on 27 December.",
+          "source": {
+            "name": "London Travel News",
+            "url": "https://londontravelnews.co.uk/disruption/london-transport-shuts-down-on-christmas-day-black-cabs-add-4-surcharge"
+          }
+        },
+        {
+          "kicker": "Rail",
+          "headline": "Birmingham's Biggest Station Stays Open For Five Days With No Trains In It, Making It The Grandest Waiting Room In The Midlands",
+          "satire": "Visitors are welcome to enjoy the high ceilings, the good lighting and the sheer ambition of a departures board with nothing to say. It is the only station where the early train is guaranteed to be exactly as late as the late one. Meanwhile a London terminus has also put a ten-day 'back soon' note on the door, and the whole country has agreed to be very understanding about it, mostly in a coat.",
+          "real": "ITV News reported on 24 December that Birmingham New Street is closed to trains for five days from Christmas Eve while the station building stays open, as the first phase of a three-year, £13 million programme to replace overhead wires, and that no Great Western Railway trains serve London Paddington from Christmas Day to 3 January.",
+          "source": {
+            "name": "ITV News",
+            "url": "https://www.itv.com/news/2026-12-23/christmas-eve-traffic-warning-as-millions-hit-the-roads"
+          }
+        },
+        {
+          "kicker": "Food",
+          "headline": "A Christmas Dinner For Eight Can Be Done For Under Nine Pounds, Roughly The Price Of A Coffee And A Wistful Look At The Pastries",
+          "satire": "The maths is thrilling: about a pound a head, which is less than most people spend on the parking outside their relatives' houses. The small print is a moving feast of its own, because delivery, drinks and pudding are all on a separate invoice, and the gravy will, as ever, be doing a great deal of emotional work. Somewhere a person is already composing a modest speech about how they 'barely tried'.",
+          "real": "PinkNews reported on 23 December that, on prices checked on 15 December, Aldi's £8.25 basket (a 3kg turkey, 7p veg packs and 15 Yorkshire puddings) works out at £1.03 a head for eight diners, Tesco's is £8.47 for eight with a Clubcard, and none of the totals include delivery, drinks or dessert.",
+          "source": {
+            "name": "PinkNews",
+            "url": "https://www.thepinknews.com/2026/12/23/christmas-dinner-four-uk-supermarkets/"
+          }
+        },
+        {
+          "kicker": "Sales",
+          "headline": "The Boxing Day Sale Will Be Held Mostly On Other Days, Like A Birthday Party Postponed To The Following Tuesday",
+          "satire": "Online sales kicked off on Christmas Eve, while the shops themselves are expected to open their doors on the 27th or 28th, leaving Boxing Day as a sort of dress rehearsal with the biscuits. Bargain hunters will now be asked to feel the thrill of the sale on a day with no sale, and then again on the day with. Somewhere a pair of slippers has been on offer for three days and has begun to feel quietly overlooked.",
+          "real": "Britbrief reported on 21 December that Boxing Day falls on Saturday 26 December, that retailers including John Lewis, ASOS, Boots and Next start online sales on Christmas Eve, and that many department stores and chains keep many shops closed on Boxing Day and open physical sales on 27 or 28 December.",
+          "source": {
+            "name": "Britbrief",
+            "url": "https://britbrief.co.uk/business/retail/boxing-day-sales-2026-key-dates-and-best-early-deals.html"
+          }
+        }
+      ],
+      "terry": "MERRY CHRISTMAS, you glorious, gravy-stained, slipper-wearing lot! London has switched off EVERY train, bus and tram, so today's only service is your own two feet, Birmingham has a station with NO TRAINS in it but lovely ceilings, a whole dinner for eight costs about a pound a head, and the Boxing Day sale is happening on every day except Boxing Day! I am absolutely OVERJOYED! Now someone pass the pigs in blankets, and nobody mention the washing-up. Ta-ra!",
+      "reggie": "Christmas Day paperwork, my old son. One empty capital, available for walking, and I'll take the bunions. One grand waiting room, no trains, and a very reasonable cloakroom charge. One dinner for eight at a pound a head, and I'll invoice the gravy for emotional labour. One sale that's rather shy about Boxing Day, a nice little earner if ever there was one. Compliments of the season, and the account is due on Twelfth Night."
+    },
+    {
       "date": "2026-12-24",
       "title": "Maxxed-Out Trees, A £2.9 Million Minute, Presents Returned Before Lunch, 8p Veg, A Boxing Day Chill, Free New Year Data, A Very Long Walk Round London And 800,000 Pie Sniffers",
       "standfirst": "Eleven for your Christmas Eve. One short of the twelve we aim for, because the checked, recent, harmless nonsense of the last four days thinned out as the news took its coat off for the holidays, and nothing grim or shaky gets in to make up the numbers. The nonsense sits on top; the checked bit sits in the box.",
@@ -2766,55 +2815,6 @@
       ],
       "terry": "And that's the news, ladies and gentlemen, five stories today, each one rooted in something real! A Friday that is nearly back to normal, a nation up two points, a tart with ambitions, a soap opera on rails and a receipt worth keeping. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
       "reggie": "Five stories, my old son, and I have invoiced you for every one, payable in jars of single points and one yule log you may sit on. Big type is invention, the boxes are gospel, and my fee is one smoothed-out receipt, a nice little earner. Mind how you go."
-    },
-    {
-      "date": "2026-11-23",
-      "title": "A Tin Of Beans In Every Basket, A Bear For Nine Pounds And Paint That Arrives Before The Kettle Boils",
-      "standfirst": "Four stories from Terry and Reggie, all drawn from real news of the last few days. Everything in big type is made up. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "Shopping",
-          "headline": "Nation Buys More Tins And Long-Life Milk; Cupboards Quietly Enter Their Golden Age",
-          "satire": "Shops sold more of everything in October, and food stores in particular sold a lot of tins and cartons of milk that can outlast a sofa. Somewhere a cupboard that has been stuck behind the colander since spring is finally being asked to carry its weight. Terry has counted his tins twice and named three of them. Reggie is selling shelf-stable milk with a lifetime guarantee, my old son, and an invoice that will keep until the next decade.",
-          "real": "The Office for National Statistics says retail sales volumes rose 0.7% in October 2026, after a 0.6% fall in September. It reports that food stores sold more long-life items such as tinned goods and UHT milk, and non-food stores rose 1.1% on the month.",
-          "source": {
-            "name": "Office for National Statistics",
-            "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/october2026"
-          }
-        },
-        {
-          "kicker": "Tech",
-          "headline": "Chocolate Shop Hires A Robot To Pick Presents; Nation's Aunties Brace For Competition",
-          "satire": "Hotel Chocolat has built an AI gift finder that listens to a description of the lucky recipient and puts something in the basket. This is bad news for the person who has bought the same bath set for eleven years and called it a tradition. Terry has described his own father to it and been offered a very large box of apology. Reggie has built a gift finder of his own, my old son, and it only recommends whatever is on the van.",
-          "real": "Retail Rewired reports that Hotel Chocolat has launched an AI Gift Finder Agent, built with Astound Digital and Salesforce. The shopper describes the recipient, the agent recommends products and it adds the chosen gift to the online basket. The project took 11 weeks.",
-          "source": {
-            "name": "Retail Rewired",
-            "url": "https://retailrewired.co.uk/2026/11/19/hotel-chocolat-launches-ai-powered-gift-finder-with-astound-digital-and-salesforce/"
-          }
-        },
-        {
-          "kicker": "Christmas",
-          "headline": "Supermarket Sells Plush Bear For Nine Pounds; Porridge Industry Declines To Comment",
-          "satire": "A supermarket advert about a famous family of three bears has been turned into a soft toy, which means the bears have gone from the cottage to the shelf and are now lining up beside the tinsel. Somewhere a child is already planning to put it in the middle chair and see who complains. Terry has bought a bear and a second smaller bear for the first bear. Reggie is offering an extra-medium bear, my old son, which is neither too hot nor too cold and always sold out.",
-          "real": "Retail Times reports that Morrisons is selling a £9 Plush Bear inspired by its Christmas advert, which retells Goldilocks and the Three Bears with a bear cast. It says the bear is available in stores nationwide now.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/morrisons-christmas-advert-bear-is-here-and-its-just-9-00/"
-          }
-        },
-        {
-          "kicker": "Home",
-          "headline": "Takeaway App Now Delivers Paint In Half An Hour; Spare Room Gets Its Excuses Ready",
-          "satire": "Just Eat has added a decorating shop to its app, so a tin of paint can now arrive in as little as 30 minutes, which is roughly the time it takes to say you will do the hallway at the weekend. Somewhere a person has ordered a roller at ten past the moment they got the idea and will be done by the time the idea fades. Terry has ordered one colour in four shades to be fair to all of them. Reggie is selling a thirty-minute guarantee on the paint, my old son, and a much longer one on the drying.",
-          "real": "Retail Times reports that Dulux Decorator Centre has joined Just Eat as its first paint and decorating partner, with delivery from 25 stores across the UK. It says the stores can deliver in as little as 30 minutes and that the initial range is 145 products.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/just-eat-announces-dulux-decorator-centre-as-its-first-paint-decorating-partner/"
-          }
-        }
-      ],
-      "terry": "And that's the news, ladies and gentlemen, four stories today, every one rooted in something real! Tins and cartons by the trolley-load, a robot with a gift list, a bear that is just right and paint at your door before you have found the lid-opener. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
-      "reggie": "Four stories, my old son, and I have invoiced you for each of them, payable in one medium bear and a tin of something that keeps. Big type is invention, the boxes are gospel, and my fee is thirty minutes' notice, a nice little earner. Mind how you go."
     }
   ]
 }
