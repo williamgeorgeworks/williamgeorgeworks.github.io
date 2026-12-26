@@ -1,6 +1,133 @@
 {
   "editions": [
     {
+      "date": "2026-12-26",
+      "title": "A Second Free Expansion, A Brick Car, A Million Stalls, A Rhythm Number One, A Pencilled Alarm, Eight Free Downloads, A Repair Shop, Six January Games, A Castle Of Biscuits And A Racing Pack",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Eleven stories today, every one dated and sourced; a shorter edition, because Boxing Day news ran thin and we only print the ones we could check.",
+      "stories": [
+        {
+          "kicker": "PC and Consoles",
+          "headline": "Silksong Announces A Second Free Expansion For 2027 And Terry Asks For His Full Price Back, Politely",
+          "satire": "Terry says he paid full price on the first morning, so he has now been refunded in spirit and wants it noted. Reggie says he bought it in a sale, so he has the base game, two free expansions and a discount, which makes him the only man in Britain who is up. Terry says up is not a place a master race visits. Reggie says it is a lovely view and offers him a seat. Terry sits. Terry wins, because the seat is a Steam Deck and it is warmer than the sale.",
+          "real": "Gematsu reported on 23 December that the studio behind Hollow Knight: Silksong has announced Steelslayer, a second free expansion due in 2027, with new boss fights, new tools and new music. The first free expansion, Sea of Sorrow, launched on 11 December.",
+          "source": {
+            "name": "Gematsu",
+            "url": "https://gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced"
+          }
+        },
+        {
+          "kicker": "Retro",
+          "headline": "A Free Fan Remake Of Lego Racers Adds Four Tracks And Both Of Them Build A Very Odd Car",
+          "satire": "Reggie says a game that runs in a browser tab is the only sort of racing he can afford, because the engine is free and the petrol is imaginary. Terry says the master race has had a browser for years and has never once raced it, on principle. Both of them build a car. Terry's has eleven wheels and a lovely spoiler. Reggie's is a brick with ambition. They agree to a race round the new tracks, and Reggie's brick finishes first because it is too small to take the corners wide.",
+          "real": "Brick Fanatics reported on 23 December that the free fan remake of LEGO Racers, which runs in a web browser, has added four new tracks forming a new circuit with a new boss, built from material cut from the 1999 game. The update also adds eight-player online multiplayer, new car parts and a revamped builder.",
+          "source": {
+            "name": "Brick Fanatics",
+            "url": "https://www.brickfanatics.com/27-years-later-lego-racers-getting-fresh-content"
+          }
+        },
+        {
+          "kicker": "Cosy Games",
+          "headline": "Story Of Seasons: Grand Bazaar Passes A Million Copies And Reggie Rents The Stall Next To The Windmill",
+          "satire": "Reggie says a weekly bazaar where you run your own stall is the dream: buy low, sell high, and hold your head up when someone asks for ten per cent off. He posts Terry an invoice for services as an advisor on stalls, payable in turnips. Terry says he has a farm on Steam, a very good one, with a gate. Reggie asks what is behind the gate. Terry says a second gate. Reggie wins, because his stall has a queue and Terry's gate has a latch.",
+          "real": "Gematsu reported on 22 December that Story of Seasons: Grand Bazaar has passed one million shipments and digital sales worldwide, according to publisher Marvelous. It launched on 27 August 2025 on Switch 2, Switch and PC via Steam, and came to PS5 and Xbox Series on 28 May 2026.",
+          "source": {
+            "name": "Gematsu",
+            "url": "https://gematsu.com/2026/12/story-of-seasons-grand-bazaar-shipments-and-digital-sales-top-one-million"
+          }
+        },
+        {
+          "kicker": "Japan",
+          "headline": "Rhythm Heaven Groove Is Back At Number One In Japan And Terry Taps Along Out Of Time",
+          "satire": "Terry says a rhythm game rewards a steady hand, and that his ran a hundred and forty frames a second at the last count, so his taps are the most punctual in the world. Reggie says a clock is not a rhythm, and he has been tapping his foot to the sale countdown since Christmas Eve, perfectly. Terry says that is not music. Reggie says it has a lovely beat, and a bargain at the end. They tap together. Terry is late, and blames the monitor. Reggie wins, on timing.",
+          "real": "Nintendo Life reported on 24 December that in Famitsu's boxed sales chart for 14 to 20 December, Rhythm Heaven Groove returned to number one in Japan with 39,858 copies, Nintendo Switch Sports Resort was second with 34,537 and Tomodachi Life: Living the Dream was third with 25,907.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "Nintendo Brings Back Its 2026 Switch Online Icons And Reggie Collects Every One Like Loose Change",
+          "satire": "Reggie says a tiny free picture for a limited time is the finest thing since the free biro, and he has set an alarm for each of the eight two-day windows, in a notebook, in pencil. Terry says he has a monitor the size of a door and has no use for an icon the size of a stamp. Reggie says the stamp is the point. Terry looks at his own profile picture, which is a potato. Terry asks if the icons come in potato. Terry wins, because nobody has ever said no to a potato.",
+          "real": "Nintendo Life reported on 24 December that icons from eight 2026 Nintendo series that Nintendo Switch Online subscribers missed are returning for a limited time, each series getting a two-day window starting on 24 December. Holiday icons and some Zelda and Animal Crossing icons are also available now.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/nintendos-switch-online-2026-icons-return-for-a-limited-time"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "Resident Evil Requiem Opens Pre-Orders For A Spencer Expansion And Terry Books A Midnight Of His Own",
+          "satire": "Terry says he will pre-order the lot, the expansion, the kit and the orchestra, and sit in the front row of a concert he can watch from his sofa. Reggie says the expansion alone is seven pounds ninety-nine, which is the best thing on the list, and he will have it in March with a sale sticker on it. Terry says that is not a pre-order, that is a wait. Reggie says a wait is a pre-order with manners. Reggie wins, because March is a long way off and he has a calendar.",
+          "real": "Push Square reported on 23 December that Capcom has opened pre-orders for the Echoes of Spencer expansion for Resident Evil Requiem, due on PS5 on 19 March. It costs £7.99 alone, or £24.99 in an Anniversary Kit with a metal-band-inspired costume for Grace, three episodes of an anime and a live orchestral concert.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "Eight Games Go Free On Steam And Terry Finds A Chess Board With A Gun On It",
+          "satire": "Terry says he has never downloaded a free game in his life, because the master race pays on principle, and the word makes him feel faintly unwell. Reggie says free is the most beautiful word in the language, and he has been through all eight before the toast popped. Terry asks what he made of the chess one. Reggie says the knights are very rude. Terry says he will buy one anyway, at full price, to feel normal. Terry wins, because the receipt arrives and he is at peace.",
+          "real": "Screen Rant reported on 24 December that eight games are listed as free on Steam from that day, among them the cosy multiplayer fishing game Fishpals, the 3v3 bomb-jumping football shooter Unbelievaboom! and Chess Pit, a shooter-strategy game played on a giant chessboard.",
+          "source": {
+            "name": "Screen Rant",
+            "url": "https://screenrant.com/steam-8-free-games-december-24-2026/"
+          },
+          "link": {
+            "text": "Free to play: the arcade",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "Pocket Gamer's Five New Phone Games Include A Repair Shop For Old Gadgets And Reggie Fetches A Screwdriver",
+          "satire": "Reggie says a shop that mends old gadgets is a nice little earner, and that he mended his own toaster in 1994 with a fork and a prayer. Terry says the master race throws nothing away, it simply upgrades in a cloud of tissue paper. Reggie says Terry's tissue paper has a dust problem. Terry says a master race does not dust, it has a fan. They both open the game. Terry cannot find the screwdriver icon. Terry loses, and pretends the shop was an unusual shape.",
+          "real": "Pocket Gamer's weekly roundup of 24 December picks five new mobile games, including ReStory: Chill Repair Shop, where players run a repair shop for old Y2K-era devices, GigaBash, in which a giant kaiju smashes a city, and Zoominoes, a zoo-themed roguelike.",
+          "source": {
+            "name": "Pocket Gamer",
+            "url": "https://www.pocketgamer.com/new-weekly-mobile-games/december-24th-2026/"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "Six Day-One Games Are Confirmed For Game Pass In January And Terry Clears His Diary Down To The Last Sandwich",
+          "satire": "Terry says six day-one games in a month is a schedule for a hero, and that he will play them on the Steam Deck, on a train, between two sandwiches, at full price anyway to be safe. Reggie says a subscription is a sale that never ends, and he will borrow one for a month and give it back. Terry asks how that works. Reggie says very politely. Reggie wins, because Terry has just bought Armatus twice and they both know it.",
+          "real": "Screen Rant reported on 24 December, citing TrueAchievements, that six games are confirmed for Xbox Game Pass in January 2027, from Armatus on 7 January to Tropic 7 and Witchbrook on 28 January. The article says a first-wave catalogue reveal is expected in early January.",
+          "source": {
+            "name": "Screen Rant",
+            "url": "https://screenrant.com/xbox-game-pass-new-games-january-2027/"
+          }
+        },
+        {
+          "kicker": "PC",
+          "headline": "Path Of Exile 2's Karui Plan A Saturday Surprise And Terry Wonders Who Owns The Castle",
+          "satire": "Terry says the Karui are in third place and he has pledged his loyalty on principle, in a very dignified robe. Reggie says a castle is a lovely thing to own in this weather, and that his shed has the same number of towers, one. Terry says whoever holds the castle holds the lever. Reggie says whoever holds the biscuit tin holds the house. Terry says the lever is bigger. Reggie wins, on the biscuits, with a ginger nut held up as a flag.",
+          "real": "PC Gamer reported on 24 December that in Path of Exile 2 the Karui faction is due to unleash a corruption weapon on its foes on Saturday, from a castle where it is still in development, and that whoever controls that castle will be able to launch it. The article says the Karui have been in third place, holding as few as 11% of the castles.",
+          "source": {
+            "name": "PC Gamer",
+            "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/"
+          }
+        },
+        {
+          "kicker": "Racing",
+          "headline": "Sonic Racing CrossWorlds Books An Evangelion Pack For January And Both Of Them Argue About The Gear",
+          "satire": "Terry says a pack of giant machines on a Tokyo track is why a man buys a wheel, a stand and a second chair, and that he has all three. Reggie says he has a controller and a cushion and has never once lost a race to a chair. Terry says the machines are the size of a block of flats. Reggie says his driving is the size of a parking space and he is proud of it. They both agree to be careful at the first corner. Terry wins, because he has the chair, and Reggie is sitting on it.",
+          "real": "Gematsu reported on 22 December that Sega's Evangelion Pack for Sonic Racing: CrossWorlds launches on 13 January 2027, adding a Tokyo-III course, two racers, three machines and extra jukebox music. It is also included in the $29.99 Season Pass Two.",
+          "source": {
+            "name": "Gematsu",
+            "url": "https://gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027"
+          },
+          "link": {
+            "text": "More driving: Kitty Grand Prix",
+            "url": "kitty-grand-prix.html"
+          }
+        }
+      ],
+      "terry": "And that is your Boxing Day, my dazzling darlings: a free expansion, a brick on wheels, a stall by the windmill and a potato for a profile picture! Big type is invented, the boxes are real, and I am off to pre-order something I cannot spell. Back soon!",
+      "reggie": "There you are, my old son: eight free games, a pencilled alarm and a castle made of biscuits. Keep the receipts in the tin and the sale stickers on the shelf, and a happy Boxing Day to you. Back soon."
+    },
+    {
       "date": "2026-12-25",
       "title": "A Christmas Truce, A Monster Inn, Two Cards That Are Keys, A 1997 Shooter, A Pig-Axe, A Free Claw, A Prize Graphics Card, A Golden Palace, Three Free Downloads, A Long Concert And A Pork Dinosaur",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Eleven stories today, every one dated and sourced; a shorter edition, because Christmas Day news ran thin and we only print the ones we could check.",
@@ -3096,143 +3223,6 @@
       ],
       "terry": "And that, ladies and gentlemen, is Friday: a million bookshops, four free climates and a wardrobe with a version number! Everything in the big type is made up, the boxes are real, and I would like it noted that my battery was at three percent for dramatic effect. Back tomorrow!",
       "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. A short edition, but not a penny wasted, and not a single story we could not check. The Pro stays on the wish-list and the tenner stays in my pocket. Back tomorrow."
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Wednesday Brings A Cardboard League, A Robot Samurai, A Secret Nightclub And A Late Delivery Of Four Games",
-      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "PlayStation",
-          "headline": "The Final Four November Games Arrive A Week Late And Politely Ask Everyone To Form A Queue",
-          "satire": "Reggie declares the one-week delay a masterstroke, since a game that arrives late is, by his reckoning, a sale with a calendar attached. Terry says he would have bought all four on release day at full price, including the cricket one, purely to feel something. Reggie asks how many of the four Terry has actually started. Terry says buying them is the hobby and playing them is the epilogue. Reggie says that is the most expensive epilogue he has ever heard. Reggie wins, and Terry goes to check whether a cricket game has a day-one edition.",
-          "real": "Push Square reported on 24 November that the last four PS Plus Extra games for November are now available in the UK, USA and Japan after a one-week delay: Cricket 26: The Official Game of the Ashes, Like a Dragon: Pirate Yakuza in Hawaii, MotoGP 26 and Trepang2.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/news/2026/11/final-4-ps-plus-extra-games-for-november-2026-available-to-download-now"
-          }
-        },
-        {
-          "kicker": "Collectables",
-          "headline": "Real Cardboard Versions Of A Pretend Sports League Are Due In December, And The League Has Never Felt So Solid",
-          "satire": "Terry announces he will pre-order the lot, so his shelf is as ready as his graphics card. Reggie says a trading card has the smoothest frame rate in gaming: one frame, forever, and not a single stutter. Terry opens his mouth to object and finds there is nothing to object to. Reggie adds that a card never needs a driver update either, and Terry says he is not going to dignify that, then checks whether he has any drivers to update. Reggie wins, on the strength of a very still piece of cardboard.",
-          "real": "Push Square reported on 25 November that Panini is making real-life GTA 6 trading cards with Rockstar, covering only the game's fictional sports teams. The cards are due in December, and no price has been announced yet.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/news/2026/11/real-life-gta-6-trading-cards-are-about-to-get-scalped"
-          }
-        },
-        {
-          "kicker": "PlayStation",
-          "headline": "A Flying, Swimming Robot Suit Is Pencilled In For Just Before Christmas And Nobody Has Asked About The Coat Hooks",
-          "satire": "Terry says a suit with full 360-degree movement is the closest anything has come to describing his seating arrangement. Reggie asks what it costs to fly and swim, then asks when it will be half price. Terry says dreams are not discounted. Reggie says everything is discounted eventually, including dreams, and he is raising an invoice for the daydream, payable by Boxing Day. Terry says that is not how daydreams work. Reggie says that is the beauty of it. Draw, in a suit nobody has paid for.",
-          "real": "Push Square reported on 24 November that Wuthering Waves version 4.0 is scheduled for 22 December. It adds the Strider Mechsuit, which offers 360-degree mobility, flight and underwater exploration, along with two new characters.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/news/2026/11/wuthering-waves-becomes-a-stealth-iron-man-game-in-next-ps5-update"
-          }
-        },
-        {
-          "kicker": "Xbox",
-          "headline": "A Podracing Update Adds Private Lobbies For Six, And Reggie Has Nobody To Invite But The Cats",
-          "satire": "Terry rebinds every control before the engines start, says rebinding is practically a birthright of the master race, and spends the entire first lap in an options menu. Reggie presses whichever button the game suggests and sets off. Terry says there is an art to preparing. Reggie says the art is called the finish line. Reggie offers the six-player lobby to Terry and four cats, who all decline, and sets a lap time alone. Reggie wins, and Terry is still deciding which finger should do what.",
-          "real": "Pure Xbox reported on 24 November that Fuse Games' free Speed Legends update for Star Wars: Galactic Racer arrives in December. It adds private lobbies for up to six players, input re-binding, two new podracers and eight podracing scenarios, with split-screen multiplayer targeted for early 2027.",
-          "source": {
-            "name": "Pure Xbox",
-            "url": "https://www.purexbox.com/news/2026/11/fuse-games-reveals-whats-coming-to-star-wars-galactic-racer-in-december-update"
-          },
-          "link": {
-            "text": "Pedal to the metal, with cats: Kitty Grand Prix.",
-            "url": "kitty-grand-prix.html"
-          }
-        },
-        {
-          "kicker": "Releases",
-          "headline": "A Secret Nightclub Sits Behind Twelve Switches And A Cheat Code, And The Cheat Code Is Gloriously Old",
-          "satire": "Reggie is thrilled that a brand-new game has a puzzle which needs a cheat code from the PS2 era, and says his old console is finally a nice little earner. Terry says he has already built a spreadsheet of the twelve substations, colour-coded, with a tab for the cheat code and a tab for the tab. Reggie asks who builds a spreadsheet to go to a nightclub. Terry says someone who has never queued for a drink. Terry wins, and the nightclub gets a very well-organised guest.",
-          "real": "Pure Xbox reported on 24 November that a GTA 6 Easter egg opens a secret portal into a nightclub from Vice City, after a long chain of steps that includes visiting 12 substations in a set order and entering a Vice City cheat code.",
-          "source": {
-            "name": "Pure Xbox",
-            "url": "https://www.purexbox.com/news/2026/11/gta-6s-most-spectacular-easter-egg-so-far-has-just-been-discovered"
-          }
-        },
-        {
-          "kicker": "Nintendo",
-          "headline": "A Water-Racing Classic Joins The Switch 2 GameCube Shelf And Several Bath Toys Feel Seen",
-          "satire": "Terry demands to know why the screen needs a border at all, and says his PC has never once had a frame it did not choose. Reggie says the update lets you switch the border off for nothing, which is the first free option he has been offered all week, and he is switching it off twice just to enjoy being asked. Terry says choice is free on a PC too. Reggie says yes, but nobody sends the PC a version number to celebrate. Reggie wins, and the border is switched off and on again by way of a thank-you.",
-          "real": "Nintendo Life reported on 24 November that Wave Race: Blue Storm has joined the GameCube library on Nintendo Switch Online + Expansion Pack for Switch 2. The same update, version 2.2.0, lets players turn off the border graphic when playing GameCube games.",
-          "source": {
-            "name": "Nintendo Life",
-            "url": "https://www.nintendolife.com/news/2026/11/nintendo-expands-switch-2s-gamecube-library-with-another-game-this-week"
-          }
-        },
-        {
-          "kicker": "UK",
-          "headline": "The UK Chart Puts One Game In Front Of Another In An Order That Keeps Counting Quietly Upward",
-          "satire": "Reggie notices the Zelda game has gone first, then second, then third, and says it looks like someone counting down to a launch. Terry says the next number is four, so it is counting backwards in a very orderly fashion. Reggie says an orderly countdown is the most British thing a chart can do. Terry says the only countdown he trusts is the one on a store page at midnight. Reggie asks whether the rocket is booked. Terry says he will check the timetable. Terry wins, and the rocket stays at the bottom of the garden.",
-          "real": "Nintendo Everything reported on 24 November that in the UK software chart for the week ending 21 November, Grand Theft Auto VI entered at number one, EA Sports FC 27 was second and The Legend of Zelda: Ocarina of Time was third. The Zelda game had been number one in its first week and number two the week before.",
-          "source": {
-            "name": "Nintendo Everything",
-            "url": "https://nintendoeverything.com/uk-software-sales-chart-for-the-week-ending-november-21-2026-zelda-ocarina-of-time-holds-on-strong/"
-          }
-        },
-        {
-          "kicker": "Mobile",
-          "headline": "A Season Of Daydreams Is Announced For Pocket Monsters And Terry Remembers He Owns A Phone",
-          "satire": "Reggie says a season of daydreaming is the only thing he has ever been good at, and he has been daydreaming about a Pro since the spring. Terry says phones are beneath the master race, then admits a Steam Deck is simply a phone with ambition. Reggie says in that case Terry is already out in the field. Terry says he will take the Mega Froslass raid in a calm and dignified manner, in the garden, at dusk, with the Deck. Terry wins on a technicality, and Reggie goes to look up what a Mega Drampa wants for its tea.",
-          "real": "Final Weapon reported on 24 November that Pokemon GO's Daydream Destinations season will run from 1 December to 1 March 2027. It brings Mega Froslass and Mega Drampa to Raid Day events, and the new Community Days begin on 12 and 13 December.",
-          "source": {
-            "name": "Final Weapon",
-            "url": "https://finalweapon.net/2026/11/24/pokemon-go-launches-daydream-destinations-season-on-december-1"
-          }
-        },
-        {
-          "kicker": "Pokemon",
-          "headline": "A New Ranked Rulebook Has A Name That Sounds Like A Form From The Council Office",
-          "satire": "Reggie reads Regulation M-D aloud and asks which counter at the council office to queue at. Terry says it runs from 2 December to 3 March, which in his house is one long ranked weekend. Reggie asks how many of the 24 new Pokemon Terry can name. Terry names three, then a snack. Reggie says that leaves him twenty-one short and a biscuit up. Terry says the biscuit is an ally. Reggie wins, and files a form to say so.",
-          "real": "Serebii reported on 25 November that Pokemon Champions Ranked Battle Regulation M-D runs from 2 December 2026 to 3 March 2027. It adds 24 new Pokemon and 4 Mega Evolutions.",
-          "source": {
-            "name": "Serebii",
-            "url": "https://www.serebii.net/news/2026/November.shtml"
-          }
-        },
-        {
-          "kicker": "PC",
-          "headline": "A Graphics Driver Fixes A Log File That Kept Rewriting Itself, And Terry Calls It A Diary",
-          "satire": "Terry says his rig barely noticed, and that a log file growing by tens of gigabytes an hour is the kind of problem only a premium system gets to have. Reggie says the only thing his PS5 writes all night is the sale calendar in his head. Terry says a diary is a sign of a rich inner life. Reggie says it was a very dramatic diary, with several volumes an hour. Terry says at least his has a driver to look after it. Terry wins, and goes to check how many volumes he has written.",
-          "real": "PC Gamer reported on 24 November that Nvidia has released Game Ready driver 621.40, which addresses a bug in earlier driver packages that made a log file be rewritten repeatedly, adding up to tens of gigabytes per hour.",
-          "source": {
-            "name": "PC Gamer",
-            "url": "https://www.pcgamer.com/hardware/graphics-cards/nvidia-patch-finally-eradicates-the-ssd-hammering-bug-its-last-hotfix-didnt-actually-fix/"
-          }
-        },
-        {
-          "kicker": "PC",
-          "headline": "An Anniversary Party In A Big Fantasy Game Is Told It Can Stay Over, Boss And All",
-          "satire": "Terry says he grabbed every anniversary item on day one at full price, so the news that most of it stays puts him in the awkward position of having hurried for no reason. Reggie says he waited, kept his money and now keeps the boss as well, so he feels vindicated. Terry says hurrying is a lifestyle. Reggie says so is waiting. They agree they were both right, then look for a while at a boss called Moophisto, and neither says anything. Draw, with a cow-shaped silence.",
-          "real": "PC Gamer reported on 24 November that Blizzard says most of the Diablo 2 anniversary content from Diablo 4's Season of Hell's Legacy will stay when the Season of Tyrael's Gambit begins on 1 December. That includes all the unique Prime Evil boss fights and items such as the Hellfire Torch Charm.",
-          "source": {
-            "name": "PC Gamer",
-            "url": "https://www.pcgamer.com/games/rpg/fan-favorite-diablo-2-anniversary-bosses-and-items-wont-disappear-when-diablo-4s-next-season-starts/"
-          }
-        },
-        {
-          "kicker": "PC",
-          "headline": "A Robot Samurai With Jet Legs Is Introduced, And Everyone Within Reach Of A Checkout Looks Up",
-          "satire": "Terry says a jet-propelled samurai is the only fitting mascot for a man who reaches the store page at one minute past midnight. Reggie says a roguelite mode means losing everything and starting again, which is how his basket feels when a discount code runs out. Terry says the jet legs would get him to the checkout in time. Reggie says the sword arm would finish the argument. Terry wins, and Reggie asks whether the firing range does a family rate.",
-          "real": "PC Gamer reported on 24 November that Bungie has shown a cinematic for Bishop, a samurai-style robot runner shell in Marathon with a sword arm and jet-propelled legs. It arrives with the Symbiosis update, which adds a PvE roguelite mode, Team Deathmatch, new weapons and a social hub with a firing range.",
-          "source": {
-            "name": "PC Gamer",
-            "url": "https://www.pcgamer.com/games/fps/marathons-new-runner-shell-is-a-jet-propelled-robot-samurai-who-wants-to-hurt-you/"
-          },
-          "link": {
-            "text": "More losing everything and starting again, with cards: Seen Off.",
-            "url": "slay-the-pier.html"
-          }
-        }
-      ],
-      "terry": "And that, ladies and gentlemen, is Wednesday: a late delivery, a nightclub behind twelve switches and a robot with jet legs! Everything in the big type is made up, the boxes are real, and I would like it noted that I spotted the spreadsheet first. Back tomorrow!",
-      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. A dozen stories and not a penny wasted. The Pro stays on the wish-list and the tenner stays in my pocket. Back tomorrow."
     }
   ]
 }
