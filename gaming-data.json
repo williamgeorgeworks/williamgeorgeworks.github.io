@@ -1,6 +1,79 @@
 {
   "editions": [
     {
+      "date": "2026-12-27",
+      "title": "A Free Rhythm Game, A Concept Trailer, A Gift Swap, A Dinosaur Wait, A Theme Park And A Sale With A Deadline",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Six stories today, every one dated and sourced; a short edition, because the Sunday after Boxing Day is very quiet and we only print the ones we could check.",
+      "stories": [
+        {
+          "kicker": "PC Freebies",
+          "headline": "UNBEATABLE Goes Free On Epic Until Sunday Morning And Terry Sets An Alarm For A Giveaway He Says He Does Not Need",
+          "satire": "Terry says the master race does not queue for freebies, and then sets three alarms for ten to eleven. Reggie says a game that needs only two buttons is the first one he can play without a Pro, and a price of nothing is his favourite price on earth. Terry says two buttons is an insult to a keyboard with a hundred and four. Reggie sends him an invoice for the reminder text, payable in kind. Reggie wins, because he claimed it at breakfast and Terry is still choosing which of the three alarms to believe.",
+          "real": "Ubergizmo reported on 26 December that UNBEATABLE, an anime-style rhythm adventure played with two buttons, is free to claim on the Epic Games Store until 11 a.m. ET on Sunday 27 December. Once claimed it stays in the library, and the offer covers the base game only.",
+          "source": {
+            "name": "Ubergizmo",
+            "url": "https://www.ubergizmo.com/2026/12/epic-unbeatable-free-deal/"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "A New Concept Trailer For ILL Turns Up On PS5 And Reggie Wishlists It At The Only Price He Trusts",
+          "satire": "Reggie says a wishlist is free, a trailer is free and a year of 2027 is free, so he has bought three things without spending a penny and calls it a morning's work. Terry says wishlists are where the master race keeps its dreams until release day, when they are bought at full price with a small ceremony. Reggie asks whether dreams go in the sale. Terry says, quietly, that they do. Reggie wins on points, and Terry takes his dreams back to Steam to sulk.",
+          "real": "Push Square reported on 25 December that a new pseudo-gameplay concept trailer has appeared for ILL, a first-person horror game for PS5 made by Team Clout and published by Mundfish. The PS Store lists it for 2027 and lets players wishlist it, and no release date has been set.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-the-holidays"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "Pokopia's Gift Swap Returns For Part Two Until 10 January And Both Of Them Argue About The Wrapping",
+          "satire": "Terry says a gift swap is a day-one event and he will have everything swapped by lunchtime at a hundred and forty frames a second. Reggie says a gift is for giving slowly, with a card, and a receipt tucked in for emergencies. Terry offers him a Steam voucher as a swap. Reggie offers a ten per cent discount on a chair. Terry wins, because a voucher beats a chair, and Reggie accepts it with enormous dignity and asks, very casually, whether it comes with a bag.",
+          "real": "My Nintendo News reported on 24 December, from Nintendo of America's weekly download post, that part 2 of Delibird's Gift Swap in Pokémon Pokopia runs from 26 December at 5 a.m. to 10 January at 4:59 a.m. local time.",
+          "source": {
+            "name": "My Nintendo News",
+            "url": "https://mynintendonews.com/2026/12/24/us-nintendo-download-for-24th-december-2026/"
+          }
+        },
+        {
+          "kicker": "Movies and Games",
+          "headline": "Jurassic Park: Survival Still Has No Date And They Settle It By Waiting Together, With Biscuits",
+          "satire": "Terry says he will buy it on day one at full price, whenever that day is, and has cleared a shelf for it. Reggie says waiting costs nothing, which makes him the most experienced waiter in Britain, a man who has been waiting for a PS5 Pro to drop in price since the invention of the PS5 Pro. Terry says that is a different sort of waiting. Reggie says all waiting is the same waiting. They agree a wait is better with a custard cream. Nobody wins, and the biscuits are gone by teatime.",
+          "real": "Push Square reported on 24 December that Jurassic Park: Survival, a first-person adventure from Saber Interactive made with Amblin Entertainment and announced over three years ago, has no release date. The studio's chief executive told Game File it is no longer five years away, and some actors have been secured.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/were-not-five-years-off-anymore-saber-ceo-shares-update-on-jurassic-park-survival"
+          }
+        },
+        {
+          "kicker": "Switch 2",
+          "headline": "RollerCoaster Tycoon 3 Rolls Onto Switch 2 This Week And Reggie Offers To Run The Gate",
+          "satire": "Reggie says a theme park is the perfect business: charge at the gate, charge at the pie stall, charge for the queue. He invoices the park for consultancy before it has opened. Terry says he built a coaster on his PC years ago that has never once had a queue, because his guests arrive by teleport. Reggie says the queue is the whole business. Terry says the master race has no queues. Terry wins, and Reggie, wounded, asks whether a teleport can be rented by the hour.",
+          "real": "Nintendo Everything's North America roundup of 24 December lists RollerCoaster Tycoon 3 Complete Edition at $34.99 and Caves of Qud Nintendo Switch 2 Edition at $29.99 among the week's Switch 2 releases, alongside Big Hops Together at $19.99.",
+          "source": {
+            "name": "Nintendo Everything",
+            "url": "https://nintendoeverything.com/nintendo-download-december-24-2026-north-america-big-hops-together-more/"
+          }
+        },
+        {
+          "kicker": "Sales",
+          "headline": "The eShop's Play The Hits Sale Runs Until 3 January And Reggie Has Written A List On The Back Of A Gas Bill",
+          "satire": "Reggie says a sale with an end date is a gift from heaven, because the deadline does the haggling for him. He has forty games tabbed and has bought none, which he calls discipline. Terry says he bought one at full price on release and has already finished it, so the sale was a rumour as far as he was concerned. Reggie says a rumour is cheaper. Terry wins by finishing first, and Reggie still has the list, and the gas bill.",
+          "real": "My Nintendo News reported on 24 December, from Nintendo of America's weekly download post, that the Nintendo eShop's Play the Hits sale ends on 3 January at 11:59 p.m. PT.",
+          "source": {
+            "name": "My Nintendo News",
+            "url": "https://mynintendonews.com/2026/12/24/us-nintendo-download-for-24th-december-2026/"
+          },
+          "link": {
+            "text": "Prices and big games: the arcade",
+            "url": "arcade.html"
+          }
+        }
+      ],
+      "terry": "And that is your Sunday, my dazzling darlings: a free rhythm game, a trailer with no date, a gift swap and a theme park with no queue! Big type is invented, the boxes are real, and I am off to wishlist a dream at full price. Back soon!",
+      "reggie": "There you are, my old son: a freebie before eleven, a list on a gas bill and a wait with biscuits. Keep the sale stickers on the shelf and the voucher in the tin, and a happy Sunday to you. Back soon."
+    },
+    {
       "date": "2026-12-26",
       "title": "A Second Free Expansion, A Brick Car, A Million Stalls, A Rhythm Number One, A Pencilled Alarm, Eight Free Downloads, A Repair Shop, Six January Games, A Castle Of Biscuits And A Racing Pack",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Eleven stories today, every one dated and sourced; a shorter edition, because Boxing Day news ran thin and we only print the ones we could check.",
@@ -3156,73 +3229,6 @@
       ],
       "terry": "And that, ladies and gentlemen, is Saturday: a free sea, a very large shopping trolley and a crab with a CV! Everything in the big type is made up, the boxes are real, and I would like it noted that I have only downloaded the crab for research. Back soon!",
       "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. A short edition, but not a penny wasted, and not a story in it we could not check. The Pro stays on the wish-list and the tenner stays in my pocket. Back soon."
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Friday Brings A Million Bookshops, A Very Patient Fish, A Free Biome Or Four, A Truck Stop Preview And A Fashion Update For The PS5",
-      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. It is a short edition today: only stories we could check properly made the cut.",
-      "stories": [
-        {
-          "kicker": "Mobile",
-          "headline": "A Cosy Bookshop On Wheels Sells A Million Copies Of Itself And Starts Shopping For Decorations",
-          "satire": "Terry says a million copies is the sort of figure that makes him feel better about his own library, which he has bought at full price and opened twice. Reggie says the shop sounds like a nice little earner: books, a wagon, no rent. Terry points out that the new add-on brings thirty decorations, and he has already made room on a shelf he does not own. Reggie asks which of the thirty is the till. Terry says he will check, and spends ten minutes on a store page. Reggie wins, because a till is the only decoration that matters.",
-          "real": "Pocket Gamer reported on 26 November that Tiny Bookshop has sold one million copies, and that its Arts & Crafts DLC is set to arrive later this month. The DLC adds two new locations, 24 wagon parts and 30 decorations.",
-          "source": {
-            "name": "Pocket Gamer",
-            "url": "https://www.pocketgamer.com/tiny-bookshop/new-arts-and-crafts-dlc-coming-soon/"
-          }
-        },
-        {
-          "kicker": "Mobile",
-          "headline": "A Fishing Game Arrives On Phones With Species That Behave Differently, Which Is More Than Can Be Said For The Bank Holiday Weather",
-          "satire": "Reggie says a game full of fish with their own personalities is exactly his sort of angler's paradise: patient, unhurried and never in a rush to spend. Terry says he fished on his Steam Deck at lunchtime and the fish were, in his words, a bit beneath him. Reggie asks how a fish can be beneath a man who is standing on a virtual jetty. Terry says it is a master race thing. The fish, being fish, offer no comment. Terry wins on a technicality, mostly that Reggie's phone is on four percent.",
-          "real": "Pocket Gamer reported on 25 November that Fishing Inc is out now on iOS and Android. Players can fish for many species with distinct behaviours, including legendary catches, at locations from small fishing holes to the open ocean.",
-          "source": {
-            "name": "Pocket Gamer",
-            "url": "https://www.pocketgamer.com/fishing-inc/out-now-on-mobile/"
-          },
-          "link": {
-            "text": "Real fish, real ditch: Ferret's Ditch.",
-            "url": "ferrets-ditch.html"
-          }
-        },
-        {
-          "kicker": "PC",
-          "headline": "A City Builder Is Handed Four Free Climates And Nobody Has Packed A Brolly",
-          "satire": "Terry says four biomes for free is the first time anything has cost him exactly what his budget allows, which is nothing, and he intends to celebrate by buying the expansion on the same day at full price. Reggie says the free bit is the only bit he is interested in, and the expansion can wait for its sale. Terry says the alpine one will suit him best, as he lives at altitude. Reggie asks what altitude. Terry says metaphorical. Reggie wins, and returns to his tropical island with a very small, very free palm tree.",
-          "real": "Simulation Daily reported on 26 November that Cities: Skylines II is getting a free update alongside the Park Adventures expansion, both due on 2 December. The free update adds alpine, arid, Mediterranean and tropical biomes to the Asset Editor.",
-          "source": {
-            "name": "Simulation Daily",
-            "url": "https://simulationdaily.com/news/cities-skylines-ii-free-update-announced/"
-          }
-        },
-        {
-          "kicker": "PC",
-          "headline": "Truck Stops Of The Future Are Shown In Screenshots, And Only Some Of Them, Like A Very Slow Magician",
-          "satire": "Reggie says showing only some of the truck stops is a smart bit of salesmanship, my old son: keep the best until the customer is hooked. Terry says he would drive past every one of them in a lorry, frame rate unlocked, and still find time to complain about the parking. Reggie says a lorry has no frame rate, it has a gearbox. Terry says that is exactly what a console person would say. Reggie says he is a console person with a gearbox and a clear conscience. Reggie wins, and Terry goes to count the stops he has not been shown.",
-          "real": "Simulation Daily reported on 25 November that SCS Software has published screenshots and details of the upcoming North Dakota DLC for American Truck Simulator. The truck stops shown are only some of the many that will be in the DLC.",
-          "source": {
-            "name": "Simulation Daily",
-            "url": "https://simulationdaily.com/news/american-truck-simulator-north-dakota-stops/"
-          },
-          "link": {
-            "text": "Fewer lorries, more cats at speed: Kitty Grand Prix.",
-            "url": "kitty-grand-prix.html"
-          }
-        },
-        {
-          "kicker": "PlayStation",
-          "headline": "A Dress-Up Adventure Gets A Big Version Number On PS5 And The Wardrobe Asks For A Bigger Door",
-          "satire": "Reggie says a version 3.0 on his PS5 is a perfectly good reason to feel he is getting somewhere without spending anything, since the game itself is free to browse. Terry says a master-race wardrobe has no version number, it simply arrives in the most expensive possible edition. Reggie asks whether it fits on a Steam Deck. Terry says everything fits on a Steam Deck if you do not look at the battery. Terry wins, then notices his battery is at three percent and has to leave the argument to look for a plug.",
-          "real": "Gaming Route's roundup of 26 November news reported that Infinity Nikki Version 3.0 launched on PS5 on 26 November, according to the PlayStation Blog.",
-          "source": {
-            "name": "Gaming Route (news roundup page)",
-            "url": "https://gamingroute.com/gaming-news-today-november-26-2026/"
-          }
-        }
-      ],
-      "terry": "And that, ladies and gentlemen, is Friday: a million bookshops, four free climates and a wardrobe with a version number! Everything in the big type is made up, the boxes are real, and I would like it noted that my battery was at three percent for dramatic effect. Back tomorrow!",
-      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. A short edition, but not a penny wasted, and not a single story we could not check. The Pro stays on the wish-list and the tenner stays in my pocket. Back tomorrow."
     }
   ]
 }
