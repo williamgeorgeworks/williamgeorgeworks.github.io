@@ -1,6 +1,85 @@
 {
   "editions": [
     {
+      "date": "2026-12-27",
+      "title": "A Telly Audience Of 3.6 Million, A Rainy Boxing Day, A Forecast With Nothing Dramatic In It, Three Closed Stations, Penguins With Presents, Longer Shop Hours And A 4-4 Draw",
+      "standfirst": "Seven for Sunday, well short of the twelve we aim for. We went looking across prices, tech, work and the daft end of the news, but most of what turned up was either more than four days old, from last Christmas, or not the sort of thing we joke about, so it stays out rather than filling the numbers. The nonsense sits on top; the checked bit sits in the box.",
+      "stories": [
+        {
+          "kicker": "Telly",
+          "headline": "Christmas Day's Biggest Audience Was 3.6 Million, Roughly Everyone Who Was Awake, Upright And Near The Remote",
+          "satire": "Overnight figures put the biggest Christmas Day audience at 3.6 million, which statisticians describe as the number of people who were awake, upright and within reach of the remote at the vital moment. The rest of the nation was on the sofa in a state scientists call 'present, but only technically'. Meanwhile a wizard's audience was counted by the rival channel, a bit like a referee announcing the other team's score and then asking for a round of applause. Nobody has worked out how many people watched with one eye on their phone, and the phone is not telling.",
+          "real": "PinkNews reported on 26 December that overnight figures put the BBC One Christmas Day King's Speech top on 3.6 million viewers, down from 4.6 million last year, with the BBC taking the top seven places, while Harry Potter on HBO Max was listed at 2.7 million in a BBC estimate.",
+          "source": {
+            "name": "PinkNews",
+            "url": "https://www.thepinknews.com/2026/12/26/christmas-day-tv-ratings-2026/"
+          }
+        },
+        {
+          "kicker": "Shops",
+          "headline": "Boxing Day Footfall Was Down 11% By Five O'Clock, With The Rain Getting The Blame, And The Rain Is Not Returning Calls",
+          "satire": "At midday the shops were only 0.2% down, practically a clerical error, and then the afternoon turned up with weather. High streets took the heaviest dampening, which is awkward for places that spend all year telling you there is something for every occasion. Shopping centres, who have a roof, lost just 2% and are now unbearable about it. Somewhere a sale sign is still standing in an empty doorway like a host with a full buffet and a fire alarm, and the rain has been asked for comment and was unavailable.",
+          "real": "365retail reported on 26 December that MRI Software data showed UK retail footfall down 11% year on year by 5pm on Boxing Day, with high streets down 15.5%, retail parks 10.8% and shopping centres 2%, and MRI said worsening weather may have discouraged some trips.",
+          "source": {
+            "name": "365retail",
+            "url": "https://365retail.co.uk/uk-boxing-day-footfall-2026-mri-software/"
+          }
+        },
+        {
+          "kicker": "Weather",
+          "headline": "The Met Office Offers Rain On Sunday, A Cooler Wednesday And No Strong Sign Of Anything Dramatic, Britain's Favourite Kind Of Forecast",
+          "satire": "Forecasters have confirmed that Sunday will be wet in the west and mostly dry in the south-east, a division of labour the weather has used since records began. By Wednesday the air cools to roughly what December is supposed to be, a plan the weather calls going back to normal and everybody else calls the thing we had only just stopped getting used to. Confidence in the finer details fades the further ahead you look, which is also true of every New Year's resolution, and for broadly the same reasons.",
+          "real": "The Met Office's 10-day trend, published on 23 December, says Sunday brings more rain and strengthening winds, with the highest totals likely in western Scotland, and that winds turn north-westerly or northerly by Wednesday 30 December, bringing cooler, showerier weather, with no strong signal for widespread severe winter weather.",
+          "source": {
+            "name": "Met Office",
+            "url": "https://www.metoffice.gov.uk/blog/2026/10-day-trend-very-mild-christmas-before-a-cooler-start-to-2027"
+          }
+        },
+        {
+          "kicker": "Rail",
+          "headline": "Three London Terminals Close For Five Days Of The Next Week, And Victoria Has Been Cast As Understudy",
+          "satire": "London Victoria has been handed the lead role at short notice, in the manner of a school nativity where the donkey is asked to play all the shepherds. Three terminals taking five days off in the next week is more leave than most of the people trying to use them have left, and the departure boards are already rehearsing the line 'this is where it gets complicated'. Passengers are reminded to check before travelling, a sentence now repeated so often that it has its own seat on the 8.14.",
+          "real": "ITV News London reported on 26 December that Southeastern runs no services to or from Charing Cross, Waterloo East or Cannon Street on 27 and 28 December and 1 to 3 January, with most journeys diverted to London Victoria, while Paddington is closed to Great Western Railway from 25 December to 4 January.",
+          "source": {
+            "name": "ITV News London",
+            "url": "https://www.itv.com/news/london/2026-12-24/londoners-brace-for-disrupted-train-travel-over-festive-period"
+          }
+        },
+        {
+          "kicker": "Animals",
+          "headline": "London Zoo Wrapped Presents For Its Lions And Penguins, Who Opened Them With What Humans Would Call Enthusiastic Vandalism",
+          "satire": "The lions found theirs by scent, which is how the rest of us locate the last chocolate in the tin. The penguins tore into theirs and flung the boxes about, a method of unwrapping previously known only to every child under seven and a fair number of grown-ups after sherry. The keepers hope the activity keeps the animals busy; the animals hope for a second delivery, ideally with no sprouts. Nobody asked the penguins for a gift list, and yet, remarkably, nobody got socks.",
+          "real": "SWNS reported on 24 December that London Zoo hid scented, wrapped boxes around its Asiatic lions' home and gave its Humboldt penguin colony presents packed with fishy treats, which the penguins opened and threw about as they ate.",
+          "source": {
+            "name": "SWNS",
+            "url": "https://discover.swns.com/2026/12/lions-and-penguins-tear-open-their-christmas-presents-at-london-zoo/"
+          }
+        },
+        {
+          "kicker": "Shops",
+          "headline": "Monday Is A Bank Holiday Standing In For Boxing Day, So Many Shops Will Open Longer Than They Did On Sunday",
+          "satire": "Britain gets a second Boxing Day on Monday, delivered late, like a parcel with a very good excuse. Many shops will keep longer hours than they managed on Sunday, because a bank holiday Monday plays by different rules to a Sunday and has no interest in explaining them. Anyone who ran out of cheese on the first Boxing Day is free to mark the second by buying more cheese, which is the true spirit of the thing. Banks, meanwhile, take the day off, so the only place the money is not going is the one that holds it.",
+          "real": "Nacionale News reported on 26 December that Monday 28 December is the Boxing Day substitute bank holiday, that most shops are open and many list longer hours than on Sunday because the Sunday six-hour limit does not apply, with Aldi listed at 8am to 8pm, and that banks are closed.",
+          "source": {
+            "name": "Nacionale News",
+            "url": "https://nacionale.com/en/articles/what-shops-are-open-monday-28-december-2026-bank-holiday-uk-aldi-next-ms-tesco-hours"
+          }
+        },
+        {
+          "kicker": "Football",
+          "headline": "A Boxing Day Match Finished 4-4 After Being 3-1 At Half-Time, So Everybody Was Briefly Right And Then Wrong",
+          "satire": "Half-time scores are the football equivalent of a weather forecast: they tell you what the afternoon was planning to do, and the afternoon has its own ideas. Eight goals, one result and a stadium of people reaching for a calculator and a lie-down. Somewhere a man who left at 3-1 to beat the traffic is being told the news in the car park, and is looking at his own scarf for answers. Across seven leagues sixty-one matches were completed, and this one still managed to be the dramatic bit.",
+          "real": "fish4news reported on 26 December that Portsmouth led Watford 3-1 at half-time on Boxing Day but the match finished 4-4 after an own goal, and that 61 matches were completed across seven UK leagues that day.",
+          "source": {
+            "name": "fish4news",
+            "url": "https://fish4news.co.uk/boxing-day-football-results-2026-premier-league-efl-uk/"
+          }
+        }
+      ],
+      "terry": "GOOD MORNING, Sunday, you magnificent, soggy, leftover-guzzling lot! The biggest telly audience on Christmas Day was three point six MILLION, which is everyone who could find the remote! The rain turned up on Boxing Day and the footfall went home early, down eleven per cent by five o'clock! Three London stations are closing and Victoria is stepping up from the bench, a whole colony of penguins has opened their presents like toddlers on a sugar rush, Monday is a second Boxing Day with LONGER shop hours, and a football match went from three-one to FOUR-ALL and I have not recovered! Shorter edition today, but every story checked! Ta-ra!",
+      "reggie": "Sunday invoice, my old son, and I'll keep it tidy, because the shops are only half open. One television audience, three point six million, slightly used, remote control not included. One wet Boxing Day, footfall down eleven per cent, and the rain's disappeared without leaving a forwarding address. Three London terminals, closed for five days, and one understudy station on a very reasonable day rate. One penguin colony's worth of wrapping paper, in a state of enthusiastic ruin. One four-all draw, and don't ask me who was winning, I only do the invoicing. A nice little earner, the lot of it. Payment due by Twelfth Night, and the Y is extra."
+    },
+    {
       "date": "2026-12-26",
       "title": "A Warm Night Sets A Record, A Moon Too Big To Measure, A Shopping Rush Smaller Than Last Year's, And A Parcel On Holiday",
       "standfirst": "Five for Boxing Day, well short of the twelve we aim for. The news has been out of the office since Christmas Eve, much of what was left had already been joked about this week, and anything shaky or grim stays out rather than filling the numbers. The nonsense sits on top; the checked bit sits in the box.",
@@ -2756,65 +2835,6 @@
       ],
       "terry": "And that's the news, ladies and gentlemen, six stories today, every one rooted in something real! A pudding in a sandwich, a receipt that buys trainers, a race for number one that has already started in our heads, a wall of rain, a very quiet railway and a trophy for the engineers of tomorrow. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
       "reggie": "Six stories, my old son, and I have invoiced you for every one, payable in a spoon for the sandwich, a drawer of chicken receipts, a lucky bell, a ladder for the rain and a metre of quiet, with a model viaduct thrown in at cost. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
-    },
-    {
-      "date": "2026-11-25",
-      "title": "A Christmas Budget That Needs A Sit Down, A Festive Season Declared Early, A Quarter Of Shoppers Ahead Of Schedule And A Nation Counting Its Pubs",
-      "standfirst": "Five stories from Terry and Reggie, all drawn from real news of the last few days. Everything in big type is made up. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "Money",
-          "headline": "Nation Budgets Seven Hundred And Thirty-Nine Pounds For Christmas; Calculator Asks For A Sit Down",
-          "satire": "A survey puts the average Christmas at £739 a head, a figure that arrives in the mind like a sleigh in a car park. Somewhere a person is adding it up on the back of a receipt, then on the back of a second receipt, then on a napkin for luck. Terry has declared the sum a bargain and asked whether it includes the sprouts. Reggie is offering a Christmas for £738.50, my old son, with the missing fifty pence invoiced separately as a handling fee.",
-          "real": "A OnePoll survey of 2,000 UK adults for KAYAK found people expect to spend an average of £739 each on Christmas 2026, with £343 of that on presents. It also found 23% said a leisure holiday would be their first choice for Christmas Day.",
-          "source": {
-            "name": "KAYAK via GlobeNewswire",
-            "url": "https://www.globenewswire.com/news-release/2026/11/24/3409275/0/en/christmas-2026-spending-expected-to-average-739-per-person-kayak-survey-finds.html"
-          }
-        },
-        {
-          "kicker": "Christmas",
-          "headline": "Brits Declare Christmas Open On The Twenty-Fifth Of November; Calendar Asks Who Authorised That",
-          "satire": "A study says the average Briton feels properly festive a full month ahead, which leaves December standing at the door with its coat on, wondering if it is still needed. Two Christmas dinners, four shopping trips and five films are pencilled in, and the poor air fryer has been handed a turkey and a pep talk. Terry has opened a Christmas of his own and invited the whole studio. Reggie is selling pre-owned Decembers, my old son, lightly used, barely a day gone.",
-          "real": "A SharkNinja-commissioned study of 2,000 Britons found that 31% feel fully festive a month before Christmas. It found people expect two full Christmas dinners, four shopping trips and five festive films, and that 49% have used an air fryer for Christmas dinner.",
-          "source": {
-            "name": "Brit Brief",
-            "url": "https://britbrief.co.uk/business/consumers/christmas-now-starts-november-25-for-average-brit.html"
-          }
-        },
-        {
-          "kicker": "Shopping",
-          "headline": "A Quarter Of Shoppers Start Their Presents In September; The Rest Wave From The Sofa In Admiration",
-          "satire": "One in four British shoppers begins the Christmas list while the barbecue is still warm, which is the sort of planning usually reserved for moon landings. These people wrap in October and label the boxes in a small neat hand. Everyone else is simply aware that December exists and is hoping it will be gentle. Terry has bought one present in September and lost it by Halloween. Reggie is selling a head start, my old son, a genuine September, delivered in a plain bag.",
-          "real": "A SHEIN seasonal shopping study of 7,000 consumers across seven European markets found that 23% of UK shoppers begin Christmas shopping in September or October. It found 33% of UK shoppers expect to finish most of their Christmas shopping by the end of November.",
-          "source": {
-            "name": "Brit Brief",
-            "url": "https://britbrief.co.uk/business/consumers/quarter-of-brits-start-christmas-shopping-early.html"
-          }
-        },
-        {
-          "kicker": "Food and Drink",
-          "headline": "Coffee Shops Named Favourite Local Business; Flat White Accepts Award Without A Word",
-          "satire": "Research suggests the nation's affection for its small local businesses flows, above all, toward the place that knows your order and misspells your name. Bakeries and independent restaurants hover just behind, clutching their runner-up sashes. Somewhere a barista is bracing for the sudden weight of public love. Terry has demanded a standing ovation for a cup. Reggie is selling a loyalty card that is already ten stamps in, my old son, and a nice little earner on the eleventh.",
-          "real": "Small Business Saturday UK research found that 56% of Britons have a favourite local small or independent business. Cafes and coffee shops were named by 34% of respondents, ahead of bakeries and independent restaurants and takeaways at 22% each, in a OnePoll survey of 2,000 UK adults.",
-          "source": {
-            "name": "365 Retail",
-            "url": "https://365retail.co.uk/coffee-shops-top-uk-favourite-small-businesses-research/"
-          }
-        },
-        {
-          "kicker": "Pubs",
-          "headline": "Somebody Counts Every Pub In Britain And Gets Thirty-Nine Thousand Three Hundred And Seventy-Seven; Recount Not Requested",
-          "satire": "A person with a clipboard has been round the entire country and arrived at a number so tidy it could be a postcode. The number is down a little on last year, and the local locals have shrugged, adjusted a beer mat and carried on. Somewhere a regular is reporting that his stool is still there and still his. Terry has toured the lot in a single breathless afternoon. Reggie is selling a map of all of them, my old son, with the nearest one marked in biro.",
-          "real": "The Oxford Partnership counted 39,377 trading pubs and bars in November 2026, down 1.9% on November 2025. Community locals fell 0.5% year on year, while bars fell 2.4%.",
-          "source": {
-            "name": "The Morning Advertiser",
-            "url": "https://www.morningadvertiser.co.uk/Article/2026/11/23/community-pubs-resilient-as-uk-pub-and-bar-numbers-fall-19/"
-          }
-        }
-      ],
-      "terry": "And that's the news, ladies and gentlemen, five stories today, every one rooted in something real! A Christmas that costs seven hundred and thirty-nine pounds, a festive season that started without asking, a September of presents, a cup of coffee with an award and a nation with every pub counted. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
-      "reggie": "Five stories, my old son, and I have invoiced you for every one, payable in a lightly used December, a loyalty card ten stamps in and a map of the pubs with the nearest marked in biro. Big type is invention, the boxes are gospel, and my fee is thirty-eight pounds fifty and a handling charge, a nice little earner. Mind how you go."
     }
   ]
 }
