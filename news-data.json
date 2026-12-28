@@ -1,6 +1,85 @@
 {
   "editions": [
     {
+      "date": "2026-12-28",
+      "title": "A Second Boxing Day, A Forecast With Something For Everyone, Stations On Their Day Off, A Cautious New Year's Day, A £500 Million Online Christmas, A Four-Nil And A Nil-Nil, And A Very Valuable Paperback",
+      "standfirst": "Seven for Monday, short of the twelve we aim for. We searched prices, shops, weather, transport, tech, work, culture and sport, but most of what came back was either more than four days old, from last year, or not the sort of thing we joke about, so it stays out rather than padding the numbers. The nonsense sits on top; the checked bit sits in the box.",
+      "stories": [
+        {
+          "kicker": "Bank Holiday",
+          "headline": "Boxing Day Landed On A Saturday, So Britain Has Been Issued A Replacement One, Like A Spare Key",
+          "satire": "Boxing Day turned up on a Saturday, where it was not needed, and the calendar did what any sensible landlord would do and found it a substitute. Today is therefore Boxing Day, Second Edition, now with extra sofa. Royal Mail is not doing its rounds, so every post box in the country is enjoying the quietest shift of its career and the only thing arriving anywhere is an opinion on whether the turkey sandwich counts as lunch or as a hobby. Nobody has asked the Saturday how it feels about being passed over.",
+          "real": "London Construction Magazine reported on 27 December that Monday 28 December is a UK bank holiday, standing in for Boxing Day because 26 December fell on a Saturday, and that Royal Mail has no regular deliveries or collections that day.",
+          "source": {
+            "name": "London Construction Magazine",
+            "url": "https://constructionmagazine.uk/2026/12/28-december-bank-holiday-london-opening-hours.html"
+          }
+        },
+        {
+          "kicker": "Weather",
+          "headline": "The Bank Holiday Forecast Offers Showers Up North And Above-Average Mildness Down South, A Weather Buffet With Something For Everybody",
+          "satire": "Today's forecast has been carved up with the fairness of a man cutting a trifle for twelve: a few showers for the north, a spoonful of above-average mildness for the south, and a thin slice of snow on the highest Scottish tops for those who like a garnish. Forecasters have not said what the middle gets, but the middle is already standing in a doorway with a mug, saying 'could be worse', a sentence that has outlived every weather on record. The sunshine promised for Sunday has been and gone and left no forwarding address.",
+          "real": "A Met Office forecast published on 24 December said Bank Holiday Monday would bring showers to northern England, Scotland and Northern Ireland, with a little snow possible on the highest Scottish mountains and temperatures above average in the south.",
+          "source": {
+            "name": "Met Office",
+            "url": "https://www.metoffice.gov.uk/blog/2026/christmas-weekend-weather-exceptionally-mild-conditions-followed-by-rain-wind-and-sunshine"
+          }
+        },
+        {
+          "kicker": "Transport",
+          "headline": "Half Of London's Big Stations Are Having A Few Days Off Over The New Year, And The Departures Board Is Treating It As A Creative Writing Exercise",
+          "satire": "Several of the capital's best-known stations have gone away for a short break, leaving the rest of the network to cover, like colleagues on the last working day before a holiday who have all been given the same biscuit tin and no instructions. Passengers are advised to plan ahead, which is a lovely thing to be told by a map that now resembles a game of musical chairs where somebody has quietly removed the music. Commuters have responded with great dignity, a flask and a second flask.",
+          "real": "ITV News London reported on 26 December that Paddington is closed to Great Western Railway trains from 25 December to 4 January, that Charing Cross, Waterloo East and Cannon Street have no services on 27 and 28 December or 1 to 3 January, and that most stations are affected until 3 January.",
+          "source": {
+            "name": "ITV News London",
+            "url": "https://www.itv.com/news/london/2026-12-24/londoners-brace-for-disrupted-train-travel-over-festive-period"
+          }
+        },
+        {
+          "kicker": "Shops",
+          "headline": "New Year's Day Supermarket Hours Vary From Shop To Shop, So The Biscuit Tin Is Now A Strategic Reserve",
+          "satire": "Friday 1 January will see some supermarkets open from nine, some shut entirely, and a few doing a bit of both depending on which end of the car park you approach, which makes the first morning of the year a small expedition with a shopping list and a rumour. Households are drawing up contingency plans involving the back of the cupboard, a heel of bread and whatever is behind the tinned peaches. Experts recommend checking the store finder, and a good many are also checking the tin, which has been through worse.",
+          "real": "Nacionale's guide of 24 December to New Year's Day 2027 said larger Tesco stores open 9am to 6pm, Aldi and M&S are closed with Aldi reopening on 2 January, and hours vary store by store, so shoppers should check the retailer's store finder.",
+          "source": {
+            "name": "Nacionale",
+            "url": "https://www.nacionale.com/en/articles/are-supermarkets-open-new-years-day-2027-uk-new-years-eve-closing-times-tesco-aldi-lidl"
+          }
+        },
+        {
+          "kicker": "Online",
+          "headline": "Britain Was Forecast To Spend £500 Million Online On Christmas Day, About £20 Million An Hour, Mostly Between The Cheese And The Charades",
+          "satire": "Christmas Day is the one day when every shop in the country is shut and every shop in the country is also, somehow, open, in a pocket, next to the satsuma. Parcelhero put the likely online spend at £500 million, roughly £20 million an hour, which works out as a very large number of thumbs hovering over a basket while someone in the next room explains the rules of a game nobody has ever finished. The postman, it should be said, has not been consulted and is on a bank holiday.",
+          "real": "365retail reported on 24 December that Parcelhero estimated UK shoppers would spend £500m online on Christmas Day 2026, around £20m an hour, and described the figure as the firm's own estimate.",
+          "source": {
+            "name": "365retail",
+            "url": "https://365retail.co.uk/uk-shoppers-spend-500m-online-christmas-day-2026/"
+          }
+        },
+        {
+          "kicker": "Football",
+          "headline": "Boxing Day Offered A Four-Nil, A Nil-Nil And A Few In Between, So Whatever You Fancied, Somewhere Had It In Stock",
+          "satire": "The Premier League's Boxing Day menu ran from a thumping four-nil to a goalless draw, with a couple of two-nils in between for people who like a middle option. Fans were able to pick their afternoon like a pick-and-mix: a pile of goals, no goals at all, or a nice steady trickle. It is the closest football gets to a supermarket aisle, and just as in the supermarket, nobody went home with exactly what was on the list but everyone had something in the bag.",
+          "real": "ABC News reported on 27 December that Boxing Day Premier League results included Brighton winning 4-0 at Fulham, Sunderland winning 2-0 at Everton and a goalless draw between Ipswich Town and Brentford, and that Manchester City won their first league match on the road since October.",
+          "source": {
+            "name": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652"
+          }
+        },
+        {
+          "kicker": "Daft",
+          "headline": "A Paperback Left In A Charity Shop Donation Bag Has Sold For £5,200, So Everybody Is Now Looking At The Loft Differently",
+          "satire": "A book handed over with a pile of donations at a London charity shop has sold at auction for £5,200, and across the nation people have gone quiet and looked towards the spare room. Boxes that had been marked 'miscellaneous' for eleven years are being promoted to 'archive'. The family copy of a rather unremarkable thriller is being held at arm's length and turned slowly in the light. Experts say the odds of a repeat are small, which has never stopped a person with a magnifying glass and a free afternoon.",
+          "real": "ITV News reported on 27 December that a 1942 first edition, third impression of The Hobbit, found among donations at the Oxfam bookshop in Portobello Road, west London, sold at auction for £5,200.",
+          "source": {
+            "name": "ITV News",
+            "url": "https://www.itv.com/news/2026-12-26/first-edition-of-the-hobbit-found-in-oxfam-donations-sells-for-more-than-5000"
+          }
+        }
+      ],
+      "terry": "GOOD MORNING, Monday, you magnificent, bank-holiday-drunk lot! Boxing Day has been issued a REPLACEMENT, like a spare key, and Royal Mail is having a lie-down! The forecast has something for everybody, showers up north and mildness down south, while London's big stations have popped off on holiday and left the departures board writing FICTION! New Year's Day shopping is going to be a MYSTERY TOUR, half a billion pounds went online on Christmas Day, and a charity-shop paperback just sold for five thousand two hundred pounds, so everybody is staring at the loft! Shorter edition today, every story checked! Ta-ra!",
+      "reggie": "Monday invoice, my old son, and a very reasonable one. One second Boxing Day, slightly pre-owned, replacement for the Saturday one that was never collected. One bank holiday forecast, split down the middle, no change given. Several London stations, on a short break, with a map and a prayer. One New Year's Day of uncertain supermarket hours, one tin of biscuits as a strategic reserve, handle with care. Five hundred million pounds' worth of Christmas Day clicking, and not one of them for me. And one paperback at five thousand two hundred, which I'd have found in the loft myself if I'd been looking. A nice little earner, the lot of it. Payment by Twelfth Night, and the Y is extra."
+    },
+    {
       "date": "2026-12-27",
       "title": "A Telly Audience Of 3.6 Million, A Rainy Boxing Day, A Forecast With Nothing Dramatic In It, Three Closed Stations, Penguins With Presents, Longer Shop Hours And A 4-4 Draw",
       "standfirst": "Seven for Sunday, well short of the twelve we aim for. We went looking across prices, tech, work and the daft end of the news, but most of what turned up was either more than four days old, from last Christmas, or not the sort of thing we joke about, so it stays out rather than filling the numbers. The nonsense sits on top; the checked bit sits in the box.",
@@ -2766,75 +2845,6 @@
       ],
       "terry": "And that's the news, ladies and gentlemen, ten stories today, every one rooted in something real! A single snowflake for Christmas, a car in the post, unwrapped presents, glowing bus queues, mops on notice, a shopping assistant with opinions, a chemist the size of a county, a museum with two reviews, a sun that stays put and a corridor with big plans. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
       "reggie": "Ten stories, my old son, and I have invoiced you for every one: a jar of certified snowflakes, a pre-opened present, a tin of factor 50 and a guided tour of the shampoo aisle, all payable at your leisure and none of it refundable. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
-    },
-    {
-      "date": "2026-11-26",
-      "title": "A Sandwich With Pudding Inside, Trainers Paid For In Chicken Receipts, A Christmas Number One Race Announced Early, A Six-Hundred-Mile Wall Of Rain, A Quiet Weekend On The Line And A Railway Trophy",
-      "standfirst": "Six stories from Terry and Reggie, all drawn from real news of the last few days. Everything in big type is made up. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "Food and Drink",
-          "headline": "Apple Crumble Gets A Place Between Two Slices Of Bread; Pudding Declines To Wait For Its Turn",
-          "satire": "A supermarket has decided that dessert should no longer queue politely behind the main course, and has put it in a sandwich instead. Somewhere a lunch break is about to become a three-course meal that fits in one hand. Custard has not been consulted and is said to be waiting by the phone. Terry has asked whether the crumble is the filling or the bread and has been told, firmly, to sit down. Reggie is selling a spoon for the sandwich, my old son, strictly for emergencies.",
-          "real": "Sainsbury's is selling an Apple Crumble Christmas Sandwich in stores and online from Monday 30 November, for £1.85 on its own or as part of its £3.95 Meal Deal or £5.50 premium Meal Deal. It has 13 new and returning Christmas sandwiches in its range.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/sainsburys-highly-anticipated-apple-crumble-christmas-sandwich-is-finally-here/"
-          }
-        },
-        {
-          "kicker": "Shopping",
-          "headline": "Trainer Shop Accepts Chicken Receipts As Currency; Shoelaces Brace For A Very Greasy Handshake",
-          "satire": "A new store in Birmingham will knock a fifth off the price of footwear if you can produce a receipt from a hot chicken restaurant, which is the first time a bin-bag of paperwork has ever been a financial asset. Shoppers are already turning out coat pockets in the street. Terry has demanded that the sports shop and the chicken shop be married on live television. Reggie says he has a drawer full of receipts, all of them from places that do not exist, and accepts all major snacks.",
-          "real": "Adidas is opening an 8,125sq ft store at Resorts World Birmingham on Thursday 26 November, with 20% off on opening day for shoppers showing a valid Dave's Hot Chicken receipt dated 19 to 26 November. On 27 and 28 November there is a free Dave's Hot Chicken portion with an in-store purchase, with 40 portions available each day from 1pm.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/adidas-to-open-new-8125sq-ft-store-at-resorts-world-birmingham-on-thursday-26th-november/"
-          }
-        },
-        {
-          "kicker": "Music",
-          "headline": "Seventy-Fifth Christmas Number One Race Announced; The Nation Has Been Humming Since Halloween",
-          "satire": "Britain is to choose its seventy-fifth Christmas number one, and every radio in the country has already been playing the likely candidates since roughly the clocks changed. The race itself begins on 18 December and ends at one minute to midnight on Christmas Eve, giving the whole thing the pace of a very festive sprint to the post office. Terry has announced he will be the first person to hear the winner, then remembered that is a radio programme. Reggie is selling a lucky bell, my old son, guaranteed to ring at the right moment.",
-          "real": "Official Charts says this will be the UK's 75th Official Christmas Number 1. The chart race runs from Friday 18 December to 11.59pm on Thursday 24 December, and the result is revealed on Friday 25 December on BBC Radio 1 from 1pm to 3pm.",
-          "source": {
-            "name": "Official Charts",
-            "url": "https://www.officialcharts.com/chart-news/christmas-number-1-2026-contenders/"
-          }
-        },
-        {
-          "kicker": "Weather",
-          "headline": "Rain Described As A Six-Hundred-Mile Wall; Nation Checks Whether It Has A Door",
-          "satire": "A forecast describes the weekend's rain as a six-hundred-mile wall, which raises the practical question of who built it and whether there was planning permission. The wall is due at dawn on Saturday, running from the top of Scotland to the bottom of England, and is expected to be quite wet. Umbrellas are being tested for load-bearing. Terry has offered to knock on it. Reggie is selling ladders, my old son, in case anyone fancies a look over the top, plus a lovely little cagoule.",
-          "real": "Brit Brief reports, under a headline about a 600-mile rain wall, that a band of rain is due to reach the UK in the early hours of Saturday 28 November, with the most widespread coverage at around 5.45am from the top of Scotland to the bottom of England. The weekend forecast for Friday 27 to Sunday 29 November is rather wet and windy, with wintry downpours in the north.",
-          "source": {
-            "name": "Brit Brief",
-            "url": "https://britbrief.co.uk/weather/forecast/met-office-maps-show-600-mile-rain-wall-on-saturday.html"
-          }
-        },
-        {
-          "kicker": "Transport",
-          "headline": "Two Days Without Trains Between Peterborough And London Announced In Good Time; Timetable Enjoys Rare Lie-In",
-          "satire": "The line to London will be gloriously, deliberately empty for a weekend, and the railway has helpfully told everyone in advance, which is a bit like a restaurant announcing it will be shut and also has a menu. The signals are being upgraded to a digital kind, which one assumes will be able to turn green all by itself. Terry has volunteered to stand on the platform and wave at nothing. Reggie is selling the quiet, my old son, by the metre.",
-          "real": "Network Rail says there will be no trains between Peterborough or Letchworth Garden City and London on Saturday 28 and Sunday 29 November, for engineering work that is part of its £1.4 billion East Coast Digital Programme.",
-          "source": {
-            "name": "Network Rail",
-            "url": "https://www.networkrailmediacentre.co.uk/news/passengers-reminded-to-plan-ahead-for-east-coast-main-line-engineering-work"
-          }
-        },
-        {
-          "kicker": "Work",
-          "headline": "Railway Wins Trophy For Getting Pupils Interested In Engineering; Trophy Stays On The Mantelpiece, Not On A Siding",
-          "satire": "A rail company has been named an outstanding employer at a science and engineering awards night in Leeds, partly for setting primary school children a railway-themed challenge. Somewhere a ten-year-old has already drawn a better junction than the one in the guidebook and is waiting to be asked about it. Terry has asked to hold the trophy and been handed a laminated sign saying careful. Reggie has invoiced the pupils for a model viaduct, my old son, payable in conkers.",
-          "real": "Network Rail won the Outstanding STEM Employer Award at the STEM Awards, at a ceremony in Leeds on Friday 20 November. One of its engineers developed a railway-themed challenge for Year 5 and 6 pupils at Yarm School's Primary STEM Day.",
-          "source": {
-            "name": "Network Rail",
-            "url": "https://www.networkrailmediacentre.co.uk/news/network-rail-honoured-for-inspiring-future-engineers"
-          }
-        }
-      ],
-      "terry": "And that's the news, ladies and gentlemen, six stories today, every one rooted in something real! A pudding in a sandwich, a receipt that buys trainers, a race for number one that has already started in our heads, a wall of rain, a very quiet railway and a trophy for the engineers of tomorrow. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
-      "reggie": "Six stories, my old son, and I have invoiced you for every one, payable in a spoon for the sandwich, a drawer of chicken receipts, a lucky bell, a ladder for the rain and a metre of quiet, with a model viaduct thrown in at cost. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
     }
   ]
 }
