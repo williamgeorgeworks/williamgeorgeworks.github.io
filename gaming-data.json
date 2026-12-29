@@ -1,6 +1,133 @@
 {
   "editions": [
     {
+      "date": "2026-12-29",
+      "title": "A Slime Toy For Switch 2, A Tilting Samus, A Warhounds Diet, A Sale With A Date On It And A Ring For Fortnite",
+      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Eleven stories today, every one dated and sourced, from a very quiet week in between the holidays.",
+      "stories": [
+        {
+          "kicker": "Nintendo",
+          "headline": "Slime Rancher 2 Is Coming To Switch 2 With A Toy Of Its Own And Terry Asks Whether The Master Race Gets A Slime",
+          "satire": "Terry says a Nintendo-only slime is an outrage, because the master race has never been refused a slime in its life and he demands a recount. Reggie says an exclusive toy is the best kind of toy, since nobody else has one and the price can only go up, and he is already drawing a little stall plan for the car boot. Terry says he will buy it at full price on the day regardless. Reggie says that is why he wants Terry at the front of the queue and himself at the back, with the discount. Reggie wins, on the strength of a stall plan.",
+          "real": "Nintendo Life reported on 29 December that Slime Rancher 2 launches on Nintendo Switch 2 on 13 January 2027, and that the Switch 2 version includes a Nintendo-exclusive slime toy that can be used in the game.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy"
+          }
+        },
+        {
+          "kicker": "Nintendo",
+          "headline": "Metroid Ravenous's Download Card Shows Two Samuses When You Tilt It And Reggie Tilts Everything In The House",
+          "satire": "Reggie says a card that changes picture when you tilt it is the finest piece of cardboard ever to hold a download code, and he spends the afternoon tilting the biscuit tin to see what happens. Terry says the master race has no use for a card, because his copy will simply arrive, silently, in a library, like a gentleman. Reggie points out that a library cannot be tilted. Terry thinks about this for rather too long and says he will be in the garden. Reggie wins, with a very shiny biscuit tin.",
+          "real": "Nintendo Life reported on 29 December that a Switch 2 eShop download card for Metroid Ravenous has surfaced online, and that it includes lenticular art, with a post it cited saying that tilting the card shows two different versions of Samus. It also said the standard physical game goes on sale on 28 January 2027.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art"
+          }
+        },
+        {
+          "kicker": "Racing",
+          "headline": "Sonic Racing CrossWorlds Year Two Has Eight Free Racers Lined Up And Both Of Them Argue About The Starting Grid",
+          "satire": "Terry says eight free racers means eight chances to be wrong about who to pick, and he will choose all of them on release day just to be safe, in order of how fast they look. Reggie says free is his favourite word in the English language, ahead of sale and just behind refund, and he has entered a pushchair he found in the shed. Terry says you cannot enter a pushchair. Reggie says the rules did not say you could not, and the rules are not here. Terry wins on technicalities, with the pushchair disqualified at the first bend.",
+          "real": "Nintendo Life reported on 28 December that the second year of Sonic Racing: CrossWorlds extra content lists eight free racers, that two are already out, and that Aigis is scheduled for February 2027.",
+          "source": {
+            "name": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected"
+          },
+          "link": {
+            "text": "More driving: Kitty Grand Prix",
+            "url": "kitty-grand-prix.html"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "Warhounds Drops From About 100GB To 18GB On Xbox And Terry Offers His Hard Drive A Lie-Down",
+          "satire": "Terry says the master race has never had a size problem, since his drives are enormous and he has never once checked them, but he is delighted for everyone else. Reggie says that is the biggest saving he has heard of since the cheese counter reduced a whole wedge to a penny, and sends him an invoice for the empty space, payable on receipt. Terry asks what the space is for. Reggie says more sales, my old son, more sales. Reggie wins, mostly because Terry has gone to count his gigabytes.",
+          "real": "Pure Xbox reported on 28 December that the Xbox version of Warhounds went from about 100GB to 18GB in a Christmas update. It said the developer put the old size down to an unnecessary batching configuration, and that no content was removed and graphics were not downgraded.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/12/warhounds-dev-cuts-xbox-version-from-100gb-to-18gb-in-major-christmas-update"
+          }
+        },
+        {
+          "kicker": "Xbox",
+          "headline": "68 Arcade Archives Games Reached Xbox Series X|S This Year And Reggie Wants A Word With The Coin Slot",
+          "satire": "Reggie says sixty-eight arcade games in one year is a lovely little earner for anybody holding a pocket of imaginary coins, and he proposes a stall for the lot. Terry says the master race has arcade games too, thank you, and his are in a folder called Arcade, which he has never opened. Reggie asks what he is saving them for. Terry says a day when the weather is good and the Wi-Fi is better. They agree to play the first one that loads. Nobody wins, and the coin slot stays unbothered.",
+          "real": "Pure Xbox reported on 28 December that 68 Arcade Archives games have been released for Xbox Series X|S in 2026, running from Space Invaders Part II on 1 January to Gaiapolis on 24 December. It added that an end-of-year sale on older Arcade Archives titles is running, with some at 30 per cent off and some at 50 per cent off.",
+          "source": {
+            "name": "Pure Xbox",
+            "url": "https://www.purexbox.com/news/2026/12/68-arcade-archives-games-have-been-released-for-xbox-series-xs-in-2026"
+          }
+        },
+        {
+          "kicker": "PC and Steam",
+          "headline": "Red Dead Redemption 2 Is Down To $14.99 In The Steam Winter Sale And Reggie Reads The Date Like A Birthday",
+          "satire": "Terry says he bought it years ago at full price, in a dinner jacket, on the first morning, and has never regretted a penny of it. Reggie says that is exactly why the date on the sale is his favourite number: 4 January, with a little ring round it in felt tip. Terry asks what he plans to do between now and the fourth. Reggie says wait, with dignity. Terry says that sounds expensive. Reggie says waiting is free, my old son, which is its whole charm. Reggie wins, with a felt tip still in his hand.",
+          "real": "Games.gg reported on 28 December that Red Dead Redemption 2 is $14.99 on Steam, down 75 per cent from $59.99, in a list of Steam Winter Sale deals that run until 4 January 2027, with some games at up to 90 per cent off.",
+          "source": {
+            "name": "Games.gg",
+            "url": "https://games.gg/news/steam-winter-sale-2026-week-2026-12-28/"
+          },
+          "link": {
+            "text": "Prices and big games: the arcade",
+            "url": "arcade.html"
+          }
+        },
+        {
+          "kicker": "PC and Epic",
+          "headline": "Monument Valley 3 Was Free On Epic For A Day And Terry Insists He Did Not Need The Day",
+          "satire": "Terry says a free puzzle game is a lovely gesture, and he would of course have bought it at full price on release, which he is fairly sure he did. Reggie says free for twenty-four hours is the only length of time he has ever truly trusted, because it comes with a clock on it. Terry says the clock is rude. Reggie says clocks are how you find the good bits of a calendar. They agree it was a nice thing to be offered. Terry wins by saying he did not need it, a little too loudly.",
+          "real": "WorthPlaying reported on 27 December that the Epic Games Store was offering Monument Valley 3 free for 24 hours, and that an expansion called The Garden of Life, with four new chapters, was free for all Monument Valley 3 players.",
+          "source": {
+            "name": "WorthPlaying",
+            "url": "https://worthplaying.com/article/2026/12/27/news/151711-monument-valley-3-free-on-epic-games-store-new-mystery-game-tomorrow/"
+          }
+        },
+        {
+          "kicker": "Fortnite",
+          "headline": "Fortnite Plans A Lord Of The Rings Crossover For 31 December And Terry Books The Ring A Seat At The Table",
+          "satire": "Terry says the master race has been waiting for a boss fight with a ring in it since before it was invented, and he wants the first seat at the big table. Reggie says he has been dealing in rings for years and the real trick is to never wear one that is still on the price list. Terry asks what the trick is. Reggie says you put it in the window and let it come to you. Terry says this is not how the story goes. Reggie says it is how the shop goes. Reggie wins, and the ring stays on the shelf.",
+          "real": "CogConnected reported that Epic Games has announced a Fortnite crossover with The Lord of the Rings, arriving on 31 December, with Gandalf and other Middle-earth heroes in the Item Shop, Gollum appearing, and a Sauron boss fight in which defeating Sauron rewards players with the One Ring.",
+          "source": {
+            "name": "CogConnected",
+            "url": "https://cogconnected.com/2026/12/the-one-ring-comes-to-fortnite-in-the-lord-of-the-rings-crossover-on-31-december/"
+          }
+        },
+        {
+          "kicker": "PlayStation",
+          "headline": "Ananta's Promo Videos Show Hacking That Moves Cars And Opens Vending Machines And Reggie Hopes For Crisps",
+          "satire": "Reggie says the bit with the vending machine is what he has wanted from open-world games for years: a nice little earner in crisps, no queue, no change needed. Terry says the master race has been hacking things since before it was a mechanic and he never once bothered the snack machine. Reggie says that is a missed opportunity of enormous size. Terry admits the machine at the office has owed him a chocolate bar since 2019. They agree to meet in Nova City at a time that suits neither of them. Reggie wins, with a bag of imaginary crisps.",
+          "real": "Push Square reported on 28 December that Ananta, a PS5 game from NetEase Games and Naked Rain, launches on 15 January 2027, and that its promo videos show hacking that can move cars, take over security cameras and eject items from vending machines.",
+          "source": {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "Pokémon GO's New Year Event Has Pikachu In A Party Hat And Terry Says The Master Race Has Hats Too",
+          "satire": "Terry says the master race has also had party hats for years, in the form of a cooling fan that lights up, and he would be delighted to enter it in the raids. Reggie says a Pikachu in a hat is the only creature on the planet who looks properly dressed for a New Year, and he is planning an invoice for the hat itself, to be billed to the Jigglypuff in the ribbon. Terry says that is an invented invoice. Reggie says every invoice is invented until it is paid. Terry wins on logic, then loses on being out-dressed by a Hoothoot.",
+          "real": "AppGamer reported on 28 December that Pokémon GO has a New Year's 2027 event running from 29 December to 4 January, with one-star raids featuring Pikachu in a party hat, Jigglypuff with a ribbon and Hoothoot in a New Year outfit.",
+          "source": {
+            "name": "AppGamer",
+            "url": "https://www.appgamer.com/mobile-games-weekly-update-roundup-dec-28-2026-jan-3-2027"
+          }
+        },
+        {
+          "kicker": "Mobile",
+          "headline": "Clash Of Clans Lets Mega C.O.O.K.I.E Join The Army For Two Days And Reggie Counts The Biscuits Twice",
+          "satire": "Reggie says a temporary troop is the perfect size of commitment, much like a free sample, and he intends to enjoy every crumb of it before the clock runs out. Terry says the master race does not field biscuits, since his armies have always been serious, then asks quietly what flavour. Reggie says chocolate chip, obviously, and that it is not for sharing. Terry says his armies are very flexible. Reggie says so is a biscuit, until it meets a cup of tea. Terry wins, by quietly asking for one.",
+          "real": "AppGamer reported on 28 December that in Clash of Clans, Mega C.O.O.K.I.E joins armies as a temporary extra troop on 28 and 29 December.",
+          "source": {
+            "name": "AppGamer",
+            "url": "https://www.appgamer.com/mobile-games-weekly-update-roundup-dec-28-2026-jan-3-2027"
+          }
+        }
+      ],
+      "terry": "And that is your Tuesday, my dazzling darlings: a slime, a tilting card, a very slim download, a sale with a date on it and a ring for Fortnite! Big type is invented, the boxes are real, and I am off to see whether my hard drive will forgive me. Back soon!",
+      "reggie": "There you are, my old son: a little bit of toy, a lot of price and a felt tip in the diary for the fourth. Keep the sale stickers handy and the Pro in the window a little longer, and a very happy turn of the year to you. Back soon."
+    },
+    {
       "date": "2026-12-28",
       "title": "A Switch 2 With Untapped Potential, Six Xbox Games, A Japanese Sale, A Castle For A Thousand And A Helldivers Plan For 2027",
       "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. Five stories today, every one dated and sourced; a short edition, because the week between Christmas and New Year is very quiet and we only print the ones we could check.",
@@ -3172,79 +3299,6 @@
       ],
       "terry": "And that, ladies and gentlemen, is Monday: a free expansion, a fiver back, sixty retro bargains and a horse on the way! Everything in the big type is made up, the boxes are real, and I would like it noted that my carrots will be very straight. Back soon!",
       "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. A shorter edition, but every story checked and not a penny wasted. The Pro stays on the wish-list, the fiver stays in my pocket and the horse stays in the stable. Back soon."
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Sunday Brings A Free Skateboard, A Black Friday That Is Not Quite One And Forty Games In One Queue",
-      "standfirst": "Terry (PC, Steam Deck, master race, full price on day one) and Reggie (PS5, saving for a Pro, waiting for the sale) read through the latest gaming news and argue about every bit of it. Everything in big type is made up, and so is the arguing. Everything in the boxes is real. It is a shorter edition today: only six stories we could check properly, from five different places, made the cut.",
-      "stories": [
-        {
-          "kicker": "Consoles",
-          "headline": "Three Free Games Are Announced For December And A Skateboard Gets Top Billing",
-          "satire": "Reggie says free is the only price he has ever truly respected, and he intends to claim all three games on the very last evening, with a cup of tea, for the thrill. Terry says he bought every skateboarding game ever made on the day it came out, at full price, so he is basically a founding member. Reggie asks whether Terry would like to know the price of a free game. Terry says no. Reggie says it is nothing, my old son, and he will be sending the invoice for that information anyway. Reggie wins, because nothing beats nothing.",
-          "real": "Push Square reported on 25 November that the PS Plus Essential lineup for December 2026 is Tony Hawk's Pro Skater 3 + 4, Dragon Ball XenoVerse 2 and Amnesia: The Bunker. Base subscribers can download them from 1 December and claim them until 4 January 2027.",
-          "source": {
-            "name": "Push Square",
-            "url": "https://www.pushsquare.com/news/2026/11/ps-plus-essential-games-for-december-2026-announced"
-          }
-        },
-        {
-          "kicker": "PC",
-          "headline": "Steam Says It Is Not Holding A Black Friday Event, Then Hangs The Bunting Up Anyway",
-          "satire": "Terry says this is a subtle distinction that only the master race can appreciate: it is not a sale, it is a page that happens to be on sale. Reggie says he has used that exact line on a customer and was asked to leave. Terry says Reggie was probably standing too close to the till. Reggie says he is saving the fuss for when the prices fall again, because they always do. Terry points out that he already paid full price for half his library. Reggie asks if it was a nice little earner for somebody. Reggie wins, on patience.",
-          "real": "PC Gamer reported on 26 November that Valve updated Steam's Discounts and Events page with Black Friday styling while saying Steam is not running an official Black Friday event. The article says the first Steam Black Friday Sale was held in 2025.",
-          "source": {
-            "name": "PC Gamer",
-            "url": "https://www.pcgamer.com/games/steam-isnt-doing-an-official-black-friday-fest-but-it-does-have-a-page-with-hundreds-of-discounts-and-black-friday-splashed-across-the-top-so-you-might-want-to-check-it-out-anyway/"
-          },
-          "link": {
-            "text": "Bargain hunting? The Arcade is all free.",
-            "url": "arcade.html"
-          }
-        },
-        {
-          "kicker": "Xbox",
-          "headline": "Nineteen Of The Year's Best Xbox Games Offer Free Trials, Each With A Little Alarm Clock Hidden Inside",
-          "satire": "Terry says trials are for the unconvinced, and he has never been unconvinced in his life, because he buys first and has opinions later. Reggie says nineteen free trials is nineteen free evenings and he is already working out the timetable. Terry asks which console he plans to play them on. Reggie goes quiet, since the trials are for Xbox and his console is a PS5. Terry admits that his own is a PC. They agree to ask the cats, who have sat on an Xbox before. The cats win.",
-          "real": "Pure Xbox reported on 27 November that 19 Xbox Series X|S games from the top 50 of 2026 by Metacritic score now have a free demo, trial, lite version or Starter Pack. The article says most of the trials include the full game but lock after a couple of hours.",
-          "source": {
-            "name": "Pure Xbox",
-            "url": "https://www.purexbox.com/news/2026/11/19-of-this-years-best-xbox-games-now-have-free-trials-for-all-players"
-          }
-        },
-        {
-          "kicker": "Releases",
-          "headline": "More Than Forty Games Queue Up To Reach Xbox Next Week And The Calendar Asks For A Bigger Week",
-          "satire": "Terry says he will buy every one of them on release day at full price, in alphabetical order, and that his wallet is a very emotional place and does not need to be consulted. Reggie says forty games at full price is how a man ends up living in his own library. Terry says the library is infinite and so, he feels, is his credit. Reggie says that in his day a week had seven days and one new game, and he got through it. Terry wins, on sheer cheerful confidence.",
-          "real": "Pure Xbox reported on 28 November a roundup of Xbox releases for 30 November to 4 December 2026, with about 41 new entries. The Game Pass titles it lists are Hela: of Mice & Magic and The Outlast Trials on 1 December, Dumpster Gang for PC and Freestyle Football 2 on 3 December, and A Game About Digging A Hole Together on 4 December.",
-          "source": {
-            "name": "Pure Xbox",
-            "url": "https://www.purexbox.com/news/2026/11/these-40plus-games-are-coming-to-xbox-next-week-november-30-december-4"
-          }
-        },
-        {
-          "kicker": "Nintendo",
-          "headline": "A Monster Hunting Game Starts Pre-Loading On Switch 2 And The Download Bar Is Told To Hurry Up",
-          "satire": "Terry says pre-loading is a thing he did on Steam weeks ago, in his dressing gown, while the rest of the world was still sleeping. Reggie says he has been pre-loading for years: a flask, a sandwich and a plan, all ready by half past five. Terry says that is not the same thing at all. Reggie says the sandwich has never once crashed. Terry says that is a fair point and he would like to borrow the sandwich. Reggie wins, because the sandwich is in a better place than the download.",
-          "real": "Nintendo Everything's Switch 2 eShop chart post for 29 November says Monster Hunter Wilds is in the top three, with pre-loads started and launch a few more days away. It also says pre-orders are live for Xenoblade Chronicles 3 – Nintendo Switch 2 Edition, which sits at number 5 with its upgrade pack.",
-          "source": {
-            "name": "Nintendo Everything",
-            "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-november-29-2026/"
-          }
-        },
-        {
-          "kicker": "PC",
-          "headline": "A Futuristic Role-Playing Game Tops The Steam Sales Chart At Seventy Per Cent Off And Everyone Pretends They Were Not Waiting",
-          "satire": "Reggie says this is what patience looks like, my old son, and he would like it noted that he has been wearing it since launch day. Terry says he bought the game on the first morning at full price and has never regretted it, which is why he has been sitting very still all day. Reggie says he is invoicing Terry for the seventy per cent, payable to nobody. Terry says he will pay in exposure. Reggie says that is a fine currency, but not one the till accepts. Reggie wins, with a receipt for nothing.",
-          "real": "Wisevoter reported on 29 November, citing Comicbook, that Cyberpunk 2077 is at the top of Steam's live sales chart at 70% off, priced at $17.99 against a standard $59.99. It says the game averaged 84,000 concurrent players over the past 30 days.",
-          "source": {
-            "name": "Wisevoter",
-            "url": "https://wisevoter.com/world/2026/11/29/cyberpunk-2077-tops-steam-live-chart"
-          }
-        }
-      ],
-      "terry": "And that, ladies and gentlemen, is Sunday: a free skateboard, a sale that is not a sale and a very long queue of games! Everything in the big type is made up, the boxes are real, and I would like it noted that my wallet remains a very emotional place. Back soon!",
-      "reggie": "Check the boxes, my old son, that is where the facts live, and the rest is pure patter. A shorter edition, but every story checked and not a penny wasted. The Pro stays on the wish-list and the tenner stays in my pocket. Back soon."
     }
   ]
 }
