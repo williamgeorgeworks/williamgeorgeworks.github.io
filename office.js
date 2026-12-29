@@ -284,11 +284,9 @@ function isLateHours() {
   return m >= 22 * 60 || m < 6 * 60;
 }
 function currentSeason() {
-  if (SEASON_PARAM === "december" || SEASON_PARAM === "xmas" || SEASON_PARAM === "christmas") return "december";
   if (SEASON_PARAM === "halloween") return "halloween";
   if (SEASON_PARAM === "none" || SEASON_PARAM === "0" || SEASON_PARAM === "off") return "none";
   const t = ukNow();
-  if (t.month === 12) return "december";
   if (t.month === 10 && t.day >= 24) return "halloween";
   return "none";
 }
