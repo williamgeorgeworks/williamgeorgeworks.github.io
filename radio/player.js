@@ -63,7 +63,7 @@ function tune(){
   if(token!==generation)return;
   clearTimeout(retry);attempt=0;$('msg').textContent='';
   if('mediaSession' in navigator&&window.MediaMetadata){
-   navigator.mediaSession.metadata=new MediaMetadata({title:item.title,artist:'Dead Air FM',album:shows[slot.index][1],artwork:[{src:'games/dead-air-fm/art/booth.webp'}]});
+   navigator.mediaSession.metadata=new MediaMetadata({title:item.title,artist:'Dead Air FM',album:shows[slot.index][1],artwork:[{src:'promo-arthur.webp'}]});
   }
  };
  audio.src=item.src;audio.play().catch(failed);

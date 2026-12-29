@@ -36,13 +36,13 @@
   function section(){
     const fragment=location.hash.slice(1);
     const node=document.getElementById(fragment);
-    const view=node?.closest('.arc-panel') || (fragment==='dead-air-fm-trophies' ? $('#badges') : $('#games'));
+    const view=node?.closest('.arc-panel') || $('#games');
     panels.forEach(p=>p.hidden=p!==view);
     document.querySelectorAll('.aisles a').forEach(a=>{
       if(a.hash==='#'+view.id)a.setAttribute('aria-current','location');
       else a.removeAttribute('aria-current');
     });
-    if(fragment && (node || fragment==='dead-air-fm-trophies')){
+    if(fragment && node){
       const target=node && (node!==view || node.id==='send-score') ? node : $('.aisles');
       target.setAttribute('tabindex','-1');
       target.focus({preventScroll:true});

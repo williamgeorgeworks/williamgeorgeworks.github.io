@@ -9,6 +9,7 @@
     fetch("scores.json", { cache: "no-store" }).then(function (x) { return x.json(); }).then(function (d) {
       var cutoff = ukDate(new Date(Date.now() - 6 * 86400000)), tally = {};
       Object.keys(d.games || {}).forEach(function (k) {
+        if (k === "dead-air-fm") return;
         (d.games[k].entries || []).forEach(function (e) {
           if (!e.date || e.date < cutoff) return;
           var n = e.name.toLowerCase(), t = tally[n] || (tally[n] = { name: e.name, n: 0, games: {} });

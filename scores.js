@@ -54,6 +54,7 @@ var SCORES_WORKER='https://arcade-scores.williamgeorgeworks.workers.dev';
   fetch('scores.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(data){
     /* A game listed in scores.json with a cap and a title appears in the form's dropdown automatically. */
     if(sel){Object.keys(data.games||{}).forEach(function(slug){
+      if(slug==="dead-air-fm")return;
       var g=data.games[slug],have=false;
       if(!g||typeof g.cap!=='number'||!g.title)return;
       for(var i=0;i<sel.options.length;i++){if(sel.options[i].getAttribute('data-slug')===slug)have=true;}
