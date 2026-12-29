@@ -51,10 +51,9 @@
     'red-light-green-light':'#startBtn',
     'arthurs-tribunal':'#startBtn',
     'moulding-museum':'#startGame',
-    'lion-and-albert':'#begin,#beginq',
-    'dead-air-fm':'[data-action="launch"]'
+    'lion-and-albert':'#begin,#beginq'
   };
-  const game=path.startsWith('/games/dead-air-fm/')?'dead-air-fm':path.slice(1).replace(/\.html$/,'');
+  const game=path.slice(1).replace(/\.html$/,'');
   if(!Object.hasOwn(games,game))return;
   function launch(){
     try{
@@ -65,7 +64,4 @@
     event('game/'+game);
   }
   document.addEventListener('click',e=>{if(e.target.closest(games[game]))launch();},true);
-  if(game==='dead-air-fm')document.addEventListener('keydown',e=>{
-    if(e.code==='Space'&&!e.repeat&&document.querySelector('#launchPanel:not([hidden])'))launch();
-  },true);
 })();

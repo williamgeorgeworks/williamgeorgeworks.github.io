@@ -10,7 +10,7 @@
   var playing = false, shown = END - 0.01;
 
   /* ---------- pictures: only the poster's picture loads with the page, the rest when Play is pressed ---------- */
-  var pics={},waiting={},FILES={arthur:'promo-arthur.webp',judge:'promo-judge.jpg',comic:'comic/issues/2026-11/art/arthur.jpg',g10:'games/dead-air-fm/arcade.webp',g8:'thumb-kitty-grand-prix.jpg',
+  var pics={},waiting={},FILES={arthur:'promo-arthur.webp',judge:'promo-judge.jpg',comic:'comic/issues/2026-11/art/arthur.jpg',g10:'thumb-slay-the-pier.jpg',g8:'thumb-kitty-grand-prix.jpg',
     c1: "cover-great-british-disagreement.jpg", c2: "cover-last-of-the-unemployable.jpg", c3: "cover-man-who-wanted-to-sue-god.jpg",
     c4: "cover-lancashire-ghost-stories.jpg", c5: "cover-haunted-lancashire.jpg", c6: "cover-small-stove-cookbook.jpg",};
   var CAST = ["ferret", "jo", "terry", "reggie", "kenneth", "arthur", "spyro", "tilly", "trixie", "dexter", "daisy"];   // people, then the bench; used for files and the finale

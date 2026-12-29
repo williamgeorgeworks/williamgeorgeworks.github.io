@@ -63,13 +63,13 @@
     'I tried to photograph the wind. All I got was a draft.'
   ];
   const games=[
-    ['dead-air-fm','Dead Air FM'],['kitty-grand-prix','The Kitty Grand Prix'],['ferrets-ditch','Ferret’s Ditch'],
+    ['kitty-grand-prix','The Kitty Grand Prix'],['ferrets-ditch','Ferret’s Ditch'],
     ['grand-theft-kitty','Grand Theft Kitty'],['slay-the-pier','Seen Off'],['red-light-green-light','Red Light, Green Light'],
     ['arthurs-tribunal','Arthur’s Tribunal'],['unemployable-arcade','The Unemployable Arcade'],['lion-and-albert','The Lion and Albert'],['moulding-museum','The Moulding Museum']
   ];
   const [slug,title]=games[serial%games.length], play=$('play-pick');
-  play.href=slug==='dead-air-fm'?'games/dead-air-fm/index.html':slug+'.html';
-  play.querySelector('img').src=slug==='dead-air-fm'?'games/dead-air-fm/arcade.webp':'thumb-'+slug+'.jpg';
+  play.href=slug+'.html';
+  play.querySelector('img').src='thumb-'+slug+'.jpg';
   play.querySelector('strong').textContent=title;
   $('groaner').hidden=false;
   $('groaner').querySelector('p').textContent=jokes[serial%jokes.length];
