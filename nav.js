@@ -9,7 +9,7 @@
   const groups = {
     Entertainment: [
       ['comic','Monthly comic'],['news','Daily Row'],['gaming','Gaming Row'],
-      ['haunted-map','Haunted Lancashire map'],['gazette','The Gazette'],['music','Music videos · 18+'],
+      ['haunted-map','Haunted Lancashire map'],['gazette','The Gazette'],['music','Music & videos'],
       ['taster','Short story'],['weather','Weather Row']
     ],
     'The Works': [
