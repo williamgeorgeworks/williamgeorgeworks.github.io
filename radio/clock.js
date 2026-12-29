@@ -5,7 +5,7 @@ const shows=[
  [13,"Jungle Business","South Pier Signal","Chopped jungle"],
  [16,"Rush Hour","Red Lights on the Prom","Dancefloor"],
  [18,"The Record Crate","Two Pence Left","Rave keys"],
- [20,"Incognito Sessions","White Label 174","Resident slot"],
+ [20,"Works Sessions","White Label 174","Resident slot"],
  [22,"After Dark","Below the Boards","Dark rollers"],
  [2,"The Night Shift","Shipping Forecast","Atmospheric"]
 ];
