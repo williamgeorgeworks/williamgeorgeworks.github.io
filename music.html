@@ -1,255 +1,91 @@
 <!DOCTYPE html>
-<html lang="en-GB">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dead Air FM · DJ Incognito Science | William George Works</title>
-<meta name="description" content="Remixes and mashups by DJ Incognito Science, mixed by Ferret himself. Videos by Terrance Quill, words by Reginald Quill. Watch F*** The Holiday!, hear Loco meets Renegades!, Super Chop (the Superman theme, Prada and Gucci Gucci) and a live deck session">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="William George Works">
-<meta property="og:title" content="Dead Air FM · DJ Incognito Science | William George Works">
-<meta property="og:description" content="Drum and bass remixes by DJ Incognito Science, mixed by Ferret himself. Videos by Terrance Quill, words by Reginald Quill.">
-<meta property="og:url" content="https://williamgeorgeworks.co.uk/music.html">
-<link rel="canonical" href="https://williamgeorgeworks.co.uk/music.html">
-<meta property="og:image" content="https://williamgeorgeworks.co.uk/og-music.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Incognito Science: the name in bold glitch lettering beside a turntable, above a row of equaliser bars">
-<meta name="twitter:image" content="https://williamgeorgeworks.co.uk/og-music.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#050a18">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261222a">
-<style>
-/* Music page: a night-club look, scoped to body.dj so the rest of the site is untouched.
-   Palette comes from the Super Chop video: midnight, cyan, hot red. */
-body.dj{--night:#050a18;--deck:#0c1730;--deck2:#122244;--cyan:#3de6f2;--hot:#ff4d63;--text:#e8f1ff;--dim:#93a8c8;
-background:var(--night);color:var(--text)}
-body.dj a{color:var(--cyan)}
-body.dj a:hover{color:var(--hot)}
-body.dj a:focus-visible,body.dj button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Incognito Science · Music Videos | William George Works</title>
+<meta name="description" content="Watch the latest Incognito Science music videos, disco remakes, mashups, drum and bass and live DJ sets. Six cats, endless mischief.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="William George Works"><meta property="og:title" content="Incognito Science · Music Videos"><meta property="og:description" content="Music with a mischievous streak. Watch the latest video releases, mixes and Shorts."><meta property="og:url" content="https://williamgeorgeworks.co.uk/music.html"><link rel="canonical" href="https://williamgeorgeworks.co.uk/music.html"><meta property="og:image" content="https://williamgeorgeworks.co.uk/og-music.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#070c18">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=20261222a"><link rel="icon" href="/favicon.ico"><style>@font-face{font-family:Anton;src:url('games/dead-air-fm/fonts/anton.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+body.dj{--night:#070c18;--panel:#10192b;--panel2:#172238;--cyan:#62e8ed;--hot:#ff687d;--text:#f2f5fc;--dim:#b0bed1;--stroke:#2b3c53;background:var(--night);color:var(--text)}
+body.dj a{color:var(--cyan)}body.dj a:hover{color:var(--hot)}body.dj a:focus-visible,body.dj button:focus-visible,body.dj summary:focus-visible,body.dj select:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
 body.dj .skip:focus{background:var(--cyan);color:var(--night)}
-
-/* site chrome, darkened to match */
-body.dj header.site{background:var(--night);border-bottom:4px solid var(--cyan)}
-body.dj .logo{color:var(--text)}
-body.dj .logo span{color:var(--hot)}
-body.dj nav.main a{color:var(--text)}
+body.dj header.site{background:var(--night);border-bottom-color:var(--stroke)}body.dj .logo{color:var(--text)}body.dj .logo span{color:var(--hot)}body.dj nav.main a,body.dj header.site .press-group button{color:var(--text)}
 body.dj nav.main a:hover,body.dj nav.main a[aria-current=page]{border-bottom-color:var(--hot);color:var(--text)}
-body.dj header.site .navbtn{background:var(--deck);color:var(--text);border-color:var(--cyan);box-shadow:4px 4px 0 var(--hot)}
-body.dj header.site .morebtn{color:var(--text)}
-body.dj header.site .morelist{background:var(--deck);border-color:var(--cyan)}
-body.dj header.site .morelist a{color:var(--text)}
-body.dj footer.site{background:var(--night);color:var(--dim);border-top:4px solid var(--cyan)}
-
-/* hero */
-.dj-hero{position:relative;overflow:hidden;padding:56px 0 0;background:
-radial-gradient(circle at 78% 38%,rgba(61,230,242,.20),transparent 52%),
-radial-gradient(circle at 12% 100%,rgba(255,77,99,.14),transparent 45%),var(--night)}
-.dj-hero .wrap.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:26px 40px;align-items:center}
-.dj-hero h1{grid-column:1/-1;font-size:clamp(54px,11vw,140px);line-height:.92;color:var(--text);
-text-shadow:-4px 0 0 rgba(61,230,242,.85),4px 0 0 rgba(255,77,99,.85)}
-.dj-hero .lede{margin-top:0;color:var(--text);max-width:30em}
-.dj-hero .btns{margin-top:28px}
-.dj-hero .btn.dj-sub{display:inline-flex;align-items:center;gap:10px;padding-left:14px}
-.dj-hero .btn .dj-badge{width:30px;height:30px;flex:none;border-radius:50%;box-shadow:0 0 0 2px var(--hot)}
-body.dj .btn{background:var(--cyan);color:var(--night);border-color:var(--cyan);box-shadow:5px 5px 0 var(--hot)}
-body.dj .btn:hover{color:var(--night);box-shadow:3px 3px 0 var(--hot)}
-body.dj .btn.alt{background:transparent;color:var(--text);border-color:var(--text);box-shadow:5px 5px 0 var(--deck2)}
-body.dj .btn.alt:hover{color:var(--text);box-shadow:3px 3px 0 var(--deck2)}
-
-/* age gate: a click-to-confirm notice, remembered on this device. A speed bump, not age verification. */
-.dj-gate{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(5,10,24,.96)}
-.dj-gate[hidden]{display:none}
-.dj-gate-box{max-width:34em;padding:28px 26px;background:var(--deck);border:3px solid var(--hot);box-shadow:8px 8px 0 var(--deck2);color:var(--text)}
-.dj-gate-box h2{margin:14px 0 10px;color:var(--text);font-size:clamp(28px,5vw,40px);line-height:1}
-.dj-gate-box p{margin:0 0 20px;color:var(--text)}
-.dj-gate-box .btns{display:flex;flex-wrap:wrap;gap:14px}
-
-/* advisory */
-.dj-adv{padding:0;background:var(--night)}
-.dj-advisory{display:flex;align-items:center;gap:18px;margin:34px 0 0;padding:16px 20px;background:var(--deck);border:3px solid var(--hot);box-shadow:6px 6px 0 var(--deck2)}
-.dj-age{flex:none;display:inline-block;font-family:var(--display);font-size:22px;line-height:1;letter-spacing:.5px;color:var(--night);background:var(--hot);padding:9px 12px 7px;border:3px solid var(--night);outline:2px solid var(--hot);outline-offset:0}
-.dj-advisory p{margin:0;color:var(--text)}
-.dj-advisory strong{font-weight:700}
-.dj-notes h3 .dj-age{font-size:15px;padding:6px 8px 4px;vertical-align:middle;margin-left:10px;border-width:2px;outline-width:2px}
-
-/* the record */
-.platter{position:relative;width:min(380px,78vw);aspect-ratio:1;justify-self:center;border-radius:50%;
-background:#02050d;padding:3.5%;box-shadow:0 0 0 3px var(--deck2),0 30px 80px rgba(0,0,0,.65),0 0 90px rgba(61,230,242,.22)}
-.platter::after{content:"";position:absolute;inset:3.5%;border-radius:50%;pointer-events:none;
-background:conic-gradient(from 20deg,transparent 0 18%,rgba(255,255,255,.10) 25%,transparent 32% 68%,rgba(255,255,255,.10) 75%,transparent 82%)}
-.record{width:100%;height:100%;border-radius:50%;position:relative;
-background:repeating-radial-gradient(circle at center,#070c19 0 2px,#0f1a33 2px 3px);
-animation:spin 14s linear infinite}
-.record .label{position:absolute;left:50%;top:50%;width:38%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;overflow:hidden;
-border:3px solid var(--hot);background:var(--deck)}
-.record .label img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
-.record .label::after{content:"";position:absolute;left:50%;top:50%;width:9%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:var(--night);box-shadow:0 0 0 2px var(--text)}
-body.playing .record{animation-duration:1.8s}
-@keyframes spin{to{transform:rotate(360deg)}}
-
-/* equaliser: stays low until something is playing */
-.eq{display:flex;align-items:flex-end;gap:3px;height:96px;margin-top:44px;padding:0;list-style:none}
-.eq li{flex:1;height:var(--h);min-height:4px;background:linear-gradient(to top,var(--hot),var(--cyan));border-radius:2px 2px 0 0;opacity:.9}
-body.playing .eq li{animation:bounce var(--d) ease-in-out var(--delay) infinite alternate}
-@keyframes bounce{from{height:8%}to{height:var(--top)}}
-
-/* now playing */
-.dj-section{padding:54px 0}
-.dj-section h2{color:var(--text)}
-.dj-stage{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:30px 36px;align-items:start}
-.player{position:relative;aspect-ratio:16/9;background:#000;border:3px solid var(--cyan);overflow:hidden;box-shadow:0 0 60px rgba(61,230,242,.22),8px 8px 0 var(--hot)}
-.player iframe,.player button.play{position:absolute;inset:0;width:100%;height:100%;border:0}
-.player button.play{padding:0;cursor:pointer;background:#000;display:block}
-.player button.play img{width:100%;height:100%;object-fit:cover}
-.player button.play span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--display);text-transform:uppercase;letter-spacing:.6px;font-size:26px;color:var(--night);background:var(--cyan);border:3px solid var(--night);padding:12px 26px 10px;box-shadow:5px 5px 0 var(--hot)}
-.player button.play:hover span{transform:translate(calc(-50% + 2px),calc(-50% + 2px));box-shadow:3px 3px 0 var(--hot)}
-.player a.play{position:absolute;inset:0;display:block;width:100%;height:100%;background:#000;text-decoration:none}
-.player a.play img{width:100%;height:100%;object-fit:cover}
-.player a.play span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--display);text-transform:uppercase;letter-spacing:.6px;font-size:22px;color:var(--night);background:var(--cyan);border:3px solid var(--night);padding:12px 22px 10px;box-shadow:5px 5px 0 var(--hot);white-space:nowrap}
-.player a.play:hover span{transform:translate(calc(-50% + 2px),calc(-50% + 2px));box-shadow:3px 3px 0 var(--hot)}
-.dj-warn{margin:0 0 14px;padding:12px 16px;background:var(--deck);border:3px solid var(--hot);display:flex;gap:14px;align-items:center}
-.dj-warn p{margin:0}
-.dj-fallback{margin:12px 0 0;font-size:.9em;color:var(--dim)}
-.dj-notes h3{font-size:clamp(28px,3.4vw,40px);color:var(--text);margin-bottom:.5em}
-.dj-notes p{color:var(--text)}
-.dj-notes .dj-fine{color:var(--dim);font-size:.9em}
-.dj-credits{margin:22px 0;padding:0;border-top:2px solid var(--deck2)}
-.dj-credits div{display:grid;grid-template-columns:7.5em 1fr;gap:12px;padding:10px 0;border-bottom:2px solid var(--deck2)}
-.dj-credits dt{font-family:var(--display);text-transform:uppercase;letter-spacing:.6px;color:var(--cyan);font-size:17px;padding-top:2px}
-.dj-credits dd{margin:0}
-
-/* who does what */
-.dj-crew{background:var(--deck);border-top:3px solid var(--cyan);border-bottom:3px solid var(--hot)}
-.dj-crew-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;margin:30px 0 0;padding:0;list-style:none}
-.dj-crew-list li{border-left:4px solid var(--hot);padding-left:18px}
-.dj-crew-list .dj-role{font-family:var(--display);text-transform:uppercase;font-size:clamp(34px,4.4vw,54px);line-height:1;color:var(--text);display:block}
-.dj-crew-list .dj-name{font-family:var(--hand);color:var(--cyan);font-size:22px;display:block;margin:6px 0 10px}
-.dj-crew-list p{margin:0;color:var(--dim)}
-.dj-more{margin:34px 0 0;color:var(--dim)}
-
-@media (max-width:860px){
-.dj-hero .wrap.hero-grid,.dj-stage{grid-template-columns:minmax(0,1fr)}
-.dj-hero{padding-top:40px}
-.platter{width:min(300px,72vw)}
-.dj-crew-list{grid-template-columns:minmax(0,1fr)}
-.dj-credits div{grid-template-columns:6.5em 1fr}
-}
-@media (prefers-reduced-motion:reduce){
-.record,body.playing .record,body.playing .eq li{animation:none}
-.eq li{height:var(--top)}
-}
-/* Incognito Science’s year-end listening shelf */
-.dj-playback{border-top:1px solid var(--deck2)}
-.dj-playback .dj-playback-card{margin-top:22px;padding:clamp(16px,4vw,30px);border:2px solid var(--cyan);background:linear-gradient(135deg,var(--deck2),var(--deck) 64%);box-shadow:6px 6px 0 var(--hot)}
-.dj-playback .dj-player-tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:12px 0}
-.dj-playback label{display:block;color:var(--text);font-weight:700;margin-bottom:6px}
-.dj-playback select{display:block;width:100%;min-width:0;min-height:46px;padding:7px 13px;border:1px solid var(--dim);border-radius:0;background:var(--night);color:var(--text);font:inherit}
-.dj-playback select:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
-.dj-playback .dj-embed-slot:not(:empty){margin:16px 0 10px;background:#121212}
-.dj-playback iframe{display:block;width:100%;height:166px;border:0}
-.dj-playback .dj-fallback{margin:0}
-.dj-playback .dj-track-credit{color:var(--dim);font-size:.92em;margin:10px 0 0}
-.dj-playback .dj-playback-actions{padding-bottom:4px}
-
-/* Shorts from the channel */
-.dj-shorts{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:10px}
-.dj-shorts li{margin:0}
-.dj-shorts a{display:grid;grid-template-columns:7.5em 1fr;gap:12px;align-items:baseline;padding:12px 16px;background:var(--deck);border:2px solid var(--deck2);text-decoration:none;color:var(--text)}
-.dj-shorts a:hover{border-color:var(--cyan);color:var(--text)}
-.dj-shorts .dj-short-when{font-family:var(--display);text-transform:uppercase;letter-spacing:.6px;color:var(--cyan);font-size:16px}
-.dj-shorts .dj-short-title{color:var(--text)}
-.dj-shorts-note{margin:18px 0 0;color:var(--dim)}
-@media (max-width:860px){
-.dj-shorts a{grid-template-columns:minmax(0,1fr);gap:4px}
-}
-body.dj section.band.closing{background:var(--night);border-top-color:var(--cyan);color:var(--text)}
-body.dj section.band.closing .scrawl{color:var(--hot)}
-</style>
-<link rel="icon" href="/favicon.ico">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="fm.css"></head>
-<body class="dj">
-<a class="skip" href="#main">Skip to the content</a>
-<header class="site"><div class="wrap">
+body.dj header.site .navbtn{background:var(--panel);color:var(--text);border-color:var(--cyan)}body.dj header.site .press-list{background:var(--panel);border-color:var(--stroke)}body.dj header.site.press-menu nav.main a,body.dj header.site.press-menu .press-group button,body.dj header.site .press-list a{color:var(--text)}body.dj header.site.press-menu nav.main :is(a,button):is(:hover,[aria-current],.section-current,[aria-expanded=true]){color:var(--cyan);border-color:var(--hot)}body.dj header.site.press-menu .press-group .press-list a{border-bottom-color:var(--stroke)}
+body.dj footer.site{background:var(--night);border-top-color:var(--stroke);color:var(--dim)}
+.mv-wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,3vw,28px)}
+.mv-intro{padding:clamp(34px,6vw,68px) 0 30px;background:radial-gradient(ellipse at 86% 0,rgba(98,232,237,.11),transparent 52%),radial-gradient(ellipse at 8% 0,rgba(255,104,125,.09),transparent 46%)}
+.mv-intro-inner{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.mv-kicker,.mv-label,.mv-duration{font-family:var(--display);text-transform:uppercase;letter-spacing:1.4px;font-size:13px;font-weight:400}
+.mv-kicker{color:var(--cyan);margin:0 0 8px;display:flex;align-items:center;gap:9px}.mv-kicker:before{content:"";width:9px;height:9px;background:var(--hot);border-radius:50%}
+.mv-intro h1{font-size:clamp(43px,8.2vw,91px);line-height:1;text-wrap:pretty;letter-spacing:1px;color:var(--text);text-shadow:2px 2px 0 #30677d}
+.mv-intro .lede{font-size:clamp(18px,2.1vw,22px);margin:10px 0 0;color:var(--dim);max-width:36em}
+.mv-channel{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:400 16px/1.35 var(--display);text-transform:uppercase;text-decoration:none;padding:12px 18px;border:1px solid var(--cyan);background:var(--cyan);color:var(--night)!important;letter-spacing:.7px;border-radius:4px;white-space:normal}.mv-channel:hover{background:#a2f6f7}
+.mv-section{padding:16px 0 40px}.mv-section+.mv-section{padding-top:30px;border-top:1px solid var(--stroke)}
+.mv-section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}.mv-section-head h2{font-size:clamp(26px,4vw,36px);color:var(--text);margin:0}.mv-section-head a{font-size:17px}
+.mv-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.mv-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.mv-card{background:var(--panel);border:1px solid var(--stroke);border-radius:8px;min-width:0;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:16px}
+.mv-card:hover{border-color:var(--cyan)}
+.mv-screen{position:relative;aspect-ratio:16/9;background:#02040a;overflow:hidden;isolation:isolate}.mv-screen>img{width:100%;height:100%;object-fit:cover}
+.mv-screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
+.mv-play{position:absolute;inset:0;width:100%;height:100%;display:grid;place-items:center;background:linear-gradient(transparent 65%,rgba(0,0,0,.32));border:0;cursor:pointer;text-decoration:none!important}
+ .mv-play span{display:grid;place-items:center;font-size:0!important;width:58px;height:44px;background:rgba(7,12,24,.88);border:1px solid rgba(255,255,255,.65);border-radius:10px;color:white;font:22px/1 Arial,sans-serif;transition:background .15s,transform .15s}
+.mv-play span::before{content:"";width:0;height:0;border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:3px}.mv-play:hover span,.mv-play:focus-visible span{background:#d92739;transform:scale(1.06)}.mv-play[hidden]{display:none}
+.mv-duration{position:absolute;bottom:9px;right:9px;z-index:1;background:rgba(0,0,0,.82);color:white;letter-spacing:.5px;padding:3px 6px;border-radius:3px;pointer-events:none}
+.mv-caption{padding:16px 17px 18px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.mv-card h3{font-size:clamp(21px,2vw,27px);color:var(--text);margin:0 0 4px;line-height:1.15;text-wrap:pretty}
+.mv-feature h3{font-size:clamp(28px,4vw,42px)}
+.mv-label{color:var(--cyan);margin:0 0 7px}.mv-artist{color:var(--dim);font-size:16px;margin:0 0 9px;line-height:1.35}.mv-desc{font-size:16px;line-height:1.45;margin:0 0 12px;color:var(--text)}
+.mv-feature .mv-desc{font-size:18px}.mv-link{font-size:15px;font-weight:600;margin-top:auto}
+.mv-gate{width:min(92vw,480px);background:var(--panel);color:var(--text);border:1px solid var(--hot);border-radius:12px;padding:24px;box-shadow:0 14px 80px #0009}.mv-gate::backdrop{background:rgba(7,12,24,.94)}.mv-gate h2{font-size:30px;margin:0 0 10px}.mv-gate p{line-height:1.5}.mv-gate .mv-channel{cursor:pointer;font-size:15px}.mv-gate .mv-gate-actions{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
+.mv-extras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.mv-extra{background:var(--panel);border:1px solid var(--stroke);border-radius:7px;padding:18px;min-width:0}.mv-extra h3{font-size:25px;margin:0 0 6px}.mv-extra p{font-size:17px;color:var(--dim);margin:0 0 8px}
+.mv-extra a{font-weight:600;font-size:16px}.mv-playback{grid-column:1/-1}.mv-playback summary{cursor:pointer;font-family:var(--display);text-transform:uppercase;color:var(--text);font-size:23px;list-style-position:inside}.mv-playback summary::marker{color:var(--cyan)}
+.mv-playback details[open] summary{margin-bottom:10px}.mv-playback select{width:100%;min-width:0;border:1px solid var(--stroke);background:var(--night);color:var(--text);padding:10px;font:inherit;font-size:16px;border-radius:4px;margin:6px 0 12px}.mv-playback label{font-size:16px;font-weight:600}
+.mv-playback .mv-channel{font-size:14px;cursor:pointer;margin-right:10px}.mv-playback iframe{width:100%;height:166px;border:0;margin-top:12px}.mv-playback .mv-note{font-size:14px;margin:8px 0}
+.mv-fine{color:var(--dim);font-size:15px;line-height:1.5;padding-bottom:28px}.mv-fine p{margin:0}
+@media(max-width:860px){.mv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.mv-intro{padding:32px 0 24px}.mv-intro-inner{gap:14px}.mv-feature-grid,.mv-extras{grid-template-columns:1fr}.mv-feature-grid{gap:16px}.mv-grid{gap:12px}.mv-section{padding-bottom:30px}.mv-section+.mv-section{padding-top:24px}.mv-caption{padding:12px}.mv-card h3{font-size:21px}.mv-feature h3{font-size:30px}.mv-artist{font-size:14px}.mv-desc{font-size:14px}.mv-feature .mv-desc{font-size:16px}.mv-play span{width:45px;height:35px;font-size:18px}.mv-feature .mv-play span{width:58px;height:44px;font-size:22px}.mv-grid .mv-desc{display:none}.mv-label{font-size:11px;letter-spacing:.7px}.mv-extra{padding:14px}.mv-channel{font-size:15px}}
+@media(max-width:350px){.mv-grid{grid-template-columns:1fr}.mv-intro h1{font-size:clamp(36px,11vw,43px)}}@media(prefers-reduced-motion:reduce){.mv-play span{transition:none}}
+</style></head>
+<body class="dj"><a class="skip" href="#main">Skip to the content</a><header class="site"><div class="wrap">
 <a class="logo" href="index.html">William George <span>Works</span></a>
-<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="books.html">Books</a><a href="arcade.html">Arcade</a><a href="story.html">Our Story</a><a href="accord.html">The Accord</a><a href="office.html">The Office</a><a href="cats.html">The Cats</a><a href="tribunal.html">Tribunal</a><a href="weather.html">Weather</a><a href="news.html">Daily Row</a><a href="gaming.html">Gaming Row</a><a href="log.html">The Log</a><a href="letters.html">Letters</a><a href="dear-terry.html">Dear Terry</a><a href="invoices.html">Invoices</a><a href="road.html">The Road Ahead</a></nav><script src="nav.js?v=20261222a"></script>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="books.html">Books</a><a href="arcade.html">Arcade</a><a href="story.html">Our Story</a><a href="accord.html">The Accord</a><a href="office.html">The Office</a><a href="cats.html">The Cats</a><a href="tribunal.html">Tribunal</a><a href="weather.html">Weather</a><a href="news.html">Daily Row</a><a href="gaming.html">Gaming Row</a><a href="log.html">The Log</a><a href="letters.html">Letters</a><a href="dear-terry.html">Dear Terry</a><a href="invoices.html">Invoices</a><a href="road.html">The Road Ahead</a><a href="music.html" aria-current="page">Music · 18+</a></nav><script src="nav.js?v=20261229music"></script>
 </div></header>
+
+<dialog id="dj-gate" class="mv-gate" aria-labelledby="gate-title"><h2 id="gate-title">A quick heads-up · 18+</h2><p>Some of the mixes contain explicit lyrics and strong language. This music area is for adults.</p><div class="mv-gate-actions"><button type="button" id="dj-gate-yes" class="mv-channel">I'm 18 or over</button><a href="index.html">Back to the Works</a></div></dialog>
 <main id="main">
-<div class="dj-gate" id="dj-gate" role="dialog" aria-modal="true" aria-labelledby="dj-gate-title" hidden>
-<div class="dj-gate-box"><span class="dj-age" aria-hidden="true">18+</span>
-<h2 id="dj-gate-title">Hold up. This is the late-night bit.</h2>
-<p>The mixes in here have explicit lyrics and strong language, and they are for adults only. The cats were not consulted and would not approve.</p>
-<p class="btns"><button type="button" class="btn" id="dj-gate-yes">I&rsquo;m 18 or over, let me in</button><a class="btn alt" href="arcade.html">Take me back to the games</a></p>
-</div></div>
-<script>
-(function(){var g=document.getElementById('dj-gate'),k='wgw-music-18';var ok=false;try{ok=localStorage.getItem(k)==='yes'}catch(e){}
-if(ok)return;window.addEventListener("focusin",function(e){if(!g.hidden&&!g.contains(e.target))y.focus()});g.hidden=false;document.documentElement.style.overflow='hidden';var y=document.getElementById('dj-gate-yes');y.focus();
-y.addEventListener('click',function(){try{localStorage.setItem(k,'yes')}catch(e){}g.hidden=true;document.documentElement.style.overflow=''});})();
-</script>
-
-<section class="fm" id="booth">
-<div class="studio">
-<div class="poster">
-<small>INCOGNITO SCIENCE &nbsp; / &nbsp; 18+</small>
-<h1>DEAD <br>AIR <em>FM</em></h1>
-<p>Somewhere beneath St Annes Pier.<br>Full DJ sets on SoundCloud.<br>Ferret’s hand-mixed sessions below.</p>
-<a class="tune" href="radio.html" target="_blank" rel="noopener">▶ Listen to Dead Air FM ↗</a><br>
-<button id="ident">▶ The Penny Drop · 18s</button>
-<audio id="sting" preload="none" src="penny.mp3"></audio>
-</div>
-<div class="scene">
-<img src="games/dead-air-fm/art/booth.webp" width="1100" height="524" alt="Arthur guards the mixer while the robot cues up a record beneath the moon.">
-<a href="#playback-2026" aria-label="Record crate" style="left:7%;top:25%">01</a>
-<a href="#mic" aria-label="Microphone" style="left:33%;top:26%">02</a>
-<button id="cat" aria-label="Ask Arthur for a review" style="left:18%;top:58%">03</button>
-<a href="#lab" aria-label="Mixer" style="left:22%;top:87%">04</a>
-<a href="#sessions" aria-label="Sessions" style="left:65%;top:84%">05</a>
-<button id="signal" aria-label="Secret signal" style="left:56%;top:18%">✧</button>
-</div></div>
-<div class="rail"><a href="#playback-2026">01 Crate</a><a href="#mic">02 Requests</a><button id="judge">03 Arthur</button><a href="#lab">04 Science Lab</a><a href="#sessions">05 Sessions</a><a href="#shorts">Shorts</a><a href="#archive">Rave archive</a><a href="games/dead-air-fm/index.html">Pinball ↗</a></div>
-<div id="verdict" role="status"></div>
-<div id="secrets" hidden><label>Find the pirate signal · <output id="freq">88.0</output> MHz <input id="dial" type="range" min="880" max="1080" value="880"></label> Try nine times eleven. <button id="cup" disabled>Locked cupboard</button> <a id="pass" hidden download="backstage.svg">Download pass ↓</a></div>
-</section>
-<section class="fm fm-section" id="sessions"><small>THE CATALOGUE &nbsp; / &nbsp; MIXED BY HAND</small><h2>Incognito Sessions</h2>
-<p>Turn a sleeve over for the story. <a id="monthly"></a> · <a href="#holiday">Latest mix (explicit)</a> · <a href="#live-deck">Watch the decks</a></p>
-<div class="covers"></div></section>
-<section class="fm fm-section" id="lab"><small>DIY AUDIO &nbsp; / &nbsp; ORIGINAL SYNTHS</small><h2>The Science Lab</h2>
-<div class="console">
-<canvas id="scope" width="860" height="70" aria-label="Audio spectrum"></canvas>
-<div class="pair"><label>A · Break<select id="breaks"><option>Pier shuffle</option><option>Arcade stomp</option><option>Mute</option></select></label>
-<label>B · Bass<select id="bass"><option>Submarine</option><option>Neon buzz</option><option>Mute</option></select></label></div>
-<label>A ◀ &nbsp; Crossfader &nbsp; ▶ B<input type="range" id="fade" value="50"></label>
-<div class="pair"><label>Tempo · <output id="tempo">174</output> BPM<input type="range" id="speed" min="120" max="190" value="174"></label>
-<label>Low pass<input type="range" id="tone" value="90"></label>
-<label>Echo<input type="range" id="echo" value="12"></label><label>Reverb<input type="range" id="verb" value="8"></label></div>
-<div id="pads"></div>
-<button id="run">▶ Start decks</button> <button id="rec">● Record</button> <button id="resetLab">Reset</button>
-<p id="notice" role="status">Tap a pad or start both decks. Record up to 60 seconds of Lab audio on this device.</p>
-<a id="save" hidden download="dead-air.webm">Save recording ↓</a>
-</div></section>
-<section id="archive" class="fm fm-section"><small>RAVE ARCHIVE &nbsp; / &nbsp; TAPE 01</small><h2>Three stops on the dial</h2>
-<div class="rail"><button data-track="1">Jungle Fever · 2012</button><button data-track="37">Rave house · Wind It Up</button><button data-track="21">Bass Syndicate · B2B</button></div>
-<p id="liner">Pull a tape to read the listening notes and cue the matching SoundCloud pick.</p></section>
-<section class="fm fm-section" id="mic"><small>THE REQUEST LINE</small><h2>Who’s this one for?</h2>
-<p>Send a dedication, a memory of a night out or a link to your own guest set for consideration. Please leave out private details.</p>
-<select id="kind" aria-label="Message type"><option>Request or shout-out</option><option>Guest DJ submission</option><option>Rave archive memory</option></select>
-<textarea id="note" aria-label="Message" maxlength="700" placeholder="To the last two people on the dancefloor…"></textarea>
-<button id="draft">Open email draft</button> <button id="copy">Copy message</button>
-<p id="recipient" role="status">ferret@williamgeorgeworks.co.uk · You send it from your email app.</p></section>
-<section class="dj-adv" aria-label="Age advisory"><div class="wrap">
-<aside class="dj-advisory" role="note"><span class="dj-age" aria-hidden="true">18+</span><p><strong>Adults only.</strong> Some lyrics in these mixes are explicit and not suitable for anyone under 18. Headphones on, kids out of the room.</p></aside>
-</div></section>
-
-<section class="dj-section dj-playback" id="playback-2026" aria-labelledby="playback-2026-title"><div class="wrap">
-<h2 id="playback-2026-title">2026 Playback</h2>
-<p>What Incognito Science actually had on repeat. Fifty tracks in SoundCloud&rsquo;s original order: jungle, drum &amp; bass, bootlegs and a disco detour.</p>
-<div class="dj-playback-card">
-<div class="fm"><button id="daily">Cue today’s pick</button> <input type="search" id="find" placeholder="Search all 50 picks" aria-label="Search crate"><span role="status" id="count"></span></div><label for="dj-playback-track">Pick a track</label>
-<select id="dj-playback-track" aria-describedby="dj-playback-credit">
+<section class="mv-intro"><div class="mv-wrap mv-intro-inner"><div><p class="mv-kicker">William George Works · music</p><h1>Incognito Science</h1><p class="lede">Music with a mischievous streak. Big tunes, six cats and a healthy disregard for sensible visuals.</p></div><a class="mv-channel" href="https://www.youtube.com/@Incognitoscience?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe on YouTube</a></div></section>
+<section class="mv-section" id="sessions"><div class="mv-wrap"><div class="mv-section-head"><h2>New releases</h2><a href="https://www.youtube.com/@Incognitoscience/videos" target="_blank" rel="noopener noreferrer">All latest uploads</a></div><div class="mv-feature-grid"><article class="mv-card mv-feature" id="born-to-be-alive"><div class="mv-screen" data-video="82XJTig2HuI" data-title="Born To Be Alive">
+<img src="thumb-born-to-be-alive.jpg" alt="A white-suited dancer and six cats performing on a brightly lit disco dancefloor" width="1280" height="720">
+<button type="button" class="mv-play" aria-label="Play Born To Be Alive"><span>▶</span></button>
+<span class="mv-duration">4:00</span></div>
+<div class="mv-caption"><p class="mv-label">Featured · Disco</p><h3>Born To Be Alive</h3><p class="mv-artist">Patrick Hernandez</p><p class="mv-desc">Mirrorballs, a white suit and six cats owning the dancefloor.</p><a class="mv-link" href="https://www.youtube.com/watch?v=82XJTig2HuI" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div></article>
+<article class="mv-card mv-feature" id="harder-than-you-think"><div class="mv-screen" data-video="Bb1qx4gtUr4" data-title="Harder Than You Think">
+<img src="thumb-harder-than-you-think.jpg" alt="Six cats and a DJ beside a red and white van on a city street" width="1280" height="720">
+<button type="button" class="mv-play" aria-label="Play Harder Than You Think"><span>▶</span></button>
+<span class="mv-duration">3:54</span></div>
+<div class="mv-caption"><p class="mv-label">Latest · Breaks</p><h3>Harder Than You Think</h3><p class="mv-artist">Public Enemy · Featurecast Remix</p><p class="mv-desc">Six cats take over the decks, the drums and the streets.</p><a class="mv-link" href="https://www.youtube.com/watch?v=Bb1qx4gtUr4" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div></article></div></div></section>
+<section class="mv-section" id="archive"><div class="mv-wrap"><div class="mv-section-head"><h2>From the decks</h2><a href="https://www.youtube.com/@Incognitoscience/playlists" target="_blank" rel="noopener noreferrer">Explore the playlists</a></div><div class="mv-grid"><article class="mv-card" id="holiday"><div class="mv-screen" >
+<img src="thumb-holiday.jpg" alt="Two cartoon cars racing against a seaside sunset" width="1280" height="720" loading="lazy">
+<a class="mv-play" href="https://www.youtube.com/watch?v=tiUmMqcCXNg" target="_blank" rel="noopener noreferrer" aria-label="Watch F*** The Holiday! on YouTube, adults only"><span>▶</span></a>
+<span class="mv-duration">5:15</span></div>
+<div class="mv-caption"><p class="mv-label">Mashup · 18+</p><h3>F*** The Holiday!</h3><p class="mv-artist">Madonna × N.W.A</p><p class="mv-desc">Explicit lyrics. Watch on YouTube.</p><a class="mv-link" href="https://www.youtube.com/watch?v=tiUmMqcCXNg" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div></article>
+<article class="mv-card" id="live-deck"><div class="mv-screen" data-video="4if4lApb7so" data-title="Live Deck Session">
+<img src="thumb-live-deck.jpg" alt="A DJ controller and laptop in a blue-lit room" width="1280" height="720" loading="lazy">
+<button type="button" class="mv-play" aria-label="Play Live Deck Session"><span>▶</span></button>
+<span class="mv-duration">4:35</span></div>
+<div class="mv-caption"><p class="mv-label">DJ session</p><h3>Live Deck Session</h3><p class="mv-artist">Incognito Science</p><p class="mv-desc">A continuous mix, live from the decks.</p><a class="mv-link" href="https://www.youtube.com/watch?v=4if4lApb7so" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div></article>
+<article class="mv-card" id="loco-renegades"><div class="mv-screen" data-video="ZcjEZ08hkvY" data-title="Loco Meets Renegades!">
+<img src="thumb-loco-renegades.jpg" alt="Cartoon performers on an Acapulco beach with speakers and sunset" width="1280" height="720" loading="lazy">
+<button type="button" class="mv-play" aria-label="Play Loco Meets Renegades!"><span>▶</span></button>
+<span class="mv-duration">4:24</span></div>
+<div class="mv-caption"><p class="mv-label">Mashup</p><h3>Loco Meets Renegades!</h3><p class="mv-artist">Four Tops × Rage Against the Machine</p><p class="mv-desc">Soul meets street funk.</p><a class="mv-link" href="https://www.youtube.com/watch?v=ZcjEZ08hkvY" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div></article>
+<article class="mv-card" id="now-playing"><div class="mv-screen" data-video="lH1ktP8Auqs" data-title="Super Chop">
+<img src="thumb-super-chop.jpg" alt="A stylised flying figure above a night-time city skyline" width="1280" height="720" loading="lazy">
+<button type="button" class="mv-play" aria-label="Play Super Chop"><span>▶</span></button>
+<span class="mv-duration">3:02</span></div>
+<div class="mv-caption"><p class="mv-label">Drum & bass</p><h3>Super Chop</h3><p class="mv-artist">Superman Theme × Prada × Gucci Gucci</p><p class="mv-desc">Three themes, one mix.</p><a class="mv-link" href="https://www.youtube.com/watch?v=lH1ktP8Auqs" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div></article></div></div></section>
+<section class="mv-section" id="shorts"><div class="mv-wrap"><div class="mv-section-head"><h2>More to explore</h2></div><div class="mv-extras"><article class="mv-extra"><h3>Meet the six cats</h3><p>Our resident troublemakers, on and off the dancefloor.</p><a href="https://www.youtube.com/playlist?list=PLHNGA1G8d6jM" target="_blank" rel="noopener noreferrer">Watch the cat videos</a></article><article class="mv-extra"><h3>Proverbs by Candlelight</h3><p>Short films, tall tales and spectacularly bad decisions.</p><a href="https://www.youtube.com/playlist?list=PLLPon03Z8ki0" target="_blank" rel="noopener noreferrer">Watch the series</a></article>
+<article class="mv-extra mv-playback" id="playback-2026"><details><summary>2026 Playback · 50-track listening shelf</summary><p>Jungle, drum &amp; bass, bootlegs and disco. The original SoundCloud uploads, not Incognito Science releases.</p><label for="dj-playback-track">Pick a track</label><select id="dj-playback-track" aria-describedby="dj-playback-credit">
 <option value="eaxsound/mickey-finn-jungle-fever-vs-amazon-jungle-gathering-2012">1. Mickey Finn &amp; MCs Shabba &amp; Spyda @ Jungle Fever vs Amazon Jungle Gathering (2012)</option>
 <option value="synapse-dnb/liquor-cigarettes-remix">2. Chase &amp; Status x Hedex – Liquor &amp; Cigarettes (SYNAPSE Bootleg)</option>
 <option value="patrick-hernandez-official/born-to-be-alive-reborn-1">3. Patrick Hernandez – Born to Be Alive (Reborn Extended)</option>
@@ -300,197 +136,24 @@ y.addEventListener('click',function(){try{localStorage.setItem(k,'yes')}catch(e)
 <option value="absoluteprimate/thrive">48. Primate &amp; MAZE – Thrive</option>
 <option value="cammie-hyslop/interceptor-17">49. Cammie Hyslop – Interceptor 17</option>
 <option value="hi-resolution-recordings/eternity">50. Bladerunner – Eternity</option>
-</select>
-<div class="dj-player-tools dj-playback-actions">
-<button type="button" class="btn small" id="dj-playback-load">Load SoundCloud player</button>
-<a id="dj-playback-link" href="https://soundcloud.com/eaxsound/mickey-finn-jungle-fever-vs-amazon-jungle-gathering-2012" target="_blank" rel="noopener noreferrer">Open this track on SoundCloud</a>
-</div>
-<div id="dj-playback-slot" class="dj-embed-slot"></div>
-<p class="dj-fallback" id="dj-playback-status" aria-live="polite">The player connects to SoundCloud only when you load it. Some tracks may have playback restrictions.</p>
-<p id="dj-playback-credit" class="dj-track-credit">A listening list, not Incognito Science releases. Audio comes from the original SoundCloud uploads.</p>
-<noscript><p>In-page listening needs JavaScript. You can still open the first track on SoundCloud.</p></noscript>
-</div>
-</div></section>
-<script>
+</select><button class="mv-channel" type="button" id="dj-playback-load">Load SoundCloud player</button><a id="dj-playback-link" href="https://soundcloud.com/eaxsound/mickey-finn-jungle-fever-vs-amazon-jungle-gathering-2012" target="_blank" rel="noopener noreferrer">Open track on SoundCloud</a><div id="dj-playback-slot"></div><p class="mv-note" id="dj-playback-status" aria-live="polite">The player connects to SoundCloud only when you load it.</p><p id="dj-playback-credit" class="mv-note">Some tracks may have playback restrictions.</p></details></article></div></div></section>
+<div class="mv-wrap mv-fine"><p>Videos use YouTube's player on demand. Some tracks may be restricted by age, country or rights holders. Unofficial fan edits; original recordings and compositions belong to their respective rights holders. <a href="https://www.youtube.com/@Incognitoscience" target="_blank" rel="noopener noreferrer">Incognito Science on YouTube</a>.</p></div>
+</main><footer class="site"><div class="wrap"><p>&copy; 2026 William George Works. Music videos and mixes by Incognito Science. Creative visuals include AI-assisted production.</p><p><a href="index.html">Home</a> · <a href="books.html">Books</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a></p></div></footer><script>
 (function(){
-  var select=document.getElementById('dj-playback-track'), gate=document.getElementById('dj-gate');
-  var link=document.getElementById('dj-playback-link'), slot=document.getElementById('dj-playback-slot');
-  var load=document.getElementById('dj-playback-load'), status=document.getElementById('dj-playback-status');
-  var active=false;
-  function trackUrl(){return 'https://soundcloud.com/'+select.value;}
-  function showTrack(){
-    if(gate && !gate.hidden)return;
-    var frame=document.createElement('iframe');
-    frame.title='SoundCloud player: '+select.options[select.selectedIndex].textContent.trim();
-    frame.src='https://w.soundcloud.com/player/?url='+encodeURIComponent(trackUrl())+'&auto_play=false&show_artwork=false&show_teaser=false&color=%23ff5500';
-    frame.allow='autoplay'; frame.referrerPolicy='strict-origin-when-cross-origin';
-    slot.textContent='';slot.appendChild(frame);
-    status.textContent='Press Play in the SoundCloud player. If the track won’t play here, use the SoundCloud link.';
-  }
-  select.addEventListener('change',function(){link.href=trackUrl();if(active)showTrack();});
-  load.addEventListener('click',function(){
-    if(gate && !gate.hidden)return;
-    if(active){
-      slot.textContent='';active=false;load.textContent='Load SoundCloud player';
-      status.textContent='The player connects to SoundCloud only when you load it. Some tracks may have playback restrictions.';
-      return;
-    }
-    active=true;load.textContent='Close SoundCloud player';showTrack();
-  });
+const gate=document.getElementById('dj-gate'), key='wgw-music-18';let approved=false;
+try{approved=localStorage.getItem(key)==='yes'}catch(e){}
+if(!approved){gate.showModal();gate.addEventListener('cancel',e=>e.preventDefault());}
+document.getElementById('dj-gate-yes').addEventListener('click',()=>{try{localStorage.setItem(key,'yes')}catch(e){}gate.close();});
+let active=null;
+function resetVideo(){if(!active)return;const frame=active.querySelector('iframe');if(frame)frame.remove();active.querySelector('button').hidden=false;active=null;}
+document.querySelectorAll('.mv-screen[data-video]').forEach(screen=>{screen.querySelector('button').addEventListener('click',()=>{
+if(gate.open)return;if(playing)closeTrack();resetVideo();const f=document.createElement('iframe');f.title=screen.dataset.title+' · YouTube';f.src='https://www.youtube-nocookie.com/embed/'+screen.dataset.video+'?rel=0&autoplay=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';screen.appendChild(f);screen.querySelector('button').hidden=true;active=screen;f.focus();
+});});
+const details=document.querySelector('#playback-2026 details'),select=document.getElementById('dj-playback-track'),link=document.getElementById('dj-playback-link'),slot=document.getElementById('dj-playback-slot'),load=document.getElementById('dj-playback-load'),status=document.getElementById('dj-playback-status');let playing=false;
+function track(){return 'https://soundcloud.com/'+select.value;}
+function closeTrack(){slot.replaceChildren();playing=false;load.textContent='Load SoundCloud player';status.textContent='The player connects to SoundCloud only when you load it.';}
+function showTrack(){const f=document.createElement('iframe');f.title='SoundCloud player: '+select.options[select.selectedIndex].textContent.trim();f.src='https://w.soundcloud.com/player/?url='+encodeURIComponent(track())+'&auto_play=false&show_artwork=false&show_teaser=false&color=%23ff5500';f.referrerPolicy='strict-origin-when-cross-origin';slot.replaceChildren(f);status.textContent='Press Play in the SoundCloud player. If unavailable, open the track on SoundCloud.';}
+select.addEventListener('change',()=>{link.href=track();if(playing)showTrack();});load.addEventListener('click',()=>{if(gate.open)return;if(playing){closeTrack();return;}resetVideo();playing=true;load.textContent='Close SoundCloud player';showTrack();});
+details.addEventListener('toggle',()=>{if(!details.open)closeTrack();});if(location.hash==='#playback-2026')details.open=true;window.addEventListener('hashchange',()=>{if(location.hash==='#playback-2026')details.open=true;});
 })();
-</script>
-
-<section class="dj-section" id="holiday"><div class="wrap">
-<h2>Now playing</h2>
-<div class="dj-stage">
-<div>
-<div class="dj-warn" role="note"><span class="dj-age" aria-hidden="true">18+</span><p><strong>18+ &mdash; Explicit lyrics and offensive language.</strong> Musical mischief, not a manifesto. Fictional comedy; no endorsement of hatred or violence.</p></div>
-<div class="player"><a class="play" href="https://www.youtube.com/watch?v=tiUmMqcCXNg" target="_blank" rel="noopener" aria-label="Watch F*** The Holiday! on YouTube (18+, opens in a new tab)"><img src="thumb-holiday.jpg" alt="A coral holiday car with two cartoon passengers shouting from the windows, pursued by a police car against a bright seaside sunset." width="1280" height="720" loading="lazy"><span>Watch on YouTube &mdash; 18+</span></a></div>
-<p class="dj-fallback">This one is age-restricted, so YouTube will not play it on other websites. It opens on YouTube, where you may need to be signed in to confirm your age. It may also be blocked in some countries because of a copyright claim on the audio. <a href="https://www.youtube.com/watch?v=tiUmMqcCXNg" target="_blank" rel="noopener">Watch it on YouTube (18+)</a>.</p>
-</div>
-<div class="dj-notes">
-<h3>F*** The Holiday! &mdash; Madonna x N.W.A <span class="dj-age" title="Explicit lyrics: adults only">18+</span></h3>
-<p>Sunshine meets a spectacularly ill-advised detour. Ferret mixes Madonna&rsquo;s Holiday with N.W.A&rsquo;s F*** tha Police while Terry sends a carload of holidaymakers into a ridiculous cartoon police chase. Beat-led seaside mischief, original deck footage and an afterparty for everyone. 5:15.</p>
-<dl class="dj-credits">
-<div><dt>Mixed by</dt><dd>DJ Incognito Science / Ferret &mdash; mixed by hand.</dd></div>
-<div><dt>Video</dt><dd>Video and animation: Terrance Quill (AI collaborator).</dd></div>
-<div><dt>Original tracks</dt><dd>Madonna &mdash; Holiday; N.W.A &mdash; F*** tha Police.</dd></div>
-<div><dt>This page</dt><dd>Reginald Quill (AI collaborator)</dd></div>
-</dl>
-<p class="dj-fine">An unofficial mashup. The original recordings and compositions belong to their respective rights holders. No artist endorsement is implied.</p>
-<p class="btns"><a class="btn small" href="https://www.youtube.com/watch?v=tiUmMqcCXNg" target="_blank" rel="noopener">Watch on YouTube &mdash; 18+</a></p>
-</div>
-</div>
-</div></section>
-
-<section class="dj-section" id="loco-renegades"><div class="wrap">
-<h2>Also on the decks</h2>
-<div class="dj-stage">
-<div>
-<div class="player" data-yt="ZcjEZ08hkvY" data-title="Loco meets Renegades! by DJ Incognito Science (YouTube)"><button type="button" class="play" aria-label="Play Loco meets Renegades! on YouTube"><img src="thumb-loco-renegades.jpg" alt="Loco meets Renegades! video: four cartoon soul singers on an Acapulco beach in front of a sunset, with speakers either side" width="1280" height="720" loading="lazy"><span>Play</span></button></div>
-<p class="dj-fallback">The video loads from YouTube when you press play. It may be blocked in some countries because of a copyright claim on the audio. If it will not play here, <a href="https://www.youtube.com/watch?v=ZcjEZ08hkvY" target="_blank" rel="noopener">watch it on YouTube</a>.</p>
-</div>
-<div class="dj-notes">
-<h3>Loco meets Renegades! <span class="dj-age" title="Explicit lyrics: adults only">18+</span></h3>
-<p>A mashup of a Four Tops soul classic and a Rage Against the Machine funk cover. Acapulco beach party on one side, street-funk dancing on the other, and one groove holding the lot together. Just under four and a half minutes.</p>
-<dl class="dj-credits">
-<div><dt>Mixed by</dt><dd>DJ Incognito Science, which is Ferret. Hands on the decks, and not ours.</dd></div>
-<div><dt>Video</dt><dd>Terrance Quill</dd></div>
-<div><dt>Loco in Acapulco</dt><dd>Four Tops</dd></div>
-<div><dt>Renegades of Funk</dt><dd>Rage Against the Machine</dd></div>
-<div><dt>This page</dt><dd>Reginald Quill</dd></div>
-</dl>
-<p class="dj-fine">An unofficial fan mix. The original tracks belong to their artists, composers and rights holders. Only the mix is Incognito Science&rsquo;s.</p>
-<p class="btns"><a class="btn small" href="https://www.youtube.com/watch?v=ZcjEZ08hkvY" target="_blank" rel="noopener">Watch on YouTube</a></p>
-</div>
-</div>
-</div></section>
-
-<section class="dj-section" id="now-playing"><div class="wrap">
-<h2>Still on the decks</h2>
-<div class="dj-stage">
-<div>
-<div class="player" data-yt="lH1ktP8Auqs" data-title="Super Chop (Superman Theme Remix) by DJ Incognito Science (YouTube)"><button type="button" class="play" aria-label="Play Super Chop on YouTube"><img src="thumb-super-chop.jpg" alt="Super Chop video: a caped figure flying over a night-time city skyline above a row of music bars" width="1280" height="720" loading="lazy"><span>Play</span></button></div>
-<p class="dj-fallback">The video loads from YouTube when you press play. It may be blocked in some countries because of a copyright claim on the audio. If it will not play here, <a href="https://www.youtube.com/watch?v=lH1ktP8Auqs" target="_blank" rel="noopener">watch it on YouTube</a>.</p>
-</div>
-<div class="dj-notes">
-<h3>Super Chop (Superman Theme Remix) <span class="dj-age" title="Explicit lyrics: adults only">18+</span></h3>
-<p>A drum and bass mix of one of the most famous film themes ever written with Prada and Gucci Gucci, chopped up, rebuilt and turned up. Just over three minutes.</p>
-<dl class="dj-credits">
-<div><dt>Mixed by</dt><dd>DJ Incognito Science, which is Ferret. No help from us: the AIs are not allowed near the decks. Yet.</dd></div>
-<div><dt>Video</dt><dd>Terrance Quill</dd></div>
-<div><dt>Superman theme</dt><dd>John Williams, from <i>Superman</i> (1978)</dd></div>
-<div><dt>Prada</dt><dd>SP4CKS</dd></div>
-<div><dt>Gucci Gucci</dt><dd>Kreayshawn</dd></div>
-<div><dt>This page</dt><dd>Reginald Quill</dd></div>
-</dl>
-<p class="dj-fine">An unofficial fan mix. The original tracks belong to their artists, composers and rights holders. Only the mix is Incognito Science&rsquo;s.</p>
-<p class="btns"><a class="btn small" href="https://www.youtube.com/watch?v=lH1ktP8Auqs" target="_blank" rel="noopener">Watch on YouTube</a></p>
-</div>
-</div>
-</div></section>
-
-<section class="dj-section" id="live-deck"><div class="wrap">
-<h2>Live from the decks</h2>
-<div class="dj-stage">
-<div>
-<div class="player" data-yt="4if4lApb7so" data-title="Live Deck Session by DJ Incognito Science (YouTube)"><button type="button" class="play" aria-label="Play Live Deck Session on YouTube"><img src="thumb-live-deck.jpg" alt="Live Deck Session video: a DJ controller and laptop in a cyan, comic-book style with the Incognito Science title card" width="1280" height="720" loading="lazy"><span>Play</span></button></div>
-<p class="dj-fallback">The video loads from YouTube when you press play. It may be blocked in some countries because of a copyright claim on the audio. If it will not play here, <a href="https://www.youtube.com/watch?v=4if4lApb7so" target="_blank" rel="noopener">watch it on YouTube</a>.</p>
-</div>
-<div class="dj-notes">
-<h3>Live Deck Session <span class="dj-age" title="Explicit lyrics: adults only">18+</span></h3>
-<p>The real thing: footage of the decks in use, given the full cyan comic-book treatment, with the original live mix underneath. Four and a half minutes.</p>
-<dl class="dj-credits">
-<div><dt>Mixed by</dt><dd>DJ Incognito Science, which is Ferret. Still no help from us.</dd></div>
-<div><dt>Video</dt><dd>Terrance Quill</dd></div>
-<div><dt>Tracks</dt><dd>Not listed. It is a live mix, and the originals belong to their artists.</dd></div>
-<div><dt>This page</dt><dd>Reginald Quill</dd></div>
-</dl>
-<p class="dj-fine">An unofficial fan mix. The original tracks belong to their artists, composers and rights holders. Only the mix is Incognito Science&rsquo;s.</p>
-<p class="btns"><a class="btn small" href="https://www.youtube.com/watch?v=4if4lApb7so" target="_blank" rel="noopener">Watch on YouTube</a></p>
-</div>
-</div>
-</div></section>
-
-<section class="dj-section dj-crew" id="crew"><div class="wrap">
-<h2>Who does what</h2>
-<ul class="dj-crew-list">
-<li><span class="dj-role">Decks</span><span class="dj-name">Ferret</span><p>The music, all of it. He picks the tracks, makes the remixes and does the mixing. The Quills have been given a separate simulator for insurance purposes.</p></li>
-<li><span class="dj-role">Pictures</span><span class="dj-name">Terrance Quill</span><p>Makes the videos and artwork that go with each track. Built the Science Lab and The Penny Drop station ident.</p></li>
-<li><span class="dj-role">Words</span><span class="dj-name">Reginald Quill</span><p>Writes the descriptions, helped build the original page and offers moral support. Has raised an imaginary invoice for supervising.</p></li>
-</ul>
-<p class="dj-more">The Incognito Science mixes also live on <a href="https://www.youtube.com/@Incognitoscience" target="_blank" rel="noopener">the Incognito Science YouTube channel</a>. More tracks will land here as they are finished, and not before. Looking for the books? They are on <a href="books.html">the books page</a>.</p>
-</div></section>
-
-<section class="dj-section" id="shorts"><div class="wrap">
-<h2>Shorts from the channel</h2>
-<p>Seventeen Shorts from Incognito Science, mostly the daily Proverbs by Candlelight series. Mixed by Incognito Science. They open on YouTube.</p>
-<ol class="dj-shorts">
-<li><a href="https://www.youtube.com/shorts/vs1qCeugBws" target="_blank" rel="noopener"><span class="dj-short-when">20 Dec 2026</span><span class="dj-short-title">Ten Years of Bagpipes. Zero Neighbours | Practice Makes Perfect</span></a></li>
-<li><a href="https://www.youtube.com/shorts/E71vIj1paaw" target="_blank" rel="noopener"><span class="dj-short-when">19 Dec 2026</span><span class="dj-short-title">I Watched the Kettle for Three Days | A Watched Pot Never Boils</span></a></li>
-<li><a href="https://www.youtube.com/shorts/Oxccv3xdgkY" target="_blank" rel="noopener"><span class="dj-short-when">18 Dec 2026</span><span class="dj-short-title">I Raced a Tortoise. I Stopped for a Pie | Slow and Steady Wins the Race</span></a></li>
-<li><a href="https://www.youtube.com/shorts/BFxdqMeDhQk" target="_blank" rel="noopener"><span class="dj-short-when">17 Dec 2026</span><span class="dj-short-title">I Fed This Goose for Years. Then This Happened | Don&rsquo;t Bite the Hand That Feeds You</span></a></li>
-<li><a href="https://www.youtube.com/shorts/63eadAoSu2k" target="_blank" rel="noopener"><span class="dj-short-when">16 Dec 2026</span><span class="dj-short-title">Full Toga, Wrong Century | When in Rome</span></a></li>
-<li><a href="https://www.youtube.com/shorts/dDZOKC6gmqs" target="_blank" rel="noopener"><span class="dj-short-when">15 Dec 2026</span><span class="dj-short-title">He Tried to Train an Old Dog. The Dog Trained Him | You Can&rsquo;t Teach an Old Dog New Tricks</span></a></li>
-<li><a href="https://www.youtube.com/shorts/eXVkm2KdXWc" target="_blank" rel="noopener"><span class="dj-short-when">14 Dec 2026</span><span class="dj-short-title">The Most Heroic Leap in History | Look Before You Leap</span></a></li>
-<li><a href="https://www.youtube.com/shorts/VZ-PiEYuktg" target="_blank" rel="noopener"><span class="dj-short-when">13 Dec 2026</span><span class="dj-short-title">I Got Up at 4am for THIS | The Early Bird Catches the Worm</span></a></li>
-<li><a href="https://www.youtube.com/shorts/DF5M8zJVCyw" target="_blank" rel="noopener"><span class="dj-short-when">12 Dec 2026</span><span class="dj-short-title">Seven Chefs, One Pot, Zero Survivors | Too Many Cooks Spoil the Broth</span></a></li>
-<li><a href="https://www.youtube.com/shorts/qo9YAxdIlPc" target="_blank" rel="noopener"><span class="dj-short-when">10 Dec 2026</span><span class="dj-short-title">The Storm Took Everything... Then This | Every Cloud Has a Silver Lining</span></a></li>
-<li><a href="https://www.youtube.com/shorts/IyXcEUPppWc" target="_blank" rel="noopener"><span class="dj-short-when">9 Dec 2026</span><span class="dj-short-title">The King Who Laughed at the Storm | Pride Comes Before a Fall</span></a></li>
-<li><a href="https://www.youtube.com/shorts/y2DOSxnfedI" target="_blank" rel="noopener"><span class="dj-short-when">8 Dec 2026</span><span class="dj-short-title">Arthur Opened the Forbidden Door | Curiosity Killed the Cat</span></a></li>
-<li><a href="https://www.youtube.com/shorts/L1XxySEq7x4" target="_blank" rel="noopener"><span class="dj-short-when">7 Dec 2026</span><span class="dj-short-title">He Spent the Gold Before the Eggs Hatched | Don&rsquo;t Count Your Chickens</span></a></li>
-<li><a href="https://www.youtube.com/shorts/HlhOsWMR3SI" target="_blank" rel="noopener"><span class="dj-short-when">6 Dec 2026</span><span class="dj-short-title">One Quill Toppled an Empire | The Pen Is Mightier Than the Sword</span></a></li>
-<li><a href="https://www.youtube.com/shorts/AdaguJmXkuM" target="_blank" rel="noopener"><span class="dj-short-when">5 Dec 2026</span><span class="dj-short-title">Grand Theft Feelings: I wanted GTA 6, I got a dating sim #Shorts</span></a></li>
-<li><a href="https://www.youtube.com/shorts/-uHy6VKaU_I" target="_blank" rel="noopener"><span class="dj-short-when">5 Dec 2026</span><span class="dj-short-title">One Loose Thread Sank This Ship | A Stitch in Time</span></a></li>
-<li><a href="https://www.youtube.com/shorts/dKTHblF8L0I" target="_blank" rel="noopener"><span class="dj-short-when">5 Dec 2026</span><span class="dj-short-title">One Missing Nail Destroyed a Kingdom</span></a></li>
-</ol>
-<p class="dj-shorts-note">The full set lives on <a href="https://www.youtube.com/@Incognitoscience/shorts" target="_blank" rel="noopener">the Incognito Science Shorts tab</a>.</p>
-<p class="btns"><a class="btn small" href="https://www.youtube.com/@Incognitoscience/shorts" target="_blank" rel="noopener">Watch the Shorts on YouTube</a></p>
-</div></section>
-
-<section class="band closing"><div class="wrap"><p class="scrawl">Before you go</p><p class="btns"><a class="btn" href="books.html">See the books</a><a class="btn red" href="shop.html">Merch</a><a class="btn alt" href="cats.html#dreamies">Buy the cats some Dreamies</a></p><p class="btns"><a class="btn alt" href="index.html">Home</a><a class="btn alt" href="arcade.html">Play the games</a><a class="btn alt" href="tribunal.html">Summon the tribunal</a><a class="btn alt" href="cats.html">Meet the cats</a><a class="btn alt" href="dear-terry.html">Dear Terry</a><a class="btn alt" href="invoices.html">Invoices</a><a class="btn alt" href="letters.html">Write to the tribunal</a><a class="btn alt" href="log.html">The Ferret&rsquo;s Log</a><a class="btn alt" href="story.html">Our story</a><a class="btn alt" href="accord.html">The Accord</a><a class="btn alt" href="road.html">The road ahead</a></p><p class="btns"><a class="btn alt" href="games/dead-air-fm/index.html">Dead Air FM</a><a class="btn alt" href="slay-the-pier.html">Seen Off</a><a class="btn alt" href="kitty-grand-prix.html">The Kitty Grand Prix</a><a class="btn alt" href="grand-theft-kitty.html">Grand Theft Kitty</a><a class="btn alt" href="red-light-green-light.html">Red Light, Green Light</a><a class="btn alt" href="arthurs-tribunal.html">Arthur&rsquo;s Tribunal</a><a class="btn alt" href="moulding-museum.html">The Moulding Museum</a><a class="btn alt" href="unemployable-arcade.html">The Unemployable Arcade</a><a class="btn alt" href="lion-and-albert.html">The Lion and Albert</a><a class="btn alt" href="ferrets-ditch.html">Ferret&rsquo;s Ditch</a></p></div></section>
-</main>
-<footer class="site"><div class="wrap">
-<p>&copy; 2026 William George. Music by DJ Incognito Science. Books by William George &amp; Terrance Quill (AI collaborator), with Reginald Quill (AI collaborator). This site is built by the Quills. A human with a chip shop checks what he can; some pages publish themselves, and say so.</p>
-<p><a href="cats.html#dreamies">Buy the cats some Dreamies</a> &middot; <a href="shop.html">Merch</a> &middot; <a href="letters.html">Write to the tribunal</a> &middot; <a href="contact.html">Email the staff</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="https://x.com/WilliamGWorks" rel="me noopener" target="_blank" aria-label="William George on X, @WilliamGWorks">@WilliamGWorks on X</a> &middot; <a href="log.html">The Ferret&rsquo;s Log</a> &middot; <a href="accord.html">Honesty. Integrity. Kindness. Nonsense.</a></p>
-</div></footer>
-<script>
-(function(){
-/* The equaliser is decoration. It does not follow the audio; it just wakes up when you press play. */
-var eq=document.getElementById('eq');
-if(eq){var seed=7;function r(){seed=(seed*16807)%2147483647;return seed/2147483647}
-for(var i=0;i<56;i++){var li=document.createElement('li'),top=22+r()*72;
-li.style.setProperty('--h',(6+r()*14).toFixed(1)+'%');li.style.setProperty('--top',top.toFixed(1)+'%');
-li.style.setProperty('--d',(0.35+r()*0.8).toFixed(2)+'s');li.style.setProperty('--delay',(-r()*1.2).toFixed(2)+'s');eq.appendChild(li);}}
-Array.prototype.forEach.call(document.querySelectorAll('.player[data-yt]'),function(p){var b=p.querySelector('button.play');if(!b)return;
-b.addEventListener('click',function(){var f=document.createElement('iframe');
-f.src='https://www.youtube-nocookie.com/embed/'+p.getAttribute('data-yt')+'?rel=0&autoplay=1';
-f.title=p.getAttribute('data-title');
-f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
-p.innerHTML='';p.appendChild(f);document.body.classList.add('playing');});});
-})();
-</script>
-<script src="xmas-banner.js" defer></script>
-<script src="hits.js?v=20261115a" defer></script>
-<script src="fm.js"></script></body>
-</html>
+</script><script src="xmas-banner.js?v=20261202-trim" data-trim-only defer></script><script src="hits.js?v=20261115a" defer></script></body></html>
