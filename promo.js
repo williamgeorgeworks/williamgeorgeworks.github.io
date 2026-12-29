@@ -224,7 +224,7 @@
       let h=33+149*abs(sin(i*.23+t*5)*cos(i*4+t*7))+57*exp(-7*(t%BEAT));
       rect(716+i*17,628-h,12,h,i%4?ice:red)
     }
-    title('INCOGNITO',968,151,97,cream,527);title('SCIENCE',966,257,123,gold,520);
+    title('WILLIAM GEORGE',968,151,90,cream,527);title('WORKS',966,257,123,red,520);
     title(t<BAR*2?'174 BPM':'STILL GOING ROUND.',971,361,37,cream,538,true)
   }
   function court(t){
