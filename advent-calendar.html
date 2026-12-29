@@ -426,7 +426,7 @@ section.band.closing .btn.alt{background:transparent;color:var(--cream);border-c
     </section>
     <section aria-labelledby="notice-title">
       <p class="eyebrow">Village noticeboard</p><h2 id="notice-title">Come back tomorrow</h2>
-      <p class="note">A new door unlocks each December day, on UK time. You can open any you missed. Pictures and choices are saved on this device.</p>
+      <p class="note" id="notice-copy">A new door unlocks each December day, on UK time. You can open any you missed. Pictures and choices are saved on this device.</p>
       <div class="tools"><button class="btn ghost" id="reset" type="button">Close all the doors</button><a class="btn ghost" href="arcade.html">Back to the arcade</a></div>
     </section>
   </div>
@@ -704,6 +704,8 @@ function dayWord(n){ return n === 1 ? "1 day" : n + " days"; }
     else if(m === 11 && limit < 24){ s.textContent = "It is the " + limit + (limit % 10 === 1 && limit !== 11 ? "st" : limit % 10 === 2 && limit !== 12 ? "nd" : limit % 10 === 3 && limit !== 13 ? "rd" : "th") + " of December. Doors 1 to " + limit + " are available."; }
     else if(m === 11){ s.textContent = now.getDate() === 24 ? "It is Christmas Eve. Every door is ready to open." : "Every door is ready to open. Merry Christmas from Arthur."; }
     else { s.textContent = "Christmas has been and gone, but you can still open every door. Come back on 1 December."; }
+    if(limit === 24){ $("notice-title").textContent = "All 24 doors are ready"; $("notice-copy").textContent = "Catch up on any doors you missed. Every story is available through January, and your pictures and choices stay saved on this device."; }
+    else if(limit === 0){ $("notice-title").textContent = "See you in December"; $("notice-copy").textContent = "The village opens again on 1 December, on UK time. Pictures and choices are saved on this device."; }
     if(previewDay){ var p = $("preview"); p.style.display = "block"; p.textContent = "Preview mode: this is not saved with your real doors. Remove ?day=" + previewDay + " from the address to see the calendar as visitors will."; }
   })();
 
