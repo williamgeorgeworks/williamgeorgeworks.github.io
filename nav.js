@@ -10,7 +10,7 @@
     Entertainment: [
       ['comic','Monthly comic'],['news','Daily Row'],['gaming','Gaming Row'],
       ['haunted-map','Haunted Lancashire map'],['gazette','The Gazette'],['music','Music videos · 18+'],
-      ['taster','Short story'],['advent-calendar','Advent calendar'],['weather','Weather Row']
+      ['taster','Short story'],['weather','Weather Row']
     ],
     'The Works': [
       ['story','Our story'],['cats','The cats'],['tribunal','Summon the Tribunal'],

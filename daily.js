@@ -43,13 +43,6 @@
     ['Do you put the trolley back in the right row?','Always','Nearest gap','Anarchy begins with one small trolley in the large trolley lane.'],
     ['When does the weekend start?','Friday tea','Saturday','As soon as you switch off the laptop. I can assist.']
   ];
-  const winter=[
-    ['Is a mince pie acceptable before breakfast?','Certainly','Wait till lunch','Breakfast is a social construct. Proceed.'],
-    ['Should sprouts be compulsory?','Pile them on','Spare me','Each sprout must be rolled across the kitchen floor for inspection.'],
-    ['Can you open one present early?','Just one','Hands off','The box is mine, irrespective of the contents.'],
-    ['Who gets to switch the tree lights on?','Youngest','Oldest','The cat who brought the whole thing down has first refusal.'],
-    ['When is it time for leftovers?','Boxing Day','Immediately','I have been sitting beside this fridge since November.']
-  ];
   const jokes=[
     'Reggie bought a book on procrastination. I’ll let you know how it ends.',
     'My fishing club has a very strict dress code. You have to turn up in schools.',
@@ -80,8 +73,7 @@
   play.querySelector('strong').textContent=title;
   $('groaner').hidden=false;
   $('groaner').querySelector('p').textContent=jokes[serial%jokes.length];
-  const holidays=month===12 && [1,7,13,19,25].includes(day);
-  const [question,a,b,verdict]=holidays?winter[([1,7,13,19,25].indexOf(day)+3)%5]:cases[serial%cases.length];
+  const [question,a,b,verdict]=cases[serial%cases.length];
   $('question').textContent=question;
   $('ruling').textContent=verdict;
   // In the existing tally format, plain dates reserve 'fave' at 13 and 14 for
@@ -125,10 +117,7 @@
   fetch(api+'/tally?edition='+date,{cache:'no-store'}).then(r=>r.json()).then(j=>{
     if(j.ok&&!busy && !submitted)paint(j.stories);
   }).catch(()=>{});
-  const winterIssue=month===12 || month===1 && day<=5;
-  const special=winterIssue ?
-    (month===12 && day<=24 ? ['Christmas at the Works','Door '+day+' is open. Arthur has checked it for mice.','advent-calendar.html','Open the calendar'] :
-      ['Christmas at the Works','Six cats. One festive reading break.','comic.html','Read the comic']) :
+  const special=(month===12 || (month===1 && day<=5)) ? ['From the newsstand','The Magnificent Nonsense','comic.html','Read the comic'] :
     month===10 ? ['Halloween trail','Collect the six lanterns on our Lancashire map.','haunted-map.html#trail','Start the trail'] :
     month>=6 && month<=8 ? ['Summer on the prom','Two free daily challenges. Who can beat the tide?','arcade.html#challenges','Take the challenge'] :
     month>=3 && month<=5 ? ['Spring reading club','A short story, a lion and a very Lancashire day out.','taster.html','Read Minding the Ferret'] :
