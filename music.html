@@ -63,6 +63,13 @@
 #celebration-media:after{display:none}
 #celebration-media video,#celebration-media iframe{display:block;width:100%;height:100%;border:0;object-fit:cover}
 .wg-premiere-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.wg-short{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,315px) minmax(0,560px);justify-content:center;align-items:center;gap:clamp(24px,4vw,56px);padding:clamp(18px,3vw,32px);border-top:3px solid var(--ink);min-width:0}
+.wg-short .wg-short-player{width:100%;max-width:315px;aspect-ratio:9/16;align-self:center;border:3px solid var(--ink);scroll-margin-top:20px}
+.wg-short .wg-short-player iframe{display:block;width:100%;height:100%;border:0}
+.wg-short .wg-short-player.is-playing:after{display:none}
+.wg-short .wg-copy{padding:0;justify-self:start;max-width:560px}
+.wg-short .wg-copy h4{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(28px,3.5vw,40px);line-height:1.04;color:var(--ink);margin:5px 0 10px}
+@media(max-width:760px){.wg-short{display:flex;flex-direction:column;align-items:center;gap:0;text-align:center}.wg-short .wg-copy{display:contents}.wg-short .wg-kicker{order:1}.wg-short h4{order:2}.wg-short .wg-short-blurb{order:3}.wg-short .wg-short-player{order:4;margin:4px 0 24px}.wg-short .btn{order:5}}
 </style>
 </head><body><a class="skip" href="#main">Skip to the content</a><header class="site"><div class="wrap">
 <a class="logo" href="index.html">William George <span>Works</span></a>
@@ -89,6 +96,10 @@
 <article class="wg-featurecard" id="bossa-nova-baby">
 <a class="wg-thumb" href="https://www.youtube.com/watch?v=kkhrbL8S1aw" target="_blank" rel="noopener noreferrer" aria-label="Watch Elvis Presley – Bossa Nova Baby (Viva Elvis Remix) | Six Cats Back the King on YouTube"><img src="wg-bossa-nova-baby.jpg" width="720" height="404" alt="The Ferret dressed as Elvis in a cream suit, backed by six cats with guitars under the Bossa Nova Baby title"><span class="wg-play" aria-hidden="true"></span><span class="wg-duration">2:36</span></a>
 <div class="wg-copy"><p class="wg-kicker">02 · Bossa nova · Six cats</p><h3>Elvis Presley – Bossa Nova Baby</h3><p>Elvis meets the Works. The Ferret takes the stage as the King, with Arthur, Spyro, Tilly, Trixie, Dexter and Daisy as his backing band. Nobody has explained to the cats that they are supposed to rehearse.</p><a class="btn" href="https://www.youtube.com/watch?v=kkhrbL8S1aw" target="_blank" rel="noopener noreferrer">Watch on YouTube</a><p class="wg-credit">Video by William George. Music: Elvis Presley – Bossa Nova Baby (Viva Elvis remix). Watch via the official channel.</p></div>
+<div class="wg-short" id="bossa-short" role="group" aria-labelledby="bossa-short-title">
+<a class="wg-thumb wg-short-player" id="bossa-short-player" href="https://www.youtube.com/shorts/REHLzlhqsYM" target="_blank" rel="noopener noreferrer" aria-label="Play Elvis Presley – Bossa Nova Baby | The Coolest Cats in Town, a YouTube Short by William George"><img src="wg-bossa-nova-baby-short.jpg" width="630" height="1120" loading="lazy" decoding="async" alt="Elvis Presley – Bossa Nova Baby | The Coolest Cats in Town, a YouTube Short by William George: the Ferret sings by the sea with cats playing maracas and drums"><span class="wg-play" aria-hidden="true"></span></a>
+<div class="wg-copy"><p class="wg-kicker">Watch the Short</p><h4 id="bossa-short-title">The Coolest Cats in Town</h4><p class="wg-short-blurb">Arthur, Spyro, Tilly, Trixie, Dexter and Daisy have declared themselves the coolest cats in town. The tribunal has received no objections, largely because the cats ate them.</p><a class="btn" href="https://www.youtube.com/shorts/REHLzlhqsYM" target="_blank" rel="noopener noreferrer">Watch the Short on YouTube</a></div>
+</div>
 </article>
 <article class="wg-featurecard" id="born-to-be-alive">
 <a class="wg-thumb" href="https://www.youtube.com/watch?v=PejaRoaKwuo" target="_blank" rel="noopener noreferrer" aria-label="Watch Born To Be Alive on YouTube"><img src="wg-born-to-be-alive.jpg" width="720" height="404" alt="Six dancing cats on a disco floor under a yellow Six Cats Go Disco title"><span class="wg-play" aria-hidden="true"></span><span class="wg-duration">4:00</span></a>
@@ -175,6 +186,31 @@
   update();
   document.addEventListener('visibilitychange', update);
   window.addEventListener('pageshow', update);
+})();
+</script>
+<script>
+(function () {
+  var player = document.getElementById('bossa-short-player');
+  if (!player) return;
+  player.addEventListener('click', function (event) {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    var frame = document.createElement('iframe');
+    frame.src = 'https://www.youtube-nocookie.com/embed/REHLzlhqsYM?autoplay=1';
+    frame.title = 'Elvis Presley – Bossa Nova Baby | The Coolest Cats in Town, a YouTube Short by William George';
+    frame.loading = 'lazy';
+    frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+
+    // Use a container so the playing video is no longer inside a link.
+    var box = document.createElement('div');
+    box.id = player.id;
+    box.className = player.className + ' is-playing';
+    box.appendChild(frame);
+    player.replaceWith(box);
+    frame.focus();
+  });
 })();
 </script>
 </body></html>
