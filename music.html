@@ -54,27 +54,15 @@
 @media(max-width:380px){.wg-music{padding-left:15px;padding-right:18px}.wg-avatar{width:52px}.wg-intro h1{font-size:36px}.wg-featurecard{box-shadow:4px 4px 0 var(--red)}}
 @media(prefers-reduced-motion:reduce){.wg-play,.wg-music .btn{transition:none}}
 
-.wg-premiere{border-color:var(--red)}
-.wg-copy .wg-badge{display:inline-block;margin:10px 0 2px;padding:5px 10px;background:var(--red);color:#fff;font:400 16px/1.2 var(--display);letter-spacing:.6px;text-transform:uppercase;max-width:100%}
+.wg-copy .wg-badge{display:inline-block;margin:10px 0 2px;padding:4px 9px;background:var(--red);color:#fff;font:600 14px/1.3 var(--body);max-width:100%}
 .wg-premiere.is-live .wg-badge{background:var(--teal)}
-.wg-premiere .wg-copy h3{font-size:clamp(28px,3.2vw,38px)}
 .wg-premiere h3 span{display:block;font-size:.68em;line-height:1.2;margin-top:5px;color:var(--faint)}
-.wg-countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;width:100%;margin:0 0 18px}
-.wg-countdown div{border:2px solid var(--ink);background:var(--paper);padding:8px 2px 6px;text-align:center;min-width:0}
-.wg-countdown b{display:block;font:400 32px/1.1 var(--display);font-variant-numeric:tabular-nums;color:var(--ink)}
-.wg-countdown span{display:block;font:400 13px/1.2 var(--display);text-transform:uppercase;letter-spacing:.7px;color:var(--faint)}
+.wg-copy .wg-countdown{font-size:15px;color:var(--faint);font-variant-numeric:tabular-nums;margin:0 0 18px}
+.wg-copy .wg-countdown strong{color:var(--ink);font-weight:600}
 #celebration-2027 [hidden]{display:none!important}
-.wg-embed-wrap{align-self:center}
-.wg-embed-wrap:after{display:none}
-.wg-embed-wrap iframe{display:block;width:100%;height:100%;border:0;background:#000;aspect-ratio:16/9}
-@media(min-width:761px){
- #celebration-2027{background:linear-gradient(to right,var(--ink) 0 60.7843%,var(--card) 60.7843% 100%)}
- #celebration-media{align-self:center}
- #celebration-2027 .wg-copy{padding-block:22px}
- #celebration-2027 .wg-preview-labels{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
- #celebration-2027 .wg-preview-labels .wg-badge{margin:0}
- #celebration-2027 .wg-countdown{margin-bottom:14px}
-}
+#celebration-media:after{display:none}
+#celebration-media video,#celebration-media iframe{display:block;width:100%;height:100%;border:0;object-fit:cover}
+.wg-premiere-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
 </style>
 </head><body><a class="skip" href="#main">Skip to the content</a><header class="site"><div class="wrap">
 <a class="logo" href="index.html">William George <span>Works</span></a>
@@ -95,8 +83,8 @@
 <section class="wg-feature" id="sessions" aria-labelledby="release-title">
 <div class="wg-sectionhead"><h2 id="release-title">Latest releases</h2><a href="https://www.youtube.com/@WilliamGeorgeWorks/videos" target="_blank" rel="noopener noreferrer">Visit our channel →</a></div>
 <article class="wg-featurecard wg-premiere" id="celebration-2027">
-<div class="wg-thumb" id="celebration-media"><img src="wg-celebration-2027.jpg" width="720" height="404" alt="The Ferret and a companion dressed for New Year's Eve, holding the six cats beneath a Happy New Year 2027 heading"></div>
-<div class="wg-copy"><div class="wg-preview-labels"><p class="wg-kicker">01 · Special preview</p><p class="wg-badge" id="celebration-badge">Premieres New Year's Eve, 6pm</p></div><h3 id="celebration-title">Kool &amp; The Gang –<br>Celebration <span>Six Cats Ring In 2027</span></h3><p>The Ferret and the six cats are ringing in 2027. Nobody has made any New Year's resolutions, and the cats would very much like to keep it that way.</p><div class="wg-countdown" id="celebration-countdown" role="timer" aria-live="off" aria-label="Countdown to the premiere at 6pm UK time on New Year's Eve" hidden><div><b data-unit="days">00</b><span>Days</span></div><div><b data-unit="hours">00</b><span>Hours</span></div><div><b data-unit="minutes">00</b><span>Minutes</span></div><div><b data-unit="seconds">00</b><span>Seconds</span></div></div><a class="btn red" id="celebration-action" href="https://www.youtube.com/@WilliamGeorgeWorks?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe on YouTube</a><p class="wg-credit">Video by William George. Music: Kool &amp; The Gang – Celebration.</p></div>
+<div class="wg-thumb" id="celebration-media"><video id="celebration-video" controls preload="none" poster="wg-celebration-2027.jpg" playsinline src="wg-celebration-2027.mp4" width="1280" height="720" aria-label="Kool &amp; The Gang – Celebration | Six Cats Ring In 2027"><img src="wg-celebration-2027.jpg" width="720" height="404" alt="The Ferret and a companion dressed for New Year's Eve, holding the six cats beneath a Happy New Year 2027 heading"><a href="wg-celebration-2027.mp4">Download the video</a></video></div>
+<div class="wg-copy"><p class="wg-kicker">01 · Special preview</p><p class="wg-badge" id="celebration-badge">Site exclusive: watch it here first, on YouTube from New Year's Eve 6pm</p><h3 id="celebration-title">Kool &amp; The Gang –<br>Celebration <span>Six Cats Ring In 2027</span></h3><p>The Ferret and the six cats are ringing in 2027. Nobody has made any New Year's resolutions, and the cats would very much like to keep it that way.</p><p class="wg-countdown" id="celebration-countdown" role="timer" aria-live="off" hidden>YouTube premiere in <strong data-unit="days">00</strong>d <strong data-unit="hours">00</strong>h <strong data-unit="minutes">00</strong>m <strong data-unit="seconds">00</strong>s</p><div class="wg-premiere-actions" id="celebration-actions"><a class="btn red" id="celebration-subscribe" href="https://www.youtube.com/@WilliamGeorgeWorks?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe on YouTube</a></div><p class="wg-credit">Video by William George. Music: Kool &amp; The Gang – Celebration.</p></div>
 </article>
 <article class="wg-featurecard" id="bossa-nova-baby">
 <a class="wg-thumb" href="https://www.youtube.com/watch?v=kkhrbL8S1aw" target="_blank" rel="noopener noreferrer" aria-label="Watch Elvis Presley – Bossa Nova Baby (Viva Elvis Remix) | Six Cats Back the King on YouTube"><img src="wg-bossa-nova-baby.jpg" width="720" height="404" alt="The Ferret dressed as Elvis in a cream suit, backed by six cats with guitars under the Bossa Nova Baby title"><span class="wg-play" aria-hidden="true"></span><span class="wg-duration">2:36</span></a>
@@ -111,29 +99,21 @@
 </main>
 <footer class="site"><div class="wrap"><p>&copy; 2026 William George Works. William George and his AI collaborators.</p><p><a href="index.html">Home</a> · <a href="books.html">Books</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a></p></div></footer><script src="hits.js?v=20261115a" defer></script><script>
 (function () {
-  // Replace VIDEO_ID's value with the real YouTube video ID before the premiere.
-  const VIDEO_ID = 'VIDEO_ID';
+  const VIDEO_ID = 'ZWsNbJmIEyA';
 
   var card = document.getElementById('celebration-2027');
   if (!card) return;
   var premiere = Date.parse('2026-12-31T18:00:00Z');
   var countdown = document.getElementById('celebration-countdown');
   var params = new URLSearchParams(window.location.search);
-  var validId = /^[A-Za-z0-9_-]{11}$/;
-  var videoId = VIDEO_ID;
   var offset = 0;
 
-  // Test overrides apply only to the current page view and are never stored.
+  // The time override applies only to the current page view and is never stored.
   var testNow = params.get('now');
   if (testNow && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d{1,3})?)?(?:Z|[+-]\d{2}:\d{2})$/.test(testNow)) {
     var parsed = Date.parse(testNow);
     if (!isNaN(parsed)) offset = parsed - Date.now();
   }
-  var testVid = params.get('vid');
-  function usable(id) {
-    return typeof id === 'string' && id !== 'VIDEO_ID' && validId.test(id);
-  }
-  if (usable(testVid)) videoId = testVid;
 
   var timer = null;
   var live = false;
@@ -146,20 +126,29 @@
     live = true;
     var title = 'Kool & The Gang – Celebration | Six Cats Ring In 2027';
     var media = document.getElementById('celebration-media');
+    var video = media.querySelector('video');
+    if (video) {
+      video.pause();
+      video.removeAttribute('src');
+      video.load();
+    }
     var frame = document.createElement('iframe');
-    frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(videoId);
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(VIDEO_ID);
     frame.title = title;
     frame.loading = 'lazy';
     frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
     frame.allowFullscreen = true;
     frame.referrerPolicy = 'strict-origin-when-cross-origin';
     media.replaceChildren(frame);
-    media.classList.add('wg-embed-wrap');
 
-    var action = document.getElementById('celebration-action');
-    action.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(videoId);
-    action.className = 'btn';
-    action.textContent = 'Watch on YouTube';
+    var watch = document.createElement('a');
+    watch.className = 'btn';
+    watch.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(VIDEO_ID);
+    watch.target = '_blank';
+    watch.rel = 'noopener noreferrer';
+    watch.textContent = 'Watch on YouTube';
+    document.getElementById('celebration-actions').prepend(watch);
+
     document.getElementById('celebration-badge').textContent = 'Out now';
     card.classList.add('is-live');
     countdown.hidden = true;
@@ -169,7 +158,7 @@
     if (timer !== null) { clearTimeout(timer); timer = null; }
     if (live) return;
     var remaining = premiere - (Date.now() + offset);
-    if (remaining <= 0 && usable(videoId)) {
+    if (remaining <= 0) {
       release();
       return;
     }
@@ -179,10 +168,6 @@
     setUnit('hours', Math.floor(total % 86400 / 3600));
     setUnit('minutes', Math.floor(total % 3600 / 60));
     setUnit('seconds', total % 60);
-    if (remaining <= 0) {
-      // The premiere time has passed, but the video ID has not been added yet.
-      return;
-    }
     var delay = remaining - (total - 1) * 1000;
     timer = setTimeout(update, Math.max(10, Math.min(1000, delay)));
   }
