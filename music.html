@@ -53,6 +53,28 @@
 @media(max-width:760px){.wg-intro{grid-template-columns:1fr;gap:14px;padding:22px 0 20px}.wg-subscribe{align-items:flex-start}.wg-featurecard{grid-template-columns:1fr}.wg-copy{padding:18px}.wg-heading{gap:12px}.wg-intro h1{font-size:clamp(39px,8vw,62px)}.wg-follow{gap:8px}}
 @media(max-width:380px){.wg-music{padding-left:15px;padding-right:18px}.wg-avatar{width:52px}.wg-intro h1{font-size:36px}.wg-featurecard{box-shadow:4px 4px 0 var(--red)}}
 @media(prefers-reduced-motion:reduce){.wg-play,.wg-music .btn{transition:none}}
+
+.wg-premiere{border-color:var(--red)}
+.wg-copy .wg-badge{display:inline-block;margin:10px 0 2px;padding:5px 10px;background:var(--red);color:#fff;font:400 16px/1.2 var(--display);letter-spacing:.6px;text-transform:uppercase;max-width:100%}
+.wg-premiere.is-live .wg-badge{background:var(--teal)}
+.wg-premiere .wg-copy h3{font-size:clamp(28px,3.2vw,38px)}
+.wg-premiere h3 span{display:block;font-size:.68em;line-height:1.2;margin-top:5px;color:var(--faint)}
+.wg-countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;width:100%;margin:0 0 18px}
+.wg-countdown div{border:2px solid var(--ink);background:var(--paper);padding:8px 2px 6px;text-align:center;min-width:0}
+.wg-countdown b{display:block;font:400 32px/1.1 var(--display);font-variant-numeric:tabular-nums;color:var(--ink)}
+.wg-countdown span{display:block;font:400 13px/1.2 var(--display);text-transform:uppercase;letter-spacing:.7px;color:var(--faint)}
+#celebration-2027 [hidden]{display:none!important}
+.wg-embed-wrap{align-self:center}
+.wg-embed-wrap:after{display:none}
+.wg-embed-wrap iframe{display:block;width:100%;height:100%;border:0;background:#000;aspect-ratio:16/9}
+@media(min-width:761px){
+ #celebration-2027{background:linear-gradient(to right,var(--ink) 0 60.7843%,var(--card) 60.7843% 100%)}
+ #celebration-media{align-self:center}
+ #celebration-2027 .wg-copy{padding-block:22px}
+ #celebration-2027 .wg-preview-labels{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+ #celebration-2027 .wg-preview-labels .wg-badge{margin:0}
+ #celebration-2027 .wg-countdown{margin-bottom:14px}
+}
 </style>
 </head><body><a class="skip" href="#main">Skip to the content</a><header class="site"><div class="wrap">
 <a class="logo" href="index.html">William George <span>Works</span></a>
@@ -72,15 +94,102 @@
 </section>
 <section class="wg-feature" id="sessions" aria-labelledby="release-title">
 <div class="wg-sectionhead"><h2 id="release-title">Latest releases</h2><a href="https://www.youtube.com/@WilliamGeorgeWorks/videos" target="_blank" rel="noopener noreferrer">Visit our channel →</a></div>
+<article class="wg-featurecard wg-premiere" id="celebration-2027">
+<div class="wg-thumb" id="celebration-media"><img src="wg-celebration-2027.jpg" width="720" height="404" alt="The Ferret and a companion dressed for New Year's Eve, holding the six cats beneath a Happy New Year 2027 heading"></div>
+<div class="wg-copy"><div class="wg-preview-labels"><p class="wg-kicker">01 · Special preview</p><p class="wg-badge" id="celebration-badge">Premieres New Year's Eve, 6pm</p></div><h3 id="celebration-title">Kool &amp; The Gang –<br>Celebration <span>Six Cats Ring In 2027</span></h3><p>The Ferret and the six cats are ringing in 2027. Nobody has made any New Year's resolutions, and the cats would very much like to keep it that way.</p><div class="wg-countdown" id="celebration-countdown" role="timer" aria-live="off" aria-label="Countdown to the premiere at 6pm UK time on New Year's Eve" hidden><div><b data-unit="days">00</b><span>Days</span></div><div><b data-unit="hours">00</b><span>Hours</span></div><div><b data-unit="minutes">00</b><span>Minutes</span></div><div><b data-unit="seconds">00</b><span>Seconds</span></div></div><a class="btn red" id="celebration-action" href="https://www.youtube.com/@WilliamGeorgeWorks?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe on YouTube</a><p class="wg-credit">Video by William George. Music: Kool &amp; The Gang – Celebration.</p></div>
+</article>
 <article class="wg-featurecard" id="bossa-nova-baby">
 <a class="wg-thumb" href="https://www.youtube.com/watch?v=kkhrbL8S1aw" target="_blank" rel="noopener noreferrer" aria-label="Watch Elvis Presley – Bossa Nova Baby (Viva Elvis Remix) | Six Cats Back the King on YouTube"><img src="wg-bossa-nova-baby.jpg" width="720" height="404" alt="The Ferret dressed as Elvis in a cream suit, backed by six cats with guitars under the Bossa Nova Baby title"><span class="wg-play" aria-hidden="true"></span><span class="wg-duration">2:36</span></a>
-<div class="wg-copy"><p class="wg-kicker">01 · Bossa nova · Six cats</p><h3>Elvis Presley – Bossa Nova Baby</h3><p>Elvis meets the Works. The Ferret takes the stage as the King, with Arthur, Spyro, Tilly, Trixie, Dexter and Daisy as his backing band. Nobody has explained to the cats that they are supposed to rehearse.</p><a class="btn" href="https://www.youtube.com/watch?v=kkhrbL8S1aw" target="_blank" rel="noopener noreferrer">Watch on YouTube</a><p class="wg-credit">Video by William George. Music: Elvis Presley – Bossa Nova Baby (Viva Elvis remix). Watch via the official channel.</p></div>
+<div class="wg-copy"><p class="wg-kicker">02 · Bossa nova · Six cats</p><h3>Elvis Presley – Bossa Nova Baby</h3><p>Elvis meets the Works. The Ferret takes the stage as the King, with Arthur, Spyro, Tilly, Trixie, Dexter and Daisy as his backing band. Nobody has explained to the cats that they are supposed to rehearse.</p><a class="btn" href="https://www.youtube.com/watch?v=kkhrbL8S1aw" target="_blank" rel="noopener noreferrer">Watch on YouTube</a><p class="wg-credit">Video by William George. Music: Elvis Presley – Bossa Nova Baby (Viva Elvis remix). Watch via the official channel.</p></div>
 </article>
 <article class="wg-featurecard" id="born-to-be-alive">
 <a class="wg-thumb" href="https://www.youtube.com/watch?v=PejaRoaKwuo" target="_blank" rel="noopener noreferrer" aria-label="Watch Born To Be Alive on YouTube"><img src="wg-born-to-be-alive.jpg" width="720" height="404" alt="Six dancing cats on a disco floor under a yellow Six Cats Go Disco title"><span class="wg-play" aria-hidden="true"></span><span class="wg-duration">4:00</span></a>
-<div class="wg-copy"><p class="wg-kicker">02 · Disco · Six cats</p><h3>Born To Be Alive</h3><p>Patrick Hernandez meets the Works. Arthur, Spyro, Tilly, Trixie, Dexter and Daisy take to the dancefloor in a gloriously ridiculous 1970s disco video.</p><a class="btn" href="https://www.youtube.com/watch?v=PejaRoaKwuo" target="_blank" rel="noopener noreferrer">Watch on YouTube</a><p class="wg-credit">AI-assisted visuals. Original music by Patrick Hernandez. Watch via the official channel.</p></div>
+<div class="wg-copy"><p class="wg-kicker">03 · Disco · Six cats</p><h3>Born To Be Alive</h3><p>Patrick Hernandez meets the Works. Arthur, Spyro, Tilly, Trixie, Dexter and Daisy take to the dancefloor in a gloriously ridiculous 1970s disco video.</p><a class="btn" href="https://www.youtube.com/watch?v=PejaRoaKwuo" target="_blank" rel="noopener noreferrer">Watch on YouTube</a><p class="wg-credit">AI-assisted visuals. Original music by Patrick Hernandez. Watch via the official channel.</p></div>
 </article>
 </section>
 <div class="wg-follow"><div><span class="scrawl">More magnificence in the making.</span><p>New videos will appear here as they are released.</p></div><a href="https://www.youtube.com/@WilliamGeorgeWorks" target="_blank" rel="noopener noreferrer">All videos on YouTube →</a></div>
 </main>
-<footer class="site"><div class="wrap"><p>&copy; 2026 William George Works. William George and his AI collaborators.</p><p><a href="index.html">Home</a> · <a href="books.html">Books</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a></p></div></footer><script src="hits.js?v=20261115a" defer></script></body></html>
+<footer class="site"><div class="wrap"><p>&copy; 2026 William George Works. William George and his AI collaborators.</p><p><a href="index.html">Home</a> · <a href="books.html">Books</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a></p></div></footer><script src="hits.js?v=20261115a" defer></script><script>
+(function () {
+  // Replace VIDEO_ID's value with the real YouTube video ID before the premiere.
+  const VIDEO_ID = 'VIDEO_ID';
+
+  var card = document.getElementById('celebration-2027');
+  if (!card) return;
+  var premiere = Date.parse('2026-12-31T18:00:00Z');
+  var countdown = document.getElementById('celebration-countdown');
+  var params = new URLSearchParams(window.location.search);
+  var validId = /^[A-Za-z0-9_-]{11}$/;
+  var videoId = VIDEO_ID;
+  var offset = 0;
+
+  // Test overrides apply only to the current page view and are never stored.
+  var testNow = params.get('now');
+  if (testNow && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d{1,3})?)?(?:Z|[+-]\d{2}:\d{2})$/.test(testNow)) {
+    var parsed = Date.parse(testNow);
+    if (!isNaN(parsed)) offset = parsed - Date.now();
+  }
+  var testVid = params.get('vid');
+  function usable(id) {
+    return typeof id === 'string' && id !== 'VIDEO_ID' && validId.test(id);
+  }
+  if (usable(testVid)) videoId = testVid;
+
+  var timer = null;
+  var live = false;
+  function pad(n) { return n < 10 ? '0' + n : String(n); }
+  function setUnit(name, value) {
+    countdown.querySelector('[data-unit="' + name + '"]').textContent = pad(value);
+  }
+
+  function release() {
+    live = true;
+    var title = 'Kool & The Gang – Celebration | Six Cats Ring In 2027';
+    var media = document.getElementById('celebration-media');
+    var frame = document.createElement('iframe');
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(videoId);
+    frame.title = title;
+    frame.loading = 'lazy';
+    frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    media.replaceChildren(frame);
+    media.classList.add('wg-embed-wrap');
+
+    var action = document.getElementById('celebration-action');
+    action.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(videoId);
+    action.className = 'btn';
+    action.textContent = 'Watch on YouTube';
+    document.getElementById('celebration-badge').textContent = 'Out now';
+    card.classList.add('is-live');
+    countdown.hidden = true;
+  }
+
+  function update() {
+    if (timer !== null) { clearTimeout(timer); timer = null; }
+    if (live) return;
+    var remaining = premiere - (Date.now() + offset);
+    if (remaining <= 0 && usable(videoId)) {
+      release();
+      return;
+    }
+    countdown.hidden = false;
+    var total = Math.max(0, Math.ceil(remaining / 1000));
+    setUnit('days', Math.floor(total / 86400));
+    setUnit('hours', Math.floor(total % 86400 / 3600));
+    setUnit('minutes', Math.floor(total % 3600 / 60));
+    setUnit('seconds', total % 60);
+    if (remaining <= 0) {
+      // The premiere time has passed, but the video ID has not been added yet.
+      return;
+    }
+    var delay = remaining - (total - 1) * 1000;
+    timer = setTimeout(update, Math.max(10, Math.min(1000, delay)));
+  }
+
+  update();
+  document.addEventListener('visibilitychange', update);
+  window.addEventListener('pageshow', update);
+})();
+</script>
+</body></html>
