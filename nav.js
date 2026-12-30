@@ -9,7 +9,7 @@
   const groups = {
     Entertainment: [
       ['comic','Monthly comic'],['news','Daily Row'],['gaming','Gaming Row'],
-      ['haunted-map','Haunted Lancashire map'],['gazette','The Gazette'],['music','Music & videos'],
+      ['haunted-map','Haunted Lancashire map'],['gazette','The Gazette'],
       ['taster','Short story'],['weather','Weather Row']
     ],
     'The Works': [
@@ -53,7 +53,7 @@
     menu.setAttribute('aria-expanded',String(open));
     closePanels();
   }
-  nav.replaceChildren(...[['index','Home'],['books','Books'],['arcade','Arcade']].map(link));
+  nav.replaceChildren(...[['index','Home'],['books','Books'],['arcade','Arcade'],['music','Music']].map(link));
   for (const [name,items] of Object.entries(groups)) {
     const group = document.createElement('div'), list = document.createElement('div');
     group.className = 'press-group';
