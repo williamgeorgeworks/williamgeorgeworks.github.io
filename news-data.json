@@ -1,6 +1,65 @@
 {
   "editions": [
     {
+      "date": "2026-12-30",
+      "title": "A Two-Minute Turnaround, A Colander Boom, A Romantic Meal Deal, A Hovercraft Taxi And A Fortnight To Return The Jumper",
+      "standfirst": "Five for Wednesday, well short of the twelve we aim for. We searched weather, travel, shops, tech, work, culture and sport, but most of what came back was either already in yesterday's edition, older than four days, tied up with a strike, a policy row or something genuinely sad, so it stays out rather than padding the numbers. The nonsense sits on top; the checked bit sits in the box.",
+      "stories": [
+        {
+          "kicker": "Football",
+          "headline": "A Goal Was Scored At Newcastle And Barely Two Minutes Later The Visitors Were In Front, So Nobody Even Finished Their Pie",
+          "satire": "Football is a game of patience, which is why it was brave of one Boxing Day match to settle its entire plot in the time it takes to microwave a jacket potato. The home side scored, the celebrations began, and before the last chorus had been sung the lead had gone to the other team. Supporters in the stands were seen holding a half-eaten pie in one hand and an expression of mild administrative confusion in the other. Elsewhere on the same weekend, one team scored four, which is also a lot of goals for one afternoon, but at least gave everyone time to sit down.",
+          "real": "IOL's Premier League roundup, published on 28 December, lists results from 26 and 27 December including Newcastle United 1-2 Manchester City, with City's winner coming 125 seconds after Newcastle's goal, and Fulham 0-4 Brighton.",
+          "source": {
+            "name": "IOL",
+            "url": "https://iol.co.za/sport/soccer/premier-league/2026-12-28-premier-league-takeaways-arsenal-slip-man-city-close-gap-while-red-devils-rise/"
+          }
+        },
+        {
+          "kicker": "Shops",
+          "headline": "Colander Sales Shot Up Before The Eclipse, So The Nation's Pasta Has Had A Very Strange Year",
+          "satire": "For one summer afternoon the humble colander stopped being a kitchen servant and became a piece of astronomical equipment, standing proudly in gardens with the confidence of a telescope. Spaghetti, meanwhile, was left sitting in the cupboard wondering what it had done wrong. The colander itself is understood to be thrilled with the promotion, though it still has holes in its CV and has been told not to let it go to its head. Several households now own two, one for looking at the sky and one for pasta, and a quiet, awkward rule about which is which.",
+          "real": "A Press Association review of what Britain bought in 2026, carried by The Irish News on 27 December, says John Lewis colander sales rose by nearly 40% year on year ahead of the August eclipse.",
+          "source": {
+            "name": "The Irish News",
+            "url": "https://www.irishnews.com/news/uk/eclipse-glasses-to-grand-theft-auto-vi-what-we-bought-in-2026-YNAYBKFUYJMKDB5KLVHQOOERV4/"
+          }
+        },
+        {
+          "kicker": "Food",
+          "headline": "Almost Twelve Percent Of Households Bought A Supermarket Meal Deal For Valentine's Weekend, Sandwich Sold Separately From Romance",
+          "satire": "Candlelight is lovely, but it has never once come with a free packet of crisps. Somewhere in Britain on that February Friday, a great many tables were set for two with a main, a side, a drink and a small bag for life, and not one of them had to wait for a reservation. The wine was sensibly priced and the dessert was, for once, on the same receipt. Restaurant maitre d's are understood to have watched the whole thing through the window with the quiet respect of a man seeing a very efficient competitor.",
+          "real": "The same Press Association review says Worldpanel by Numerator found almost 12% of households bought a supermarket premium meal deal on the Friday of Valentine's Day weekend, with spending on meal deals of £10 or more reaching £39 million, seven times the previous week.",
+          "source": {
+            "name": "The Irish News",
+            "url": "https://www.irishnews.com/news/uk/eclipse-glasses-to-grand-theft-auto-vi-what-we-bought-in-2026-YNAYBKFUYJMKDB5KLVHQOOERV4/"
+          }
+        },
+        {
+          "kicker": "Daft Stories",
+          "headline": "A Dolphin On The Dee Got A Lift Home In A Hovercraft, Which Is More Than Most Of Us Got From The Train",
+          "satire": "After a long Sunday of being somewhere slightly too shallow, one common dolphin was spotted by a passer-by and treated to the sort of door-to-door service the nation has been asking for since about 1996. A hovercraft turned up, volunteers held the door, and the passenger was taken to deeper water without a single announcement about the delay being due to the previous service. There was no surge pricing and no stopping at every little rock on the way. The rating is understood to be five stars, with a splash for the driver and no tip expected.",
+          "real": "ITV News Granada reported on 28 December that a common dolphin stranded at Thurstaston Beach on the River Dee in Wirral on Sunday 27 December was moved onto an RNLI hovercraft by Hoylake RNLI volunteers and marine mammal medics, taken to deeper water and released safely.",
+          "source": {
+            "name": "ITV News Granada",
+            "url": "https://www.itv.com/news/granada/2026-12-28/stranded-dolphin-rescued-from-beach-by-rnli-hovercraft"
+          }
+        },
+        {
+          "kicker": "Shops",
+          "headline": "The Jumper That Doesn't Fit Now Has A Two-Week Countdown To Go Back, Followed By A Second Two-Week Countdown To Actually Get There",
+          "satire": "Every house now contains a small, silent clock ticking away beside a box that nobody has the energy to repack. The first fortnight is for deciding, the second is for finding the receipt, and somewhere in between lies the full stretch of the Christmas fog, which counts for nothing under the rules. The jumper, for its part, lies in its tissue paper looking entirely innocent, like a cat that has just knocked a glass off a shelf. Planners of the January trip to the post office are advised to book a good book and a flask.",
+          "real": "LBC reported on 26 December that for online purchases shoppers generally have 14 days from the day after delivery to tell the retailer they are cancelling and a further 14 days to send the goods back, plus a 30-day short-term right to reject faulty goods.",
+          "source": {
+            "name": "LBC",
+            "url": "https://www.lbc.co.uk/article/christmas-returns-your-rights-what-changes-2027-dean-dunham-opinion-5Hjdpty_2/"
+          }
+        }
+      ],
+      "terry": "GOOD MORNING, Wednesday, you bright-eyed, bubble-wrapped lot! A goal, a celebration and a lead gone in TWO MINUTES, the humble colander has been promoted to astronomer, half the nation dined for two on a meal deal, a dolphin got a HOVERCRAFT home, and the jumper has a fortnight to go back! Short edition today, every story checked! Ta-ra!",
+      "reggie": "Wednesday invoice, my old son, and a very fair one. One two-minute turnaround, slightly used, pie not included. One colander, formerly kitchenware, now a professional stargazer, a nice little earner. One Valentine's meal deal for two, candlelight supplied by the freezer aisle. One hovercraft taxi, five stars, no tip. And one jumper, returnable by arrangement, receipt to be found by yourself. The lot, settled by Twelfth Night, and I'll thank you not to haggle."
+    },
+    {
       "date": "2026-12-29",
       "title": "A Warm Christmas Night, A Rainy Sales Rush, A Wintry Send-Off, A Sofa Showdown, And Three Scorelines With Three Different Moods",
       "standfirst": "Five for Tuesday, well short of the twelve we aim for. We searched prices, shops, weather, transport, tech, work, culture and sport, but most of what came back was either older than four days, left over from last year, or not the sort of thing we joke about, so it stays out rather than padding the numbers. The nonsense sits on top; the checked bit sits in the box.",
@@ -2746,55 +2805,6 @@
       ],
       "terry": "And that's the news, ladies and gentlemen, a short one today, four stories, every one rooted in something real! A Black Friday in two places at once, a damp start to December, twenty-three extra trains and a phone signal in peak condition. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
       "reggie": "Four stories, my old son, and I have invoiced you for every one: a sofa with a shop front, a pocket-sized minute and a very small umbrella for Tuesday, all payable at your leisure and none of it refundable. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
-    },
-    {
-      "date": "2026-11-28",
-      "title": "A Shopping Agent With Opinions, A Billion-Pound Weekend, A Gift Budget Cut Into Slices And A Parcel That Arrives Before You Finish Ordering It",
-      "standfirst": "A short edition today: four stories from Terry and Reggie, each drawn from real news of the last few days. Everything in big type is made up. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "Tech",
-          "headline": "Fashion Chain And Supermarket Both Hand The Shopping To A Personal AI Agent; The Basket Is Said To Be Looking Over Its Shoulder",
-          "satire": "Two household names have invited a personal AI agent into their online shops, which means the thing doing your browsing now has more tabs open than you do. Somewhere a trouser is being compared with a tin of beans on the grounds that both are in the basket. The agent will track the deals, the basket will track the agent, and the shopper will track the biscuits that somehow appeared. Terry has asked it to find a good sofa and received a very polite list of cushions. Reggie is selling a deluxe agent for your agent, my old son, one invoice, no refunds, tell nobody.",
-          "real": "Debenhams Group has connected its brands, including Debenhams, Karen Millen, boohoo, boohooMAN and PrettyLittleThing, to Muse, Meta's personal AI agent, which has launched in the UK. Sainsbury's has added a Muse integration to its online shopping, announced on 24 November 2026.",
-          "source": {
-            "name": "Retail Rewired",
-            "url": "https://retailrewired.co.uk/2026/11/24/debenhams-sainsburys-integrate-metas-muse-bringing-personal-ai-agents-into-online-journeys/"
-          }
-        },
-        {
-          "kicker": "Money",
-          "headline": "Black Friday Forecast To Clear A Billion Pounds In A Single Day; The Nation's Bank Card Asks To Sit Down",
-          "satire": "One day, one billion-odd pounds, and not a single person has admitted to being the one who bought the air fryer. Forecasters expect the online tills to ring so hard that the postcode lottery will begin delivering to itself. The bank card, which has not had a day off since lunchtime, has put a small sign on its back saying back in January. Cyber Monday, meanwhile, is reportedly stretching in the car park before its big entrance. Terry has counted the pounds on live television and run out of fingers by the first row of zeros.",
-          "real": "Adobe Digital Insights forecasts that UK shoppers will spend £4.05bn online across the Black Friday to Cyber Monday weekend. Black Friday alone is forecast at a record £1.24bn, up 7.1% on 2025, and Cyber Monday is expected to pass £1bn for the first time.",
-          "source": {
-            "name": "Retail Rewired",
-            "url": "https://retailrewired.co.uk/2026/11/25/adobe-forecasts-that-1bn-will-be-spent-online-every-day-across-the-bfcm-weekend/"
-          }
-        },
-        {
-          "kicker": "Christmas",
-          "headline": "Survey Finds Christmas Budgets Being Carved Up Like A Turkey, With A Slice Set Aside For The Sales; Gravy Not Yet Allocated",
-          "satire": "A survey has discovered that the nation is handing out its Christmas money the way it hands out dinner: a bit for the sales, a bit for the main event, and a quiet reserve for the sprouts nobody asked for. Spreadsheets across the land are being filled in by candlelight with a very festive frown. The budget has been cut into portions so careful that the last pound is being treated like the final roast potato. Reggie has a nice little earner in pre-sliced budgets, my old son, one slice each, wrapped in an imaginary invoice.",
-          "real": "An eBay Advertising UK survey of 2,001 UK adults who celebrate Christmas found that 48% are likely to buy Christmas gifts in the 2026 Black Friday sales. Shoppers overall plan to set aside 22% of their total Christmas budget for Black Friday, and the survey found 73% of Gen Z likely to buy gifts then, with 37% of their budget set aside.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/gen-z-to-put-over-a-third-of-their-christmas-budget-into-black-friday-ebay-advertising-research-finds/"
-          }
-        },
-        {
-          "kicker": "Delivery",
-          "headline": "Online Marketplace Reports Local Delivery Up 185 Per Cent; Parcels Now Said To Be Leaving Slightly Before They Are Ordered",
-          "satire": "Deliveries from nearby warehouses are growing so fast that the van may soon arrive while you are still deciding on the colour. The doorstep, once a place for a mat, is now a busy little airport with a very small runway and one confused hedge. Customers report a new sensation: the knock at the door arriving before the confirmation email, which is just rude to the email. The postie has been seen jogging, then walking, then wondering aloud whether a jog counts as a delivery. Terry has ordered a biscuit and would like it to know it is already late.",
-          "real": "Early data from AliExpress UK's 11.11 sale shows local delivery up 185% year-on-year and branded tech up 80% year-on-year. Its Black Friday and Cyber Monday sale runs from 19 November to 3 December, with up to 20% off via platform coupons and 1 to 3-day delivery on eligible products from local stock.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/aliexpress-sees-local-delivery-surge-185-year-on-year-as-uk-shoppers-gear-up-for-black-friday/"
-          }
-        }
-      ],
-      "terry": "And that's the news, ladies and gentlemen, a short one today, four stories, every one rooted in something real! A shopping agent with a lot of tabs, a billion-pound day, a Christmas budget cut into portions and a parcel with places to be. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
-      "reggie": "Four stories, my old son, and I have invoiced you for every one: a deluxe agent for your agent, a pre-sliced budget and a very small runway for the postie, all payable at your leisure and none of it refundable. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
     }
   ]
 }
