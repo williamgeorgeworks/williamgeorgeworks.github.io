@@ -19,7 +19,8 @@
 <style>
 @font-face{font-family:Anton;src:url('fonts/anton.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
 .wg-music{max-width:1170px;margin:auto;padding:clamp(22px,4vw,48px) clamp(16px,4vw,36px) 54px}
-.wg-banner{display:block;width:100%;height:auto;background:var(--paper);border-block:2px solid var(--ink)}
+.wg-channel-header{display:block;border-block:2px solid var(--ink)}
+.wg-banner{display:block;width:100%;height:auto;aspect-ratio:1600/450;background:var(--paper)}
 .wg-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:22px;padding:30px 0 23px;border-bottom:4px solid var(--ink)}
 .wg-heading{display:flex;align-items:center;gap:18px;min-width:0}
 .wg-avatar{width:clamp(62px,8vw,100px);height:auto;border-radius:50%;flex:none}
@@ -49,7 +50,7 @@
 .wg-follow p{margin:0;font-size:17px;color:var(--faint)}
 .wg-follow .scrawl{display:block;margin:0 0 7px}
 .wg-follow a{font-weight:600}
-@media(max-width:760px){.wg-intro{grid-template-columns:1fr;gap:14px;padding:22px 0 20px}.wg-subscribe{align-items:flex-start}.wg-featurecard{grid-template-columns:1fr}.wg-copy{padding:18px}.wg-banner{display:none}.wg-heading{gap:12px}.wg-intro h1{font-size:clamp(39px,8vw,62px)}.wg-follow{gap:8px}}
+@media(max-width:760px){.wg-intro{grid-template-columns:1fr;gap:14px;padding:22px 0 20px}.wg-subscribe{align-items:flex-start}.wg-featurecard{grid-template-columns:1fr}.wg-copy{padding:18px}.wg-heading{gap:12px}.wg-intro h1{font-size:clamp(39px,8vw,62px)}.wg-follow{gap:8px}}
 @media(max-width:380px){.wg-music{padding-left:15px;padding-right:18px}.wg-avatar{width:52px}.wg-intro h1{font-size:36px}.wg-featurecard{box-shadow:4px 4px 0 var(--red)}}
 @media(prefers-reduced-motion:reduce){.wg-play,.wg-music .btn{transition:none}}
 </style>
@@ -60,7 +61,10 @@
 
 
 <main id="main" class="wg-music">
-<img class="wg-banner" src="wg-channel-banner.jpg" width="1138" height="188" alt="William George Works: Welcome to the wonderful world of AI — Arthur curled up on a pile of papers.">
+<picture class="wg-channel-header">
+<source type="image/webp" srcset="wg-music-banner-800.webp 800w, wg-music-banner-1600.webp 1600w" sizes="(min-width:1170px) 1098px, (min-width:900px) calc(100vw - 72px), (min-width:400px) 92vw, calc(100vw - 32px)">
+<img class="wg-banner" src="wg-music-banner-1600.jpg" srcset="wg-music-banner-800.jpg 800w, wg-music-banner-1600.jpg 1600w" sizes="(min-width:1170px) 1098px, (min-width:900px) calc(100vw - 72px), (min-width:400px) 92vw, calc(100vw - 32px)" width="1600" height="450" fetchpriority="high" alt="William George Works: Two Humans, Six Cats and Three AIs Make Wonderful Nonsense">
+</picture>
 <section class="wg-intro" aria-labelledby="music-title">
 <div class="wg-heading"><img src="wg-channel-avatar.jpg" width="160" height="160" alt="" class="wg-avatar">
 <div><p class="wg-kicker">The official William George channel</p><h1 id="music-title">Music &amp; videos</h1><p class="lede">Two Humans, Six Cats and Three AIs Make Wonderful Nonsense. Big tunes, ridiculous films and the occasional outbreak of magnificent nonsense.</p></div></div>
