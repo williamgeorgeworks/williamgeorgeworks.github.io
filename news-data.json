@@ -1,6 +1,75 @@
 {
   "editions": [
     {
+      "date": "2026-12-31",
+      "title": "A Single-Figure Send-Off, A Storm Called Eric, A Quiet Boxing Day Afternoon, A Sold-Out Sky, A Record Till Rush And Three Last-Set Thrillers",
+      "standfirst": "Six for New Year's Eve, well short of the twelve we aim for. We searched weather, shops, travel, food, work, tech, culture and sport, but most of what came back was either older than four days (Christmas Day and Boxing Day pieces), already in a recent edition, tied up with a price-cap or policy row, or too sad to joke about, so it stays out rather than padding the numbers. The nonsense sits on top; the checked bit sits in the box.",
+      "stories": [
+        {
+          "kicker": "Weather",
+          "headline": "The Mild Christmas Has Been Shown The Door And Single Figures Are Moving In, With Wintry Showers For Anyone Wearing Sequins",
+          "satire": "After a Christmas so mild that several households ate their dinner with the back door open, the thermometer took one look at the calendar and decided to go back to being December. The nation's New Year's Eve outfits now face a difficult conversation with the nation's coats, and the coats, as ever, will win. Sequins will be worn under padding, a disco inside a sleeping bag. Anyone planning a glamorous entrance should be aware that the first thing anybody sees will be a bobble hat.",
+          "real": "ITV News reported on 27 December that the Met Office expected maximum temperatures to stay in single figures by Wednesday, as low as 4C in the north and 6C in the south, with wintry showers possible around New Year's Eve and snow possible across northern parts of the UK and southern Wales.",
+          "source": {
+            "name": "ITV News",
+            "url": "https://www.itv.com/news/2027-12-27/wintry-showers-and-cold-temperatures-set-to-round-off-2026"
+          }
+        },
+        {
+          "kicker": "Storms",
+          "headline": "A Storm Called Eric Is Booked In For New Year's Day, Mostly To Bother Anybody Living More Than A Hundred Metres Up",
+          "satire": "Nothing says fresh start like a weather system with a first name turning up uninvited to a hangover. The snow, we are told, has no interest in the flat bits and is aiming for the hills of the South East with the determination of a postman who has finally found the right gate. Garden mounds across the Home Counties are suddenly very interested in their own height, and anyone who has ever described a gentle slope as 'a bit of a climb' is about to be proved right on a technicality.",
+          "real": "Newbury Today reported on 30 December that the Met Office issued a yellow warning for snow covering London and South East England from 3am to 3pm on Friday 1 January, with 2cm to 5cm possible on hills mainly above 100 to 150 metres, as Storm Eric was expected to cross southern England or the English Channel.",
+          "source": {
+            "name": "Newbury Today",
+            "url": "https://www.newburytoday.co.uk/news/yellow-snow-warning-issued-as-storm-eric-approaches-9497483/"
+          }
+        },
+        {
+          "kicker": "Shops",
+          "headline": "Boxing Day Shoppers Were Level With Last Year At Lunchtime And Then The Afternoon Happened, Leaving Visits Down Nearly A Tenth",
+          "satire": "At midday the turnstiles were almost exactly level with last year, a rare moment of perfect balance in the retail calendar. Then the afternoon arrived, people looked at their phones, their sofas and their fridges, and the maths took a different path. High streets felt it most and shopping centres least, which suggests the nation's real strategy was to be somewhere with a roof and a café. The bargains, meanwhile, waited patiently on their rails, wearing little red stickers like hopeful party hats.",
+          "real": "The Retail Technology Innovation Hub reported on 27 December, citing MRI Software research, that Boxing Day visits to UK retail destinations were down 9.4% on 2025, with high streets down 13%, retail parks down 9% and shopping centres down 2.7%, while at midday footfall was down just 0.2%.",
+          "source": {
+            "name": "Retail Technology Innovation Hub",
+            "url": "https://retailtechinnovationhub.com/home/2026/12/27/uk-high-street-retailers-hit-hard-as-boxing-day-footfall-drops-94-mri-software"
+          }
+        },
+        {
+          "kicker": "Nights Out",
+          "headline": "London's New Year Fireworks Have Sold Out Their Tickets, An Impressive Result For Something That Goes Up Where Everyone Can See It",
+          "satire": "The show is, famously, in the sky, a place that has never needed a booking system. Even so, the viewing areas are sold out, so tonight somebody will stand in a colour-coded zone looking at the same bangs as a pigeon on a nearby roof with no ticket and a better angle. Gates are numbered, areas are colours and the cold will be provided free of charge. It is all very organised, and the countdown, to its eternal credit, has never once turned up late.",
+          "real": "The Greater London Authority's New Year's Eve page, last updated on 27 December, says the fireworks event runs from 8pm on 31 December to 12.30am on 1 January and that tickets are sold out, having been priced at £40 or £55 with up to four per buyer.",
+          "source": {
+            "name": "Greater London Authority",
+            "url": "https://www.london.gov.uk/events/london-new-years-eve-2026"
+          }
+        },
+        {
+          "kicker": "Food",
+          "headline": "Sixty-Five Million Trips Through The Tills In Four Weeks Meant The Fizz And The Sprouts Were Finally Introduced To Each Other",
+          "satire": "Four weeks of festive shopping produced a record number of visits to the till, with more than six million bottles of sparkling wine and a small mountain of British veg meeting in the same trolleys for what the trolleys will remember as the annual reconciliation. The fizz arrived expecting glamour and found itself next to a swede. The swede held up well. Somewhere a goose fat roast potato basked in a 78% rise in popularity and handled the attention with enormous dignity.",
+          "real": "Home of Direct Commerce reported on 30 December that Aldi UK recorded a record 65 million transactions in the four weeks to Christmas Eve, selling more than 6.2 million bottles of sparkling wine and 19.5 million packs of British fresh vegetables, with goose fat roast potatoes up 78% in volume.",
+          "source": {
+            "name": "Home of Direct Commerce",
+            "url": "https://homeofdirectcommerce.com/news/aldi-christmas-sales-2026-record-transactions"
+          }
+        },
+        {
+          "kicker": "Sport",
+          "headline": "Three Of Wednesday's Six Darts Matches Went All The Way To The Last Set, While One Was Over Before The Kettle Had Boiled",
+          "satire": "Wednesday night at Alexandra Palace offered something for every temperament. Half the matches went to a deciding set, leaving the crowd with the pulse rate of a guest who has just spotted the bill at a wedding bar. One match, by contrast, finished four sets to nil, a brisk piece of business that would have impressed a tax inspector. The rest wandered pleasantly in between, like guests at a party who aren't sure whether to stay for the speeches.",
+          "real": "Sky Sports' results page, updated on 31 December, lists six World Darts Championship matches played on 30 December, of which three finished 4-3, one finished 4-0, one finished 4-2 and one finished 4-1.",
+          "source": {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6"
+          }
+        }
+      ],
+      "terry": "HAPPY NEW YEAR'S EVE, you glittering, goose-bumped lot! The Christmas warmth has packed its bags, a storm called ERIC is booked in for the morning, the sky has SOLD OUT, sixty-five million trips through the tills have reunited the fizz and the sprouts, and three darts matches went all the way to the last set! Six stories today, every one checked! Mind the hills, and ta-ra!",
+      "reggie": "New Year's Eve invoice, my old son, and a very fair one. One mild Christmas, returned unopened, single figures supplied in its place. One storm, first name Eric, one hundred metres of elevation required, no refunds on altitude. One sold-out sky, viewing included, pigeon seats at a discount. One record till rush, fizz and sprouts reconciled at no extra charge, a nice little earner. And three last-set thrillers, pulse rates not guaranteed. The lot, settled by midnight, and I'll thank you not to haggle."
+    },
+    {
       "date": "2026-12-30",
       "title": "A Two-Minute Turnaround, A Colander Boom, A Romantic Meal Deal, A Hovercraft Taxi And A Fortnight To Return The Jumper",
       "standfirst": "Five for Wednesday, well short of the twelve we aim for. We searched weather, travel, shops, tech, work, culture and sport, but most of what came back was either already in yesterday's edition, older than four days, tied up with a strike, a policy row or something genuinely sad, so it stays out rather than padding the numbers. The nonsense sits on top; the checked bit sits in the box.",
@@ -2756,55 +2825,6 @@
       ],
       "terry": "And that's the news, ladies and gentlemen, six stories and every one rooted in something real! A mild December that cannot make up its mind, eleven new places to eat, two bits of good news for the timetable and a sale that has finally gone home. The big print is all ours, the boxes underneath are the truth. Join us tomorrow!",
       "reggie": "Six stories, my old son, and I have invoiced you for every one: a reversible season, a pound oyster, four quarter-hours to the pack and a bench with a view of a timetable, all payable at your leisure and none of it refundable. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
-    },
-    {
-      "date": "2026-11-29",
-      "title": "A Black Friday In Two Places At Once, A Forecast Heavy On Drizzle, A Timetable With Twenty-Three Extra Trains And A Phone Signal That Has Been To The Gym",
-      "standfirst": "A short edition today: four stories from Terry and Reggie, each drawn from real news of the last few days. Everything in big type is made up. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "Shops",
-          "headline": "Black Friday Manages To Be Record-Breaking And Quiet At The Same Time; Nation Reportedly Present On Sofa And Absent From Pavement",
-          "satire": "The country has finally cracked being in two places at once, provided one of them is a sofa. Online, the tills had their busiest day on record, powered largely by thumbs that now request a union rep and a small cushion. On the high street, the day was so calm that the revolving doors had time to finish a paperback. Somewhere between the two, a parcel is trying to decide which Black Friday it belongs to. Terry has visited both and reports that only one of them had a queue for the toilets. Reggie is offering a sofa with a built-in shop front, my old son, one invoice, no refunds.",
-          "real": "Adobe Digital Insights put UK online spending on Black Friday 2026 at £1.3bn, up 9.1% and a record for a single day, with mobile devices driving £786m of it, or 62%. MRI Software's analysis showed in-store footfall down 11.4% year on year.",
-          "source": {
-            "name": "Retail Technology Innovation Hub",
-            "url": "https://retailtechinnovationhub.com/home/2026/11/28/mri-software-and-adobe-present-a-tale-of-two-black-fridays-for-uk-online-retail-and-high-street-stores"
-          }
-        },
-        {
-          "kicker": "Weather",
-          "headline": "Early December Forecast To Arrive Milder And Wetter; Snow Reduced To A Rumour Held Only By Distant Mountains",
-          "satire": "December has announced it will begin with a warm-ish damp, the sort normally offered by a flannel left on a radiator. Snow, meanwhile, has been asked to wait in the highest Scottish hills until further notice and has agreed to send a postcard. Two yellow rain warnings are expected to wander in on Monday and Tuesday, wearing the kind of coat that fools nobody. By midweek the frost and fog take over, as if the weather is working through a to-do list in no particular order. Terry has already tried to read tomorrow's forecast aloud and got a puddle.",
-          "real": "Brit Brief reports that the Met Office expects early December to be milder and wetter, with snow very unlikely except on the highest Scottish mountains. Two yellow rain warnings cover parts of north-west England, Wales and Scotland on Monday and Tuesday, and frost and fog are expected mid-week.",
-          "source": {
-            "name": "Brit Brief",
-            "url": "https://britbrief.co.uk/weather/forecast/met-office-december-snow-update-as-milder-weather-forecast.html"
-          }
-        },
-        {
-          "kicker": "Transport",
-          "headline": "Southeastern Timetable To Add Twenty-Three Weekday Trains; Fast Hastings Service Said To Be Looking For Its Watch",
-          "satire": "Twenty-three more trains a weekday is what happens when a timetable is given a second helping and told not to worry about the waistline. Tonbridge and Sevenoaks are said to be practising their waves in the mirror, and a fast service to Hastings has been seen stretching on the platform before a very short sprint. Fourteen minutes saved on one journey is, at last count, enough to stand in the queue for a sandwich and still lose. Reggie has a nice little earner in pocket-sized minutes, my old son, sold by the slice, strictly no change given.",
-          "real": "A new Southeastern timetable starts on Sunday 13 December, adding 23 more trains each weekday on the South Eastern Main Line, mostly outside the peaks. A new weekday fast Hastings service cuts the journey to London Bridge by 14 minutes.",
-          "source": {
-            "name": "RailAdvent",
-            "url": "https://railadvent.co.uk/2026/11/new-timetable-means-23-more-trains-daily-for-kent.html"
-          }
-        },
-        {
-          "kicker": "Tech",
-          "headline": "EE Gives London's Mobile Signal An AI Personal Trainer; Phones Report Being Faster Than They Were In September",
-          "satire": "London's mobile signal has been quietly sent to the gym by an artificial intelligence with a clipboard, and it came back a quarter faster without so much as a protein shake. The upgrade was done by remote software, which means nobody had to climb anything and the pigeons remain unconsulted. Commuters are expected to notice their video buffering a whole second earlier, leaving them dangerously free to look out of the window. Terry has downloaded his own studio applause at record speed and then had no idea what to do with it.",
-          "real": "BT Group says an AI-powered network upgrade with Ericsson has raised average download speeds in London by 26% on its EE network. It was delivered as a remote software upgrade, and BT calls EE the first UK operator to deploy Ericsson's AI-native scheduler across an entire network area.",
-          "source": {
-            "name": "BT Group newsroom",
-            "url": "https://newsroom.bt.com/bt-group-boosts-ee-5g-mobile-performance-across-london-with-ericsson-ai-powered-network-upgrade/"
-          }
-        }
-      ],
-      "terry": "And that's the news, ladies and gentlemen, a short one today, four stories, every one rooted in something real! A Black Friday in two places at once, a damp start to December, twenty-three extra trains and a phone signal in peak condition. The big print is all ours, the boxes underneath are the truth. Join us tomorrow for more!",
-      "reggie": "Four stories, my old son, and I have invoiced you for every one: a sofa with a shop front, a pocket-sized minute and a very small umbrella for Tuesday, all payable at your leisure and none of it refundable. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
     }
   ]
 }
