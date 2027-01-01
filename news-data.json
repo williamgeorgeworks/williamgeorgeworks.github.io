@@ -1,6 +1,95 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "title": "An Explosive Low, A Storm Named Abroad, A Seven-Match Scoreboard, A £1 Child Fare, A £15 Curry For Two, A Day Off For The Post, A Hill On Holiday And Two Parties At 11.30",
+      "standfirst": "Eight for New Year's Day, short of the twelve we aim for. We searched weather, shops, travel, post, tech, work, culture and sport, but most of what came back was older than four days, already used in a recent edition, tied up with a price-cap or policy row, or too grim to joke about, so it stays out rather than padding the numbers. The nonsense sits on top; the checked bit sits in the box.",
+      "stories": [
+        {
+          "kicker": "Weather",
+          "headline": "The Low Due On New Year's Day May Deepen Explosively, Which Is A Lot Of Drama For Something That Hasn't Picked A Route",
+          "satire": "The Met Office has reached for a word with 'explosive' in it, which is the weather equivalent of a guest announcing they might make an entrance but haven't decided which door. The low is apparently ready to drop its pressure at a rate that would alarm a barometer, and it is still working out whether to pass over Cornwall, Calais or somewhere in between. Everyone else is simply asked to keep their hat on and their expectations loose. It is the most committed bit of planning anyone has done for a bank holiday, and nobody has told the low where the car park is.",
+          "real": "The Met Office said in a blog published on 30 December that a deepening low on New Year's Day could undergo rapid deepening known as explosive cyclogenesis, with pressure falling by at least 24 hectopascals within 24 hours, although its track was still uncertain.",
+          "source": {
+            "name": "Met Office",
+            "url": "https://www.metoffice.gov.uk/blog/2026/deep-dive-cold-start-to-2027-with-snow-ice-and-strong-winds"
+          }
+        },
+        {
+          "kicker": "Storms",
+          "headline": "The New Year Storm Was Named By The French Weather Service, So It Arrives With A Name Nobody Here Chose And Gusts Aimed At Cornwall",
+          "satire": "Britain has been handed a storm it had no say in naming, like being given a godchild by post. Eric, as he is called, will be 'brisk' and 'gusty', two words that sound like a pair of estate agents and behave like a tea tray in a lift. The Isles of Scilly will get the best of it, which is a generous thing to say about anything that rattles the bunting. Meanwhile the thermometer on New Year's Eve will reach four or five degrees in places, so the wind has something decent to work with.",
+          "real": "ITV News reported on 30 December that the low pressure system expected around New Year's Day was named Storm Eric by Météo-France, with the strongest winds forecast across Cornwall and the Isles of Scilly and daytime temperatures on New Year's Eve reaching only 4 to 5C in some places.",
+          "source": {
+            "name": "ITV News",
+            "url": "https://www.itv.com/news/2026-12-30/storm-eric-uk-to-see-in-new-year-with-ice-and-snow-as-weather-warnings-issued"
+          }
+        },
+        {
+          "kicker": "Sport",
+          "headline": "Wednesday's Premier League Menu Had A 2-5, A 0-4 And A 2-2, So Nobody Could Accuse It Of Doing Only One Thing",
+          "satire": "Seven matches went into the evening and twenty-six goals came out, which is the sort of return usually reserved for a vending machine with a loose flap. One game contained so many goals that the scoreboard operator is said to be considering a second row of digits. Another finished four-nil, brisk enough that the half-time pie was still cooling. The 2-2 sat quietly in the middle like the sensible friend at a stag do, holding everyone's coats.",
+          "real": "101 Great Goals reported on 30 December that Wednesday's Premier League results across seven matches included Aston Villa 2-5 Liverpool, Ipswich Town 0-4 Chelsea and Newcastle United 2-2 Nottingham Forest.",
+          "source": {
+            "name": "101 Great Goals",
+            "url": "https://www.101greatgoals.com/football/premier-league/premier-league-round-up-newcastle-forest-brentford-bournemouth/"
+          }
+        },
+        {
+          "kicker": "Travel",
+          "headline": "A Heritage Line Is Doing £1 Child Fares From 2027, The Only Thing This Week That Fits In A Coin Slot",
+          "satire": "In an age where a sandwich at a station can cost more than a ticket to the next county, a steam-age railway has gone back to the pound coin and nobody has had time to panic. There are advance discounts, group discounts and simpler pricing for short hops, which sounds suspiciously like a timetable that wants to be understood. The whole scheme is delightfully old-fashioned, in the way a tea urn is old-fashioned and still hotter than anything modern.",
+          "real": "Time Out reported on 30 December that the Great Central Railway, a heritage line in Leicestershire, is introducing new fares from 2027, including £1 child fares on standard services, up to 25% off for booking online in advance and 10% off for groups of 15 or more.",
+          "source": {
+            "name": "Time Out",
+            "url": "https://www.timeout.com/uk/news/one-of-britains-finest-heritage-rail-lines-is-launching-new-affordable-fares-with-1-tickets-123026"
+          }
+        },
+        {
+          "kicker": "Shops",
+          "headline": "£15 Gets Two People A Curry Each, A Side Each And One Drink Between Them, Which Is Either Romance Or A Very Precise Ratio",
+          "satire": "The supermarket has done the sums on a New Year's evening and settled on two mains, two sides and a single drink, leaving the couple to negotiate the final fizz like a peace treaty. The bottle of wine is a generous settlement; the six small cans of cola are a quieter one. Somewhere a naan is being torn exactly in half with the care of a diamond cutter. It is available until the third, after which the ratio goes back to being a private matter.",
+          "real": "Retail Times reported on 31 December that Asda is selling a £15 Dine In deal for two until 3 January, with two mains, two sides and one drink from its Bom Bahia curry range, the drink being a bottle of wine, a four-pack of beers or a six-pack of 200ml cola cans.",
+          "source": {
+            "name": "Retail Times",
+            "url": "https://retailtimes.co.uk/asda-launches-new-years-dine-in-deal-for-two-offer-on-its-popular-curry-range-bom-bahia/"
+          }
+        },
+        {
+          "kicker": "Post",
+          "headline": "On New Year's Day The Post And The Parcel Vans Are Off, So Every Doorbell In Britain Has The Day Free",
+          "satire": "Royal Mail is taking the day off, and so are the big parcel firms, which means the doormat faces a rare twenty-four hours of total peace. Somewhere a package is sitting in a depot with its own little bank holiday, in the company of a great many other packages, all pretending not to be late. The nation's hallways will be silent except for the quiet click of someone checking a tracking page for the fourth time. In Scotland the quiet carries on for a second day, for those who like their hush with a bit of extra.",
+          "real": "PinkNews reported on 30 December that Royal Mail does not deliver or collect on Friday 1 January, a bank holiday, or on 2 January in Scotland, and that Amazon, Evri and DHL Express do not deliver parcels on the day.",
+          "source": {
+            "name": "PinkNews",
+            "url": "https://www.thepinknews.com/2026/12/30/whats-open-new-years-day-2027/"
+          }
+        },
+        {
+          "kicker": "Nights Out",
+          "headline": "A Hill In North London Is Shutting Its Gates For A Day And A Bit, Proving Even Scenery Gets A Bank Holiday",
+          "satire": "Primrose Hill will close at eight on the evening of the thirtieth and reopen at six on New Year's morning, giving a large mound of grass its first proper lie-in in years. Meanwhile the areas around Big Ben, the London Eye and Trafalgar Square are for ticket holders only, so the rest of us are invited to admire the general direction of things. The pigeons, who have no tickets and no respect for gates, are said to be delighted with the arrangement and unconcerned about the hill.",
+          "real": "Time Out reported on 30 December that without a ticket for the sold-out fireworks, people could not enter areas including around Big Ben, the London Eye and Trafalgar Square, and that Primrose Hill would close from 8pm on 30 December until 6am on 1 January.",
+          "source": {
+            "name": "Time Out",
+            "url": "https://www.timeout.com/london/news/london-new-years-eve-fireworks-2026-banned-restricted-areas-bridges-parliament-primrose-hill-122926"
+          }
+        },
+        {
+          "kicker": "Telly",
+          "headline": "New Year's Eve Telly Offered Seven Films And Two Parties Starting At The Exact Same Minute, So The Remote Had To Pick A Favourite",
+          "satire": "At half past eleven the nation was handed a choice between a party on one channel and a hootenanny on another, with Hogmanay waiting politely on a third for anybody who fancied a Scottish counting-down. The remote control, a device built for shrugging, was asked to make a decision under pressure. Earlier in the evening there were dragons, a wizard and a couple of old romantics, which is a lot of plot for people still carrying a tray of leftover sausage rolls.",
+          "real": "Popped News listed on 29 December that New Year's Eve television included seven films, with a party on BBC One and a music hootenanny on BBC Two both starting at 11.30pm, and Hogmanay on BBC One Scotland at the same time.",
+          "source": {
+            "name": "Popped News",
+            "url": "https://poppednews.com/2026/12/29/what-to-watch-new-years-eve-uk-2026/"
+          }
+        }
+      ],
+      "terry": "HAPPY NEW YEAR, you gorgeous, slightly fragile lot! A low that might go EXPLOSIVE, a storm named by the FRENCH, twenty-six goals in seven matches, a steam railway doing child fares for a POUND, a curry for two with ONE drink between you, a day off for the post, a hill having a lie-in, and two parties starting at the exact same minute! Eight stories, every one checked, and not a single one of them has a working alarm clock. Stay warm and keep your hat on!",
+      "reggie": "New Year's Day invoice, my old son, and a very fair one. One explosive low, route to be confirmed, no refund on drama. One storm, foreign-named, gusts delivered to Cornwall by hand. Twenty-six goals, assorted, a nice little earner for the scoreboard man. One £1 child fare, a coin-slot special. One curry for two, single drink, romance not included. One day off for the post, signed for by nobody. One hill, closed for refurbishment of its own self-esteem. And two parties at 11.30, sorted by the remote at no extra charge. The lot, settled before the bins come round, and I'll thank you not to haggle."
+    },
+    {
       "date": "2026-12-31",
       "title": "A Single-Figure Send-Off, A Storm Called Eric, A Quiet Boxing Day Afternoon, A Sold-Out Sky, A Record Till Rush And Three Last-Set Thrillers",
       "standfirst": "Six for New Year's Eve, well short of the twelve we aim for. We searched weather, shops, travel, food, work, tech, culture and sport, but most of what came back was either older than four days (Christmas Day and Boxing Day pieces), already in a recent edition, tied up with a price-cap or policy row, or too sad to joke about, so it stays out rather than padding the numbers. The nonsense sits on top; the checked bit sits in the box.",
@@ -2756,75 +2845,6 @@
       ],
       "terry": "And that's the news, ladies and gentlemen, ten stories and every one rooted in something real! Pigs in blankets on tour, a November that couldn't keep its coat on, a hundred juice bars, a house price standing very still and a cheese with its own loyalty card. The big print is all ours, the boxes underneath are the truth. Join us tomorrow!",
       "reggie": "Ten stories, my old son, and I have invoiced you for every one: a lidded pot, a reversible season, a bat for hire, a pencil-and-rubber price list and a one-penny coupon, all payable at your leisure and none of it refundable. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
-    },
-    {
-      "date": "2026-12-01",
-      "title": "A December That Begins In Shirtsleeves, A Gatwick Express That Doubles Up, A Sunday Train Back From The Seventies And A Sale That Has Finally Said Goodnight",
-      "standfirst": "A short edition today: six stories from Terry and Reggie, each drawn from real news of the last few days. Everything in big type is made up. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "Weather",
-          "headline": "December Opens At Fifteen Degrees And Immediately Changes Its Mind; Nation Asked To Keep Its Scarf Within Reach",
-          "satire": "The first week of winter has arrived dressed for a garden party, then spotted the forecast and gone back for its coat. Mid-teens on Tuesday, frost by Wednesday night: it is the weather doing a quick-change act behind a very thin curtain. Wool jumpers across the land are said to be holding an emergency meeting about which of them is on duty. Terry has been standing at his window in shirtsleeves since breakfast and will not be moved. Reggie has a reversible season, my old son, summer on one side, winter on the other, invoice enclosed.",
-          "real": "The Met Office said temperatures of 15 to 16C were possible in sheltered spots on Tuesday, very mild for the start of meteorological winter. It expects much colder, drier high-pressure weather from Thursday, with frost, ice and fog likely at times.",
-          "source": {
-            "name": "Met Office",
-            "url": "https://www.metoffice.gov.uk/blog/2026/week-ahead-heavy-rain-followed-by-colder-and-quieter-weather"
-          }
-        },
-        {
-          "kicker": "Food",
-          "headline": "London Sets Out Eleven New Restaurants For December; Oysters Reach One Pound And A Pizza Offer Reaches One Hundred",
-          "satire": "Eleven restaurants are queuing to open in London this month, which is roughly one for every present nobody has bought yet. One is moving into an old department store, a familiar building suddenly asked to serve starters instead of scarves. A seafood place is offering oysters for a pound, a price at which the oyster is reported to feel unusually popular. Elsewhere, a hundred free pizzas have been promised for an opening weekend, and the weekend is said to be doing stretches. Terry has booked a table at all eleven and will attend in shifts. Reggie offers a reservation in a nice quiet corner, my old son, strictly imaginary.",
-          "real": "Time Out London lists 11 new restaurants opening in the capital in December 2026. They include a branch opening on the site of the former Debenhams building on Oxford Street, and a seafood restaurant with a £1 oyster happy hour. A pizza restaurant opening in Battersea is offering 100 free pizzas over its opening weekend.",
-          "source": {
-            "name": "Time Out London",
-            "url": "https://www.timeout.com/london/news/best-new-restaurants-december-2026-113026"
-          }
-        },
-        {
-          "kicker": "Transport",
-          "headline": "Gatwick Express To Run Four Trains An Hour; The Fifteen-Minute Wait Becomes A Fifteen-Minute Wait To Be Told About It",
-          "satire": "The Gatwick Express is doubling up, going from two trains an hour to four, which means the platform will now be looked at twice as often by people who have only just arrived. Waiting passengers will be able to say 'one will be along in a moment' and, for the first time in years, be correct. The timetable has been seen practising a very confident glance at its watch. Terry has offered to stand on the platform and announce each train as if it were a new baby. Reggie is selling quarter-hours in bulk, my old son, they come four to a pack and I will throw in a spare.",
-          "real": "A new timetable starts on Sunday 13 December. According to an overview of the changes, the Gatwick Express will run four trains an hour between London Victoria and Gatwick Airport, Monday to Saturday, instead of two.",
-          "source": {
-            "name": "Taylor Tailored",
-            "url": "https://www.taylortailored.co.uk/uk-news/december-2026-rail-timetable-extra-trains-routes"
-          }
-        },
-        {
-          "kicker": "Transport",
-          "headline": "Lincoln To Sleaford Line Gets Sunday Trains; Sundays There Finally Offered Something To Sit On",
-          "satire": "A line in Lincolnshire is about to have a Sunday train, and Sunday is said to be thrilled, having waited a very long time at the station with a flask. Six departures each way, roughly every two hours, which is the sort of schedule you can plan a roast around. The nearest roast potato has been told to keep warm until further notice. Terry says it is the most exciting thing to happen to a Sunday since the second biscuit. Reggie has a bench for sale, my old son, prime position, view of a timetable, one careful owner.",
-          "real": "The same overview of the 13 December timetable says East Midlands Railway will run six trains each way on Sundays between Lincoln and Sleaford, roughly every two hours. It describes this as the first Sunday train service on the line since the 1970s.",
-          "source": {
-            "name": "Taylor Tailored",
-            "url": "https://www.taylortailored.co.uk/uk-news/december-2026-rail-timetable-extra-trains-routes"
-          }
-        },
-        {
-          "kicker": "Shops",
-          "headline": "Frozen Food Chain Rolls Out Shop-Floor Signs That Count Who Looked Without Looking; Fish Fingers Report Feeling Observed",
-          "satire": "A supermarket is putting digital signs in hundreds of stores, and the signs are quietly counting who glanced at them, with no cameras, which is reported to be a relief to every pea. Somewhere a bag of peas is trying to look casual next to the ice cream. The sensors know only that somebody went past, which is also what they know about the weather. Terry walked past a screen four times to improve the numbers and has asked for a commission. Reggie will happily count passers-by for you, my old son: one, two, a pigeon, invoice.",
-          "real": "Retail Technology Innovation Hub reports that Iceland Foods and The Food Warehouse are using in-store digital signage with camera-free sensor analytics across 766 locations to check whether in-store adverts are seen, without using biometric data.",
-          "source": {
-            "name": "Retail Technology Innovation Hub",
-            "url": "https://retailtechinnovationhub.com/home/2026/11/30/strongpoint-inventai-and-retail-insight-tie-ups-put-iceland-foods-in-rtihs-retailers-of-the-year-series"
-          }
-        },
-        {
-          "kicker": "Shops",
-          "headline": "Two-Week Cyber Monday Event Closes At Midnight; Basket Asked To Please Leave Quietly By The Side Door",
-          "satire": "The sale that began as a Friday and kept going for a fortnight finished at midnight, like a dinner guest who has said goodbye at the door six times already. Shoppers were told the countdown had reached ten minutes, which is the shopping equivalent of the lights coming up in a pub. Millions of virtual baskets are said to be standing in a quiet row, holding one last thing each, uncertain if it is a bargain or a bin liner. Terry watched the clock tick down with a bag of crisps for company. Reggie will sell you tomorrow's sale at today's price, my old son, a nice little earner, all calendars final.",
-          "real": "TechRadar's live blog said many UK Cyber Monday sales were due to end at midnight on 30 November, after the sale had run as a two-week event at major UK retailers.",
-          "source": {
-            "name": "TechRadar",
-            "url": "https://www.techradar.com/live/news/cyber-monday-deals-uk-2026-november-29"
-          }
-        }
-      ],
-      "terry": "And that's the news, ladies and gentlemen, six stories and every one rooted in something real! A mild December that cannot make up its mind, eleven new places to eat, two bits of good news for the timetable and a sale that has finally gone home. The big print is all ours, the boxes underneath are the truth. Join us tomorrow!",
-      "reggie": "Six stories, my old son, and I have invoiced you for every one: a reversible season, a pound oyster, four quarter-hours to the pack and a bench with a view of a timetable, all payable at your leisure and none of it refundable. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
     }
   ]
 }
