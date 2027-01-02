@@ -1,0 +1,141 @@
+/* Channel pages: Incognito Science and Travels North, plus the "Our other channels" strip.
+   Shared header, footer, nav and fonts come from style.css. Branding is scoped to each page. */
+
+/* Banner, heading and subscribe: same layout as the Music page */
+.ch-page{max-width:1170px;margin:auto;padding:clamp(22px,4vw,48px) clamp(16px,4vw,36px) 54px}
+.ch-banner-frame{display:block;border-block:2px solid var(--ink)}
+.ch-banner{display:block;width:100%;height:auto;aspect-ratio:1600/450;background:var(--paper)}
+.ch-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:22px;padding:30px 0 23px;border-bottom:4px solid var(--ink)}
+.ch-heading{display:flex;align-items:center;gap:18px;min-width:0}
+.ch-avatar{width:clamp(62px,8vw,100px);height:auto;border-radius:50%;flex:none;border:3px solid var(--ink);background:var(--card)}
+.ch-kicker{font:400 15px/1.2 var(--display);letter-spacing:1px;text-transform:uppercase;color:var(--red);margin:0 0 6px}
+.ch-intro h1{font-size:clamp(43px,6vw,76px);line-height:1.03;letter-spacing:.4px}
+.ch-handle{margin:6px 0 0;font-size:16px;color:var(--faint)}
+.ch-subscribe{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.ch-about{padding:26px 0 6px;max-width:72ch}
+.ch-about h2{font-size:clamp(28px,4vw,38px);margin-bottom:10px}
+.ch-about p{font-size:clamp(17px,2vw,20px);line-height:1.5;margin:0 0 14px}
+.ch-section{padding-top:26px}
+.ch-sectionhead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:15px}
+.ch-sectionhead h2{font-size:clamp(28px,4vw,38px)}
+
+/* Video cards: click to load, nothing from YouTube until play is pressed */
+.ch-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 26px}
+.ch-card{display:flex;flex-direction:column;border:3px solid var(--ink);background:var(--card);box-shadow:7px 7px 0 var(--red);min-width:0;overflow:hidden}
+.ch-player{position:relative;display:block;background:var(--ink);aspect-ratio:720/404;overflow:hidden;color:#fff}
+.ch-player img{display:block;width:100%;height:100%;object-fit:cover}
+.ch-player:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 70%,#0005);pointer-events:none}
+.ch-play{position:absolute;z-index:1;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:var(--red);display:grid;place-items:center;width:65px;height:48px;border:2px solid #fff;border-radius:10px;box-shadow:0 4px 18px #0006;transition:transform .16s}
+.ch-play:after{content:'';border-left:18px solid #fff;border-block:10px solid transparent;margin-left:4px}
+.ch-player:hover .ch-play,.ch-player:focus-visible .ch-play{transform:translate(-50%,-50%) scale(1.1)}
+.ch-duration{position:absolute;right:10px;bottom:9px;z-index:2;background:#141414;color:#fff;padding:3px 8px;font:400 15px/1.2 var(--display)}
+.ch-player iframe{display:block;width:100%;height:100%;border:0}
+.ch-player.is-playing:after{display:none}
+.ch-card-copy{padding:18px 20px 20px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.ch-card-copy h3{font-size:clamp(24px,2.6vw,31px);line-height:1.08;margin:4px 0 10px;color:var(--ink)}
+.ch-card-copy .ch-credit{color:var(--faint);font-size:15px;margin:0 0 14px}
+.ch-card-copy .btn{margin-top:auto}
+.ch-note{margin:18px 0 0;color:var(--faint);font-size:16px}
+
+/* Coming soon panel (Travels North) */
+.ch-soon{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(18px,3vw,34px);border:3px solid var(--ink);background:var(--card);box-shadow:7px 7px 0 var(--red);padding:clamp(20px,3vw,34px)}
+.ch-soon img{width:clamp(90px,14vw,160px);height:auto;border-radius:50%;border:3px solid var(--ink)}
+.ch-soon h3{font-size:clamp(28px,4vw,42px);line-height:1.05;margin:4px 0 10px}
+.ch-soon p{margin:0 0 16px;font-size:18px;line-height:1.5}
+
+/* Share rows (music-share.js) */
+.ch-page .wg-share,.wg-music .ch-others .wg-share{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;width:100%;min-width:0;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);text-align:left}
+.wg-share-label{font:400 14px/1.2 var(--display);letter-spacing:1px;text-transform:uppercase;color:var(--red);flex:none}
+.wg-share-fallback{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:0;max-width:100%}
+.ch-page .wg-share-chip,.ch-others .wg-share-chip{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:32px;min-height:32px;margin:0;padding:6px 8px 5px;border:2px solid var(--ink);border-radius:0;background:var(--card);color:var(--ink);font:400 13px/1 var(--display);letter-spacing:.4px;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.ch-page .wg-share-chip:hover,.ch-others .wg-share-chip:hover{background:var(--ink);color:var(--paper)}
+.ch-page .wg-share-native,.ch-others .wg-share-native{min-height:36px;padding:7px 13px 6px;background:var(--ink);color:var(--paper);box-shadow:3px 3px 0 var(--red);font-size:14px}
+.ch-page .wg-share-native:hover,.ch-others .wg-share-native:hover{background:var(--red);border-color:var(--red);color:#fff}
+.wg-share.is-native>.wg-share-fallback,.wg-share.is-native>.wg-share-label{display:none}
+.ch-intro>.wg-share{grid-column:1/-1;justify-content:flex-end;margin-top:0;padding-top:14px}
+.wg-share-status{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Our other channels */
+.ch-others{margin-top:40px;border-top:4px solid var(--ink);padding-top:22px}
+.ch-others h2{font-size:clamp(28px,4vw,38px);margin-bottom:16px}
+.ch-others-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;list-style:none;margin:0;padding:0}
+.ch-others-list a{display:flex;align-items:center;gap:16px;padding:14px 16px;border:3px solid var(--ink);background:var(--card);box-shadow:5px 5px 0 var(--ink);text-decoration:none;color:var(--ink);min-width:0}
+.ch-others-list a:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--ink)}
+.ch-others-list img{width:72px;height:72px;border-radius:50%;border:3px solid var(--ink);flex:none;object-fit:cover;background:#fff}
+.ch-others-list strong{display:block;font:400 24px/1.1 var(--display);text-transform:uppercase;letter-spacing:.4px}
+.ch-others-list span span{display:block;font-size:16px;line-height:1.35;color:var(--faint);margin-top:3px}
+.ch-others-list .ch-go{margin-left:auto;font:400 22px/1 var(--display);flex:none}
+
+/* Incognito Science: neon lab, dark panels, cyan and magenta accents */
+body.ch-is{--is-bg:#070b1f;--is-panel:#0d1433;--is-cyan:#3fe3ff;--is-magenta:#ff4fd8;--is-text:#eef3ff;--is-muted:#b9c3e6}
+body.ch-is main.ch-page{max-width:none;padding:0}
+body.ch-is .ch-stage{background:var(--is-bg);color:var(--is-text);padding:clamp(22px,4vw,48px) 0 54px;background-image:linear-gradient(#3fe3ff14 1px,transparent 1px),linear-gradient(90deg,#ff4fd814 1px,transparent 1px);background-size:44px 44px}
+body.ch-is .ch-inner{max-width:1170px;margin:auto;padding:0 clamp(16px,4vw,36px)}
+body.ch-is .ch-banner-frame{border-color:var(--is-cyan);box-shadow:0 0 0 2px var(--is-bg),0 0 26px #3fe3ff66}
+body.ch-is .ch-intro{border-bottom-color:var(--is-cyan)}
+body.ch-is .ch-avatar{border-color:var(--is-magenta);box-shadow:0 0 18px #ff4fd888}
+body.ch-is .ch-kicker{color:var(--is-cyan)}
+body.ch-is h1,body.ch-is h2,body.ch-is h3{color:#fff}
+body.ch-is .ch-handle,body.ch-is .ch-note{color:var(--is-muted)}
+body.ch-is .ch-about p{color:var(--is-text)}
+body.ch-is .ch-sectionhead a,body.ch-is .ch-about a{color:var(--is-cyan)}
+body.ch-is .ch-card{background:var(--is-panel);border-color:var(--is-cyan);box-shadow:7px 7px 0 var(--is-magenta)}
+body.ch-is .ch-card-copy h3{color:#fff}
+body.ch-is .ch-card-copy .ch-credit{color:var(--is-muted)}
+body.ch-is .ch-play{background:#c2127f}
+body.ch-is .btn{background:var(--is-cyan);border-color:var(--is-cyan);color:#06102a;box-shadow:5px 5px 0 var(--is-magenta)}
+body.ch-is .btn:hover{color:#06102a;box-shadow:3px 3px 0 var(--is-magenta)}
+body.ch-is .btn.ch-subscribe-btn{background:#c2127f;border-color:#c2127f;color:#fff;box-shadow:5px 5px 0 var(--is-cyan)}
+body.ch-is .btn.ch-subscribe-btn:hover{color:#fff}
+body.ch-is .wg-share{border-top-color:#3fe3ff55}
+body.ch-is .wg-share-label{color:var(--is-cyan)}
+body.ch-is .wg-share-chip{background:var(--is-panel);border-color:var(--is-cyan);color:var(--is-text)}
+body.ch-is .wg-share-chip:hover{background:var(--is-cyan);color:#06102a}
+body.ch-is .wg-share-native{background:#c2127f;border-color:#c2127f;color:#fff;box-shadow:3px 3px 0 var(--is-cyan)}
+body.ch-is .ch-others{border-top-color:var(--is-cyan)}
+body.ch-is .ch-others-list a{background:var(--is-panel);border-color:var(--is-cyan);box-shadow:5px 5px 0 var(--is-magenta);color:#fff}
+body.ch-is .ch-others-list a:hover{box-shadow:3px 3px 0 var(--is-magenta)}
+body.ch-is .ch-others-list span span{color:var(--is-muted)}
+body.ch-is .ch-others-list img{border-color:var(--is-magenta)}
+body.ch-is :focus-visible{outline:3px solid var(--is-cyan);outline-offset:3px}
+
+/* Travels North: canal blues, greens and sunny yellow */
+body.ch-tn{--tn-blue:#1273b8;--tn-deep:#0b4f80;--tn-green:#2f7d3a;--tn-yellow:#ffd23f;--tn-sky:#e8f5fc}
+body.ch-tn main.ch-page{max-width:none;padding:0}
+body.ch-tn .ch-stage{background:linear-gradient(#dff1fb,#f6f2e7 520px);padding:clamp(22px,4vw,48px) 0 54px}
+body.ch-tn .ch-inner{max-width:1170px;margin:auto;padding:0 clamp(16px,4vw,36px)}
+body.ch-tn .ch-banner-frame{border-color:var(--tn-deep)}
+body.ch-tn .ch-intro{border-bottom-color:var(--tn-deep)}
+body.ch-tn .ch-avatar{border-color:var(--tn-blue)}
+body.ch-tn .ch-kicker{color:var(--tn-green)}
+body.ch-tn h1{color:var(--tn-deep)}
+body.ch-tn .btn.ch-subscribe-btn{background:#c8102e;border-color:#c8102e;color:#fff;box-shadow:5px 5px 0 var(--tn-deep)}
+body.ch-tn .ch-soon{border-color:var(--tn-deep);box-shadow:7px 7px 0 var(--tn-yellow);background:#fffef8}
+body.ch-tn .ch-soon img{border-color:var(--tn-blue)}
+body.ch-tn .ch-soon h3{color:var(--tn-deep)}
+body.ch-tn .ch-soon .btn{background:var(--tn-blue);border-color:var(--tn-blue);color:#fff;box-shadow:5px 5px 0 var(--tn-deep)}
+body.ch-tn .wg-share-label{color:var(--tn-green)}
+body.ch-tn .wg-share-native{box-shadow:3px 3px 0 var(--tn-blue)}
+body.ch-tn .ch-others{border-top-color:var(--tn-deep)}
+body.ch-tn .ch-others-list a{border-color:var(--tn-deep);box-shadow:5px 5px 0 var(--tn-blue)}
+body.ch-tn .ch-others-list a:hover{box-shadow:3px 3px 0 var(--tn-blue)}
+
+@media(max-width:760px){
+.ch-intro{grid-template-columns:1fr;gap:14px;padding:22px 0 20px}
+.ch-subscribe{align-items:flex-start}
+.ch-heading{gap:12px}
+.ch-intro h1{font-size:clamp(39px,8vw,62px)}
+.ch-grid,.ch-others-list{grid-template-columns:1fr}
+.ch-card{box-shadow:4px 4px 0 var(--red)}
+body.ch-is .ch-card{box-shadow:4px 4px 0 var(--is-magenta)}
+.ch-soon{grid-template-columns:1fr;justify-items:start}
+.ch-intro>.wg-share{justify-content:flex-start}
+}
+@media(max-width:380px){
+.ch-avatar{width:52px}
+.ch-intro h1{font-size:36px}
+.ch-others-list a{gap:12px;padding:12px}
+.ch-others-list img{width:58px;height:58px}
+.ch-others-list strong{font-size:21px}
+}
+@media(prefers-reduced-motion:reduce){.ch-play,.ch-page .btn,.ch-others-list a{transition:none}}

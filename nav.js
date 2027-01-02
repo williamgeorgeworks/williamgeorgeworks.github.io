@@ -7,6 +7,10 @@
   const here = location.pathname.split('/').pop() || 'index.html';
   const prefix = nav.querySelector('a[href^="/"]') ? '/' : '';
   const groups = {
+    Channels: [
+      ['music','William George'],['incognito-science','Incognito Science'],
+      ['travels-north','Travels North']
+    ],
     Entertainment: [
       ['comic','Monthly comic'],['news','Daily Row'],['gaming','Gaming Row'],
       ['haunted-map','Haunted Lancashire map'],['gazette','The Gazette'],
