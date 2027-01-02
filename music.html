@@ -269,14 +269,39 @@
       video.removeAttribute('src');
       video.load();
     }
-    var frame = document.createElement('iframe');
-    frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(VIDEO_ID);
-    frame.title = title;
-    frame.loading = 'lazy';
-    frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-    frame.allowFullscreen = true;
-    frame.referrerPolicy = 'strict-origin-when-cross-origin';
-    media.replaceChildren(frame);
+    var player = document.createElement('a');
+    player.id = media.id;
+    player.className = media.className;
+    player.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(VIDEO_ID);
+    player.target = '_blank';
+    player.rel = 'noopener noreferrer';
+    player.setAttribute('aria-label', 'Play ' + title);
+    var image = video.querySelector('img').cloneNode(true);
+    var play = document.createElement('span');
+    play.className = 'wg-play';
+    play.setAttribute('aria-hidden', 'true');
+    player.appendChild(image);
+    player.appendChild(play);
+    media.replaceWith(player);
+
+    player.addEventListener('click', function (event) {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      var frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(VIDEO_ID) + '?autoplay=1';
+      frame.title = title;
+      frame.loading = 'lazy';
+      frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      frame.allowFullscreen = true;
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+
+      var box = document.createElement('div');
+      box.id = player.id;
+      box.className = player.className + ' is-playing';
+      box.appendChild(frame);
+      player.replaceWith(box);
+      frame.focus();
+    });
 
     var watch = document.createElement('a');
     watch.className = 'btn';
