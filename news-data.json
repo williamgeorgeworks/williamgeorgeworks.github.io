@@ -1,6 +1,65 @@
 {
   "editions": [
     {
+      "date": "2027-01-02",
+      "title": "A Quiet Last Night Of The Year, Sixty-Five Million Trips To The Till, A Return Before Breakfast, A Week Nobody Can Date And A Hopeful Poll",
+      "standfirst": "Five for the second of January, well short of the twelve we aim for. We searched shops, weather, travel, sport, tech, work, culture and the daft corners of the news, but most of what came back was older than four days, already used in a recent edition, tangled up in a price-cap or policy row, too grim to joke about, or a date we could not confirm, so it stays out rather than padding the numbers. The nonsense sits on top; the checked bit sits in the box.",
+      "stories": [
+        {
+          "kicker": "High Street",
+          "headline": "New Year's Eve Footfall Dipped Slightly, Suggesting The Nation Had Somewhere Better To Be Than A Shop At Teatime",
+          "satire": "On the last evening of the year, a few shoppers chose to be elsewhere, which is either a sign of modern life or simply people putting on a nice top. The high streets lost a little, the shopping centres gained a little, and the retail parks stayed exactly where they were, in the spirit of a car park that has seen everything. Footfall counts visits, not purchases, so somewhere a turnstile clicked for a person who only wanted to use the bench near the fountain and feel something.",
+          "real": "365 Retail reported on 1 January, citing MRI Software data, that UK retail footfall on New Year's Eve was down 1.6% on a year earlier, with high streets down 4.3%, shopping centres up 2.4% and retail parks up 0.2%.",
+          "source": {
+            "name": "365 Retail",
+            "url": "https://365retail.co.uk/uk-new-years-eve-footfall-2026/"
+          }
+        },
+        {
+          "kicker": "Supermarkets",
+          "headline": "A Discount Chain Counted Its Christmas And Found Thirty Million Mince Pies, Which Is Fewer Than Forty-Seven Million Pigs In Blankets",
+          "satire": "There is something wonderfully British about a retailer totting up its festive haul like a squirrel doing a stocktake. Sixty-five million trips through the tills in four weeks means the self-checkout has been told to unexpected items in the bagging area roughly once per trip. The pigs in blankets outnumbered the mince pies, a result the mince pies are said to be taking with dignity, because they were only ever going to be eaten one at a time and lied about.",
+          "real": "Retail Times reported on 30 December that Aldi recorded a record 65 million customer transactions in the four weeks to Christmas Eve, including around 30 million mince pies and around 47 million pigs in blankets sold.",
+          "source": {
+            "name": "Retail Times",
+            "url": "https://retailtimes.co.uk/aldi-records-65-million-customer-transactions-in-the-four-weeks-to-christmas-eve/"
+          }
+        },
+        {
+          "kicker": "Post",
+          "headline": "The First Christmas Day Parcel Went Back At 6.43am, Before The Paper Had Finished Its Own Rustling",
+          "satire": "Somewhere in Denbighshire a gift was unwrapped, considered, and shuttled to a counter while the kettle was still making up its mind. Greenwich led the national leaderboard of second thoughts, with Leicester and Birmingham in hot pursuit and nobody proud of the bronze. It is the fastest turnaround in British retail, slower only than the sentence 'oh, you shouldn't have', which takes under a second and is almost always meant.",
+          "real": "ITV News reported on 30 December that Collect+ recorded the first UK Christmas Day parcel return at 6.43am in Prestatyn, with Greenwich the busiest location at 437 parcels returned.",
+          "source": {
+            "name": "ITV News",
+            "url": "https://www.itv.com/news/2027-12-30/first-uk-christmas-day-parcel-returned-at-643am-collect-reports"
+          }
+        },
+        {
+          "kicker": "Festive",
+          "headline": "More Than Four In Ten Say The Days Between Christmas And New Year Are Their Favourite, And Most Cannot Say Which Day It Is",
+          "satire": "A supermarket has surveyed the week nobody can date and found that most people rather like it, possibly because nobody can prove they are late for anything. The perfect stretch is said to involve four films, three naps, three walks and two football matches, which is a timetable so relaxed that the naps are technically the busiest part. Today, a Saturday by most calendars, remains unconfirmed by a large share of those polled, who have asked for the week to be extended by at least a week.",
+          "real": "Aldi said on 29 December that a survey found 43% of Brits call Twixmas their favourite part of the festive period and 69% lose track of what day it is.",
+          "source": {
+            "name": "Aldi Press Centre",
+            "url": "https://www.aldipresscentre.co.uk/?p=17821"
+          }
+        },
+        {
+          "kicker": "Survey",
+          "headline": "Britons Rate Their Last Year Good, Average Or Bad In Roughly Equal Thirds, Then Expect The Next One To Go Rather Better",
+          "satire": "A pollster asked the country how the year went and how the next one will go, and the country did what it does every January: squared its shoulders, bought a diary and assumed the new one would be better than the old one. The optimists edged ahead, the pessimists shrank, and the middle stayed resolutely average, like a sandwich nobody complains about. Meanwhile the diary, bought today at full price, has a first page that is already slightly crumpled from the sheer confidence of it all.",
+          "real": "YouGov reported on 29 December that 35% of Britons had a good personal 2026, 36% an average one and 28% a bad one, while for 2027 39% expect a good year, 30% an average one and 18% a bad one.",
+          "source": {
+            "name": "YouGov",
+            "url": "https://yougov.com/en-gb/articles/56234-how-good-was-2026-for-britons-and-how-do-they-feel-about-2027"
+          }
+        }
+      ],
+      "terry": "GOOD MORNING, Britain, and welcome to the second of January, the day the diary gets its first crease! A quiet last night of the year, sixty-five million trips to the till, a PARCEL returned before the kettle had boiled, a whole week nobody can put a date on, and a country that has looked at last year and decided THIS one is going to be better! Five stories, every one checked, and not one of them knows what day it is. Put the kettle on, put your feet up and let's get cracking!",
+      "reggie": "Second of January invoice, my old son, and a very fair one. One quiet New Year's Eve, footfall slightly under, no refund on nice tops. Sixty-five million trips to the till, a nice little earner for the carrier bag. One pig in a blanket, forty-seven million of them, gift-wrapped at no extra charge. One parcel, returned at 6.43am, express service, before the paper had finished rustling. One Twixmas week, date unconfirmed, signed for by nobody. One optimistic diary, crumpled on page one, new year included. Settle up before the bins come round, and I'll thank you not to haggle."
+    },
+    {
       "date": "2027-01-01",
       "title": "An Explosive Low, A Storm Named Abroad, A Seven-Match Scoreboard, A £1 Child Fare, A £15 Curry For Two, A Day Off For The Post, A Hill On Holiday And Two Parties At 11.30",
       "standfirst": "Eight for New Year's Day, short of the twelve we aim for. We searched weather, shops, travel, post, tech, work, culture and sport, but most of what came back was older than four days, already used in a recent edition, tied up with a price-cap or policy row, or too grim to joke about, so it stays out rather than padding the numbers. The nonsense sits on top; the checked bit sits in the box.",
@@ -2736,115 +2795,6 @@
       ],
       "terry": "And that's the news, ladies and gentlemen, four stories and every one rooted in something real! A winter that started in shirtsleeves, a Christmas Number One saved for Christmas Day, a shopping basket chasing 2018 and a Congestion Charge on its holidays. The big print is all ours, the boxes underneath are the truth. Join us tomorrow!",
       "reggie": "Four stories, my old son, and I have invoiced you for every one: a reversible jumper, a sealed envelope, a self-inflating budget and a day pass for the day nothing runs, all payable at your leisure and none of it refundable. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
-    },
-    {
-      "date": "2026-12-02",
-      "title": "A Pig In A Blanket On Tour, A Weather Forecast With Whiplash, A Century Of Juice Bars And A Cheese That Has Joined The Rewards Scheme",
-      "standfirst": "A shorter edition today: ten stories from Terry and Reggie, each drawn from real news of the last couple of days. Everything in big type is made up. Everything in the boxes is real.",
-      "stories": [
-        {
-          "kicker": "Food",
-          "headline": "Aldi Sends Pigs In Blankets On A Three-City Tour, With Everyone Given Their Own Pot So That Nobody Has To Share",
-          "satire": "The humble pig in a blanket has been given a tour bus, a tour manager and, one assumes, a rider. Three cities are to be visited in three days, and every guest gets a personal pot, which is the sort of arrangement diplomats dream of. Eight varieties are on offer, which means that somewhere a hash brown is wearing a blanket and feeling very seen. Terry has requested a front-row pot. Reggie can arrange a pot for you, my old son, with a lid, and a small invoice for the lid.",
-          "real": "Retail Times reports that Aldi is touring a pick-and-mix stand of pigs in blankets with free samples, stopping in London on 2 December, Birmingham on 3 December and Manchester on 4 December. Each visitor gets their own pot to fill, and Aldi's survey of 2,000 Brits found that 21% have argued over the last pig in blanket.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/aldi-launches-uks-first-touring-festive-pick-mix-stand"
-          }
-        },
-        {
-          "kicker": "Weather",
-          "headline": "November Spends Thirty Days Being Cold, Then Goes Out Wearing Almost Nothing On Its Final Night",
-          "satire": "Britain's coldest November in about a decade has wrapped up with a night so mild that the month appears to have had a quiet word with itself. Amber rain warnings are up in the west, the hills are being asked to wring out the sky, and the forecast for later in the week has frost, fog and a general air of having read a different script. The long-range outlook says the chance of a chilly winter has doubled, which the weather presents as a hint rather than a promise. Terry is keeping a coat on one hook and a swimming costume on the other. Reggie sells both, my old son, seasonal tickets, no refunds.",
-          "real": "ITV Weather reported on 1 December that amber rain warnings were in place and that it had been one of the mildest November nights on record, after a November described as the coldest in about 10 years. The Met Office gives a 40% chance of a colder-than-average winter, roughly double the usual probability, with drier, quieter weather and frost and fog likelier later in the week.",
-          "source": {
-            "name": "ITV News",
-            "url": "https://www.itv.com/news/2026-12-01/weather-whiplash-britain-hit-with-heavy-rain-before-likely-freezing-winter"
-          }
-        },
-        {
-          "kicker": "Tech",
-          "headline": "The Average Broadband Line Now Gets Through Six Hundred And Sixty-Three Gigabytes A Month, Mostly On Just One More Episode",
-          "satire": "Ofcom's yearly check-up on the nation's internet has found that the typical connection is chewing through data like a labrador through a slipper. Nine in ten homes can now get gigabit speeds, which is a lot of road for a lot of buffering wheels to sit on. Somewhere a router in a hallway is quietly putting on its coat and asking for a weekend off. Terry has streamed an entire afternoon of people watching other people bake. Reggie sells gigabytes by the bucket, my old son, lightly used, never dropped.",
-          "real": "ISPreview reports, from Ofcom's Connection Nations 2026 report, that the average UK broadband connection uses 663GB of data a month, up 14%, and that gigabit-capable broadband is available to 90% of homes, up from 87% in 2025.",
-          "source": {
-            "name": "ISPreview",
-            "url": "https://www.ispreview.co.uk/index.php/2026/12/ofcom-gigabit-broadband-reaches-90-percent-of-uk-as-5g-tops-97-percent.html"
-          }
-        },
-        {
-          "kicker": "Tech",
-          "headline": "A Customer Forum For Discussing Broadband Problems Returns After Most Of A Year Away, And It Is Sparse But Open",
-          "satire": "There is something poetic about a place to talk about connection troubles that was itself unavailable for most of the year. The forum has come back on a brand new platform, with the old posts tucked in and the new ones just getting going, a bit like a pub the day after a refit: same stools, fewer people, everyone looking at the ceiling. A second forum is still showing an error and has been told to hurry up. Terry has already written a post and is waiting by the refresh button. Reggie offers a premium waiting-room service, my old son, with your own chair.",
-          "real": "ISPreview reported on 1 December that Virgin Media's customer community forum is back online on a new platform, after the forums stopped accepting new posts in January 2026 and public access to the old content was removed. The O2 forum still showed an error, and a spokesperson said its testing is well advanced and it will launch soon.",
-          "source": {
-            "name": "ISPreview",
-            "url": "https://ispreview.co.uk/index.php/2026/12/broadband-isp-virgin-medias-uk-customer-community-forum-is-finally-back.html"
-          }
-        },
-        {
-          "kicker": "Shops",
-          "headline": "A Juice Bar Reaches Its Hundredth UK Branch, Raising Its Bat To The Pavilion",
-          "satire": "A hundred stores is a century in any language, and in juice bars it is the moment the whole estate stands up and waves a bat at the crowd. The landmark opens at Liverpool Street, a station best known for people moving very quickly in a straight line, which suits a business built on taking something orange and handing it over before the train goes. Five more branches are due before the year is out, so the scorer is advised to keep the pencil sharp. Terry would like to announce the hundredth smoothie to a hushed ground. Reggie has a bat for hire, my old son, fully imaginary.",
-          "real": "Retail Times reports that Joe & The Juice planned to open its 100th UK&I store at Liverpool Street on 2 December. The brand opened 18 new UK stores in 2026, with five more locations due to open this year: York, Chester, Lakeside, Chelmsford and Leeds.",
-          "source": {
-            "name": "Retail Times",
-            "url": "https://retailtimes.co.uk/joe-the-juice-hits-100-uki-stores-as-expansion-accelerates/"
-          }
-        },
-        {
-          "kicker": "Prices",
-          "headline": "Shop Prices Nudge Up By One Tenth Of A Percentage Point, A Rise Visible Only To Calculators And Very Patient Owls",
-          "satire": "The latest shop price figures have moved by a distance you would need a magnifying glass, a steady hand and a reasonable amount of free time to find. Food led the way at a bit over three per cent, while the things that are not food eased back as the Black Friday sales did their stretches. It is a statistic with the energy of a pudding being moved half an inch to the left on the plate. Terry has been inspecting his receipt with a jeweller's loupe. Reggie keeps all his prices in pencil, my old son, and a very soft rubber.",
-          "real": "The CPA's 1 December round-up reports the British Retail Consortium's figures for November: annual shop price inflation rose to 2.2% from 2.1% in October, food inflation rose to 3.3%, and non-food inflation eased to 1.6% as Black Friday promotions ran.",
-          "source": {
-            "name": "CPA",
-            "url": "https://cpa.co.uk/uk-business-news-today-1-december-2026-economy-markets-insolvencies/"
-          }
-        },
-        {
-          "kicker": "Property",
-          "headline": "House Prices Stand Perfectly Still In November, Like A Nation Playing Musical Statues",
-          "satire": "The average house price has stopped, with its arms out, in the middle of the dance floor, and the music has gone very quiet. Annual growth is exactly flat, which for the property pages is the first time a flat has stayed precisely as described. Estate agents are said to be searching the thesaurus for something between 'steady' and 'still'. Terry has measured his own house with a spirit level and reports it is level, which he is treating as personal news. Reggie sells a lovely semi at the same price as last year, my old son, and the same garden, mostly imaginary.",
-          "real": "The CPA's 1 December round-up reports Nationwide figures showing annual house price growth was flat in November, after 0.5% in October and the weakest annual reading since January 2024, with the average price at £273,104.",
-          "source": {
-            "name": "CPA",
-            "url": "https://cpa.co.uk/uk-business-news-today-1-december-2026-economy-markets-insolvencies/"
-          }
-        },
-        {
-          "kicker": "Daft",
-          "headline": "A London Italian Restaurant Wins A Terrace Row Over Chatter And Singing, And The Terrace Is Said To Be Humming",
-          "satire": "Chatter and singing on a terrace is, strictly speaking, what a terrace is for, and also, strictly speaking, what a neighbour might hear through the wall, which is how a quiet London street ends up with an official ruling on the sound of dinner. The matter has now been settled, the verdict is in, and the only party not yet heard from is the tiramisu. Everyone has behaved impeccably, the candles have burned on, and the whole street is said to be running a very light sound check. Terry has been practising a quiet aria. Reggie sells a pocket volume dial, my old son, set to 'convivial', no returns.",
-          "real": "The ianVisits London round-up for 1 December reports that a London Italian restaurant won a noise dispute with a neighbour over chatter and singing on its terrace.",
-          "source": {
-            "name": "ianVisits",
-            "url": "https://ianvisits.co.uk/articles/the-london-buzz-1st-dec-2026-94525"
-          }
-        },
-        {
-          "kicker": "Shops",
-          "headline": "Fake Labubu Advent Calendars Are Withdrawn From Several Well-Known Websites, And Behind Every Door Is A Lesson In Reading The Label",
-          "satire": "An advent calendar is the one product where you know the surprise is the fortnight you have left to wrap everything. These ones have now been taken off the shelves of some big-name websites after a council's trading standards team had a look, so the doors will have to be opened by someone else. It is a bold approach to the season: twenty-four small windows, one large reminder to check what is on the box. Terry has been counting the days on his own, with a pencil. Reggie has a perfectly genuine calendar, my old son, with every door guaranteed to be a door.",
-          "real": "The ianVisits London round-up for 1 December reports that fake Labubu advent calendars sold through the websites of some well-known UK retailers were withdrawn after an Ealing Council trading standards investigation.",
-          "source": {
-            "name": "ianVisits",
-            "url": "https://ianvisits.co.uk/articles/the-london-buzz-1st-dec-2026-94525"
-          }
-        },
-        {
-          "kicker": "Food",
-          "headline": "Cheese Gets A Rewards Scheme At Last, After Years Of Showing Up At Every Meal Without A Card",
-          "satire": "The cheese board has always been the loyal regular of the festive table, turning up uninvited, taking the best seat and leaving a crumb for the dog. Now a supermarket scheme is paying British cheese suppliers a penny extra a litre for hitting their targets, which means the cheese side of the trade is, in a roundabout way, collecting points. Mature cheddar is understood to be delighted, if somewhat surprised to be asked for a postcode. Terry has asked whether there is a cheese on the platinum tier. Reggie sells one-penny coupons by the roll, my old son, strictly redeemable against a cracker.",
-          "real": "Grocery Gazette reports that Co-op has started a pilot scheme paying British cheese farmers an extra 1p per litre for strong sustainability performance. It was developed with Ornua Foods UK and First Milk, with payments expected in the coming months.",
-          "source": {
-            "name": "Grocery Gazette",
-            "url": "https://www.grocerygazette.co.uk/2026/12/01/co-op-launches-sustainable-cheese-rewards-scheme/"
-          }
-        }
-      ],
-      "terry": "And that's the news, ladies and gentlemen, ten stories and every one rooted in something real! Pigs in blankets on tour, a November that couldn't keep its coat on, a hundred juice bars, a house price standing very still and a cheese with its own loyalty card. The big print is all ours, the boxes underneath are the truth. Join us tomorrow!",
-      "reggie": "Ten stories, my old son, and I have invoiced you for every one: a lidded pot, a reversible season, a bat for hire, a pencil-and-rubber price list and a one-penny coupon, all payable at your leisure and none of it refundable. Big type is invention, the boxes are gospel, and my fee is a nice little earner. Mind how you go."
     }
   ]
 }
